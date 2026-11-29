@@ -1,35 +1,32 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "puzzle": {
-    "verseRef": "25:58",
-    "reference": "Surah Al-Furqan (25:58)",
+    "verseRef": "6:155",
+    "reference": "Surah Al-An'am (6:155)",
     "segments": [
-      "وَتَوَكَّلْ عَلَى",
-      "الْحَيِّ الَّذِي",
-      "لَا يَمُوتُ",
-      "وَسَبِّحْ بِحَمْدِهِ",
-      "وَكَفَىٰ بِهِ",
-      "بِذُنُوبِ عِبَادِهِ خَبِيرًا"
+      "وَهَٰذَا كِتَابٌ",
+      "أَنزَلْنَاهُ مُبَارَكٌ",
+      "فَاتَّبِعُوهُ",
+      "وَاتَّقُوا لَعَلَّكُمْ",
+      "تُرْحَمُونَ"
     ],
     "translations": [
-      "And put your trust in the Ever-Living",
-      "the One Who does not die",
-      "does not die and glorify",
-      "with His Praise And sufficient is",
-      "He regarding the sins",
-      "(of) His slaves All-Aware"
+      "And this (is) a Book",
+      "We have revealed it  blessed",
+      "so follow it and fear (Allah)",
+      "so that you may",
+      "receive mercy"
     ],
-    "hint": "A command to place trust in the Ever-Living who never dies and to glorify Him",
-    "arabic": "وَتَوَكَّلْ عَلَى ٱلْحَىِّ ٱلَّذِى لَا يَمُوتُ وَسَبِّحْ بِحَمْدِهِۦ ۚ وَكَفَىٰ بِهِۦ بِذُنُوبِ عِبَادِهِۦ خَبِيرًا",
+    "hint": "The Quran described as a blessed revelation to be followed in taqwa",
+    "arabic": "وَهَـٰذَا كِتَـٰبٌ أَنزَلْنَـٰهُ مُبَارَكٌۭ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
     "words": [
-      "وَتَوَكَّلْ عَلَى ٱلْحَىِّ",
-      "ٱلَّذِى لَا",
-      "يَمُوتُ وَسَبِّحْ",
-      "بِحَمْدِهِۦ ۚ وَكَفَىٰ",
-      "بِهِۦ بِذُنُوبِ",
-      "عِبَادِهِۦ خَبِيرًا"
+      "وَهَـٰذَا كِتَـٰبٌ",
+      "أَنزَلْنَـٰهُ مُبَارَكٌۭ",
+      "فَٱتَّبِعُوهُ وَٱتَّقُوا۟",
+      "لَعَلَّكُمْ",
+      "تُرْحَمُونَ"
     ],
-    "verseEn": "And rely upon the Ever-Living who does not die, and exalt [Allāh] with His praise. And sufficient is He to be, with the sins of His servants, [fully] Aware -"
+    "verseEn": "And this [Qur’ān] is a Book We have revealed [which is] blessed, so follow it and fear Allāh that you may receive mercy."
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,144 +1,144 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "puzzle": {
     "categories": [
       {
-        "name": "جَمْعُ الْمُذَكَّرِ السَّالِمُ",
-        "nameEn": "Arabic words in the sound masculine plural form (ending in -ūn)",
+        "name": "أَلْفَاظٌ لِلْوَحْيِ الْإِلَهِيّ",
+        "nameEn": "Terms for the divine revelation in the Qur'an",
         "color": "yellow",
         "items": [
           {
-            "ar": "عَابِدُونَ",
-            "en": "(are) slaves",
-            "ref": "23:47",
-            "verse": "فَقَالُوٓا۟ أَنُؤْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عَـٰبِدُونَ",
-            "verseEn": "They said, \"Should we believe two men like ourselves while their people are for us in servitude?\""
+            "ar": "كِتَابٌ",
+            "en": "(This is) a Book",
+            "ref": "7:2",
+            "verse": "كِتَـٰبٌ أُنزِلَ إِلَيْكَ فَلَا يَكُن فِى صَدْرِكَ حَرَجٌۭ مِّنْهُ لِتُنذِرَ بِهِۦ وَذِكْرَىٰ لِلْمُؤْمِنِينَ",
+            "verseEn": "[This is] a Book revealed to you, [O Muḥammad] - so let there not be in your breast distress therefrom - that you may warn thereby and as a reminder to the believers."
           },
           {
-            "ar": "مُشْتَرِكُونَ",
-            "en": "(will be) sharers",
-            "ref": "37:33",
-            "verse": "فَإِنَّهُمْ يَوْمَئِذٍۢ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
-            "verseEn": "So indeed they, that Day, will be sharing in the punishment."
+            "ar": "الْقُرْآنُ",
+            "en": "the Quran",
+            "ref": "84:21",
+            "verse": "وَإِذَا قُرِئَ عَلَيْهِمُ ٱلْقُرْءَانُ لَا يَسْجُدُونَ ۩",
+            "verseEn": "And when the Qur’ān is recited to them, they do not prostrate [to Allāh]?"
           },
           {
-            "ar": "مُعْرِضُونَ",
-            "en": "(is) averse",
-            "ref": "24:48",
-            "verse": "وَإِذَا دُعُوٓا۟ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحْكُمَ بَيْنَهُمْ إِذَا فَرِيقٌۭ مِّنْهُم مُّعْرِضُونَ",
-            "verseEn": "And when they are called to [the words of] Allāh and His Messenger to judge between them, at once a party of them turns aside [in refusal]."
+            "ar": "الْقَوْلَ",
+            "en": "the Word",
+            "ref": "28:51",
+            "verse": "۞ وَلَقَدْ وَصَّلْنَا لَهُمُ ٱلْقَوْلَ لَعَلَّهُمْ يَتَذَكَّرُونَ",
+            "verseEn": "And We have [repeatedly] conveyed to them the word [i.e., the Qur’ān] that they might be reminded."
           },
           {
-            "ar": "سَمَّاعُونَ",
-            "en": "Listeners",
-            "ref": "5:42",
-            "verse": "سَمَّـٰعُونَ لِلْكَذِبِ أَكَّـٰلُونَ لِلسُّحْتِ ۚ فَإِن جَآءُوكَ فَٱحْكُم بَيْنَهُمْ أَوْ أَعْرِضْ عَنْهُمْ ۖ وَإِن تُعْرِضْ عَنْهُمْ فَلَن يَضُرُّوكَ شَيْـًۭٔا ۖ وَإِنْ حَكَمْتَ فَٱحْكُم بَيْنَهُم بِٱلْقِسْطِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
-            "verseEn": "[They are] avid listeners to falsehood, devourers of [what is] unlawful. So if they come to you, [O Muḥammad], judge between them or turn away from them. And if you turn away from them - never will they harm you at all. And if you judge, judge between them with justice. Indeed, Allāh loves those who act justly."
+            "ar": "آيَاتِنَا",
+            "en": "in Our Verses",
+            "ref": "6:54",
+            "verse": "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَـٰتِنَا فَقُلْ سَلَـٰمٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ ۖ أَنَّهُۥ مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَـٰلَةٍۢ ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ فَأَنَّهُۥ غَفُورٌۭ رَّحِيمٌۭ",
+            "verseEn": "And when those come to you who believe in Our verses, say, \"Peace be upon you. Your Lord has decreed upon Himself mercy: that any of you who does wrong out of ignorance and then repents after that and corrects himself - indeed, He is Forgiving and Merciful.\""
           }
         ]
       },
       {
-        "name": "كَلِمَاتُ الْحَرَكَةِ وَالِانْتِقَالِ",
-        "nameEn": "Words denoting movement and travel",
+        "name": "الْمَاءُ وَالْبَحْرُ",
+        "nameEn": "Words related to water and the sea",
         "color": "green",
         "items": [
           {
-            "ar": "هَاجَرُوا",
-            "en": "emigrated",
-            "ref": "22:58",
-            "verse": "وَٱلَّذِينَ هَاجَرُوا۟ فِى سَبِيلِ ٱللَّهِ ثُمَّ قُتِلُوٓا۟ أَوْ مَاتُوا۟ لَيَرْزُقَنَّهُمُ ٱللَّهُ رِزْقًا حَسَنًۭا ۚ وَإِنَّ ٱللَّهَ لَهُوَ خَيْرُ ٱلرَّٰزِقِينَ",
-            "verseEn": "And those who emigrated for the cause of Allāh and then were killed or died - Allāh will surely provide for them a good provision. And indeed, it is Allāh who is the best of providers."
+            "ar": "بِمَاءٍ",
+            "en": "with water",
+            "ref": "54:11",
+            "verse": "فَفَتَحْنَآ أَبْوَٰبَ ٱلسَّمَآءِ بِمَآءٍۢ مُّنْهَمِرٍۢ",
+            "verseEn": "Then We opened the gates of the heaven with rain pouring down"
           },
           {
-            "ar": "جِئْتَ",
-            "en": "come",
-            "ref": "7:106",
-            "verse": "قَالَ إِن كُنتَ جِئْتَ بِـَٔايَةٍۢ فَأْتِ بِهَآ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
-            "verseEn": "[Pharaoh] said, \"If you have come with a sign, then bring it forth, if you should be of the truthful.\""
+            "ar": "أُجَاجًا",
+            "en": "salty",
+            "ref": "56:70",
+            "verse": "لَوْ نَشَآءُ جَعَلْنَـٰهُ أُجَاجًۭا فَلَوْلَا تَشْكُرُونَ",
+            "verseEn": "If We willed, We could make it bitter, so why are you not grateful?"
           },
           {
-            "ar": "مُّهْطِعِينَ",
-            "en": "Racing ahead",
-            "ref": "54:8",
-            "verse": "مُّهْطِعِينَ إِلَى ٱلدَّاعِ ۖ يَقُولُ ٱلْكَـٰفِرُونَ هَـٰذَا يَوْمٌ عَسِرٌۭ",
-            "verseEn": "Racing ahead toward the Caller. The disbelievers will say, \"This is a difficult Day.\""
+            "ar": "الْبَحْرِ",
+            "en": "(by) the sea",
+            "ref": "7:163",
+            "verse": "وَسْـَٔلْهُمْ عَنِ ٱلْقَرْيَةِ ٱلَّتِى كَانَتْ حَاضِرَةَ ٱلْبَحْرِ إِذْ يَعْدُونَ فِى ٱلسَّبْتِ إِذْ تَأْتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًۭا وَيَوْمَ لَا يَسْبِتُونَ ۙ لَا تَأْتِيهِمْ ۚ كَذَٰلِكَ نَبْلُوهُم بِمَا كَانُوا۟ يَفْسُقُونَ",
+            "verseEn": "And ask them about the town that was by the sea - when they transgressed in [the matter of] the sabbath - when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them. Thus did We give them trial because they were defiantly disobedient."
           },
           {
-            "ar": "الْمَسَاقُ",
-            "en": "(will be) the driving",
-            "ref": "75:30",
-            "verse": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
-            "verseEn": "To your Lord, that Day, will be the procession."
+            "ar": "أَغْرَقْنَا",
+            "en": "We drowned",
+            "ref": "26:66",
+            "verse": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ",
+            "verseEn": "Then We drowned the others."
           }
         ]
       },
       {
-        "name": "أَلْفَاظُ الْمَالِ وَالْمِلْكِيَّةِ",
-        "nameEn": "Terms of wealth and possession",
+        "name": "أَفْعَالُ الْأَمْرِ فِي الْقُرْآنِ",
+        "nameEn": "Imperative Verbs in the Qur'an",
         "color": "blue",
         "items": [
           {
-            "ar": "أَمْوَالِكُمْ",
-            "en": "your wealth",
-            "ref": "3:186",
-            "verse": "۞ لَتُبْلَوُنَّ فِىٓ أَمْوَٰلِكُمْ وَأَنفُسِكُمْ وَلَتَسْمَعُنَّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ مِن قَبْلِكُمْ وَمِنَ ٱلَّذِينَ أَشْرَكُوٓا۟ أَذًۭى كَثِيرًۭا ۚ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ فَإِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
-            "verseEn": "You will surely be tested in your possessions and in yourselves. And you will surely hear from those who were given the Scripture before you and from those who associate others with Allāh much abuse. But if you are patient and fear Allāh - indeed, that is of the matters [worthy] of resolve."
+            "ar": "اِدْفَعْ",
+            "en": "Repel",
+            "ref": "23:96",
+            "verse": "ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ ٱلسَّيِّئَةَ ۚ نَحْنُ أَعْلَمُ بِمَا يَصِفُونَ",
+            "verseEn": "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe."
           },
           {
-            "ar": "وَرَثَةِ",
-            "en": "(the) inheritors",
-            "ref": "26:85",
-            "verse": "وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ",
-            "verseEn": "And place me among the inheritors of the Garden of Pleasure."
+            "ar": "فَاسْجُدُوا",
+            "en": "So prostrate",
+            "ref": "53:62",
+            "verse": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟ ۩",
+            "verseEn": "So prostrate to Allāh and worship [Him]."
           },
           {
-            "ar": "رَهِينَةٌ",
-            "en": "(is) pledged",
-            "ref": "74:38",
-            "verse": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ",
-            "verseEn": "Every soul, for what it has earned, will be retained."
+            "ar": "فَارْتَقِبْ",
+            "en": "So watch",
+            "ref": "44:59",
+            "verse": "فَٱرْتَقِبْ إِنَّهُم مُّرْتَقِبُونَ",
+            "verseEn": "So watch, [O Muḥammad]; indeed, they are watching [for your end]."
           },
           {
-            "ar": "مَتَاعٌ",
-            "en": "An enjoyment",
-            "ref": "16:117",
-            "verse": "مَتَـٰعٌۭ قَلِيلٌۭ وَلَهُمْ عَذَابٌ أَلِيمٌۭ",
-            "verseEn": "[It is but] a brief enjoyment, and they will have a painful punishment."
+            "ar": "تَوَكَّلُوا",
+            "en": "put your trust",
+            "ref": "10:84",
+            "verse": "وَقَالَ مُوسَىٰ يَـٰقَوْمِ إِن كُنتُمْ ءَامَنتُم بِٱللَّهِ فَعَلَيْهِ تَوَكَّلُوٓا۟ إِن كُنتُم مُّسْلِمِينَ",
+            "verseEn": "And Moses said, \"O my people, if you have believed in Allāh, then rely upon Him, if you should be Muslims [i.e., submitting to Him].\""
           }
         ]
       },
       {
-        "name": "أَلْفَاظُ القَسَمِ وَالشَّهَادَةِ",
-        "nameEn": "Words used in swearing oaths and testimony",
+        "name": "مُصْطَلَحَاتُ الْقَضَاءِ وَالْمُحَاكَمَةِ",
+        "nameEn": "Legal and courtroom vocabulary in the Qur'an",
         "color": "purple",
         "items": [
           {
-            "ar": "فَوَرَبِّكَ",
-            "en": "So by your Lord",
-            "ref": "15:92",
-            "verse": "فَوَرَبِّكَ لَنَسْـَٔلَنَّهُمْ أَجْمَعِينَ",
-            "verseEn": "So by your Lord, We will surely question them all"
+            "ar": "يَشْهَدَ",
+            "en": "testify",
+            "ref": "41:22",
+            "verse": "وَمَا كُنتُمْ تَسْتَتِرُونَ أَن يَشْهَدَ عَلَيْكُمْ سَمْعُكُمْ وَلَآ أَبْصَـٰرُكُمْ وَلَا جُلُودُكُمْ وَلَـٰكِن ظَنَنتُمْ أَنَّ ٱللَّهَ لَا يَعْلَمُ كَثِيرًۭا مِّمَّا تَعْمَلُونَ",
+            "verseEn": "And you were not covering [i.e., protecting] yourselves, lest your hearing testify against you or your sight or your skins, but you assumed that Allāh does not know much of what you do."
           },
           {
-            "ar": "تَقَاسَمُوا",
-            "en": "Swear to each other",
-            "ref": "27:49",
-            "verse": "قَالُوا۟ تَقَاسَمُوا۟ بِٱللَّهِ لَنُبَيِّتَنَّهُۥ وَأَهْلَهُۥ ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِۦ مَا شَهِدْنَا مَهْلِكَ أَهْلِهِۦ وَإِنَّا لَصَـٰدِقُونَ",
-            "verseEn": "They said, \"Take a mutual oath by Allāh that we will kill him by night, he and his family. Then we will say to his executor, 'We did not witness the destruction of his family, and indeed, we are truthful.'\""
+            "ar": "مَوَازِينُهُ",
+            "en": "his scales",
+            "ref": "23:103",
+            "verse": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ فَأُو۟لَـٰٓئِكَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ فِى جَهَنَّمَ خَـٰلِدُونَ",
+            "verseEn": "But those whose scales are light - those are the ones who have lost their souls, [being] in Hell, abiding eternally."
           },
           {
-            "ar": "شَهِيدًا",
-            "en": "(as) a Witness",
-            "ref": "29:52",
-            "verse": "قُلْ كَفَىٰ بِٱللَّهِ بَيْنِى وَبَيْنَكُمْ شَهِيدًۭا ۖ يَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَٱلَّذِينَ ءَامَنُوا۟ بِٱلْبَـٰطِلِ وَكَفَرُوا۟ بِٱللَّهِ أُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
-            "verseEn": "Say, \"Sufficient is Allāh between me and you as Witness. He knows what is in the heavens and earth. And they who have believed in falsehood and disbelieved in Allāh - it is those who are the losers.\""
+            "ar": "ٱلْفَتْحُ",
+            "en": "decision",
+            "ref": "32:28",
+            "verse": "وَيَقُولُونَ مَتَىٰ هَـٰذَا ٱلْفَتْحُ إِن كُنتُمْ صَـٰدِقِينَ",
+            "verseEn": "And they say, \"When will be this conquest, if you should be truthful?\""
           },
           {
-            "ar": "بِالْيَمِينِ",
-            "en": "by the right hand",
-            "ref": "69:45",
-            "verse": "لَأَخَذْنَا مِنْهُ بِٱلْيَمِينِ",
-            "verseEn": "We would have seized him by the right hand;"
+            "ar": "لِيُدْحِضُوا",
+            "en": "to refute",
+            "ref": "18:56",
+            "verse": "وَمَا نُرْسِلُ ٱلْمُرْسَلِينَ إِلَّا مُبَشِّرِينَ وَمُنذِرِينَ ۚ وَيُجَـٰدِلُ ٱلَّذِينَ كَفَرُوا۟ بِٱلْبَـٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ ۖ وَٱتَّخَذُوٓا۟ ءَايَـٰتِى وَمَآ أُنذِرُوا۟ هُزُوًۭا",
+            "verseEn": "And We send not the messengers except as bringers of good tidings and warners. And those who disbelieve dispute by [using] falsehood to [attempt to] invalidate thereby the truth and have taken My verses, and that of which they are warned, in ridicule."
           }
         ]
       }

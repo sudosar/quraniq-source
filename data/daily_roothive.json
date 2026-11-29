@@ -1,554 +1,641 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "puzzle": {
-    "center": "و",
+    "center": "م",
     "outer": [
       "ي",
       "ا",
-      "د",
-      "ح",
+      "ل",
       "ه",
-      "ل"
+      "و",
+      "ت"
     ],
     "root": {
-      "letters": "وحد",
-      "display": "و ح د",
-      "translit": "w-ḥ-d",
-      "meaning": "The core idea is oneness and being without partner or equal. From it grow words for one thing and for being alone or unique.",
-      "occurrences": 68,
-      "lemmaCount": 4
+      "letters": "موت",
+      "display": "م و ت",
+      "translit": "m-w-t",
+      "meaning": "The core idea is the end of life and loss of vitality. Its forms describe dying, being dead, causing death, and the time or state of death.",
+      "occurrences": 165,
+      "lemmaCount": 8
     },
     "words": [
       {
-        "w": "اول",
+        "w": "اتم",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَوَّل",
-            "gloss": "first",
-            "type": "noun",
-            "root": "أول",
-            "count": 82,
-            "ref": "2:41",
-            "pos": 9
+            "lemma": "أَتَمَّ",
+            "gloss": "perfect",
+            "type": "verb",
+            "root": "تمم",
+            "count": 16,
+            "ref": "2:233",
+            "pos": 9,
+            "alt": [
+              "complete",
+              "completes"
+            ],
+            "form": 4
           }
         ]
       },
       {
-        "w": "اوي",
+        "w": "امل",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آوَى",
-            "gloss": "took",
-            "type": "verb",
-            "root": "أوي",
-            "count": 9,
-            "ref": "12:69",
-            "pos": 5,
-            "form": 4
+            "lemma": "أَمَل",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "أمل",
+            "count": 2,
+            "ref": "18:46",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "امه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أُمَّة",
+            "gloss": "nation",
+            "type": "noun",
+            "root": "أمم",
+            "count": 64,
+            "ref": "2:128",
+            "pos": 7,
+            "alt": [
+              "community",
+              "nations"
+            ]
           },
           {
-            "lemma": "أَوَى",
-            "gloss": "could take refuge",
-            "type": "verb",
-            "root": "أوي",
-            "count": 5,
-            "ref": "11:80",
-            "pos": 8,
+            "lemma": "أَمَة",
+            "gloss": "bondwoman",
+            "type": "noun",
+            "root": "أمو",
+            "count": 2,
+            "ref": "2:221",
+            "pos": 6,
             "alt": [
-              "retreated"
+              "female slaves"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أُمِّيّ",
+            "gloss": "unlettered ones",
+            "type": "noun",
+            "root": "أمم",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "مات",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ماتَ",
+            "gloss": "die",
+            "type": "verb",
+            "root": "موت",
+            "count": 39,
+            "ref": "3:144",
+            "pos": 11,
+            "alt": [
+              "dies",
+              "died"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "حول",
+        "w": "مال",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "حَوْل",
-            "gloss": "around",
+            "lemma": "مال",
+            "gloss": "wealth",
             "type": "noun",
-            "root": "حول",
-            "count": 17,
-            "ref": "2:233",
-            "pos": 4,
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
             "alt": [
-              "two years"
+              "any wealth",
+              "wealth of allah"
             ]
           }
         ]
       },
       {
-        "w": "لهو",
+        "w": "ملا",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "لَهْو",
-            "gloss": "amusement",
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
             "type": "noun",
-            "root": "لهو",
-            "count": 10,
-            "ref": "7:51",
-            "pos": 4,
-            "alt": [
-              "pastime",
-              "idle tales"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "لوح",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "لَوْح",
-            "gloss": "made of planks",
-            "type": "noun",
-            "root": "لوح",
-            "count": 5,
-            "ref": "54:13",
-            "pos": 4,
-            "alt": [
-              "tablet"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "هود",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هُود",
-            "gloss": "hud",
-            "type": "proper noun",
-            "root": "هود",
-            "count": 10,
-            "ref": "2:111",
-            "pos": 8,
-            "alt": [
-              "jews",
-              "jew"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "هوي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَوَى",
-            "gloss": "desire",
-            "type": "verb",
-            "root": "هوي",
-            "count": 8,
-            "ref": "2:87",
-            "pos": 22,
-            "alt": [
-              "desired",
-              "incline"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "واد",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "واد",
-            "gloss": "valley",
-            "type": "noun",
-            "root": "ودي",
-            "count": 7,
-            "ref": "26:225",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
             "pos": 6
           }
         ]
       },
       {
-        "w": "وحد",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "وَحْد",
-            "gloss": "alone",
-            "type": "noun",
-            "root": "وحد",
-            "count": 6,
-            "ref": "7:70",
-            "pos": 5
-          }
-        ]
-      },
-      {
-        "w": "وحي",
+        "w": "مله",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "وَحْى",
-            "gloss": "revelation",
+            "lemma": "مِلَّة",
+            "gloss": "religion",
             "type": "noun",
-            "root": "وحي",
-            "count": 6,
-            "ref": "42:51",
-            "pos": 8
+            "root": "ملل",
+            "count": 15,
+            "ref": "2:130",
+            "pos": 4
           }
         ]
       },
       {
-        "w": "ولد",
+        "w": "مهل",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "وَلَد",
-            "gloss": "son",
+            "lemma": "مُهْل",
+            "gloss": "like molten brass",
             "type": "noun",
-            "root": "ولد",
-            "count": 56,
-            "ref": "2:116",
-            "pos": 4,
+            "root": "مهل",
+            "count": 3,
+            "ref": "18:29",
+            "pos": 22,
             "alt": [
-              "child",
-              "boy"
+              "like the murky oil",
+              "like molten copper"
             ]
           },
           {
-            "lemma": "وَلَدَ",
-            "gloss": "was born",
+            "lemma": "مَهِّلِ",
+            "gloss": "allow them respite",
             "type": "verb",
-            "root": "ولد",
-            "count": 9,
-            "ref": "19:15",
-            "pos": 4,
+            "root": "مهل",
+            "count": 2,
+            "ref": "73:11",
+            "pos": 5,
             "alt": [
-              "allah has begotten",
-              "begot"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "ولي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "وَلِيّ",
-            "gloss": "protector",
-            "type": "noun",
-            "root": "ولي",
-            "count": 86,
-            "ref": "2:107",
-            "pos": 15,
-            "alt": [
-              "allies",
-              "protectors"
-            ]
-          },
-          {
-            "lemma": "وَلَّى",
-            "gloss": "make friends",
-            "type": "verb",
-            "root": "ولي",
-            "count": 30,
-            "ref": "6:129",
-            "pos": 2,
-            "alt": [
-              "turned back",
-              "turned"
+              "give respite"
             ],
             "form": 2
           }
         ]
       },
       {
-        "w": "اواه",
-        "family": false,
-        "points": 2,
+        "w": "موت",
+        "family": true,
+        "points": 3,
         "senses": [
           {
-            "lemma": "أَوّاه",
-            "gloss": "imploring",
+            "lemma": "مَوْت",
+            "gloss": "death",
             "type": "noun",
-            "root": "أوه",
-            "count": 2,
-            "ref": "11:75",
-            "pos": 4
+            "root": "موت",
+            "count": 50,
+            "ref": "25:3",
+            "pos": 18
           }
         ]
       },
       {
-        "w": "اوحي",
+        "w": "ميت",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَيِّت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 38,
+            "ref": "2:28",
+            "pos": 5,
+            "alt": [
+              "die"
+            ]
+          },
+          {
+            "lemma": "مَيْت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 5,
+            "ref": "6:122",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "هلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلُمّ",
+            "gloss": "bring forward",
+            "type": "noun",
+            "root": "هلم",
+            "count": 2,
+            "ref": "6:150",
+            "pos": 2,
+            "alt": [
+              "come"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يوم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "يَوْم",
+            "gloss": "day",
+            "type": "noun",
+            "root": "يوم",
+            "count": 475,
+            "ref": "1:4",
+            "pos": 2,
+            "alt": [
+              "days",
+              "periods"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اليم",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَوْحَى",
-            "gloss": "has been revealed",
-            "type": "verb",
-            "root": "وحي",
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
             "count": 72,
-            "ref": "6:50",
-            "pos": 20,
+            "ref": "2:10",
+            "pos": 9,
             "alt": [
-              "is revealed",
-              "revealed"
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امات",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَماتَ",
+            "gloss": "causes death",
+            "type": "verb",
+            "root": "موت",
+            "count": 21,
+            "ref": "53:44",
+            "pos": 3,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "امام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "إِمام",
+            "gloss": "leaders",
+            "type": "noun",
+            "root": "أمم",
+            "count": 12,
+            "ref": "2:124",
+            "pos": 11,
+            "alt": [
+              "leader",
+              "guide"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
             ],
             "form": 4
           }
         ]
       },
       {
-        "w": "اولي",
+        "w": "تيمم",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَوْلَى",
-            "gloss": "nearer",
+            "lemma": "تَيَمَّمُ",
+            "gloss": "aim",
+            "type": "verb",
+            "root": "يمم",
+            "count": 3,
+            "ref": "2:267",
+            "pos": 15,
+            "alt": [
+              "tayammum",
+              "tayyammum"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مايه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مِائَة",
+            "gloss": "hundred",
+            "type": "noun",
+            "root": "مأي",
+            "count": 10,
+            "ref": "2:259",
+            "pos": 19,
+            "alt": [
+              "two hundred",
+              "one hundred"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملوم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَلُوم",
+            "gloss": "blameworthy",
+            "type": "passive participle",
+            "root": "لوم",
+            "count": 5,
+            "ref": "17:29",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ممات",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مَمات",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "6:162",
+            "pos": 6,
+            "alt": [
+              "dying"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "موتت",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مَوْتَت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "37:59",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "مولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْلَى",
+            "gloss": "relation",
             "type": "noun",
             "root": "ولي",
-            "count": 11,
-            "ref": "3:68",
-            "pos": 2,
+            "count": 18,
+            "ref": "44:41",
+            "pos": 4,
             "alt": [
-              "closer",
-              "woe"
+              "protector"
             ]
           }
         ]
       },
       {
-        "w": "حدود",
-        "family": false,
-        "points": 2,
+        "w": "ميته",
+        "family": true,
+        "points": 4,
         "senses": [
           {
-            "lemma": "حُدُود",
-            "gloss": "limits",
+            "lemma": "مَيْتَة",
+            "gloss": "dead",
             "type": "noun",
-            "root": "حدد",
-            "count": 14,
-            "ref": "2:187",
-            "pos": 55
-          }
-        ]
-      },
-      {
-        "w": "لولو",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "لُؤْلُؤ",
-            "gloss": "pearls",
-            "type": "noun",
-            "root": "لؤلؤ",
+            "root": "موت",
             "count": 6,
-            "ref": "52:24",
-            "pos": 6
+            "ref": "6:139",
+            "pos": 14
           }
         ]
       },
       {
-        "w": "واحد",
-        "family": true,
-        "points": 4,
+        "w": "يتيم",
+        "family": false,
+        "points": 2,
         "senses": [
           {
-            "lemma": "واحِد",
-            "gloss": "one",
-            "type": "adjective",
-            "root": "وحد",
-            "count": 30,
-            "ref": "2:61",
-            "pos": 8,
+            "lemma": "يَتِيم",
+            "gloss": "orphan",
+            "type": "noun",
+            "root": "يتم",
+            "count": 23,
+            "ref": "4:127",
+            "pos": 14,
             "alt": [
-              "one god",
-              "one gate"
+              "orphans",
+              "two orphan boys"
             ]
           }
         ]
       },
       {
-        "w": "والد",
+        "w": "اللهم",
         "family": false,
-        "points": 2,
+        "points": 3,
         "senses": [
           {
-            "lemma": "والِد",
-            "gloss": "father",
-            "type": "noun",
-            "root": "ولد",
-            "count": 14,
-            "ref": "31:33",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "وحيد",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "وَحِيد",
-            "gloss": "alone",
-            "type": "noun",
-            "root": "وحد",
-            "count": 1,
-            "ref": "74:11",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "ودود",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "وَدُود",
-            "gloss": "most loving",
-            "type": "adjective",
-            "root": "ودد",
-            "count": 2,
-            "ref": "11:90",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "وليد",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "وَلِيد",
-            "gloss": "child",
-            "type": "noun",
-            "root": "ولد",
-            "count": 7,
-            "ref": "26:18",
-            "pos": 5,
-            "alt": [
-              "boys",
-              "young boys"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "يهود",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "يَهُود",
-            "gloss": "jew",
+            "lemma": "اللَّهُمَّ",
+            "gloss": "o allah",
             "type": "proper noun",
-            "root": "هود",
-            "count": 9,
-            "ref": "3:67",
-            "pos": 4
+            "root": "أله",
+            "count": 5,
+            "ref": "3:26",
+            "pos": 2
           }
         ]
       },
       {
-        "w": "اوديه",
+        "w": "موالي",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "أَوْدِيَة",
-            "gloss": "valleys",
+            "lemma": "مَوالِي",
+            "gloss": "heirs",
             "type": "noun",
-            "root": "ودي",
-            "count": 2,
-            "ref": "13:17",
-            "pos": 6
-          }
-        ]
-      },
-      {
-        "w": "واحده",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "واحِدَة",
-            "gloss": "single",
-            "type": "adjective",
-            "root": "وحد",
-            "count": 31,
-            "ref": "2:213",
-            "pos": 4,
-            "alt": [
-              "one",
-              "one community"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "والده",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "والِدَة",
-            "gloss": "mother",
-            "type": "active participle",
-            "root": "ولد",
+            "root": "ولي",
             "count": 3,
-            "ref": "2:233",
-            "pos": 24
-          }
-        ]
-      },
-      {
-        "w": "والدي",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "والِدَي",
-            "gloss": "parents",
-            "type": "noun",
-            "root": "ولد",
-            "count": 10,
-            "ref": "14:41",
-            "pos": 4,
-            "alt": [
-              "to his parents",
-              "goodness to his parents"
-            ]
+            "ref": "4:33",
+            "pos": 3
           }
         ]
       }
     ],
     "otherFamily": [],
-    "maxScore": 54,
-    "featuredRoot": "وحد"
+    "maxScore": 66,
+    "featuredRoot": "موت"
   },
   "generated": true,
   "model": "auto (chain)"
