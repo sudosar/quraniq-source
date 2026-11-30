@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "puzzle": {
-    "word": "دولة",
-    "display": "دُولَةً",
-    "hint": "What wealth must not become when it circulates only among the rich",
-    "verseRef": "59:7",
-    "arabicVerse": "مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنْ أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينِ وَٱبْنِ ٱلسَّبِيلِ كَىْ لَا يَكُونَ دُولَةًۢ بَيْنَ ٱلْأَغْنِيَآءِ مِنكُمْ ۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمْ عَنْهُ فَٱنتَهُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
-    "verse": "59:7 - And what Allāh restored to His Messenger from the people of the towns - it is for Allāh and for the Messenger and for [his] near relatives and orphans and the needy and the [stranded] traveler - so that it will not be a perpetual distribution among the rich from among you. And whatever the Messenger has given you - take; and what he has forbidden you - refrain from. And fear Allāh; indeed, Allāh is severe in penalty."
+    "word": "خاسئا",
+    "display": "خَاسِئًا",
+    "hint": "Describes vision returning humbled and worn out after searching the sky for flaws",
+    "verseRef": "67:4",
+    "arabicVerse": "ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًۭا وَهُوَ حَسِيرٌۭ",
+    "verse": "67:4 - Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued."
   },
   "generated": true,
   "model": "auto (chain)"

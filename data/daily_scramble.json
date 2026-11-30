@@ -1,32 +1,35 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "puzzle": {
-    "verseRef": "6:155",
-    "reference": "Surah Al-An'am (6:155)",
+    "verseRef": "50:45",
+    "reference": "Surah Qaf (50:45)",
     "segments": [
-      "وَهَٰذَا كِتَابٌ",
-      "أَنزَلْنَاهُ مُبَارَكٌ",
-      "فَاتَّبِعُوهُ",
-      "وَاتَّقُوا لَعَلَّكُمْ",
-      "تُرْحَمُونَ"
+      "نَحْنُ أَعْلَمُ",
+      "بِمَا يَقُولُونَ",
+      "وَمَا أَنتَ",
+      "عَلَيْهِم بِجَبَّارٍ",
+      "فَذَكِّرْ بِالْقُرْآنِ",
+      "مَن يَخَافُ وَعِيدِ"
     ],
     "translations": [
-      "And this (is) a Book",
-      "We have revealed it  blessed",
-      "so follow it and fear (Allah)",
-      "so that you may",
-      "receive mercy"
+      "We know best [of] what",
+      "they say and not",
+      "(are) you over them",
+      "the one to compel But remind",
+      "with the Quran whoever",
+      "fears My threat"
     ],
-    "hint": "The Quran described as a blessed revelation to be followed in taqwa",
-    "arabic": "وَهَـٰذَا كِتَـٰبٌ أَنزَلْنَـٰهُ مُبَارَكٌۭ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+    "hint": "Allah's perfect knowledge of people's words and the Prophet's role to remind with the Quran",
+    "arabic": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ ۖ وَمَآ أَنتَ عَلَيْهِم بِجَبَّارٍۢ ۖ فَذَكِّرْ بِٱلْقُرْءَانِ مَن يَخَافُ وَعِيدِ",
     "words": [
-      "وَهَـٰذَا كِتَـٰبٌ",
-      "أَنزَلْنَـٰهُ مُبَارَكٌۭ",
-      "فَٱتَّبِعُوهُ وَٱتَّقُوا۟",
-      "لَعَلَّكُمْ",
-      "تُرْحَمُونَ"
+      "نَّحْنُ أَعْلَمُ بِمَا",
+      "يَقُولُونَ ۖ وَمَآ",
+      "أَنتَ عَلَيْهِم",
+      "بِجَبَّارٍۢ ۖ فَذَكِّرْ",
+      "بِٱلْقُرْءَانِ مَن",
+      "يَخَافُ وَعِيدِ"
     ],
-    "verseEn": "And this [Qur’ān] is a Book We have revealed [which is] blessed, so follow it and fear Allāh that you may receive mercy."
+    "verseEn": "We are most knowing of what they say, and you are not over them a tyrant. But remind by the Qur’ān whoever fears My threat."
   },
   "generated": true,
   "model": "auto (chain)"

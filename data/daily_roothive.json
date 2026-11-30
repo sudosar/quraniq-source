@@ -1,641 +1,532 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "puzzle": {
-    "center": "م",
+    "center": "ب",
     "outer": [
-      "ي",
-      "ا",
-      "ل",
       "ه",
-      "و",
-      "ت"
+      "م",
+      "ش",
+      "ي",
+      "ر",
+      "ا"
     ],
     "root": {
-      "letters": "موت",
-      "display": "م و ت",
-      "translit": "m-w-t",
-      "meaning": "The core idea is the end of life and loss of vitality. Its forms describe dying, being dead, causing death, and the time or state of death.",
-      "occurrences": 165,
-      "lemmaCount": 8
+      "letters": "بشر",
+      "display": "ب ش ر",
+      "translit": "b-sh-r",
+      "meaning": "The core idea is happy news that brightens the face. From it come words for a person, a bearer of glad tidings, the good news itself, and rejoicing together.",
+      "occurrences": 123,
+      "lemmaCount": 11
     },
     "words": [
       {
-        "w": "اتم",
+        "w": "ابي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَتَمَّ",
-            "gloss": "perfect",
+            "lemma": "أَبَى",
+            "gloss": "refused",
             "type": "verb",
-            "root": "تمم",
-            "count": 16,
-            "ref": "2:233",
+            "root": "أبي",
+            "count": 13,
+            "ref": "2:34",
             "pos": 9,
             "alt": [
-              "complete",
-              "completes"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "امل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَمَل",
-            "gloss": "hope",
-            "type": "noun",
-            "root": "أمل",
-            "count": 2,
-            "ref": "18:46",
-            "pos": 13
-          }
-        ]
-      },
-      {
-        "w": "امه",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أُمَّة",
-            "gloss": "nation",
-            "type": "noun",
-            "root": "أمم",
-            "count": 64,
-            "ref": "2:128",
-            "pos": 7,
-            "alt": [
-              "community",
-              "nations"
-            ]
-          },
-          {
-            "lemma": "أَمَة",
-            "gloss": "bondwoman",
-            "type": "noun",
-            "root": "أمو",
-            "count": 2,
-            "ref": "2:221",
-            "pos": 6,
-            "alt": [
-              "female slaves"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أُمِّيّ",
-            "gloss": "unlettered ones",
-            "type": "noun",
-            "root": "أمم",
-            "count": 6,
-            "ref": "2:78",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "مات",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "ماتَ",
-            "gloss": "die",
-            "type": "verb",
-            "root": "موت",
-            "count": 39,
-            "ref": "3:144",
-            "pos": 11,
-            "alt": [
-              "dies",
-              "died"
+              "refuse"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "مال",
+        "w": "باب",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "مال",
-            "gloss": "wealth",
+            "lemma": "باب",
+            "gloss": "gates",
             "type": "noun",
-            "root": "مول",
-            "count": 86,
-            "ref": "2:188",
-            "pos": 13,
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
             "alt": [
-              "any wealth",
-              "wealth of allah"
+              "gate",
+              "doors"
             ]
           }
         ]
       },
       {
-        "w": "ملا",
+        "w": "برا",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "مَلَأ",
-            "gloss": "chiefs",
-            "type": "noun",
-            "root": "ملأ",
-            "count": 30,
-            "ref": "11:38",
-            "pos": 6
+            "lemma": "بَرَّأَ",
+            "gloss": "absolve",
+            "type": "verb",
+            "root": "برأ",
+            "count": 2,
+            "ref": "12:53",
+            "pos": 2,
+            "form": 2
           }
         ]
       },
       {
-        "w": "مله",
-        "family": false,
-        "points": 1,
+        "w": "بشر",
+        "family": true,
+        "points": 3,
         "senses": [
           {
-            "lemma": "مِلَّة",
-            "gloss": "religion",
-            "type": "noun",
-            "root": "ملل",
-            "count": 15,
-            "ref": "2:130",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "مهل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مُهْل",
-            "gloss": "like molten brass",
-            "type": "noun",
-            "root": "مهل",
-            "count": 3,
-            "ref": "18:29",
-            "pos": 22,
+            "lemma": "بُشِّرَ",
+            "gloss": "is given good news",
+            "type": "verb",
+            "root": "بشر",
+            "count": 38,
+            "ref": "4:138",
+            "pos": 1,
             "alt": [
-              "like the murky oil",
-              "like molten copper"
+              "give tidings",
+              "has been given good news"
+            ],
+            "form": 2
+          },
+          {
+            "lemma": "بَشَر",
+            "gloss": "man",
+            "type": "noun",
+            "root": "بشر",
+            "count": 37,
+            "ref": "3:47",
+            "pos": 9,
+            "alt": [
+              "human being",
+              "human"
             ]
           },
           {
-            "lemma": "مَهِّلِ",
-            "gloss": "allow them respite",
+            "lemma": "بُشْر",
+            "gloss": "glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 3,
+            "ref": "7:57",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "ربا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رِبا",
+            "gloss": "usury",
+            "type": "noun",
+            "root": "ربو",
+            "count": 7,
+            "ref": "2:275",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ربي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَبَّيَ",
+            "gloss": "brought me up",
             "type": "verb",
-            "root": "مهل",
+            "root": "ربو",
             "count": 2,
-            "ref": "73:11",
-            "pos": 5,
+            "ref": "17:24",
+            "pos": 11,
             "alt": [
-              "give respite"
+              "bring you up"
             ],
             "form": 2
           }
         ]
       },
       {
-        "w": "موت",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مَوْت",
-            "gloss": "death",
-            "type": "noun",
-            "root": "موت",
-            "count": 50,
-            "ref": "25:3",
-            "pos": 18
-          }
-        ]
-      },
-      {
-        "w": "ميت",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مَيِّت",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
-            "count": 38,
-            "ref": "2:28",
-            "pos": 5,
-            "alt": [
-              "die"
-            ]
-          },
-          {
-            "lemma": "مَيْت",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
-            "count": 5,
-            "ref": "6:122",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "ميل",
+        "w": "ريب",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "مَيْل",
-            "gloss": "deviation",
+            "lemma": "رَيْب",
+            "gloss": "doubt",
             "type": "noun",
-            "root": "ميل",
-            "count": 2,
-            "ref": "4:27",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "هلم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَلُمّ",
-            "gloss": "bring forward",
-            "type": "noun",
-            "root": "هلم",
-            "count": 2,
-            "ref": "6:150",
-            "pos": 2,
-            "alt": [
-              "come"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "يوم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "يَوْم",
-            "gloss": "day",
-            "type": "noun",
-            "root": "يوم",
-            "count": 475,
-            "ref": "1:4",
-            "pos": 2,
-            "alt": [
-              "days",
-              "periods"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اليم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَلِيم",
-            "gloss": "painful",
-            "type": "adjective",
-            "root": "ألم",
-            "count": 72,
-            "ref": "2:10",
-            "pos": 9,
-            "alt": [
-              "painful punishment"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امات",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "أَماتَ",
-            "gloss": "causes death",
-            "type": "verb",
-            "root": "موت",
-            "count": 21,
-            "ref": "53:44",
-            "pos": 3,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "امام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "إِمام",
-            "gloss": "leaders",
-            "type": "noun",
-            "root": "أمم",
-            "count": 12,
-            "ref": "2:124",
-            "pos": 11,
-            "alt": [
-              "leader",
-              "guide"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "املي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَمْلَى",
-            "gloss": "give respite",
-            "type": "verb",
-            "root": "ملو",
-            "count": 9,
-            "ref": "3:178",
-            "pos": 6,
-            "alt": [
-              "are dictated"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "تيمم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَيَمَّمُ",
-            "gloss": "aim",
-            "type": "verb",
-            "root": "يمم",
-            "count": 3,
-            "ref": "2:267",
-            "pos": 15,
-            "alt": [
-              "tayammum",
-              "tayyammum"
-            ],
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "مالي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مالِئ",
-            "gloss": "fill",
-            "type": "active participle",
-            "root": "ملأ",
-            "count": 2,
-            "ref": "37:66",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "ماوي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَأْوَى",
-            "gloss": "abode",
-            "type": "noun",
-            "root": "أوي",
-            "count": 22,
-            "ref": "3:151",
-            "pos": 15,
-            "alt": [
-              "refuge"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مايه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مِائَة",
-            "gloss": "hundred",
-            "type": "noun",
-            "root": "مأي",
-            "count": 10,
-            "ref": "2:259",
-            "pos": 19,
-            "alt": [
-              "two hundred",
-              "one hundred"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ملوم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَلُوم",
-            "gloss": "blameworthy",
-            "type": "passive participle",
-            "root": "لوم",
-            "count": 5,
-            "ref": "17:29",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "مليت",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُلِئَتْ",
-            "gloss": "filled",
-            "type": "verb",
-            "root": "ملأ",
-            "count": 6,
-            "ref": "72:8",
-            "pos": 5,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "مليم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُلِيم",
-            "gloss": "blameworthy",
-            "type": "active participle",
-            "root": "لوم",
-            "count": 2,
-            "ref": "37:142",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "ممات",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مَمات",
-            "gloss": "death",
-            "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "6:162",
-            "pos": 6,
-            "alt": [
-              "dying"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "موتت",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مَوْتَت",
-            "gloss": "death",
-            "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "37:59",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "مولي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَوْلَى",
-            "gloss": "relation",
-            "type": "noun",
-            "root": "ولي",
+            "root": "ريب",
             "count": 18,
-            "ref": "44:41",
+            "ref": "2:2",
             "pos": 4,
             "alt": [
-              "protector"
+              "misfortune of time"
             ]
           }
         ]
       },
       {
-        "w": "ميته",
+        "w": "شرب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "شَرِبَ",
+            "gloss": "drink",
+            "type": "verb",
+            "root": "شرب",
+            "count": 15,
+            "ref": "2:249",
+            "pos": 11,
+            "alt": [
+              "drinks"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "شِرْب",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "شرب",
+            "count": 3,
+            "ref": "26:155",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابشر",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "مَيْتَة",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
-            "count": 6,
-            "ref": "6:139",
-            "pos": 14
+            "lemma": "أَبْشِرُ",
+            "gloss": "receive the glad tidings",
+            "type": "verb",
+            "root": "بشر",
+            "count": 1,
+            "ref": "41:30",
+            "pos": 15,
+            "form": 4
           }
         ]
       },
       {
-        "w": "يتيم",
+        "w": "اربي",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "يَتِيم",
-            "gloss": "orphan",
-            "type": "noun",
-            "root": "يتم",
-            "count": 23,
-            "ref": "4:127",
-            "pos": 14,
+            "lemma": "أَرْبَى",
+            "gloss": "more numerous",
+            "type": "verb",
+            "root": "ربو",
+            "count": 2,
+            "ref": "16:92",
+            "pos": 18,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "باري",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بارِئ",
+            "gloss": "creator",
+            "type": "active participle",
+            "root": "برأ",
+            "count": 3,
+            "ref": "2:54",
+            "pos": 13,
             "alt": [
-              "orphans",
-              "two orphan boys"
+              "inventor"
             ]
           }
         ]
       },
       {
-        "w": "اللهم",
-        "family": false,
-        "points": 3,
+        "w": "باشر",
+        "family": true,
+        "points": 4,
         "senses": [
           {
-            "lemma": "اللَّهُمَّ",
-            "gloss": "o allah",
-            "type": "proper noun",
-            "root": "أله",
-            "count": 5,
-            "ref": "3:26",
-            "pos": 2
+            "lemma": "باشِرُ",
+            "gloss": "have relations with",
+            "type": "verb",
+            "root": "بشر",
+            "count": 2,
+            "ref": "2:187",
+            "pos": 25,
+            "form": 3
           }
         ]
       },
       {
-        "w": "موالي",
+        "w": "بريه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَرِيَّة",
+            "gloss": "creatures",
+            "type": "noun",
+            "root": "برأ",
+            "count": 2,
+            "ref": "98:6",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "بشري",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بُشْرَى",
+            "gloss": "good news",
+            "type": "noun",
+            "root": "بشر",
+            "count": 15,
+            "ref": "3:126",
+            "pos": 5,
+            "alt": [
+              "good tidings",
+              "glad tidings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بشير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بَشِير",
+            "gloss": "bearer of glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 9,
+            "ref": "2:119",
+            "pos": 4,
+            "alt": [
+              "giver of glad tidings",
+              "bearer of good news"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شارب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شارِب",
+            "gloss": "drinkers",
+            "type": "active participle",
+            "root": "شرب",
+            "count": 5,
+            "ref": "16:66",
+            "pos": 17,
+            "alt": [
+              "drink",
+              "to the drinkers"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شراب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شَراب",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "شرب",
+            "count": 11,
+            "ref": "6:70",
+            "pos": 38,
+            "alt": [
+              "any drink"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شهاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شِهاب",
+            "gloss": "burning flame",
+            "type": "noun",
+            "root": "شهب",
+            "count": 4,
+            "ref": "15:18",
+            "pos": 6,
+            "alt": [
+              "flaming fire"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مبشر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُبَشِّر",
+            "gloss": "bearers of glad tidings",
+            "type": "active participle",
+            "root": "بشر",
+            "count": 9,
+            "ref": "2:213",
+            "pos": 8,
+            "alt": [
+              "bearer of glad tidings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مريب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُرِيب",
+            "gloss": "suspicious",
+            "type": "active participle",
+            "root": "ريب",
+            "count": 7,
+            "ref": "11:62",
+            "pos": 21,
+            "alt": [
+              "disquieting",
+              "doubter"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مشرب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَشْرَب",
+            "gloss": "drinking place",
+            "type": "noun",
+            "root": "شرب",
+            "count": 3,
+            "ref": "2:60",
+            "pos": 18,
+            "alt": [
+              "drinks"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بهيمه",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "مَوالِي",
-            "gloss": "heirs",
+            "lemma": "بَهِيمَة",
+            "gloss": "beast",
             "type": "noun",
-            "root": "ولي",
+            "root": "بهم",
             "count": 3,
-            "ref": "4:33",
-            "pos": 3
+            "ref": "5:1",
+            "pos": 8,
+            "alt": [
+              "quadruped"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مبشره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُبَشِّرَة",
+            "gloss": "bearers of glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 1,
+            "ref": "30:46",
+            "pos": 6
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 66,
-    "featuredRoot": "موت"
+    "otherFamily": [
+      {
+        "lemma": "يَسْتَبْشِرُ",
+        "gloss": "rejoice",
+        "type": "verb",
+        "root": "بشر",
+        "count": 7,
+        "ref": "3:170",
+        "pos": 7,
+        "alt": [
+          "receive good tidings",
+          "rejoicing"
+        ],
+        "form": 10
+      },
+      {
+        "lemma": "مُسْتَبْشِرَة",
+        "gloss": "rejoicing at good news",
+        "type": "active participle",
+        "root": "بشر",
+        "count": 1,
+        "ref": "80:39",
+        "pos": 2
+      }
+    ],
+    "maxScore": 55,
+    "featuredRoot": "بشر"
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,65 +1,65 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "puzzle": {
-    "title": "the dream that foretold destiny",
-    "intro": "Imagine receiving a vision of stars bowing in reverence, only to face envy from those closest. Cast into darkness and carried to a distant land, this figure rose from captivity to counsel a nation through years of plenty and famine.",
+    "title": "The Voice from the Cradle",
+    "intro": "Picture a newborn speaking with clarity while held in loving arms, defending innocence and proclaiming devotion to Allah. From shaping clay into the form of a bird to calling toward prayer and charity, this servant of Allah carries signs that leave onlookers in awe. Step forward and uncover the identity behind these wonders.",
     "clues": [
-      "I was blessed by my Lord with the interpretation of dreams and events.",
-      "I was envied by my own brothers, who plotted against me out of jealousy.",
-      "I was cast into the depths of a well and later sold for a paltry price to passing travelers.",
-      "I resisted temptation in the house of my master in Egypt, choosing prison over disobedience to Allah.",
-      "I interpreted the dreams of two prison companions, and later the dream of seven fat cows eaten by seven lean ones.",
-      "I was placed in charge of the storehouses of the land and was finally reunited with my family who prostrated in gratitude."
+      "I was born without a father by the command of Allah, as a sign to humanity.",
+      "I spoke as an infant in the cradle, declaring myself a servant of Allah given revelation.",
+      "I was taught the Book and wisdom and the Torah and the Gospel.",
+      "I healed the blind and the leper and raised the dead by Allah's permission.",
+      "I fashioned clay into the shape of birds and they became birds by Allah's permission.",
+      "I announced glad tidings of a messenger to come after me named Ahmad."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Hud",
-          "Prophet Shu'ayb (Jethro)",
-          "Prophet Yusuf (Joseph)",
-          "Prophet Ayyub (Job)",
-          "Prophet Lut (Lot)"
+          "Jalut (Goliath)",
+          "Prophet Dhul-Kifl",
+          "Prophet Salih",
+          "Prophet Isa (Jesus)",
+          "Prophet Al-Yasa (Elisha)"
         ],
-        "answer": "Prophet Yusuf (Joseph)"
+        "answer": "Prophet Isa (Jesus)"
       },
       "trial": {
-        "label": "What Trial Did I Face?",
+        "label": "Trial/Event",
         "options": [
-          "Betrayed by brothers and thrown into a well",
-          "Denied water to a miraculous she-camel",
-          "Built an ark amid mockery from my people",
-          "Thrown into a blazing fire unharmed",
-          "Swallowed by a great fish in the sea"
+          "Was swallowed by a great fish",
+          "Built an ark to survive the flood",
+          "Spoke in the cradle and performed miracles by Allah's permission",
+          "Was thrown into a fire made cool and safe",
+          "Parted the sea with a staff"
         ],
-        "answer": "Betrayed by brothers and thrown into a well"
+        "answer": "Spoke in the cradle and performed miracles by Allah's permission"
       },
       "location": {
-        "label": "What Key Element Marks My Story?",
+        "label": "Key Element",
         "options": [
-          "A blazing fire prepared for execution",
-          "A great ark on floodwaters",
-          "A burning bush at Mount Sinai",
-          "Carved mountain dwellings at Al-Hijr",
-          "A deep well in the wilderness"
+          "The Burning Bush",
+          "Clay birds brought to life",
+          "The Ark",
+          "The Golden Calf",
+          "The Staff that became a serpent"
         ],
-        "answer": "A deep well in the wilderness"
+        "answer": "Clay birds brought to life"
       },
       "outcome": {
-        "label": "How Did My Story Conclude?",
+        "label": "Outcome",
         "options": [
-          "Saved from fire that turned cool and peaceful",
-          "Granted healing after long suffering and loss",
-          "Destroyed with a violent wind for defiance",
-          "Entrusted with Egypt's storehouses and reunited with family",
-          "Delivered through the sea while Pharaoh drowned"
+          "Destroyed by a mighty earthquake",
+          "Destroyed by a thunderous blast",
+          "Drowned in the great flood",
+          "Swallowed by the earth for pride",
+          "Raised to Allah, neither killed nor crucified"
         ],
-        "answer": "Entrusted with Egypt's storehouses and reunited with family"
+        "answer": "Raised to Allah, neither killed nor crucified"
       }
     },
-    "verseRef": "12:32",
-    "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
-    "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+    "verseRef": "43:64",
+    "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+    "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
   },
   "generated": true,
   "model": "auto (chain)"
