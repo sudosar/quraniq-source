@@ -1,35 +1,29 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "puzzle": {
-    "verseRef": "50:45",
-    "reference": "Surah Qaf (50:45)",
+    "verseRef": "18:4",
+    "reference": "Surah Al-Kahf (18:4)",
     "segments": [
-      "نَحْنُ أَعْلَمُ",
-      "بِمَا يَقُولُونَ",
-      "وَمَا أَنتَ",
-      "عَلَيْهِم بِجَبَّارٍ",
-      "فَذَكِّرْ بِالْقُرْآنِ",
-      "مَن يَخَافُ وَعِيدِ"
+      "وَيُنذِرَ الَّذِينَ",
+      "قَالُوا",
+      "اتَّخَذَ اللَّهُ",
+      "وَلَدًا"
     ],
     "translations": [
-      "We know best [of] what",
-      "they say and not",
-      "(are) you over them",
-      "the one to compel But remind",
-      "with the Quran whoever",
-      "fears My threat"
+      "And to warn those who",
+      "say Allah has taken",
+      "Allah has taken",
+      "a son"
     ],
-    "hint": "Allah's perfect knowledge of people's words and the Prophet's role to remind with the Quran",
-    "arabic": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ ۖ وَمَآ أَنتَ عَلَيْهِم بِجَبَّارٍۢ ۖ فَذَكِّرْ بِٱلْقُرْءَانِ مَن يَخَافُ وَعِيدِ",
+    "hint": "A warning about a false claim concerning Allah's oneness",
+    "arabic": "وَيُنذِرَ ٱلَّذِينَ قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًۭا",
     "words": [
-      "نَّحْنُ أَعْلَمُ بِمَا",
-      "يَقُولُونَ ۖ وَمَآ",
-      "أَنتَ عَلَيْهِم",
-      "بِجَبَّارٍۢ ۖ فَذَكِّرْ",
-      "بِٱلْقُرْءَانِ مَن",
-      "يَخَافُ وَعِيدِ"
+      "وَيُنذِرَ ٱلَّذِينَ",
+      "قَالُوا۟ ٱتَّخَذَ",
+      "ٱللَّهُ",
+      "وَلَدًۭا"
     ],
-    "verseEn": "We are most knowing of what they say, and you are not over them a tyrant. But remind by the Qur’ān whoever fears My threat."
+    "verseEn": "And to warn those who say, \"Allāh has taken a son\"."
   },
   "generated": true,
   "model": "auto (chain)"

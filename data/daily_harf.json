@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "puzzle": {
-    "word": "خاسئا",
-    "display": "خَاسِئًا",
-    "hint": "Describes vision returning humbled and worn out after searching the sky for flaws",
-    "verseRef": "67:4",
-    "arabicVerse": "ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًۭا وَهُوَ حَسِيرٌۭ",
-    "verse": "67:4 - Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued."
+    "word": "كنز",
+    "display": "كَنْزٌ",
+    "hint": "Material riches the deniers demanded be cast down to the Messenger from above",
+    "verseRef": "25:8",
+    "arabicVerse": "أَوْ يُلْقَىٰٓ إِلَيْهِ كَنزٌ أَوْ تَكُونُ لَهُۥ جَنَّةٌۭ يَأْكُلُ مِنْهَا ۚ وَقَالَ ٱلظَّـٰلِمُونَ إِن تَتَّبِعُونَ إِلَّا رَجُلًۭا مَّسْحُورًا",
+    "verse": "25:8 - Or [why is not] a treasure presented to him [from heaven], or does he [not] have a garden from which he eats?\" And the wrongdoers say, \"You follow not but a man affected by magic.\""
   },
   "generated": true,
   "model": "auto (chain)"

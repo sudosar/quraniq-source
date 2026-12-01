@@ -1,65 +1,65 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "puzzle": {
-    "title": "The Voice from the Cradle",
-    "intro": "Picture a newborn speaking with clarity while held in loving arms, defending innocence and proclaiming devotion to Allah. From shaping clay into the form of a bird to calling toward prayer and charity, this servant of Allah carries signs that leave onlookers in awe. Step forward and uncover the identity behind these wonders.",
+    "title": "The Interruption That Earned Revelation",
+    "intro": "In a crowded gathering where attention focused on the powerful and influential, an unseen seeker arrived quietly, longing for remembrance. Overlooked at first, this soul would become the reason for a divine correction that honored sincerity over status.",
     "clues": [
-      "I was born without a father by the command of Allah, as a sign to humanity.",
-      "I spoke as an infant in the cradle, declaring myself a servant of Allah given revelation.",
-      "I was taught the Book and wisdom and the Torah and the Gospel.",
-      "I healed the blind and the leper and raised the dead by Allah's permission.",
-      "I fashioned clay into the shape of birds and they became birds by Allah's permission.",
-      "I announced glad tidings of a messenger to come after me named Ahmad."
+      "I came forward earnestly, seeking to be purified and to benefit from the reminder.",
+      "I approached while the Messenger was engaged with prominent leaders of Quraysh, hoping for guidance.",
+      "I cannot see with my eyes, but I sought insight with my heart.",
+      "I was frowned upon and turned away from in that moment, not out of hatred but distraction.",
+      "Allah revealed verses rebuking that frown and honoring my sincere coming.",
+      "I am Abdullah ibn Umm Maktum, the blind companion whose arrival caused Surah Abasa to be revealed."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Jalut (Goliath)",
-          "Prophet Dhul-Kifl",
-          "Prophet Salih",
-          "Prophet Isa (Jesus)",
-          "Prophet Al-Yasa (Elisha)"
+          "Hamza ibn Abdul Muttalib",
+          "Waraqah ibn Nawfal",
+          "Abdullah ibn Umm Maktum, the Blind Companion",
+          "Abu Jahl ibn Hisham",
+          "Mus'ab ibn Umayr"
         ],
-        "answer": "Prophet Isa (Jesus)"
+        "answer": "Abdullah ibn Umm Maktum, the Blind Companion"
       },
       "trial": {
-        "label": "Trial/Event",
+        "label": "What Was My Trial/Event?",
         "options": [
-          "Was swallowed by a great fish",
-          "Built an ark to survive the flood",
-          "Spoke in the cradle and performed miracles by Allah's permission",
-          "Was thrown into a fire made cool and safe",
-          "Parted the sea with a staff"
+          "I demanded the splitting of the moon as proof",
+          "I was swallowed by a great fish for leaving my people",
+          "I came seeking purification while the Prophet was occupied with Quraysh chiefs",
+          "I was asked to interpret the king's dream in prison",
+          "I was ordered to sacrifice my only child"
         ],
-        "answer": "Spoke in the cradle and performed miracles by Allah's permission"
+        "answer": "I came seeking purification while the Prophet was occupied with Quraysh chiefs"
       },
       "location": {
-        "label": "Key Element",
+        "label": "Key Element of My Story",
         "options": [
-          "The Burning Bush",
-          "Clay birds brought to life",
-          "The Ark",
-          "The Golden Calf",
-          "The Staff that became a serpent"
+          "The palace of mirrored glass in Saba",
+          "The fire prepared for the breaker of idols",
+          "The well where a shirt was stained with false blood",
+          "The Ark built to survive the flood",
+          "The assembly of Quraysh chiefs being called to Islam"
         ],
-        "answer": "Clay birds brought to life"
+        "answer": "The assembly of Quraysh chiefs being called to Islam"
       },
       "outcome": {
-        "label": "Outcome",
+        "label": "What Was Decreed About Me?",
         "options": [
-          "Destroyed by a mighty earthquake",
-          "Destroyed by a thunderous blast",
-          "Drowned in the great flood",
-          "Swallowed by the earth for pride",
-          "Raised to Allah, neither killed nor crucified"
+          "Allah caused the earth to swallow me and my treasure for my pride",
+          "Allah drowned me and my army in the divided sea",
+          "Allah turned me and my people into apes for breaking the Sabbath",
+          "Allah revealed Surah Abasa honoring me and the Prophet welcomed me thereafter",
+          "Allah sent birds with stones of clay to destroy my army"
         ],
-        "answer": "Raised to Allah, neither killed nor crucified"
+        "answer": "Allah revealed Surah Abasa honoring me and the Prophet welcomed me thereafter"
       }
     },
-    "verseRef": "43:64",
-    "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
-    "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+    "verseRef": "80:2",
+    "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+    "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
   },
   "generated": true,
   "model": "auto (chain)"
