@@ -676,13 +676,15 @@ function toggleCarousel(idx) {
         });
         */
     } else {
-        // Expanding — autoplay the recitation for the active slide
+        // Expanding — autoplay the recitation for the active slide.
+        // Called synchronously (no setTimeout) so play() stays inside the
+        // click gesture; a delayed call is rejected by the autoplay policy (#279).
         const activeSlide = carousel.querySelector('.verse-slide.active');
         if (activeSlide) {
             const playBtn = activeSlide.querySelector('.verse-play-btn');
             if (playBtn) {
                 const ref = playBtn.dataset.ref;
-                setTimeout(() => playQuranAudio(ref, playBtn), 300);
+                playQuranAudio(ref, playBtn);
                 // Track this verse as explored in this session
                 if (ref) {
                     conn.exploredVerses.add(ref);
@@ -725,11 +727,13 @@ function goToSlide(rowIdx, slideIdx) {
             loadWBW(wbwContainer);
         }
 
-        // Autoplay the new slide's verse recitation (with delay for smooth transition)
+        // Autoplay the new slide's verse recitation, synchronously so play()
+        // stays inside the click gesture (#279 — a delayed call is rejected
+        // by the autoplay policy).
         const playBtn = activeSlide.querySelector('.verse-play-btn');
         if (playBtn) {
             const ref = playBtn.dataset.ref;
-            setTimeout(() => playQuranAudio(ref, playBtn), 300);
+            playQuranAudio(ref, playBtn);
             // Track this verse as explored in this session
             if (ref) {
                 conn.exploredVerses.add(ref);
