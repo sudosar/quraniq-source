@@ -76,6 +76,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Keep mode and URL hash in sync on back/forward navigation (#276).
+    window.addEventListener('hashchange', () => {
+        const h = window.location.hash.replace('#', '');
+        if (GAME_MODES.includes(h) && h !== app.currentMode) switchMode(h);
+        else if (h === 'wordle' && app.currentMode !== 'harf') switchMode('harf');
+    });
+
     // PWA install prompt
     initPWAInstall();
 
@@ -171,6 +178,12 @@ function initModeSelector() {
 function switchMode(mode) {
     app.currentMode = mode;
     localStorage.setItem(MODE_KEY, mode);
+    // Keep the URL hash in sync so back/forward and shared links land on
+    // the right game (#276: URL and mode could desync). replaceState adds
+    // no history entry and fires no hashchange event, so no loop.
+    if (['connections', 'harf', 'deduction', 'scramble', 'roothive', 'juz'].includes(mode)) {
+        history.replaceState(null, '', '#' + mode);
+    }
     document.querySelectorAll('.mode-tab').forEach(t => {
         const isActive = t.dataset.mode === mode;
         t.classList.toggle('active', isActive);

@@ -50,8 +50,15 @@ function ensureDedOrder() {
 }
 
 function setupDeductionGame() {
-    // Check saved state
-    const saved = app.state[`ded_${app.dayNumber}`];
+    // Check saved state — discard state saved for a different puzzle date
+    // (#276: a stale puzzle solved before the fresh one published was
+    // restored against the new puzzle and scored all wrong).
+    let saved = app.state[`ded_${app.dayNumber}`];
+    if (saved && !savedStateMatchesPuzzle(saved)) {
+        delete app.state[`ded_${app.dayNumber}`];
+        saveState(app.state);
+        saved = null;
+    }
     if (saved) {
         ded.cluesRevealed = saved.cluesRevealed || 0;
         ded.selections = saved.selections || {};
@@ -226,13 +233,13 @@ function submitDeduction() {
 }
 
 function saveDedState() {
-    app.state[`ded_${app.dayNumber}`] = {
+    app.state[`ded_${app.dayNumber}`] = stampPuzzleDate({
         cluesRevealed: ded.cluesRevealed,
         selections: ded.selections,
         gameOver: ded.gameOver,
         won: ded.won,
         order: ded.order
-    };
+    });
     saveState(app.state);
 }
 

@@ -121,7 +121,7 @@ function setupRootHive() {
 }
 
 function saveHiveState() {
-    app.state[hiveStateKey()] = {
+    app.state[hiveStateKey()] = stampPuzzleDate({
         sig: hiveSignature(hive.puzzle),
         found: hive.found,
         hints: hive.hints,
@@ -129,7 +129,7 @@ function saveHiveState() {
         moons: hive.moons,
         shown: hive.shown,
         revealed: hive.revealed,
-    };
+    });
     saveState(app.state);
 }
 
