@@ -583,12 +583,15 @@ function saveHarfState() {
 function showHarfResult(won, cacheOnly) {
     const emojiMap = { correct: '🟩', present: '🟨', absent: '⬛' };
     let emojiGrid = '';
+    // The board renders dir="rtl" (first letter rightmost), so each row is
+    // reversed here to match the board order (#278). The modal grid and the
+    // share text both come from this one string.
     harf.evaluations.forEach((row, r) => {
         if (harf.hintRows.includes(r)) {
             // Hint row: show 💡 for the revealed letter, ⬜ for blanks
-            emojiGrid += row.map(e => e === 'correct' ? '💡' : '⬜').join('') + '\n';
+            emojiGrid += [...row].reverse().map(e => e === 'correct' ? '💡' : '⬜').join('') + '\n';
         } else {
-            emojiGrid += row.map(e => emojiMap[e] || '⬜').join('') + '\n';
+            emojiGrid += [...row].reverse().map(e => emojiMap[e] || '⬜').join('') + '\n';
         }
     });
 
