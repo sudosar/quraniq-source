@@ -521,18 +521,38 @@ function playVerseAudio(ref, btn) {
         quranAudio.playing = false;
         if (btn) btn.textContent = '▶';
     };
-    audio.onerror = () => {
+
+    // Fail loudly (#279): a failed load used to flip the button back to ▶
+    // with no feedback, and the failed element stayed cached, so retrying
+    // never re-fetched. Report the failing URL for diagnosis.
+    let failed = false;
+    const failLoad = (err) => {
+        if (failed) return;
+        failed = true;
+        console.warn('Verse audio failed to load:', url, err || '');
+        delete quranAudio.cache[key];
         quranAudio.playing = false;
         if (btn) btn.textContent = '▶';
+        showToast("Couldn't load recitation — tap to retry");
     };
+    audio.onerror = () => failLoad();
 
     audio.currentTime = 0;
     audio.play().then(() => {
         // Track this verse as actively explored (user heard the recitation)
         trackVerses([ref]);
-    }).catch(() => {
+    }).catch((err) => {
         quranAudio.playing = false;
         if (btn) btn.textContent = '▶';
+        // Autoplay blocked (e.g. a delayed call outside the user gesture):
+        // the element itself is healthy, so keep it cached — a manual tap
+        // will play it. Anything else is a load failure: evict + report.
+        if (err && err.name === 'NotAllowedError') {
+            console.warn('Verse audio autoplay blocked:', url);
+            showToast('Tap ▶ to play the recitation');
+        } else {
+            failLoad(err);
+        }
     });
 }
 
