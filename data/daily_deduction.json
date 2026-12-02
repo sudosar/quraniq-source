@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "puzzle": {
-    "title": "The Interruption That Earned Revelation",
-    "intro": "In a crowded gathering where attention focused on the powerful and influential, an unseen seeker arrived quietly, longing for remembrance. Overlooked at first, this soul would become the reason for a divine correction that honored sincerity over status.",
+    "title": "The Caller Among the Carved Cliffs",
+    "intro": "In a valley of stone homes carved into cliffs, a lone voice called a thriving society back to one Creator. Entrusted with a living miracle as proof, this figure watched gratitude turn to defiance in three fateful days.",
     "clues": [
-      "I came forward earnestly, seeking to be purified and to benefit from the reminder.",
-      "I approached while the Messenger was engaged with prominent leaders of Quraysh, hoping for guidance.",
-      "I cannot see with my eyes, but I sought insight with my heart.",
-      "I was frowned upon and turned away from in that moment, not out of hatred but distraction.",
-      "Allah revealed verses rebuking that frown and honoring my sincere coming.",
-      "I am Abdullah ibn Umm Maktum, the blind companion whose arrival caused Surah Abasa to be revealed."
+      "I was sent by Allah to a people who carved homes into the mountains with skill and pride.",
+      "I called my people to worship Allah alone and abandon the idols of their forefathers.",
+      "I brought them a mighty she-camel as a clear sign and warned them not to harm her.",
+      "I told them to let her drink in her turn and warned that touching her with harm would bring punishment.",
+      "My people defied the command and hamstrung the she-camel in arrogant rebellion.",
+      "I warned them to enjoy their homes for three days, then a mighty blast seized the wrongdoers and they lay lifeless."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Hamza ibn Abdul Muttalib",
-          "Waraqah ibn Nawfal",
-          "Abdullah ibn Umm Maktum, the Blind Companion",
-          "Abu Jahl ibn Hisham",
-          "Mus'ab ibn Umayr"
+          "Prophet Hud",
+          "Prophet Shu'ayb",
+          "Prophet Ilyas",
+          "Prophet Salih",
+          "Prophet Lut"
         ],
-        "answer": "Abdullah ibn Umm Maktum, the Blind Companion"
+        "answer": "Prophet Salih"
       },
       "trial": {
-        "label": "What Was My Trial/Event?",
+        "label": "Trial/Event",
         "options": [
-          "I demanded the splitting of the moon as proof",
-          "I was swallowed by a great fish for leaving my people",
-          "I came seeking purification while the Prophet was occupied with Quraysh chiefs",
-          "I was asked to interpret the king's dream in prison",
-          "I was ordered to sacrifice my only child"
+          "The denial and hamstringing of the she-camel",
+          "Being thrown into a blazing fire for breaking idols",
+          "Worshipping the golden calf in my absence",
+          "Being swallowed by the great fish in the sea",
+          "Building an ark to survive the great flood"
         ],
-        "answer": "I came seeking purification while the Prophet was occupied with Quraysh chiefs"
+        "answer": "The denial and hamstringing of the she-camel"
       },
       "location": {
-        "label": "Key Element of My Story",
+        "label": "Key Element",
         "options": [
-          "The palace of mirrored glass in Saba",
-          "The fire prepared for the breaker of idols",
-          "The well where a shirt was stained with false blood",
-          "The Ark built to survive the flood",
-          "The assembly of Quraysh chiefs being called to Islam"
+          "Mount Sinai in the desert",
+          "The Sacred Mosque in Mecca",
+          "The valley of the ants",
+          "The Nile River of Egypt",
+          "Al-Hijr, the rocky valley of carved stone homes"
         ],
-        "answer": "The assembly of Quraysh chiefs being called to Islam"
+        "answer": "Al-Hijr, the rocky valley of carved stone homes"
       },
       "outcome": {
-        "label": "What Was Decreed About Me?",
+        "label": "Outcome",
         "options": [
-          "Allah caused the earth to swallow me and my treasure for my pride",
-          "Allah drowned me and my army in the divided sea",
-          "Allah turned me and my people into apes for breaking the Sabbath",
-          "Allah revealed Surah Abasa honoring me and the Prophet welcomed me thereafter",
-          "Allah sent birds with stones of clay to destroy my army"
+          "Drowned in the parted sea",
+          "Destroyed by a mighty blast and earthquake",
+          "Raised alive to the heavens",
+          "Transformed into apes for breaking the Sabbath",
+          "Saved aboard the ark from the flood"
         ],
-        "answer": "Allah revealed Surah Abasa honoring me and the Prophet welcomed me thereafter"
+        "answer": "Destroyed by a mighty blast and earthquake"
       }
     },
-    "verseRef": "80:2",
-    "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
-    "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+    "verseRef": "69:4",
+    "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+    "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
   },
   "generated": true,
   "model": "auto (chain)"
