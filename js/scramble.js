@@ -56,8 +56,15 @@ function setupScrambleGame() {
     scr.maxMoves = Math.max(scr.puzzle.words.length, 3);
     scr.maxHints = 3;  // always 3: translations, lock, lock
 
-    // Check saved state
-    const saved = app.state[`scr_${app.dayNumber}`];
+    // Check saved state — discard state saved for a different puzzle date
+    // (#276: a stale puzzle solved before the fresh one published was
+    // restored against the new puzzle and scored all wrong).
+    let saved = app.state[`scr_${app.dayNumber}`];
+    if (saved && !savedStateMatchesPuzzle(saved)) {
+        delete app.state[`scr_${app.dayNumber}`];
+        saveState(app.state);
+        saved = null;
+    }
     if (saved) {
         scr.placed = saved.placed || [];
         scr.available = saved.available || [];
@@ -759,7 +766,7 @@ function checkScramble() {
 }
 
 function saveScrState() {
-    app.state[`scr_${app.dayNumber}`] = {
+    app.state[`scr_${app.dayNumber}`] = stampPuzzleDate({
         placed: scr.placed,
         available: scr.available,
         moves: scr.moves,
@@ -769,7 +776,7 @@ function saveScrState() {
         gameOver: scr.gameOver,
         won: scr.won,
         lastChecked: scr.lastChecked
-    };
+    });
     saveState(app.state);
 }
 

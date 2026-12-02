@@ -86,8 +86,16 @@ async function loadDailyPuzzle() {
 }
 
 function setupConnectionsGame() {
+    // Discard state saved for a different puzzle date (#276) before the
+    // category-name validation below.
+    let saved = app.state[`conn_${app.dayNumber}`];
+    if (saved && !savedStateMatchesPuzzle(saved)) {
+        delete app.state[`conn_${app.dayNumber}`];
+        saveState(app.state);
+        saved = null;
+    }
+
     // Check saved state — validate it matches the current puzzle
-    const saved = app.state[`conn_${app.dayNumber}`];
     let stateValid = false;
     if (saved && saved.solved && saved.solved.length > 0) {
         // Verify saved groups belong to the current puzzle by checking category names
@@ -794,7 +802,7 @@ function revealAllConnections() {
 }
 
 function saveConnState() {
-    app.state[`conn_${app.dayNumber}`] = {
+    app.state[`conn_${app.dayNumber}`] = stampPuzzleDate({
         solved: conn.solved,
         mistakes: conn.mistakes,
         gameOver: conn.gameOver,
@@ -803,7 +811,7 @@ function saveConnState() {
         submittedGuesses: Array.from(conn.submittedGuesses),
         categoriesWithMistakes: Array.from(conn.categoriesWithMistakes),
         puzzleSource: conn.puzzleSource || 'unknown'
-    };
+    });
     saveState(app.state);
 
     // Update cached result data and sync to Firebase if game is over

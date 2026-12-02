@@ -76,8 +76,15 @@ function setupHarfGame() {
     harf.word = normalizeArabic(harf.puzzle.word);
     harf.wordLen = harf.word.length;
 
-    // Check saved state
-    const saved = app.state[`harf_${app.dayNumber}`];
+    // Check saved state — discard state saved for a different puzzle date
+    // (#276: a stale puzzle solved before the fresh one published was
+    // restored against the new puzzle and scored all wrong).
+    let saved = app.state[`harf_${app.dayNumber}`];
+    if (saved && !savedStateMatchesPuzzle(saved)) {
+        delete app.state[`harf_${app.dayNumber}`];
+        saveState(app.state);
+        saved = null;
+    }
     if (saved) {
         harf.board = saved.board || [];
         harf.currentRow = saved.currentRow || 0;
@@ -562,14 +569,14 @@ function replayHarfState() {
 }
 
 function saveHarfState() {
-    app.state[`harf_${app.dayNumber}`] = {
+    app.state[`harf_${app.dayNumber}`] = stampPuzzleDate({
         board: harf.board,
         currentRow: harf.currentRow,
         gameOver: harf.gameOver,
         evaluations: harf.evaluations,
         hintsUsed: harf.hintsUsed,
         hintRows: harf.hintRows
-    };
+    });
     saveState(app.state);
 }
 

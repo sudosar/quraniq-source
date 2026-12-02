@@ -932,6 +932,27 @@ let _activePuzzleDate = null;
 function getActivePuzzleDate() { return _activePuzzleDate; }
 
 /**
+ * Puzzle-date stamping for saved game state (issue #276).
+ * Every game stamps the date of the puzzle it was played on into its saved
+ * state. When a stale puzzle is served (generation late) and the page later
+ * reloads on the fresh puzzle, state from the stale puzzle is recognised
+ * as belonging to a different puzzle and discarded, instead of being
+ * restored and scored against the new one.
+ * States saved before stamping existed have no puzzleDate and are treated
+ * as current, so in-progress games are never wiped blindly.
+ */
+function stampPuzzleDate(stateObj) {
+    stateObj.puzzleDate = getActivePuzzleDate() || new Date().toISOString().slice(0, 10);
+    return stateObj;
+}
+function savedStateMatchesPuzzle(saved) {
+    if (!saved) return false;
+    if (!saved.puzzleDate) return true; // legacy dateless state: treat as current
+    const current = getActivePuzzleDate() || new Date().toISOString().slice(0, 10);
+    return saved.puzzleDate === current;
+}
+
+/**
  * Convert a date string (YYYY-MM-DD) to the dayNumber used for state keys.
  * This ensures stale puzzles use the original day's state key.
  */
@@ -971,9 +992,10 @@ function loadDailyWithHolding(dataFile, sectionId, gameName, onLoaded, extractPu
                 onLoaded(puzzle, false);
             } else {
                 // Stale puzzle — serve it but do NOT override app.dayNumber.
-                // State is keyed by the REAL day the user played, not the puzzle date.
-                // This ensures a user's state from day N is never lost when a stale
-                // puzzle from an earlier day is served (e.g. generation is down).
+                // Saved state is stamped with the puzzle date (see
+                // stampPuzzleDate), so state saved while playing the stale
+                // puzzle is discarded once the fresh puzzle loads, instead
+                // of being scored against it (#276).
                 _servingStale = true;
                 onLoaded(puzzle, true);
                 startStalePoll(dataFile, today);
