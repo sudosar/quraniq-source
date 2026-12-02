@@ -328,8 +328,8 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # GitHub issue. Later cycles keep the narrowed 6-surah passages.
 MODEL_CHAIN = [
     {"id": "muse-spark-1.3-contributor", "api": "meta", "label": "Meta Spark 1.3 Contributor"},
-    {"id": "MiniMax-M3", "api": "minimax_m3", "label": "MiniMax M3"},
     {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
+    {"id": "MiniMax-M3", "api": "minimax_m3", "label": "MiniMax M3"},
     {"id": "kimi-k3", "api": "kimi", "label": "Kimi K3"},
 ]
 
@@ -776,8 +776,8 @@ def call_model(prompt, model_config, system_msg=None):
     # Meta Spark is a reasoning model with a high default effort
     # (verified 3 Nov 2026: ~600 reasoning tokens on a hello). Low
     # effort keeps fallback calls cheap; the validator and retries
-    # still catch a weak category, and Meta runs only after the
-    # other three providers have failed.
+    # still catch a weak category. Meta is first in the chain
+    # (cheapest per token), so most calls start here.
     if api_type == "meta":
         payload["reasoning_effort"] = "low"
 
