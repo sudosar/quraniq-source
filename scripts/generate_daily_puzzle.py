@@ -3536,6 +3536,49 @@ def generate_roothive(history, today):
     return puzzle
 
 
+# Title-case small words (issue #277): words that stay lowercase when they
+# appear mid-title. mrfragger's list, extended with the prepositions his
+# list omitted (from/within/beneath/into/over/under/between/through/
+# after/before/against/without/upon/about/across/around/behind/below/
+# beyond/during/toward/until/among/onto/off/past). First and last words
+# are always capitalised.
+_TITLE_SMALL_WORDS = frozenset("""
+a an and as at but by en for if in nor of on or per the to up via with
+from within beneath into over under between through after before against
+without upon about across around behind below beyond during toward until
+among onto off past v vs
+""".split())
+
+
+def titleize(text):
+    """Title-case a deduction title (issue #277).
+
+    Capitalises each word except small words (articles, short
+    conjunctions and prepositions), which stay lowercase mid-title;
+    first and last words are always capitalised. Hyphenated words keep
+    each part capitalised ("Wind-Swept" stays as-is; a naive rule would
+    flatten it to "Wind-swept"). Deterministic, so the stored title is
+    stable across regenerations. The cooldown check lowercases titles,
+    so titleizing after validation does not affect it.
+    """
+    words = (text or "").split()
+    if not words:
+        return text
+    out = []
+    for i, w in enumerate(words):
+        edge = i == 0 or i == len(words) - 1
+        low = w.lower()
+        if not edge and (low in _TITLE_SMALL_WORDS
+                         or low.rstrip(".") in _TITLE_SMALL_WORDS):
+            out.append(low)
+        else:
+            out.append("-".join(
+                p[:1].upper() + p[1:].lower() if p else p
+                for p in w.split("-")
+            ))
+    return " ".join(out)
+
+
 def _shuffle_deduction_options(puzzle):
     """Shuffle each deduction category's options in place.
 
@@ -3639,6 +3682,10 @@ def generate_game(game_type, history, today):
             elif game_type == "deduction":
                 puzzle = enrich_deduction_with_verses(puzzle)
                 _shuffle_deduction_options(puzzle)
+                # Title-case the title (issue #277): the model returns
+                # titles in mixed casing; normalise here, after
+                # validation, so only future puzzles are affected.
+                puzzle["title"] = titleize(puzzle.get("title", ""))
 
             print(f"\n  ✓ {config['label']} generated successfully using {model_label}")
             return puzzle
