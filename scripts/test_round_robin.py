@@ -2,8 +2,10 @@
 """
 Round-robin tests (Nov 2026).
 
-Chain is cheapest-first by list price (user direction, 3 Nov 2026):
-Meta contributor, MiniMax M3, DeepSeek, Kimi, cycling round robin. A category
+Chain order (2 Dec 2026): Meta contributor, DeepSeek, MiniMax M3,
+Kimi, cycling round robin. DeepSeek moved ahead of M3 because the
+last three daily runs (30 Nov-2 Dec) show M3 is 0/4 when reached,
+burning 43-111 min per exhaustion, while DeepSeek is 4/4 in 5-10 min. A category
 gets up to 3 full cycles; giving up after 3 writes a bug report file
 under data/bug-reports (committed by the workflow's always() step) and
 the run fails, which the workflow's Notify step turns into a GitHub
@@ -41,9 +43,9 @@ REUSED = "prophets named in the qur'an"
 def main():
     test("max cycles is 3",
          gen._MAX_CATEGORY_PASSES == 3, str(gen._MAX_CATEGORY_PASSES))
-    test("chain is cheapest-first",
-         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "minimax_m3",
-                                                "deepseek", "kimi"],
+    test("chain order is meta, deepseek, minimax_m3, kimi",
+         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "deepseek",
+                                                "minimax_m3", "kimi"],
          str([m["api"] for m in gen.MODEL_CHAIN]))
 
     # Meta tried first on a clean category.
@@ -99,8 +101,8 @@ def main():
             test("bug file: attempts and cycles recorded",
                  rep.get("attempts") == 36 and rep.get("cycles") == 3, str(rep))
             test("bug file: chain labels in order",
-                 rep.get("chain") == ["Meta Spark 1.3 Contributor", "MiniMax M3",
-                                      "DeepSeek V4 Pro", "Kimi K3"],
+                 rep.get("chain") == ["Meta Spark 1.3 Contributor", "DeepSeek V4 Pro",
+                                      "MiniMax M3", "Kimi K3"],
                  str(rep.get("chain")))
             test("bug file: last violations recorded",
                  bool(rep.get("last_violations")), str(rep.get("last_violations")))

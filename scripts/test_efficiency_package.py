@@ -197,7 +197,7 @@ def main():
         test("transport: dead model tried once, not 5 retries",
              st.calls.get("Meta Spark 1.3 Contributor") == 1, str(st.calls))
         test("transport: next model tried once and accepted",
-             st.calls.get("MiniMax M3") == 1, str(st.calls))
+             st.calls.get("DeepSeek V4 Pro") == 1, str(st.calls))
 
     # --- parse early-switch ------------------------------------------
     def parse_fn(label, n):
