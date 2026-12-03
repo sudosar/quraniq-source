@@ -1,35 +1,32 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "puzzle": {
-    "verseRef": "57:7",
-    "reference": "Al-Hadid (57:7)",
+    "verseRef": "29:56",
+    "reference": "Surah Al-Ankabut (29:56)",
     "segments": [
-      "آمِنُوا بِاللَّهِ",
-      "وَرَسُولِهِ وَأَنفِقُوا",
-      "مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ",
-      "فِيهِ فَالَّذِينَ آمَنُوا",
-      "مِنكُمْ وَأَنفَقُوا",
-      "لَهُمْ أَجْرٌ كَبِيرٌ"
+      "يَا عِبَادِيَ",
+      "الَّذِينَ آمَنُوا",
+      "إِنَّ أَرْضِي",
+      "وَاسِعَةٌ فَإِيَّايَ",
+      "فَاعْبُدُونِ"
     ],
     "translations": [
-      "Believe in Allah and His Messenger",
-      "and spend of what He has made you",
-      "trustees therein And those",
-      "who believe among you",
-      "and spend for them",
-      "(is) a reward great"
+      "O My servants who",
+      "believe Indeed",
+      "My earth (is) spacious",
+      "so only",
+      "worship Me"
     ],
-    "hint": "Faith and charity bring a great reward",
-    "arabic": "ءَامِنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُوا۟ مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ فِيهِ ۖ فَٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَأَنفَقُوا۟ لَهُمْ أَجْرٌۭ كَبِيرٌۭ",
+    "hint": "Allah reassures believers that His earth is vast, calling them to worship Him alone",
+    "arabic": "يَـٰعِبَادِىَ ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ أَرْضِى وَٰسِعَةٌۭ فَإِيَّـٰىَ فَٱعْبُدُونِ",
     "words": [
-      "ءَامِنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ",
-      "وَأَنفِقُوا۟ مِمَّا جَعَلَكُم",
-      "مُّسْتَخْلَفِينَ فِيهِ ۖ فَٱلَّذِينَ",
-      "ءَامَنُوا۟ مِنكُمْ",
-      "وَأَنفَقُوا۟ لَهُمْ",
-      "أَجْرٌۭ كَبِيرٌۭ"
+      "يَـٰعِبَادِىَ ٱلَّذِينَ",
+      "ءَامَنُوٓا۟ إِنَّ",
+      "أَرْضِى وَٰسِعَةٌۭ",
+      "فَإِيَّـٰىَ",
+      "فَٱعْبُدُونِ"
     ],
-    "verseEn": "Believe in Allāh and His Messenger and spend out of that in which He has made you successive inheritors. For those who have believed among you and spent, there will be a great reward."
+    "verseEn": "O My servants who have believed, indeed My earth is spacious, so worship only Me."
   },
   "generated": true,
   "model": "auto (chain)"

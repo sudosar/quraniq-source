@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "puzzle": {
-    "word": "موسى",
-    "display": "مُوسَىٰ",
-    "hint": "The prophet called by name in the sacred valley",
-    "verseRef": "20:11",
-    "arabicVerse": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَـٰمُوسَىٰٓ",
-    "verse": "20:11 - And when he came to it, he was called, \"O Moses,"
+    "word": "عقبة",
+    "display": "عَقَبَة",
+    "hint": "A difficult uphill climb the soul is urged to attempt",
+    "verseRef": "90:12",
+    "arabicVerse": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+    "verse": "90:12 - And what can make you know what is [breaking through] the difficult pass?"
   },
   "generated": true,
   "model": "auto (chain)"

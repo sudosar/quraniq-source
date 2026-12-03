@@ -1,488 +1,535 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "puzzle": {
-    "center": "ع",
+    "center": "ل",
     "outer": [
-      "ن",
-      "ص",
-      "ا",
-      "ط",
+      "ض",
+      "ي",
       "ه",
-      "م"
+      "ا",
+      "م",
+      "ت"
     ],
     "root": {
-      "letters": "صنع",
-      "display": "ص ن ع",
-      "translit": "ṣ-n-ʿ",
-      "meaning": "The core idea is skillful making or crafting something with care. Its forms grow from simple making to crafted work, special training, and even built structures.",
-      "occurrences": 20,
-      "lemmaCount": 5
+      "letters": "ضلل",
+      "display": "ض ل ل",
+      "translit": "ḍ-l-l",
+      "meaning": "The core idea is losing the right path and wandering away from truth. Its forms describe going astray, causing others to stray, and the state of error itself.",
+      "occurrences": 191,
+      "lemmaCount": 8
     },
     "words": [
       {
-        "w": "صنع",
+        "w": "اضل",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "صَنَعُ",
-            "gloss": "make",
+            "lemma": "أَضَلَّ",
+            "gloss": "lets go astray",
             "type": "verb",
-            "root": "صنع",
-            "count": 15,
-            "ref": "7:137",
-            "pos": 24,
+            "root": "ضلل",
+            "count": 64,
+            "ref": "2:26",
+            "pos": 29,
             "alt": [
-              "construct"
+              "allah lets go astray",
+              "let go astray"
             ],
-            "form": 1
+            "form": 4
           },
           {
-            "lemma": "صُنْع",
-            "gloss": "work",
+            "lemma": "أَضَلّ",
+            "gloss": "more astray",
             "type": "noun",
-            "root": "صنع",
-            "count": 2,
-            "ref": "18:104",
-            "pos": 11
+            "root": "ضلل",
+            "count": 9,
+            "ref": "7:179",
+            "pos": 27
           }
         ]
       },
       {
-        "w": "طعم",
+        "w": "اله",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "طَعِمُ",
-            "gloss": "taste",
-            "type": "verb",
-            "root": "طعم",
-            "count": 5,
-            "ref": "2:249",
-            "pos": 17,
+            "lemma": "إِلٰه",
+            "gloss": "god",
+            "type": "noun",
+            "root": "أله",
+            "count": 147,
+            "ref": "2:133",
+            "pos": 23,
             "alt": [
-              "ate",
-              "can eat"
-            ],
-            "form": 1
+              "gods",
+              "one god"
+            ]
           }
         ]
       },
       {
-        "w": "طمع",
+        "w": "امل",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "طَمَع",
+            "lemma": "أَمَل",
             "gloss": "hope",
             "type": "noun",
-            "root": "طمع",
-            "count": 4,
-            "ref": "7:56",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "عام",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عام",
-            "gloss": "year",
-            "type": "noun",
-            "root": "عوم",
-            "count": 9,
-            "ref": "2:259",
-            "pos": 20,
-            "alt": [
-              "one year",
-              "two years"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عصا",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَصا",
-            "gloss": "disobeys",
-            "type": "verb",
-            "root": "عصي",
-            "count": 27,
-            "ref": "4:14",
-            "pos": 2,
-            "alt": [
-              "disobey"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "عَصا",
-            "gloss": "staff",
-            "type": "noun",
-            "root": "عصو",
-            "count": 10,
-            "ref": "2:60",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "عمه",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَمَّة",
-            "gloss": "paternal aunts",
-            "type": "noun",
-            "root": "عمم",
-            "count": 3,
-            "ref": "4:23",
-            "pos": 6,
-            "alt": [
-              "father's sisters"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عهن",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عِهْن",
-            "gloss": "like wool",
-            "type": "noun",
-            "root": "عهن",
+            "root": "أمل",
             "count": 2,
-            "ref": "70:9",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "منع",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَنَعَ",
-            "gloss": "prevents",
-            "type": "verb",
-            "root": "منع",
-            "count": 12,
-            "ref": "2:114",
-            "pos": 4,
-            "alt": [
-              "has been denied",
-              "prevented"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "نعم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نَعَم",
-            "gloss": "cattle",
-            "type": "noun",
-            "root": "نعم",
-            "count": 33,
-            "ref": "6:138",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "اطاع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَطاعَ",
-            "gloss": "obey",
-            "type": "verb",
-            "root": "طوع",
-            "count": 72,
-            "ref": "4:13",
-            "pos": 5,
-            "alt": [
-              "obeys",
-              "obeyed"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اطعم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَطْعَمَ",
-            "gloss": "feed",
-            "type": "verb",
-            "root": "طعم",
-            "count": 13,
-            "ref": "6:14",
-            "pos": 10,
-            "alt": [
-              "feeds",
-              "is fed"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اعان",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَعانَ",
-            "gloss": "assist",
-            "type": "verb",
-            "root": "عون",
-            "count": 2,
-            "ref": "18:95",
-            "pos": 7,
-            "alt": [
-              "helped"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "انعم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنْعَمَ",
-            "gloss": "favored",
-            "type": "verb",
-            "root": "نعم",
-            "count": 17,
-            "ref": "4:69",
-            "pos": 8,
-            "alt": [
-              "allah bestowed favor",
-              "has bestowed favor"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "صنعه",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "صَنْعَة",
-            "gloss": "making",
-            "type": "noun",
-            "root": "صنع",
-            "count": 1,
-            "ref": "21:80",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "طاعه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "طاعَة",
-            "gloss": "obedience",
-            "type": "noun",
-            "root": "طوع",
-            "count": 3,
-            "ref": "4:81",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "طعام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "طَعام",
-            "gloss": "food",
-            "type": "noun",
-            "root": "طعم",
-            "count": 24,
-            "ref": "2:61",
-            "pos": 7,
-            "alt": [
-              "feeding",
-              "feed"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عاصم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "عاصِم",
-            "gloss": "protector",
-            "type": "active participle",
-            "root": "عصم",
-            "count": 3,
-            "ref": "10:27",
-            "pos": 14,
-            "alt": [
-              "defender"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مناع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَنّاع",
-            "gloss": "forbidder",
-            "type": "adjective",
-            "root": "منع",
-            "count": 2,
-            "ref": "50:25",
-            "pos": 1,
-            "alt": [
-              "preventer"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مهطع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُهْطِع",
-            "gloss": "racing ahead",
-            "type": "active participle",
-            "root": "هطع",
-            "count": 3,
-            "ref": "14:43",
-            "pos": 1,
-            "alt": [
-              "hasten"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نعمه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "نِعْمَة",
-            "gloss": "favor",
-            "type": "noun",
-            "root": "نعم",
-            "count": 50,
-            "ref": "2:211",
-            "pos": 11,
-            "alt": [
-              "favor of allah",
-              "favors"
-            ]
-          },
-          {
-            "lemma": "نَعْمَة",
-            "gloss": "pleasant things",
-            "type": "noun",
-            "root": "نعم",
-            "count": 2,
-            "ref": "44:27",
-            "pos": 1,
-            "alt": [
-              "ease"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اصطنع",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "اصْطَنَعْ",
-            "gloss": "chosen",
-            "type": "verb",
-            "root": "صنع",
-            "count": 1,
-            "ref": "20:41",
-            "pos": 1,
-            "form": 8
-          }
-        ]
-      },
-      {
-        "w": "اطعام",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "إِطْعام",
-            "gloss": "feeding",
-            "type": "verbal noun",
-            "root": "طعم",
-            "count": 3,
-            "ref": "5:89",
+            "ref": "18:46",
             "pos": 13
           }
         ]
       },
       {
-        "w": "مصانع",
+        "w": "اهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَهْل",
+            "gloss": "people",
+            "type": "noun",
+            "root": "أهل",
+            "count": 127,
+            "ref": "2:105",
+            "pos": 6,
+            "alt": [
+              "people of the book",
+              "worthy"
+            ]
+          },
+          {
+            "lemma": "أُهِلَّ",
+            "gloss": "has been dedicated",
+            "type": "verb",
+            "root": "هلل",
+            "count": 4,
+            "ref": "2:173",
+            "pos": 9,
+            "alt": [
+              "dedicated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ضال",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ضالّ",
+            "gloss": "lost",
+            "type": "active participle",
+            "root": "ضلل",
+            "count": 14,
+            "ref": "23:106",
+            "pos": 8,
+            "alt": [
+              "astray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ليل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَيْل",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 84,
+            "ref": "10:24",
+            "pos": 30,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مال",
+            "gloss": "wealth",
+            "type": "noun",
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
+            "alt": [
+              "any wealth",
+              "wealth of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مضل",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُضِلّ",
+            "gloss": "one who misleads",
+            "type": "active participle",
+            "root": "ضلل",
+            "count": 3,
+            "ref": "28:15",
+            "pos": 37,
+            "alt": [
+              "misleader"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مِلَّة",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "ملل",
+            "count": 15,
+            "ref": "2:130",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مُهْل",
+            "gloss": "like molten brass",
+            "type": "noun",
+            "root": "مهل",
+            "count": 3,
+            "ref": "18:29",
+            "pos": 22,
+            "alt": [
+              "like the murky oil",
+              "like molten copper"
+            ]
+          },
+          {
+            "lemma": "مَهِّلِ",
+            "gloss": "allow them respite",
+            "type": "verb",
+            "root": "مهل",
+            "count": 2,
+            "ref": "73:11",
+            "pos": 5,
+            "alt": [
+              "give respite"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "هلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلُمّ",
+            "gloss": "bring forward",
+            "type": "noun",
+            "root": "هلم",
+            "count": 2,
+            "ref": "6:150",
+            "pos": 2,
+            "alt": [
+              "come"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "اللَّه",
+            "gloss": "besides allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 2699,
+            "ref": "1:1",
+            "pos": 2,
+            "alt": [
+              "allah",
+              "allah lets go astray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلْهَى",
+            "gloss": "diverted",
+            "type": "verb",
+            "root": "لهو",
+            "count": 4,
+            "ref": "15:3",
+            "pos": 4,
+            "alt": [
+              "distracts",
+              "divert"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
+            "count": 72,
+            "ref": "2:10",
+            "pos": 9,
+            "alt": [
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ضلال",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ضَلال",
+            "gloss": "error",
+            "type": "noun",
+            "root": "ضلل",
+            "count": 38,
+            "ref": "3:164",
+            "pos": 24,
+            "alt": [
+              "straying",
+              "astray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ليله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "لَيْلَة",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 8,
+            "ref": "2:51",
+            "pos": 5,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اللهم",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اللَّهُمَّ",
+            "gloss": "o allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 5,
+            "ref": "3:26",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "تضليل",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "مَصانِع",
-            "gloss": "strongholds",
-            "type": "noun",
-            "root": "صنع",
+            "lemma": "تَضْلِيل",
+            "gloss": "astray",
+            "type": "verbal noun",
+            "root": "ضلل",
             "count": 1,
-            "ref": "26:129",
-            "pos": 2
+            "ref": "105:2",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "ضلاله",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ضَلالَة",
+            "gloss": "error",
+            "type": "noun",
+            "root": "ضلل",
+            "count": 9,
+            "ref": "7:61",
+            "pos": 5
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 48,
-    "featuredRoot": "صنع"
+    "otherFamily": [
+      {
+        "lemma": "ضَلَّ",
+        "gloss": "goes astray",
+        "type": "verb",
+        "root": "ضلل",
+        "count": 53,
+        "ref": "2:108",
+        "pos": 16,
+        "alt": [
+          "strays",
+          "has strayed"
+        ],
+        "form": 1
+      }
+    ],
+    "maxScore": 52,
+    "featuredRoot": "ضلل"
   },
   "generated": true,
   "model": "auto (chain)"

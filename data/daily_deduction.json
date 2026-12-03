@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "puzzle": {
-    "title": "The Caller Among the Carved Cliffs",
-    "intro": "In a valley of stone homes carved into cliffs, a lone voice called a thriving society back to one Creator. Entrusted with a living miracle as proof, this figure watched gratitude turn to defiance in three fateful days.",
+    "title": "The Barrier of Iron and Copper",
+    "intro": "Picture a vast horizon where the sun seems to sink into dark waters, and far beyond, between two towering mountain ranges, a desperate people plead for protection. A mighty traveler empowered with means over every path arrives at this place, faced with a choice between tribute and service for the sake of Allah.",
     "clues": [
-      "I was sent by Allah to a people who carved homes into the mountains with skill and pride.",
-      "I called my people to worship Allah alone and abandon the idols of their forefathers.",
-      "I brought them a mighty she-camel as a clear sign and warned them not to harm her.",
-      "I told them to let her drink in her turn and warned that touching her with harm would bring punishment.",
-      "My people defied the command and hamstrung the she-camel in arrogant rebellion.",
-      "I warned them to enjoy their homes for three days, then a mighty blast seized the wrongdoers and they lay lifeless."
+      "I was given means and pathways over the earth by Allah, and I followed a way.",
+      "I reached the setting place of the sun and found it setting in a murky spring near a people I was given authority over.",
+      "I then reached the rising place of the sun and found a people with no shelter from it.",
+      "I arrived between two mountain barriers and met a people who could scarcely understand speech.",
+      "They offered me tribute if I would build a barrier between them and Ya'juj and Ma'juj, but I said what my Lord established me in is better, and asked for strength and iron.",
+      "I piled iron sheets between the cliffs, kindled fire with bellows, and poured molten copper over it to make a barrier they could not scale or dig through."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Hud",
-          "Prophet Shu'ayb",
-          "Prophet Ilyas",
-          "Prophet Salih",
-          "Prophet Lut"
+          "Jalut",
+          "Qarun",
+          "Abu Lahab",
+          "Namrud",
+          "Dhul-Qarnayn"
         ],
-        "answer": "Prophet Salih"
+        "answer": "Dhul-Qarnayn"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "The denial and hamstringing of the she-camel",
-          "Being thrown into a blazing fire for breaking idols",
-          "Worshipping the golden calf in my absence",
-          "Being swallowed by the great fish in the sea",
-          "Building an ark to survive the great flood"
+          "Building an ark to survive a great flood",
+          "Building a barrier to contain Ya'juj and Ma'juj",
+          "Surviving being swallowed by a great fish",
+          "Parting the sea with a staff to escape an army",
+          "Being thrown into a fire that became cool and safe"
         ],
-        "answer": "The denial and hamstringing of the she-camel"
+        "answer": "Building a barrier to contain Ya'juj and Ma'juj"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "Mount Sinai in the desert",
-          "The Sacred Mosque in Mecca",
-          "The valley of the ants",
-          "The Nile River of Egypt",
-          "Al-Hijr, the rocky valley of carved stone homes"
+          "An ark built of planks and nails",
+          "A palace with a floor of glass",
+          "A staff that became a serpent",
+          "A golden calf made from jewelry",
+          "Iron sheets sealed with molten copper"
         ],
-        "answer": "Al-Hijr, the rocky valley of carved stone homes"
+        "answer": "Iron sheets sealed with molten copper"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Drowned in the parted sea",
-          "Destroyed by a mighty blast and earthquake",
-          "Raised alive to the heavens",
-          "Transformed into apes for breaking the Sabbath",
-          "Saved aboard the ark from the flood"
+          "The barrier holds until the promise of Allah comes and it is leveled",
+          "The people were transformed for breaking the Sabbath",
+          "The sea closed over the pursuers and they drowned",
+          "The elephant army was struck down by birds with stones",
+          "The fire became coolness and safety by Allah's command"
         ],
-        "answer": "Destroyed by a mighty blast and earthquake"
+        "answer": "The barrier holds until the promise of Allah comes and it is leveled"
       }
     },
-    "verseRef": "69:4",
-    "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
-    "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+    "verseRef": "18:94",
+    "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+    "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
   },
   "generated": true,
   "model": "auto (chain)"

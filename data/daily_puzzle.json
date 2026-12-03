@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "puzzle": {
     "categories": [
       {
-        "name": "أَوَامِرُ فِي الْقُرْآنِ",
-        "nameEn": "Commands in the Qur'an",
+        "name": "أَمَاكِنُ السَّكَنِ وَالطَّرِيقِ",
+        "nameEn": "Earthly places of dwelling and passage",
         "color": "yellow",
         "items": [
           {
-            "ar": "كُلُوا",
-            "en": "Eat",
-            "ref": "23:51",
-            "verse": "يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌۭ",
-            "verseEn": "[Allāh said], \"O messengers, eat from the good foods and work righteousness. Indeed I, of what you do, am Knowing."
+            "ar": "أَرْضِنَا",
+            "en": "our land",
+            "ref": "14:13",
+            "verse": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لِرُسُلِهِمْ لَنُخْرِجَنَّكُم مِّنْ أَرْضِنَآ أَوْ لَتَعُودُنَّ فِى مِلَّتِنَا ۖ فَأَوْحَىٰٓ إِلَيْهِمْ رَبُّهُمْ لَنُهْلِكَنَّ ٱلظَّـٰلِمِينَ",
+            "verseEn": "And those who disbelieved said to their messengers, \"We will surely drive you out of our land, or you must return to our religion.\" So their Lord inspired to them, \"We will surely destroy the wrongdoers."
           },
           {
-            "ar": "ارْجِعُوا",
-            "en": "Return",
-            "ref": "12:81",
-            "verse": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَـٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَـٰفِظِينَ",
-            "verseEn": "Return to your father and say, 'O our father, indeed your son has stolen, and we did not testify except to what we knew. And we were not witnesses of the unseen."
+            "ar": "حَرَمًا",
+            "en": "a Sanctuary",
+            "ref": "29:67",
+            "verse": "أَوَلَمْ يَرَوْا۟ أَنَّا جَعَلْنَا حَرَمًا ءَامِنًۭا وَيُتَخَطَّفُ ٱلنَّاسُ مِنْ حَوْلِهِمْ ۚ أَفَبِٱلْبَـٰطِلِ يُؤْمِنُونَ وَبِنِعْمَةِ ٱللَّهِ يَكْفُرُونَ",
+            "verseEn": "Have they not seen that We made [Makkah] a safe sanctuary, while people are being taken away all around them? Then in falsehood do they believe, and in the favor of Allāh they disbelieve?"
           },
           {
-            "ar": "فَذُوقُوا",
-            "en": "So taste",
-            "ref": "8:35",
-            "verse": "وَمَا كَانَ صَلَاتُهُمْ عِندَ ٱلْبَيْتِ إِلَّا مُكَآءًۭ وَتَصْدِيَةًۭ ۚ فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
-            "verseEn": "And their prayer at the House [i.e., the Kaʿbah] was not except whistling and handclapping. So taste the punishment for what you disbelieved [i.e., practiced of deviations]."
+            "ar": "رَبْوَةٍ",
+            "en": "a high ground",
+            "ref": "23:50",
+            "verse": "وَجَعَلْنَا ٱبْنَ مَرْيَمَ وَأُمَّهُۥٓ ءَايَةًۭ وَءَاوَيْنَـٰهُمَآ إِلَىٰ رَبْوَةٍۢ ذَاتِ قَرَارٍۢ وَمَعِينٍۢ",
+            "verseEn": "And We made the son of Mary and his mother a sign and sheltered them within a high ground having level [areas] and flowing water."
           },
           {
-            "ar": "اقْعُدُوا",
-            "en": "Sit",
-            "ref": "9:46",
-            "verse": "۞ وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةًۭ وَلَـٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟ مَعَ ٱلْقَـٰعِدِينَ",
-            "verseEn": "And if they had intended to go forth, they would have prepared for it [some] preparation. But Allāh disliked their being sent, so He kept them back, and they were told, \"Remain [behind] with those who remain.\""
+            "ar": "سَبِيلًا",
+            "en": "(from the) way",
+            "ref": "25:44",
+            "verse": "أَمْ تَحْسَبُ أَنَّ أَكْثَرَهُمْ يَسْمَعُونَ أَوْ يَعْقِلُونَ ۚ إِنْ هُمْ إِلَّا كَٱلْأَنْعَـٰمِ ۖ بَلْ هُمْ أَضَلُّ سَبِيلًا",
+            "verseEn": "Or do you think that most of them hear or reason? They are not except like livestock. Rather, they are [even] more astray in [their] way."
           }
         ]
       },
       {
-        "name": "الْمَشَاعِرُ وَالْمَوَاقِفُ النَّفْسِيَّةُ",
-        "nameEn": "Human emotions and inner attitudes",
+        "name": "أَلْفَاظُ الْمِقْدَارِ وَالْعَدَدِ",
+        "nameEn": "Words denoting amount, portion and counting",
         "color": "green",
         "items": [
           {
-            "ar": "غَضَبٌ",
-            "en": "wrath",
-            "ref": "7:152",
-            "verse": "إِنَّ ٱلَّذِينَ ٱتَّخَذُوا۟ ٱلْعِجْلَ سَيَنَالُهُمْ غَضَبٌۭ مِّن رَّبِّهِمْ وَذِلَّةٌۭ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُفْتَرِينَ",
-            "verseEn": "Indeed, those who took the calf [for worship] will obtain anger from their Lord and humiliation in the life of this world, and thus do We recompense the inventors [of falsehood]."
+            "ar": "تِسْعَةَ",
+            "en": "(are) nine",
+            "ref": "74:30",
+            "verse": "عَلَيْهَا تِسْعَةَ عَشَرَ",
+            "verseEn": "Over it are nineteen [angels]."
           },
           {
-            "ar": "يَخْشَىٰ",
-            "en": "fears",
-            "ref": "80:9",
-            "verse": "وَهُوَ يَخْشَىٰ",
-            "verseEn": "While he fears [Allāh],"
+            "ar": "قَلِيلًا",
+            "en": "(for) a little",
+            "ref": "31:24",
+            "verse": "نُمَتِّعُهُمْ قَلِيلًۭا ثُمَّ نَضْطَرُّهُمْ إِلَىٰ عَذَابٍ غَلِيظٍۢ",
+            "verseEn": "We grant them enjoyment for a little; then We will force them to a massive punishment."
           },
           {
-            "ar": "يَطْمَعُ",
-            "en": "he desires",
-            "ref": "74:15",
-            "verse": "ثُمَّ يَطْمَعُ أَنْ أَزِيدَ",
-            "verseEn": "Then he desires that I should add more."
+            "ar": "بَعْضُ",
+            "en": "some",
+            "ref": "27:72",
+            "verse": "قُلْ عَسَىٰٓ أَن يَكُونَ رَدِفَ لَكُم بَعْضُ ٱلَّذِى تَسْتَعْجِلُونَ",
+            "verseEn": "Say, \"Perhaps it is close behind you [i.e., very near] - some of that for which you are impatient."
           },
           {
-            "ar": "صَبَرُوا",
-            "en": "they were patient",
-            "ref": "23:111",
-            "verse": "إِنِّى جَزَيْتُهُمُ ٱلْيَوْمَ بِمَا صَبَرُوٓا۟ أَنَّهُمْ هُمُ ٱلْفَآئِزُونَ",
-            "verseEn": "Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].\""
+            "ar": "عَدًّا",
+            "en": "a number",
+            "ref": "19:84",
+            "verse": "فَلَا تَعْجَلْ عَلَيْهِمْ ۖ إِنَّمَا نَعُدُّ لَهُمْ عَدًّۭا",
+            "verseEn": "So be not impatient over them. We only count out [i.e., allow] to them a [limited] number."
           }
         ]
       },
       {
-        "name": "مُصْطَلَحَاتُ الْحَرْبِ وَالْحَشْدِ وَالْكَيْدِ",
-        "nameEn": "Warfare, mustering and plotting terms",
+        "name": "مَظَاهِرُ الْكَرْبِ وَالْحُزْنِ",
+        "nameEn": "Expressions of anguish and distress",
         "color": "blue",
         "items": [
           {
-            "ar": "ٱلْجُنُودِ",
-            "en": "(of) the hosts",
-            "ref": "85:17",
-            "verse": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ",
-            "verseEn": "Has there reached you the story of the soldiers -"
+            "ar": "فَزِعُوا",
+            "en": "they will be terrified",
+            "ref": "34:51",
+            "verse": "وَلَوْ تَرَىٰٓ إِذْ فَزِعُوا۟ فَلَا فَوْتَ وَأُخِذُوا۟ مِن مَّكَانٍۢ قَرِيبٍۢ",
+            "verseEn": "And if you could see when they are terrified but there is no escape, and they will be seized from a place nearby."
           },
           {
-            "ar": "ٱلْجَمْعَانِ",
-            "en": "the two hosts",
-            "ref": "3:166",
-            "verse": "وَمَآ أَصَـٰبَكُمْ يَوْمَ ٱلْتَقَى ٱلْجَمْعَانِ فَبِإِذْنِ ٱللَّهِ وَلِيَعْلَمَ ٱلْمُؤْمِنِينَ",
-            "verseEn": "And what struck you on the day the two armies met [at Uḥud] was by permission of Allāh that He might make evident the [true] believers"
+            "ar": "يَحْزُنْكَ",
+            "en": "grieve you",
+            "ref": "36:76",
+            "verse": "فَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّا نَعْلَمُ مَا يُسِرُّونَ وَمَا يُعْلِنُونَ",
+            "verseEn": "So let not their speech grieve you. Indeed, We know what they conceal and what they declare."
           },
           {
-            "ar": "فَحَشَرَ",
-            "en": "And he gathered",
-            "ref": "79:23",
-            "verse": "فَحَشَرَ فَنَادَىٰ",
-            "verseEn": "And he gathered [his people] and called out."
+            "ar": "لَمُغْرَمُونَ",
+            "en": "surely are laden with debt",
+            "ref": "56:66",
+            "verse": "إِنَّا لَمُغْرَمُونَ",
+            "verseEn": "[Saying], \"Indeed, we are [now] in debt;"
           },
           {
-            "ar": "كَيْدًا",
-            "en": "a plan",
-            "ref": "21:70",
-            "verse": "وَأَرَادُوا۟ بِهِۦ كَيْدًۭا فَجَعَلْنَـٰهُمُ ٱلْأَخْسَرِينَ",
-            "verseEn": "And they intended for him a plan [i.e., harm], but We made them the greatest losers."
+            "ar": "يَصْطَرِخُونَ",
+            "en": "will cry",
+            "ref": "35:37",
+            "verse": "وَهُمْ يَصْطَرِخُونَ فِيهَا رَبَّنَآ أَخْرِجْنَا نَعْمَلْ صَـٰلِحًا غَيْرَ ٱلَّذِى كُنَّا نَعْمَلُ ۚ أَوَلَمْ نُعَمِّرْكُم مَّا يَتَذَكَّرُ فِيهِ مَن تَذَكَّرَ وَجَآءَكُمُ ٱلنَّذِيرُ ۖ فَذُوقُوا۟ فَمَا لِلظَّـٰلِمِينَ مِن نَّصِيرٍ",
+            "verseEn": "And they will cry out therein, \"Our Lord, remove us; we will do righteousness - other than what we were doing!\" But did We not grant you life enough for whoever would remember therein to remember, and the warner had come to you? So taste [the punishment], for there is not for the wrongdoers any helper."
           }
         ]
       },
       {
-        "name": "جُمُوعُ التَّكْسِيرِ فِي الْقُرْآنِ",
-        "nameEn": "Arabic nouns in the broken plural form",
+        "name": "أَدَوَاتُ النَّفْيِ وَالِاسْتِثْنَاءِ",
+        "nameEn": "Particles of negation and exception",
         "color": "purple",
         "items": [
           {
-            "ar": "أَرْجُلٌ",
-            "en": "feet",
-            "ref": "7:195",
-            "verse": "أَلَهُمْ أَرْجُلٌۭ يَمْشُونَ بِهَآ ۖ أَمْ لَهُمْ أَيْدٍۢ يَبْطِشُونَ بِهَآ ۖ أَمْ لَهُمْ أَعْيُنٌۭ يُبْصِرُونَ بِهَآ ۖ أَمْ لَهُمْ ءَاذَانٌۭ يَسْمَعُونَ بِهَا ۗ قُلِ ٱدْعُوا۟ شُرَكَآءَكُمْ ثُمَّ كِيدُونِ فَلَا تُنظِرُونِ",
-            "verseEn": "Do they have feet by which they walk? Or do they have hands by which they strike? Or do they have eyes by which they see? Or do they have ears by which they hear? Say, [O Muḥammad], \"Call your 'partners' and then conspire against me and give me no respite."
+            "ar": "مَا",
+            "en": "not (negator)",
+            "ref": "5:103",
+            "verse": "مَا جَعَلَ ٱللَّهُ مِنۢ بَحِيرَةٍۢ وَلَا سَآئِبَةٍۢ وَلَا وَصِيلَةٍۢ وَلَا حَامٍۢ ۙ وَلَـٰكِنَّ ٱلَّذِينَ كَفَرُوا۟ يَفْتَرُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ ۖ وَأَكْثَرُهُمْ لَا يَعْقِلُونَ",
+            "verseEn": "Allāh has not appointed [such innovations as] baḥīrah or sā’ibah or waṣīlah or ḥām. But those who disbelieve invent falsehood about Allāh, and most of them do not reason."
           },
           {
-            "ar": "أَفْنَانٍ",
-            "en": "branches",
-            "ref": "55:48",
-            "verse": "ذَوَاتَآ أَفْنَانٍۢ",
-            "verseEn": "Having [spreading] branches."
+            "ar": "لَا",
+            "en": "no, do not (prohibitive negator)",
+            "ref": "24:21",
+            "verse": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَـٰنِ ۚ وَمَن يَتَّبِعْ خُطُوَٰتِ ٱلشَّيْطَـٰنِ فَإِنَّهُۥ يَأْمُرُ بِٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۚ وَلَوْلَا فَضْلُ ٱللَّهِ عَلَيْكُمْ وَرَحْمَتُهُۥ مَا زَكَىٰ مِنكُم مِّنْ أَحَدٍ أَبَدًۭا وَلَـٰكِنَّ ٱللَّهَ يُزَكِّى مَن يَشَآءُ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌۭ",
+            "verseEn": "O you who have believed, do not follow the footsteps of Satan. And whoever follows the footsteps of Satan - indeed, he enjoins immorality and wrongdoing. And if not for the favor of Allāh upon you and His mercy, not one of you would have been pure, ever, but Allāh purifies whom He wills, and Allāh is Hearing and Knowing."
           },
           {
-            "ar": "أَصْحَابُ",
-            "en": "And the inhabitants",
-            "ref": "22:44",
-            "verse": "وَأَصْحَـٰبُ مَدْيَنَ ۖ وَكُذِّبَ مُوسَىٰ فَأَمْلَيْتُ لِلْكَـٰفِرِينَ ثُمَّ أَخَذْتُهُمْ ۖ فَكَيْفَ كَانَ نَكِيرِ",
-            "verseEn": "And the inhabitants of Madyan. And Moses was denied, so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach."
+            "ar": "لَن",
+            "en": "never (future negation)",
+            "ref": "20:91",
+            "verse": "قَالُوا۟ لَن نَّبْرَحَ عَلَيْهِ عَـٰكِفِينَ حَتَّىٰ يَرْجِعَ إِلَيْنَا مُوسَىٰ",
+            "verseEn": "They said, \"We will never cease being devoted to it [i.e., the calf] until Moses returns to us.\""
           },
           {
-            "ar": "الْقُرُونِ",
-            "en": "(of) the generations",
-            "ref": "20:51",
-            "verse": "قَالَ فَمَا بَالُ ٱلْقُرُونِ ٱلْأُولَىٰ",
-            "verseEn": "[Pharaoh] said, \"Then what is the case of the former generations?\""
+            "ar": "إِلَّا",
+            "en": "Except",
+            "ref": "37:59",
+            "verse": "إِلَّا مَوْتَتَنَا ٱلْأُولَىٰ وَمَا نَحْنُ بِمُعَذَّبِينَ",
+            "verseEn": "Except for our first death, and we will not be punished?\""
           }
         ]
       }
