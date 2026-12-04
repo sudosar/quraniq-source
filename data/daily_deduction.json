@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "puzzle": {
-    "title": "The Barrier of Iron and Copper",
-    "intro": "Picture a vast horizon where the sun seems to sink into dark waters, and far beyond, between two towering mountain ranges, a desperate people plead for protection. A mighty traveler empowered with means over every path arrives at this place, faced with a choice between tribute and service for the sake of Allah.",
+    "title": "The Unseen Audience of the Night Recitation",
+    "intro": "Picture a restless night journey under silent skies, where a hidden company pauses, captivated by a recitation unlike anything ever encountered before. This unseen audience listens closely, senses a guarded heaven above, and returns transformed with an urgent message for their own community.",
     "clues": [
-      "I was given means and pathways over the earth by Allah, and I followed a way.",
-      "I reached the setting place of the sun and found it setting in a murky spring near a people I was given authority over.",
-      "I then reached the rising place of the sun and found a people with no shelter from it.",
-      "I arrived between two mountain barriers and met a people who could scarcely understand speech.",
-      "They offered me tribute if I would build a barrier between them and Ya'juj and Ma'juj, but I said what my Lord established me in is better, and asked for strength and iron.",
-      "I piled iron sheets between the cliffs, kindled fire with bellows, and poured molten copper over it to make a barrier they could not scale or dig through."
+      "We are not of clay but of a smokeless, scorching fire, created veiled from human sight.",
+      "We once sought to eavesdrop on the heaven, but we found it filled with powerful guards and blazing flames.",
+      "We paused one night to listen when the Qur'an was being recited, and we were struck by its wonder.",
+      "We declared that we would never associate any partner with our Lord after what we heard.",
+      "We are divided among ourselves — among us are the righteous and among us are those otherwise.",
+      "We hurried back to our people as warners, calling them to respond to the caller of Allah."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Jalut",
-          "Qarun",
-          "Abu Lahab",
-          "Namrud",
-          "Dhul-Qarnayn"
+          "The Jinn Who Listened to the Qur'an",
+          "The Messengers of the Town in Surah Ya-Sin",
+          "The People of the Elephant",
+          "The Angels Who Brought Glad Tidings of Isaac to Ibrahim",
+          "The Sorcerers of Pharaoh"
         ],
-        "answer": "Dhul-Qarnayn"
+        "answer": "The Jinn Who Listened to the Qur'an"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Building an ark to survive a great flood",
-          "Building a barrier to contain Ya'juj and Ma'juj",
-          "Surviving being swallowed by a great fish",
-          "Parting the sea with a staff to escape an army",
-          "Being thrown into a fire that became cool and safe"
+          "Building a barrier of iron and copper across two mountains",
+          "Offering a garden harvest while refusing to help the poor",
+          "Hearing the Qur'an recited and embracing belief",
+          "Sleeping in a cave for centuries to escape persecution",
+          "Demanding a she-camel as a sign then hamstringing it"
         ],
-        "answer": "Building a barrier to contain Ya'juj and Ma'juj"
+        "answer": "Hearing the Qur'an recited and embracing belief"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "An ark built of planks and nails",
-          "A palace with a floor of glass",
-          "A staff that became a serpent",
-          "A golden calf made from jewelry",
-          "Iron sheets sealed with molten copper"
+          "The guarded heaven with shooting flames",
+          "The ark resting on Mount Judi",
+          "The fire made cool and safe for Ibrahim",
+          "The mirrored glass palace in Saba",
+          "The sacred house built in Makkah"
         ],
-        "answer": "Iron sheets sealed with molten copper"
+        "answer": "The guarded heaven with shooting flames"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "The barrier holds until the promise of Allah comes and it is leveled",
-          "The people were transformed for breaking the Sabbath",
-          "The sea closed over the pursuers and they drowned",
-          "The elephant army was struck down by birds with stones",
-          "The fire became coolness and safety by Allah's command"
+          "Were turned into apes for breaking the Sabbath",
+          "Were drowned in the sea while pursuing Musa",
+          "Were destroyed by a mighty blast for rejecting Salih",
+          "Were swallowed by the earth for arrogance over treasure",
+          "Returned to our people as warners calling to Allah"
         ],
-        "answer": "The barrier holds until the promise of Allah comes and it is leveled"
+        "answer": "Returned to our people as warners calling to Allah"
       }
     },
-    "verseRef": "18:94",
-    "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
-    "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+    "verseRef": "72:11",
+    "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+    "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
   },
   "generated": true,
   "model": "auto (chain)"

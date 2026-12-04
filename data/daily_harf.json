@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "puzzle": {
-    "word": "عقبة",
-    "display": "عَقَبَة",
-    "hint": "A difficult uphill climb the soul is urged to attempt",
-    "verseRef": "90:12",
-    "arabicVerse": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
-    "verse": "90:12 - And what can make you know what is [breaking through] the difficult pass?"
+    "word": "رجل",
+    "display": "رَجُلًا",
+    "hint": "A grown male person, contrasted with woman or child",
+    "verseRef": "6:9",
+    "arabicVerse": "وَلَوْ جَعَلْنَـٰهُ مَلَكًۭا لَّجَعَلْنَـٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ",
+    "verse": "6:9 - And if We had made him [i.e., the messenger] an angel, We would have made him [appear as] a man, and We would have covered them with that in which they cover themselves [i.e., confusion and doubt]."
   },
   "generated": true,
   "model": "auto (chain)"
