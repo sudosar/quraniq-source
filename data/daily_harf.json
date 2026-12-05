@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "puzzle": {
-    "word": "رجل",
-    "display": "رَجُلًا",
-    "hint": "A grown male person, contrasted with woman or child",
-    "verseRef": "6:9",
-    "arabicVerse": "وَلَوْ جَعَلْنَـٰهُ مَلَكًۭا لَّجَعَلْنَـٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ",
-    "verse": "6:9 - And if We had made him [i.e., the messenger] an angel, We would have made him [appear as] a man, and We would have covered them with that in which they cover themselves [i.e., confusion and doubt]."
+    "word": "بيتك",
+    "display": "بَيْتِكَ",
+    "hint": "A place of dwelling and shelter you leave behind",
+    "verseRef": "8:5",
+    "arabicVerse": "كَمَآ أَخْرَجَكَ رَبُّكَ مِنۢ بَيْتِكَ بِٱلْحَقِّ وَإِنَّ فَرِيقًۭا مِّنَ ٱلْمُؤْمِنِينَ لَكَـٰرِهُونَ",
+    "verse": "8:5 - [It is] just as when your Lord brought you out of your home [for the battle of Badr] in truth, while indeed, a party among the believers were unwilling,"
   },
   "generated": true,
   "model": "auto (chain)"

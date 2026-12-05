@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "puzzle": {
     "categories": [
       {
-        "name": "أَفْعَالُ الْحَرَكَةِ وَالتَّنَقُّلِ",
-        "nameEn": "Movement verbs mentioned in the Qur'an",
+        "name": "أَفْعَالُ الرُّؤْيَةِ وَالشَّهَادَةِ",
+        "nameEn": "Verbs of seeing and witnessing",
         "color": "yellow",
         "items": [
           {
-            "ar": "جَاءَهُم",
-            "en": "has come to them",
-            "ref": "23:68",
-            "verse": "أَفَلَمْ يَدَّبَّرُوا۟ ٱلْقَوْلَ أَمْ جَآءَهُم مَّا لَمْ يَأْتِ ءَابَآءَهُمُ ٱلْأَوَّلِينَ",
-            "verseEn": "Then have they not reflected over the word [i.e., the Qur’ān], or has there come to them that which had not come to their forefathers?"
+            "ar": "تَنْظُرُونَ",
+            "en": "look on",
+            "ref": "56:84",
+            "verse": "وَأَنتُمْ حِينَئِذٍۢ تَنظُرُونَ",
+            "verseEn": "And you are at that time looking on -"
           },
           {
-            "ar": "يَسِيرُوا",
-            "en": "they travel",
-            "ref": "40:21",
-            "verse": "۞ أَوَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلَّذِينَ كَانُوا۟ مِن قَبْلِهِمْ ۚ كَانُوا۟ هُمْ أَشَدَّ مِنْهُمْ قُوَّةًۭ وَءَاثَارًۭا فِى ٱلْأَرْضِ فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمْ وَمَا كَانَ لَهُم مِّنَ ٱللَّهِ مِن وَاقٍۢ",
-            "verseEn": "Have they not traveled through the land and observed how was the end of those who were before them? They were greater than them in strength and in impression on the land, but Allāh seized them for their sins. And they had not from Allāh any protector."
+            "ar": "تُبْصِرُونَ",
+            "en": "you (do) not see",
+            "ref": "56:85",
+            "verse": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنكُمْ وَلَـٰكِن لَّا تُبْصِرُونَ",
+            "verseEn": "And We [i.e., Our angels] are nearer to him than you, but you do not see -"
           },
           {
-            "ar": "تُرْجَعُونَ",
-            "en": "you will be returned",
-            "ref": "11:34",
-            "verse": "وَلَا يَنفَعُكُمْ نُصْحِىٓ إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ ۚ هُوَ رَبُّكُمْ وَإِلَيْهِ تُرْجَعُونَ",
-            "verseEn": "And my advice will not benefit you - although I wished to advise you - if Allāh should intend to put you in error. He is your Lord, and to Him you will be returned.\""
+            "ar": "تَرَى",
+            "en": "you see",
+            "ref": "42:45",
+            "verse": "وَتَرَىٰهُمْ يُعْرَضُونَ عَلَيْهَا خَـٰشِعِينَ مِنَ ٱلذُّلِّ يَنظُرُونَ مِن طَرْفٍ خَفِىٍّۢ ۗ وَقَالَ ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ ٱلْخَـٰسِرِينَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ ٱلْقِيَـٰمَةِ ۗ أَلَآ إِنَّ ٱلظَّـٰلِمِينَ فِى عَذَابٍۢ مُّقِيمٍۢ",
+            "verseEn": "And you will see them being exposed to it [i.e., the Fire], humbled from humiliation, looking from [behind] a covert glance. And those who had believed will say, \"Indeed, the [true] losers are the ones who lost themselves and their families on the Day of Resurrection. Unquestionably, the wrongdoers are in an enduring punishment.\""
           },
           {
-            "ar": "أَرْسَلْنَا",
-            "en": "We sent",
-            "ref": "37:72",
-            "verse": "وَلَقَدْ أَرْسَلْنَا فِيهِم مُّنذِرِينَ",
-            "verseEn": "And We had already sent among them warners."
+            "ar": "يَشْهَدُ",
+            "en": "bears witness",
+            "ref": "59:11",
+            "verse": "۞ أَلَمْ تَرَ إِلَى ٱلَّذِينَ نَافَقُوا۟ يَقُولُونَ لِإِخْوَٰنِهِمُ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ لَئِنْ أُخْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمْ أَحَدًا أَبَدًۭا وَإِن قُوتِلْتُمْ لَنَنصُرَنَّكُمْ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+            "verseEn": "Have you not considered those who practice hypocrisy, saying to their brothers [i.e., associates] who have disbelieved among the People of the Scripture, \"If you are expelled, we will surely leave with you, and we will not obey, in regard to you, anyone - ever; and if you are fought, we will surely aid you.\" But Allāh testifies that they are liars."
           }
         ]
       },
       {
-        "name": "أَسْمَاء مُؤَنَّثَة مُنْتَهِيَة بِالتَّاءِ الْمَرْبُوطَة",
-        "nameEn": "Arabic nouns ending with tāʾ marbūṭa",
+        "name": "صِفَاتٌ أَخْلَاقِيَّةٌ حَمِيدَةٌ",
+        "nameEn": "Praiseworthy moral qualities",
         "color": "green",
         "items": [
           {
-            "ar": "تَذْكِرَةً",
-            "en": "a reminder",
-            "ref": "56:73",
-            "verse": "نَحْنُ جَعَلْنَـٰهَا تَذْكِرَةًۭ وَمَتَـٰعًۭا لِّلْمُقْوِينَ",
-            "verseEn": "We have made it a reminder and provision for the travelers,"
+            "ar": "أَمِينٌ",
+            "en": "trustworthy",
+            "ref": "26:107",
+            "verse": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ",
+            "verseEn": "Indeed, I am to you a trustworthy messenger."
           },
           {
-            "ar": "فَاحِشَةٍ",
-            "en": "immorality",
-            "ref": "33:30",
-            "verse": "يَـٰنِسَآءَ ٱلنَّبِىِّ مَن يَأْتِ مِنكُنَّ بِفَـٰحِشَةٍۢ مُّبَيِّنَةٍۢ يُضَـٰعَفْ لَهَا ٱلْعَذَابُ ضِعْفَيْنِ ۚ وَكَانَ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرًۭا",
-            "verseEn": "O wives of the Prophet, whoever of you should commit a clear immorality - for her the punishment would be doubled two fold, and ever is that, for Allāh, easy."
+            "ar": "مَعْرُوفٌ",
+            "en": "kind",
+            "ref": "47:21",
+            "verse": "طَاعَةٌۭ وَقَوْلٌۭ مَّعْرُوفٌۭ ۚ فَإِذَا عَزَمَ ٱلْأَمْرُ فَلَوْ صَدَقُوا۟ ٱللَّهَ لَكَانَ خَيْرًۭا لَّهُمْ",
+            "verseEn": "Obedience and good words. And when the matter [of fighting] was determined, if they had been true to Allāh, it would have been better for them."
           },
           {
-            "ar": "السَّاعَةُ",
-            "en": "the Hour (is)",
-            "ref": "45:32",
-            "verse": "وَإِذَا قِيلَ إِنَّ وَعْدَ ٱللَّهِ حَقٌّۭ وَٱلسَّاعَةُ لَا رَيْبَ فِيهَا قُلْتُم مَّا نَدْرِى مَا ٱلسَّاعَةُ إِن نَّظُنُّ إِلَّا ظَنًّۭا وَمَا نَحْنُ بِمُسْتَيْقِنِينَ",
-            "verseEn": "And when it was said, 'Indeed, the promise of Allāh is truth and the Hour [is coming] - no doubt about it,' you said, 'We know not what is the Hour. We assume only assumption, and we are not convinced.'\""
+            "ar": "حَسَنًا",
+            "en": "good",
+            "ref": "28:61",
+            "verse": "أَفَمَن وَعَدْنَـٰهُ وَعْدًا حَسَنًۭا فَهُوَ لَـٰقِيهِ كَمَن مَّتَّعْنَـٰهُ مَتَـٰعَ ٱلْحَيَوٰةِ ٱلدُّنْيَا ثُمَّ هُوَ يَوْمَ ٱلْقِيَـٰمَةِ مِنَ ٱلْمُحْضَرِينَ",
+            "verseEn": "Then is he whom We have promised a good promise which he will meet [i.e., obtain] like he for whom We provided enjoyment of worldly life [but] then he is, on the Day of Resurrection, among those presented [for punishment in Hell]?"
           },
           {
-            "ar": "كَرَّةً",
-            "en": "a return",
-            "ref": "26:102",
-            "verse": "فَلَوْ أَنَّ لَنَا كَرَّةًۭ فَنَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
-            "verseEn": "Then if we only had a return [to the world] and could be of the believers...\""
+            "ar": "سَلِيمٍ",
+            "en": "sound",
+            "ref": "37:84",
+            "verse": "إِذْ جَآءَ رَبَّهُۥ بِقَلْبٍۢ سَلِيمٍ",
+            "verseEn": "When he came to his Lord with a sound heart"
           }
         ]
       },
       {
-        "name": "أَفْعَالُ التَّفْضِيلِ وَالتَّمْكِينِ الإِلَهِيِّ",
-        "nameEn": "Verbs of Allah bestowing favor and establishment",
+        "name": "ألفاظ الكذب والافتراء في القرآن",
+        "nameEn": "Terms for lying and fabricating in the Qur'an",
         "color": "blue",
         "items": [
           {
-            "ar": "آتَيْنَا",
-            "en": "We gave",
-            "ref": "32:23",
-            "verse": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ فَلَا تَكُن فِى مِرْيَةٍۢ مِّن لِّقَآئِهِۦ ۖ وَجَعَلْنَـٰهُ هُدًۭى لِّبَنِىٓ إِسْرَٰٓءِيلَ",
-            "verseEn": "And We certainly gave Moses the Scripture, so do not be in doubt over his meeting. And We made it [i.e., the Torah] guidance for the Children of Israel."
+            "ar": "زَعَمْتُمْ",
+            "en": "you claim",
+            "ref": "62:6",
+            "verse": "قُلْ يَـٰٓأَيُّهَا ٱلَّذِينَ هَادُوٓا۟ إِن زَعَمْتُمْ أَنَّكُمْ أَوْلِيَآءُ لِلَّهِ مِن دُونِ ٱلنَّاسِ فَتَمَنَّوُا۟ ٱلْمَوْتَ إِن كُنتُمْ صَـٰدِقِينَ",
+            "verseEn": "Say, \"O you who are Jews, if you claim that you are allies of Allāh, excluding the [other] people, then wish for death, if you should be truthful.\""
           },
           {
-            "ar": "اخْتَرْنَاهُمْ",
-            "en": "We chose them",
-            "ref": "44:32",
-            "verse": "وَلَقَدِ ٱخْتَرْنَـٰهُمْ عَلَىٰ عِلْمٍ عَلَى ٱلْعَـٰلَمِينَ",
-            "verseEn": "And We certainly chose them by knowledge over [all] the worlds."
+            "ar": "يَفْتَرُونَ",
+            "en": "invent",
+            "ref": "16:87",
+            "verse": "وَأَلْقَوْا۟ إِلَى ٱللَّهِ يَوْمَئِذٍ ٱلسَّلَمَ ۖ وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ",
+            "verseEn": "And they will impart to Allāh that Day [their] submission, and lost from them is what they used to invent."
           },
           {
-            "ar": "مَكَّنَّاهُمْ",
-            "en": "We had established them",
-            "ref": "46:26",
-            "verse": "وَلَقَدْ مَكَّنَّـٰهُمْ فِيمَآ إِن مَّكَّنَّـٰكُمْ فِيهِ وَجَعَلْنَا لَهُمْ سَمْعًۭا وَأَبْصَـٰرًۭا وَأَفْـِٔدَةًۭ فَمَآ أَغْنَىٰ عَنْهُمْ سَمْعُهُمْ وَلَآ أَبْصَـٰرُهُمْ وَلَآ أَفْـِٔدَتُهُم مِّن شَىْءٍ إِذْ كَانُوا۟ يَجْحَدُونَ بِـَٔايَـٰتِ ٱللَّهِ وَحَاقَ بِهِم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
-            "verseEn": "And We had certainly established them in such as We have not established you, and We made for them hearing and vision and hearts [i.e., intellect]. But their hearing and vision and hearts availed them not from anything [of the punishment] when they were [continually] rejecting the signs of Allāh; and they were enveloped by what they used to ridicule."
+            "ar": "كَاذِبُونَ",
+            "en": "(are) surely liars",
+            "ref": "16:86",
+            "verse": "وَإِذَا رَءَا ٱلَّذِينَ أَشْرَكُوا۟ شُرَكَآءَهُمْ قَالُوا۟ رَبَّنَا هَـٰٓؤُلَآءِ شُرَكَآؤُنَا ٱلَّذِينَ كُنَّا نَدْعُوا۟ مِن دُونِكَ ۖ فَأَلْقَوْا۟ إِلَيْهِمُ ٱلْقَوْلَ إِنَّكُمْ لَكَـٰذِبُونَ",
+            "verseEn": "And when those who associated others with Allāh see their \"partners,\" they will say, \"Our Lord, these are our partners [to You] whom we used to invoke [in worship] besides You.\" But they will throw at them the statement, \"Indeed, you are liars.\""
           },
           {
-            "ar": "فَضَّلَكُمْ",
-            "en": "has preferred you",
-            "ref": "7:140",
-            "verse": "قَالَ أَغَيْرَ ٱللَّهِ أَبْغِيكُمْ إِلَـٰهًۭا وَهُوَ فَضَّلَكُمْ عَلَى ٱلْعَـٰلَمِينَ",
-            "verseEn": "He said, \"Is it other than Allāh I should desire for you as a god while He has preferred you over the worlds?\""
+            "ar": "مُبْطِلُونَ",
+            "en": "falsifiers",
+            "ref": "30:58",
+            "verse": "وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِى هَـٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍۢ ۚ وَلَئِن جِئْتَهُم بِـَٔايَةٍۢ لَّيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ أَنتُمْ إِلَّا مُبْطِلُونَ",
+            "verseEn": "And We have certainly presented to the people in this Qur’ān from every [kind of] example. But, [O Muḥammad], if you should bring them a sign, the disbelievers will surely say, \"You [believers] are but falsifiers.\""
           }
         ]
       },
       {
-        "name": "خَفَايَا النَّفْسِ وَالنَّجْوَى",
-        "nameEn": "Hidden assumptions, desires, dreams and secrets",
+        "name": "أَفْعَالٌ مُتَضَادَّةٌ",
+        "nameEn": "Opposite pairs: concealing vs revealing, advancing vs turning away",
         "color": "purple",
         "items": [
           {
-            "ar": "ظَنُّكُمُ",
-            "en": "(was) your assumption",
-            "ref": "41:23",
-            "verse": "وَذَٰلِكُمْ ظَنُّكُمُ ٱلَّذِى ظَنَنتُم بِرَبِّكُمْ أَرْدَىٰكُمْ فَأَصْبَحْتُم مِّنَ ٱلْخَـٰسِرِينَ",
-            "verseEn": "And that was your assumption which you assumed about your Lord. It has brought you to ruin, and you have become among the losers.\""
+            "ar": "أَسْرَرْتُ",
+            "en": "and I confided",
+            "ref": "71:9",
+            "verse": "ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًۭا",
+            "verseEn": "Then I announced to them and [also] confided to them secretly"
           },
           {
-            "ar": "بِأَهْوَائِهِم",
-            "en": "by their (vain) desires",
-            "ref": "6:119",
-            "verse": "وَمَا لَكُمْ أَلَّا تَأْكُلُوا۟ مِمَّا ذُكِرَ ٱسْمُ ٱللَّهِ عَلَيْهِ وَقَدْ فَصَّلَ لَكُم مَّا حَرَّمَ عَلَيْكُمْ إِلَّا مَا ٱضْطُرِرْتُمْ إِلَيْهِ ۗ وَإِنَّ كَثِيرًۭا لَّيُضِلُّونَ بِأَهْوَآئِهِم بِغَيْرِ عِلْمٍ ۗ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِٱلْمُعْتَدِينَ",
-            "verseEn": "And why should you not eat of that upon which the name of Allāh has been mentioned while He has explained in detail to you what He has forbidden you, excepting that to which you are compelled. And indeed do many lead [others] astray through their [own] inclinations without knowledge. Indeed, your Lord - He is most knowing of the transgressors."
+            "ar": "تُعْلِنُونَ",
+            "en": "you declare",
+            "ref": "64:4",
+            "verse": "يَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَيَعْلَمُ مَا تُسِرُّونَ وَمَا تُعْلِنُونَ ۚ وَٱللَّهُ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+            "verseEn": "He knows what is within the heavens and earth and knows what you conceal and what you declare. And Allāh is Knowing of that within the breasts."
           },
           {
-            "ar": "أَحْلَامُهُم",
-            "en": "their minds",
-            "ref": "52:32",
-            "verse": "أَمْ تَأْمُرُهُمْ أَحْلَـٰمُهُم بِهَـٰذَآ ۚ أَمْ هُمْ قَوْمٌۭ طَاغُونَ",
-            "verseEn": "Or do their minds command them to [say] this, or are they a transgressing people?"
+            "ar": "يَتَقَدَّمَ",
+            "en": "proceed",
+            "ref": "74:37",
+            "verse": "لِمَن شَآءَ مِنكُمْ أَن يَتَقَدَّمَ أَوْ يَتَأَخَّرَ",
+            "verseEn": "To whoever wills among you to proceed or stay behind."
           },
           {
-            "ar": "سِرَّهُمْ",
-            "en": "their secret(s)",
-            "ref": "43:80",
-            "verse": "أَمْ يَحْسَبُونَ أَنَّا لَا نَسْمَعُ سِرَّهُمْ وَنَجْوَىٰهُم ۚ بَلَىٰ وَرُسُلُنَا لَدَيْهِمْ يَكْتُبُونَ",
-            "verseEn": "Or do they think that We hear not their secrets and their private conversations? Yes, [We do], and Our messengers [i.e., angels] are with them recording."
+            "ar": "يُعْرِضُوا",
+            "en": "they turn away",
+            "ref": "54:2",
+            "verse": "وَإِن يَرَوْا۟ ءَايَةًۭ يُعْرِضُوا۟ وَيَقُولُوا۟ سِحْرٌۭ مُّسْتَمِرٌّۭ",
+            "verseEn": "And if they see a sign [i.e., miracle], they turn away and say, \"Passing magic.\""
           }
         ]
       }

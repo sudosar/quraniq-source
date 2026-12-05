@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "puzzle": {
-    "verseRef": "7:201",
-    "reference": "Al-A'raf (7:201)",
+    "verseRef": "19:9",
+    "reference": "Surah Maryam (19:9)",
     "segments": [
-      "إِنَّ الَّذِينَ اتَّقَوْا",
-      "إِذَا مَسَّهُمْ طَائِفٌ",
-      "مِّنَ الشَّيْطَانِ",
-      "تَذَكَّرُوا فَإِذَا",
-      "هُم مُّبْصِرُونَ"
+      "قَالَ كَذَلِكَ قَالَ",
+      "رَبُّكَ هُوَ عَلَيَّ",
+      "هَيِّنٌ وَقَدْ خَلَقْتُكَ",
+      "مِن قَبْلُ وَلَمْ",
+      "تَكُ شَيْئًا"
     ],
     "translations": [
-      "Indeed those who fear (Allah)",
-      "when touches them an evil thought",
-      "from the Shaitaan",
-      "they remember (Allah) and then",
-      "they (are) those who see (aright)"
+      "He said Thus said",
+      "your Lord 'It (is) easy for Me",
+      "(is) easy for Me and certainly I (have) created you",
+      "before before while not",
+      "you were anything.'"
     ],
-    "hint": "About taqwa and how the God-conscious resist Satan's whispers through remembrance",
-    "arabic": "إِنَّ ٱلَّذِينَ ٱتَّقَوْا۟ إِذَا مَسَّهُمْ طَـٰٓئِفٌۭ مِّنَ ٱلشَّيْطَـٰنِ تَذَكَّرُوا۟ فَإِذَا هُم مُّبْصِرُونَ",
+    "hint": "Allah's response to Zakariya about granting a son despite old age — nothing is hard for Allah",
+    "arabic": "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌۭ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًۭٔا",
     "words": [
-      "إِنَّ ٱلَّذِينَ ٱتَّقَوْا۟",
-      "إِذَا مَسَّهُمْ طَـٰٓئِفٌۭ",
-      "مِّنَ ٱلشَّيْطَـٰنِ",
-      "تَذَكَّرُوا۟ فَإِذَا",
-      "هُم مُّبْصِرُونَ"
+      "قَالَ كَذَٰلِكَ قَالَ",
+      "رَبُّكَ هُوَ عَلَىَّ",
+      "هَيِّنٌۭ وَقَدْ خَلَقْتُكَ",
+      "مِن قَبْلُ وَلَمْ",
+      "تَكُ شَيْـًۭٔا"
     ],
-    "verseEn": "Indeed, those who fear Allāh - when an impulse touches them from Satan, they remember [Him] and at once they have insight."
+    "verseEn": "[An angel] said, \"Thus [it will be]; your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\""
   },
   "generated": true,
   "model": "auto (chain)"
