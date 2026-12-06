@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "puzzle": {
-    "word": "بيتك",
-    "display": "بَيْتِكَ",
-    "hint": "A place of dwelling and shelter you leave behind",
-    "verseRef": "8:5",
-    "arabicVerse": "كَمَآ أَخْرَجَكَ رَبُّكَ مِنۢ بَيْتِكَ بِٱلْحَقِّ وَإِنَّ فَرِيقًۭا مِّنَ ٱلْمُؤْمِنِينَ لَكَـٰرِهُونَ",
-    "verse": "8:5 - [It is] just as when your Lord brought you out of your home [for the battle of Badr] in truth, while indeed, a party among the believers were unwilling,"
+    "word": "حكيم",
+    "display": "حَكِيمٍ",
+    "hint": "Divine attribute meaning All-Wise, often paired with All-Knowing",
+    "verseRef": "11:1",
+    "arabicVerse": "الٓر ۚ كِتَـٰبٌ أُحْكِمَتْ ءَايَـٰتُهُۥ ثُمَّ فُصِّلَتْ مِن لَّدُنْ حَكِيمٍ خَبِيرٍ",
+    "verse": "11:1 - Alif, Lām, Rā. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Aware"
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "puzzle": {
-    "title": "The Endurance through Prolonged Affliction",
-    "intro": "Picture a life of comfort stripped away in stages until only trust remains. Around this figure, loss piles upon loss, yet devotion never wavers. Step closer and listen, for this is a story where prolonged suffering becomes a testament to patience and mercy.",
+    "title": "The Cradle Entrusted to the Current",
+    "intro": "Picture a city gripped by decree and dread, where every newborn cry could invite danger. To one faithful soul comes an inspiration both terrifying and tender: to place the most precious trust into the flow of a mighty river. No army guards this tiny vessel, only a promise from the Most High that what is released will return.",
     "clues": [
-      "I was blessed with abundance before trial touched every part of my life.",
-      "I endured prolonged distress that affected my body, my wealth, and my household.",
-      "I never turned away from my Lord, but called out that distress had touched me and Allah is the Most Merciful of the merciful.",
-      "I declared that Satan had touched me with weariness and torment during my affliction.",
-      "I was commanded to strike the ground with my foot to bring forth a cool washing place and drink for healing.",
-      "Allah removed my suffering, restored my family to me and granted the like thereof with them as a mercy and reminder."
+      "I lived at a time when a tyrant had ordered newborns to be seized and killed, and fear filled our homes.",
+      "I received a special inspiration from Allah to nurse my infant, and if I feared for the child, to cast the child into the river and not grieve.",
+      "I placed my baby into a chest and cast it into the river, trusting Allah's promise that He would return the child to me.",
+      "I sent my other child to follow and watch from a distance to see what would happen to the chest.",
+      "My heart became empty with grief and I almost disclosed what had happened, had Allah not strengthened my heart in faith.",
+      "Allah brought my infant back to me so I could nurse the child in the palace itself, after the child refused all other nurses, fulfilling His promise."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Hud",
-          "Prophet Ayyub (Job)",
-          "Prophet Yunus",
-          "Prophet Lut",
-          "Prophet Shu'ayb"
+          "The Wife of Imran",
+          "The Mother of Musa",
+          "Maryam, Mother of Isa",
+          "The Wife of Pharaoh (Asiya)",
+          "Zulaykha, Wife of Al-Aziz"
         ],
-        "answer": "Prophet Ayyub (Job)"
+        "answer": "The Mother of Musa"
       },
       "trial": {
-        "label": "What Trial Did I Endure?",
+        "label": "Trial/Event",
         "options": [
-          "Years of illness, loss of wealth and family with patience",
-          "Betrayal by my people who killed the she-camel",
-          "Being swallowed by a great fish in the sea",
-          "Denial of my people leading to destruction by mighty wind",
-          "Being thrown into a blazing fire unharmed"
+          "Debating a tyrant about who gives life and death",
+          "Building a great ark before the flood",
+          "Being cast into a blazing fire for breaking idols",
+          "Casting my infant into the river by divine inspiration",
+          "Being swallowed by a great fish in the sea"
         ],
-        "answer": "Years of illness, loss of wealth and family with patience"
+        "answer": "Casting my infant into the river by divine inspiration"
       },
       "location": {
-        "label": "What Was My Key Place of Healing?",
+        "label": "Key Element",
         "options": [
-          "The Ark built under divine instruction",
-          "The sacred valley of Tuwa with the burning bush",
-          "A cool spring for washing and drinking",
-          "The blazing trench prepared for believers",
-          "The Kaaba raised with my offspring"
+          "The Well of Zamzam in Makkah",
+          "The River (Al-Yamm / The Nile)",
+          "The Sacred Valley of Tuwa",
+          "Mount Judi where the Ark rested",
+          "The Cave of Hira"
         ],
-        "answer": "A cool spring for washing and drinking"
+        "answer": "The River (Al-Yamm / The Nile)"
       },
       "outcome": {
-        "label": "What Was My Outcome?",
+        "label": "Outcome",
         "options": [
-          "Transformed into apes for breaking the Sabbath",
-          "Drowned with hosts in the divided sea",
-          "Swallowed by the earth with treasures for arrogance",
-          "Healed and reunited with family doubled as mercy from Allah",
-          "Crushed by a mighty earthquake for rejecting signs"
+          "Drowned with Pharaoh's army in the sea",
+          "Reunited with my infant to nurse in Pharaoh's palace",
+          "Transformed into a pillar of salt for looking back",
+          "Swallowed by the earth with treasures",
+          "Struck by a thunderbolt for demanding to see Allah"
         ],
-        "answer": "Healed and reunited with family doubled as mercy from Allah"
+        "answer": "Reunited with my infant to nurse in Pharaoh's palace"
       }
     },
-    "verseRef": "38:43",
-    "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
-    "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+    "verseRef": "28:7",
+    "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+    "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
   },
   "generated": true,
   "model": "auto (chain)"
