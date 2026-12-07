@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "puzzle": {
-    "verseRef": "24:22",
-    "reference": "Surah An-Nur (24:22)",
+    "verseRef": "96:14",
+    "reference": "Surah Al-Alaq (96:14)",
     "segments": [
-      "وَلْيَعْفُوا وَلْيَصْفَحُوا",
-      "أَلَا تُحِبُّونَ أَن",
-      "يَغْفِرَ اللَّهُ لَكُمْ",
-      "وَاللَّهُ غَفُورٌ رَّحِيمٌ"
+      "أَلَمْ يَعْلَم",
+      "بِأَنَّ",
+      "اللَّهَ",
+      "يَرَى"
     ],
     "translations": [
-      "And not let swear those of virtue those of virtue among you and the amplitude of means that",
-      "they give (to) the near of kin (to) the near of kin and the needy and the emigrants in (the) way",
-      "(of) Allah And let them pardon and let them overlook (Do) not you like that",
-      "Allah should forgive Allah should forgive you And Allah (is) Oft-Forgiving Most Merciful"
+      "Does not he know",
+      "that",
+      "Allah",
+      "sees"
     ],
-    "hint": "A call to forgive others in order to receive Allah's forgiveness",
-    "arabic": "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَـٰكِينَ وَٱلْمُهَـٰجِرِينَ فِى سَبِيلِ ٱللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌ",
+    "hint": "A powerful warning about Allah's constant watchfulness over human deeds",
+    "arabic": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
     "words": [
-      "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن",
-      "يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَـٰكِينَ وَٱلْمُهَـٰجِرِينَ فِى سَبِيلِ",
-      "ٱللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن",
-      "يَغْفِرَ ٱللَّهُ لَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌ"
+      "أَلَمْ يَعْلَم",
+      "بِأَنَّ",
+      "ٱللَّهَ",
+      "يَرَىٰ"
     ],
-    "verseEn": "And let not those of virtue among you and wealth swear not to give [aid] to their relatives and the needy and the emigrants for the cause of Allāh, and let them pardon and overlook. Would you not like that Allāh should forgive you? And Allāh is Forgiving and Merciful."
+    "verseEn": "Does he not know that Allāh sees?"
   },
   "generated": true,
   "model": "auto (chain)"

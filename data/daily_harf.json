@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "puzzle": {
-    "word": "حكيم",
-    "display": "حَكِيمٍ",
-    "hint": "Divine attribute meaning All-Wise, often paired with All-Knowing",
-    "verseRef": "11:1",
-    "arabicVerse": "الٓر ۚ كِتَـٰبٌ أُحْكِمَتْ ءَايَـٰتُهُۥ ثُمَّ فُصِّلَتْ مِن لَّدُنْ حَكِيمٍ خَبِيرٍ",
-    "verse": "11:1 - Alif, Lām, Rā. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Aware"
+    "word": "يوسف",
+    "display": "يُوسُفَ",
+    "hint": "The dreamer of eleven stars whose shirt restored sight",
+    "verseRef": "12:7",
+    "arabicVerse": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَـٰتٌۭ لِّلسَّآئِلِينَ",
+    "verse": "12:7 - Certainly were there in Joseph and his brothers signs for those who ask, [such as]"
   },
   "generated": true,
   "model": "auto (chain)"

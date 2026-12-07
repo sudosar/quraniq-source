@@ -1,609 +1,460 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "puzzle": {
-    "center": "ل",
+    "center": "ي",
     "outer": [
-      "ه",
+      "و",
+      "ن",
+      "غ",
       "ا",
-      "م",
-      "ت",
-      "ي",
-      "ث"
+      "ط",
+      "ه"
     ],
     "root": {
-      "letters": "مثل",
-      "display": "م ث ل",
-      "translit": "m-th-l",
-      "meaning": "The core idea is likeness or similarity between two things. From it grow words for examples that show a likeness, images that copy a form, and the idea of being alike or exemplary.",
-      "occurrences": 169,
-      "lemmaCount": 7
+      "letters": "طغي",
+      "display": "ط غ ي",
+      "translit": "ṭ-gh-y",
+      "meaning": "The core idea is crossing a proper limit and going too far. It grows into willful rebellion and overpowering excess that leads away from truth and justice.",
+      "occurrences": 39,
+      "lemmaCount": 8
     },
     "words": [
       {
-        "w": "اله",
+        "w": "اوي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "إِلٰه",
-            "gloss": "god",
-            "type": "noun",
-            "root": "أله",
-            "count": 147,
-            "ref": "2:133",
-            "pos": 23,
-            "alt": [
-              "gods",
-              "one god"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَمَل",
-            "gloss": "hope",
-            "type": "noun",
-            "root": "أمل",
-            "count": 2,
-            "ref": "18:46",
-            "pos": 13
-          }
-        ]
-      },
-      {
-        "w": "اهل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَهْل",
-            "gloss": "people",
-            "type": "noun",
-            "root": "أهل",
-            "count": 127,
-            "ref": "2:105",
-            "pos": 6,
-            "alt": [
-              "people of the book",
-              "worthy"
-            ]
+            "lemma": "آوَى",
+            "gloss": "took",
+            "type": "verb",
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
           },
           {
-            "lemma": "أُهِلَّ",
-            "gloss": "has been dedicated",
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
             "type": "verb",
-            "root": "هلل",
-            "count": 4,
-            "ref": "2:173",
-            "pos": 9,
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
+            "pos": 8,
             "alt": [
-              "dedicated"
+              "retreated"
             ],
-            "form": 4
+            "form": 1
           }
         ]
       },
       {
-        "w": "ثلث",
+        "w": "ايه",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "ثُلُث",
-            "gloss": "two thirds",
+            "lemma": "آيَة",
+            "gloss": "sign",
             "type": "noun",
-            "root": "ثلث",
-            "count": 6,
-            "ref": "4:11",
-            "pos": 15,
+            "root": "أيي",
+            "count": 382,
+            "ref": "2:99",
+            "pos": 4,
             "alt": [
-              "two-thirds"
+              "verses",
+              "signs"
             ]
           }
         ]
       },
       {
-        "w": "ثله",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "ثُلَّة",
-            "gloss": "company",
-            "type": "noun",
-            "root": "ثلل",
-            "count": 3,
-            "ref": "56:13",
-            "pos": 1
-          }
-        ]
-      },
-      {
-        "w": "ليل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "لَيْل",
-            "gloss": "night",
-            "type": "noun",
-            "root": "ليل",
-            "count": 84,
-            "ref": "10:24",
-            "pos": 30,
-            "alt": [
-              "nights"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مال",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مال",
-            "gloss": "wealth",
-            "type": "noun",
-            "root": "مول",
-            "count": 86,
-            "ref": "2:188",
-            "pos": 13,
-            "alt": [
-              "any wealth",
-              "wealth of allah"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مثل",
+        "w": "طغي",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "مَثَل",
-            "gloss": "example",
-            "type": "noun",
-            "root": "مثل",
-            "count": 88,
-            "ref": "2:26",
-            "pos": 7,
-            "alt": [
-              "likeness",
-              "comparison"
-            ]
-          },
-          {
-            "lemma": "مِثْل",
-            "gloss": "like",
-            "type": "noun",
-            "root": "مثل",
-            "count": 75,
-            "ref": "2:113",
-            "pos": 21,
-            "alt": [
-              "similar",
-              "as"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ملا",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَلَأ",
-            "gloss": "chiefs",
-            "type": "noun",
-            "root": "ملأ",
-            "count": 30,
-            "ref": "11:38",
-            "pos": 6
-          }
-        ]
-      },
-      {
-        "w": "مله",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مِلَّة",
-            "gloss": "religion",
-            "type": "noun",
-            "root": "ملل",
-            "count": 15,
-            "ref": "2:130",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "مهل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مُهْل",
-            "gloss": "like molten brass",
-            "type": "noun",
-            "root": "مهل",
-            "count": 3,
-            "ref": "18:29",
-            "pos": 22,
-            "alt": [
-              "like the murky oil",
-              "like molten copper"
-            ]
-          },
-          {
-            "lemma": "مَهِّلِ",
-            "gloss": "allow them respite",
+            "lemma": "طَغَى",
+            "gloss": "overflowed",
             "type": "verb",
-            "root": "مهل",
-            "count": 2,
-            "ref": "73:11",
+            "root": "طغي",
+            "count": 12,
+            "ref": "20:24",
             "pos": 5,
             "alt": [
-              "give respite"
+              "transgressed",
+              "transgress"
             ],
-            "form": 2
+            "form": 1
           }
         ]
       },
       {
-        "w": "ميل",
+        "w": "طوي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "مَيْل",
-            "gloss": "deviation",
+            "lemma": "طُوًى",
+            "gloss": "tuwa",
             "type": "noun",
-            "root": "ميل",
+            "root": "طوي",
             "count": 2,
-            "ref": "4:27",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "هلم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَلُمّ",
-            "gloss": "bring forward",
-            "type": "noun",
-            "root": "هلم",
-            "count": 2,
-            "ref": "6:150",
-            "pos": 2,
-            "alt": [
-              "come"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "الله",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "اللَّه",
-            "gloss": "besides allah",
-            "type": "proper noun",
-            "root": "أله",
-            "count": 2699,
-            "ref": "1:1",
-            "pos": 2,
-            "alt": [
-              "allah",
-              "allah lets go astray"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "الهي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَلْهَى",
-            "gloss": "diverted",
-            "type": "verb",
-            "root": "لهو",
-            "count": 4,
-            "ref": "15:3",
-            "pos": 4,
-            "alt": [
-              "distracts",
-              "divert"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اليم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَلِيم",
-            "gloss": "painful",
-            "type": "adjective",
-            "root": "ألم",
-            "count": 72,
-            "ref": "2:10",
-            "pos": 9,
-            "alt": [
-              "painful punishment"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امثل",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "أَمْثَل",
-            "gloss": "best of",
-            "type": "noun",
-            "root": "مثل",
-            "count": 1,
-            "ref": "20:104",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "املي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَمْلَى",
-            "gloss": "give respite",
-            "type": "verb",
-            "root": "ملو",
-            "count": 9,
-            "ref": "3:178",
-            "pos": 6,
-            "alt": [
-              "are dictated"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "تمثل",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تَمَثَّلَ",
-            "gloss": "assumed for her the likeness",
-            "type": "verb",
-            "root": "مثل",
-            "count": 1,
-            "ref": "19:17",
-            "pos": 8,
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "ثالث",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "ثالِث",
-            "gloss": "third",
-            "type": "noun",
-            "root": "ثلث",
-            "count": 2,
-            "ref": "5:73",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "ثلاث",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "ثَلاث",
-            "gloss": "thirty",
-            "type": "noun",
-            "root": "ثلث",
-            "count": 8,
-            "ref": "7:142",
-            "pos": 3,
-            "alt": [
-              "three"
-            ]
-          },
-          {
-            "lemma": "ثُلاث",
-            "gloss": "three",
-            "type": "noun",
-            "root": "ثلث",
-            "count": 2,
-            "ref": "4:3",
-            "pos": 14
-          }
-        ]
-      },
-      {
-        "w": "ليله",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "لَيْلَة",
-            "gloss": "night",
-            "type": "noun",
-            "root": "ليل",
-            "count": 8,
-            "ref": "2:51",
-            "pos": 5,
-            "alt": [
-              "nights"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مالي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مالِئ",
-            "gloss": "fill",
-            "type": "active participle",
-            "root": "ملأ",
-            "count": 2,
-            "ref": "37:66",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "مثله",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مَثُلَة",
-            "gloss": "similar punishments",
-            "type": "noun",
-            "root": "مثل",
-            "count": 1,
-            "ref": "13:6",
+            "ref": "20:12",
             "pos": 9
           }
         ]
       },
       {
-        "w": "مثلي",
-        "family": true,
-        "points": 4,
+        "w": "طين",
+        "family": false,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مُثْلَى",
-            "gloss": "exemplary",
-            "type": "adjective",
-            "root": "مثل",
-            "count": 1,
-            "ref": "20:63",
-            "pos": 13
+            "lemma": "طِين",
+            "gloss": "clay",
+            "type": "noun",
+            "root": "طين",
+            "count": 12,
+            "ref": "6:2",
+            "pos": 5
           }
         ]
       },
       {
-        "w": "مليت",
+        "w": "غني",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مُلِئَتْ",
-            "gloss": "filled",
+            "lemma": "غَنِيّ",
+            "gloss": "self-sufficient",
+            "type": "noun",
+            "root": "غني",
+            "count": 24,
+            "ref": "2:263",
+            "pos": 10,
+            "alt": [
+              "rich",
+              "free from need"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "غوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "غَوَى",
+            "gloss": "has he erred",
             "type": "verb",
-            "root": "ملأ",
-            "count": 6,
-            "ref": "72:8",
+            "root": "غوي",
+            "count": 3,
+            "ref": "53:2",
             "pos": 5,
             "form": 1
           }
         ]
       },
       {
-        "w": "مليم",
+        "w": "نهي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
+            "type": "noun",
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "هوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَوَى",
+            "gloss": "desire",
+            "type": "verb",
+            "root": "هوي",
+            "count": 8,
+            "ref": "2:87",
+            "pos": 22,
+            "alt": [
+              "desired",
+              "incline"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَيِّن",
+            "gloss": "easy for",
+            "type": "noun",
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
+            "alt": [
+              "easy",
+              "insignificant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اطغي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَطْغَيْ",
+            "gloss": "made him transgress",
+            "type": "verb",
+            "root": "طغي",
+            "count": 1,
+            "ref": "50:27",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَطْغَى",
+            "gloss": "more rebellious",
+            "type": "noun",
+            "root": "طغي",
+            "count": 1,
+            "ref": "53:52",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "اغني",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مُلِيم",
-            "gloss": "blameworthy",
+            "lemma": "أَغْنَى",
+            "gloss": "availed",
+            "type": "verb",
+            "root": "غني",
+            "count": 15,
+            "ref": "7:48",
+            "pos": 9,
+            "alt": [
+              "avail",
+              "had flourished"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اغوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَغْوَيْ",
+            "gloss": "mislead",
+            "type": "verb",
+            "root": "غوي",
+            "count": 8,
+            "ref": "7:16",
+            "pos": 3,
+            "alt": [
+              "have sent me astray",
+              "let you go astray"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
             "type": "active participle",
-            "root": "لوم",
+            "root": "أني",
             "count": 2,
-            "ref": "37:142",
+            "ref": "88:5",
             "pos": 4
           }
         ]
       },
       {
-        "w": "اللهم",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "اللَّهُمَّ",
-            "gloss": "o allah",
-            "type": "proper noun",
-            "root": "أله",
-            "count": 5,
-            "ref": "3:26",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "ثلاثه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "ثَلاثَة",
-            "gloss": "three",
-            "type": "noun",
-            "root": "ثلث",
-            "count": 13,
-            "ref": "2:196",
-            "pos": 49
-          }
-        ]
-      },
-      {
-        "w": "تماثيل",
+        "w": "طاغي",
         "family": true,
-        "points": 6,
+        "points": 4,
         "senses": [
           {
-            "lemma": "تَماثِيل",
-            "gloss": "statues",
+            "lemma": "طاغي",
+            "gloss": "transgressing",
+            "type": "active participle",
+            "root": "طغي",
+            "count": 6,
+            "ref": "37:30",
+            "pos": 10,
+            "alt": [
+              "transgressors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طغوي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "طَغْوَى",
+            "gloss": "transgression",
             "type": "noun",
-            "root": "مثل",
+            "root": "طغي",
+            "count": 1,
+            "ref": "91:11",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "غاوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "غاوي",
+            "gloss": "astray",
+            "type": "active participle",
+            "root": "غوي",
+            "count": 6,
+            "ref": "37:32",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "غايط",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "غائِط",
+            "gloss": "toilet",
+            "type": "noun",
+            "root": "غوط",
             "count": 2,
-            "ref": "21:52",
-            "pos": 7
+            "ref": "4:43",
+            "pos": 31
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "هييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَيْئَة",
+            "gloss": "like the form",
+            "type": "noun",
+            "root": "هيأ",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 16,
+            "alt": [
+              "like the shape"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طاغيه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "طاغِيَة",
+            "gloss": "overpowering",
+            "type": "active participle",
+            "root": "طغي",
+            "count": 1,
+            "ref": "69:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "طغيان",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "طُغْيان",
+            "gloss": "rebellion",
+            "type": "verbal noun",
+            "root": "طغي",
+            "count": 9,
+            "ref": "5:64",
+            "pos": 25,
+            "alt": [
+              "transgression"
+            ]
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 63,
-    "featuredRoot": "مثل"
+    "otherFamily": [
+      {
+        "lemma": "طاغُوت",
+        "gloss": "false deities",
+        "type": "noun",
+        "root": "طغي",
+        "count": 8,
+        "ref": "2:256",
+        "pos": 12,
+        "alt": [
+          "evil ones",
+          "false gods"
+        ]
+      }
+    ],
+    "maxScore": 48,
+    "featuredRoot": "طغي"
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "puzzle": {
-    "title": "The Cradle Entrusted to the Current",
-    "intro": "Picture a city gripped by decree and dread, where every newborn cry could invite danger. To one faithful soul comes an inspiration both terrifying and tender: to place the most precious trust into the flow of a mighty river. No army guards this tiny vessel, only a promise from the Most High that what is released will return.",
+    "title": "The Carved Homes and the Sacred Sign",
+    "intro": "Picture a valley where cliffs were shaped into secure dwellings and prosperity led to pride. To this community came a prophet with a living sign from Allah, a test of obedience and gratitude. What followed remains a warning carved in memory for all who reflect.",
     "clues": [
-      "I lived at a time when a tyrant had ordered newborns to be seized and killed, and fear filled our homes.",
-      "I received a special inspiration from Allah to nurse my infant, and if I feared for the child, to cast the child into the river and not grieve.",
-      "I placed my baby into a chest and cast it into the river, trusting Allah's promise that He would return the child to me.",
-      "I sent my other child to follow and watch from a distance to see what would happen to the chest.",
-      "My heart became empty with grief and I almost disclosed what had happened, had Allah not strengthened my heart in faith.",
-      "Allah brought my infant back to me so I could nurse the child in the palace itself, after the child refused all other nurses, fulfilling His promise."
+      "We were a community given skill and abundance, and We carved secure homes from the mountains.",
+      "We were sent a prophet from among ourselves, Salih, calling us to worship Allah alone.",
+      "We demanded a sign to prove his truthfulness, and Allah sent a she-camel as a clear trial.",
+      "We were commanded to leave her to drink in her turn and not to touch her with harm.",
+      "We defied the command and hamstrung her, boasting of our defiance despite the warning.",
+      "We were seized by the mighty blast, and by morning We lay lifeless in our homes."
     ],
     "categories": {
       "identity": {
-        "label": "Who Am I?",
+        "label": "Who Are We?",
         "options": [
-          "The Wife of Imran",
-          "The Mother of Musa",
-          "Maryam, Mother of Isa",
-          "The Wife of Pharaoh (Asiya)",
-          "Zulaykha, Wife of Al-Aziz"
+          "The People of Thamud",
+          "The People of Nuh",
+          "The People of Madyan",
+          "The People of Saba",
+          "The People of Tubba"
         ],
-        "answer": "The Mother of Musa"
+        "answer": "The People of Thamud"
       },
       "trial": {
-        "label": "Trial/Event",
+        "label": "What Was Our Great Test?",
         "options": [
-          "Debating a tyrant about who gives life and death",
-          "Building a great ark before the flood",
-          "Being cast into a blazing fire for breaking idols",
-          "Casting my infant into the river by divine inspiration",
-          "Being swallowed by a great fish in the sea"
+          "Killing the messengers sent to the town in Ya-Sin",
+          "Demanding manna and quails in the wilderness",
+          "Refusing to enter the Holy Land out of fear",
+          "Worshipping the golden calf in the absence of Musa",
+          "Honoring the she-camel of Allah as a sign"
         ],
-        "answer": "Casting my infant into the river by divine inspiration"
+        "answer": "Honoring the she-camel of Allah as a sign"
       },
       "location": {
-        "label": "Key Element",
+        "label": "What Was Our Key Sign?",
         "options": [
-          "The Well of Zamzam in Makkah",
-          "The River (Al-Yamm / The Nile)",
-          "The Sacred Valley of Tuwa",
-          "Mount Judi where the Ark rested",
-          "The Cave of Hira"
+          "The She-Camel of Allah",
+          "The Manna Sent from Heaven",
+          "The Calf Fashioned from Ornaments",
+          "The Ark of Nuh",
+          "The Fire Made Cool and Safe"
         ],
-        "answer": "The River (Al-Yamm / The Nile)"
+        "answer": "The She-Camel of Allah"
       },
       "outcome": {
-        "label": "Outcome",
+        "label": "What Was Our Final Outcome?",
         "options": [
-          "Drowned with Pharaoh's army in the sea",
-          "Reunited with my infant to nurse in Pharaoh's palace",
-          "Transformed into a pillar of salt for looking back",
-          "Swallowed by the earth with treasures",
-          "Struck by a thunderbolt for demanding to see Allah"
+          "Transformed into apes for breaking the Sabbath",
+          "Destroyed by stones of baked clay from the sky",
+          "Drowned in the sea while pursuing Musa",
+          "Carried away by a violent, freezing wind",
+          "Destroyed by the mighty blast for defiance"
         ],
-        "answer": "Reunited with my infant to nurse in Pharaoh's palace"
+        "answer": "Destroyed by the mighty blast for defiance"
       }
     },
-    "verseRef": "28:7",
-    "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
-    "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+    "verseRef": "41:17",
+    "arabic": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ",
+    "verse": "And as for Thamūd, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. (41:17)"
   },
   "generated": true,
   "model": "auto (chain)"

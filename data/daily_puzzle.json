@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "puzzle": {
     "categories": [
       {
-        "name": "أَلْفَاظُ الزَّمَنِ",
-        "nameEn": "Words denoting time",
+        "name": "أَدَوَاتُ النَّفْيِ وَالرَّدْعِ",
+        "nameEn": "Words expressing negation and denial",
         "color": "yellow",
         "items": [
           {
-            "ar": "يَوْمَئِذٍ",
-            "en": "that Day",
-            "ref": "77:45",
-            "verse": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
-            "verseEn": "Woe, that Day, to the deniers."
+            "ar": "لَا",
+            "en": "not",
+            "ref": "7:182",
+            "verse": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ",
+            "verseEn": "But those who deny Our signs - We will progressively lead them [to destruction] from where they do not know."
           },
           {
-            "ar": "قَبْلَهُمْ",
-            "en": "before them",
-            "ref": "55:74",
-            "verse": "لَمْ يَطْمِثْهُنَّ إِنسٌۭ قَبْلَهُمْ وَلَا جَآنٌّۭ",
-            "verseEn": "Untouched before them by man or jinnī -"
+            "ar": "لَنْ",
+            "en": "never, will not",
+            "ref": "84:14",
+            "verse": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+            "verseEn": "Indeed, he had thought he would never return [to Allāh]."
           },
           {
-            "ar": "ٱلْأُولَىٰ",
-            "en": "the former",
-            "ref": "53:56",
-            "verse": "هَـٰذَا نَذِيرٌۭ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ",
-            "verseEn": "This [Prophet (ﷺ)] is a warner from [i.e., like] the former warners."
-          },
-          {
-            "ar": "ثُمَّ",
-            "en": "then, afterwards",
-            "ref": "4:137",
-            "verse": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ٱزْدَادُوا۟ كُفْرًۭا لَّمْ يَكُنِ ٱللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ سَبِيلًۢا",
-            "verseEn": "Indeed, those who have believed then disbelieved, then believed then disbelieved, and then increased in disbelief - never will Allāh forgive them, nor will He guide them to a way."
-          }
-        ]
-      },
-      {
-        "name": "أَدَوَاتُ الِاسْتِفْهَام",
-        "nameEn": "Question words asking what, where and whether",
-        "color": "green",
-        "items": [
-          {
-            "ar": "أَيْنَ",
-            "en": "Where",
-            "ref": "26:92",
-            "verse": "وَقِيلَ لَهُمْ أَيْنَ مَا كُنتُمْ تَعْبُدُونَ",
-            "verseEn": "And it will be said to them, \"Where are those you used to worship"
-          },
-          {
-            "ar": "هَلْ",
-            "en": "will? / whether?",
-            "ref": "37:54",
-            "verse": "قَالَ هَلْ أَنتُم مُّطَّلِعُونَ",
-            "verseEn": "He will say, \"Would you [care to] look?\""
-          },
-          {
-            "ar": "فِيمَ",
-            "en": "In what",
-            "ref": "79:43",
-            "verse": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
-            "verseEn": "In what [position] are you that you should mention it?"
+            "ar": "كَلَّا",
+            "en": "Nay",
+            "ref": "78:4",
+            "verse": "كَلَّا سَيَعْلَمُونَ",
+            "verseEn": "No! They are going to know."
           },
           {
             "ar": "مَا",
-            "en": "what?",
-            "ref": "86:2",
-            "verse": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
-            "verseEn": "And what can make you know what is the night comer?"
+            "en": "not",
+            "ref": "26:112",
+            "verse": "قَالَ وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ",
+            "verseEn": "He said, \"And what is my knowledge of what they used to do?"
           }
         ]
       },
       {
-        "name": "أَدْوَارٌ بَشَرِيَّةٌ وَاجْتِمَاعِيَّةٌ",
-        "nameEn": "Occupational and relational human roles",
+        "name": "كَلِمَاتٌ بِضَمَائِرَ مُتَّصِلَةٍ",
+        "nameEn": "Words with attached pronoun suffixes meaning his, him, your, my",
+        "color": "green",
+        "items": [
+          {
+            "ar": "ظَنُّكُم",
+            "en": "(do) you think",
+            "ref": "37:87",
+            "verse": "فَمَا ظَنُّكُم بِرَبِّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "Then what is your thought about the Lord of the worlds?\""
+          },
+          {
+            "ar": "أَجْرِيَ",
+            "en": "payment",
+            "ref": "26:109",
+            "verse": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+          },
+          {
+            "ar": "تُؤْوِيهِ",
+            "en": "sheltered him",
+            "ref": "70:13",
+            "verse": "وَفَصِيلَتِهِ ٱلَّتِى تُـْٔوِيهِ",
+            "verseEn": "And his nearest kindred who shelter him."
+          },
+          {
+            "ar": "ذَكَرَهُ",
+            "en": "may remember it",
+            "ref": "80:12",
+            "verse": "فَمَن شَآءَ ذَكَرَهُۥ",
+            "verseEn": "So whoever wills may remember it."
+          }
+        ]
+      },
+      {
+        "name": "أَنْبِيَاءُ وَأَلْقَابُ الْمُرْسَلِينَ",
+        "nameEn": "Prophets and titles of messengers",
         "color": "blue",
         "items": [
           {
-            "ar": "ٱلسَّاحِرُ",
-            "en": "the magician",
-            "ref": "20:69",
-            "verse": "وَأَلْقِ مَا فِى يَمِينِكَ تَلْقَفْ مَا صَنَعُوٓا۟ ۖ إِنَّمَا صَنَعُوا۟ كَيْدُ سَـٰحِرٍۢ ۖ وَلَا يُفْلِحُ ٱلسَّاحِرُ حَيْثُ أَتَىٰ",
-            "verseEn": "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.\""
+            "ar": "نُوحٍ",
+            "en": "Nuh",
+            "ref": "37:79",
+            "verse": "سَلَـٰمٌ عَلَىٰ نُوحٍۢ فِى ٱلْعَـٰلَمِينَ",
+            "verseEn": "\"Peace upon Noah among the worlds.\""
           },
           {
-            "ar": "رَسُولًا",
-            "en": "A Messenger",
-            "ref": "65:11",
-            "verse": "رَّسُولًۭا يَتْلُوا۟ عَلَيْكُمْ ءَايَـٰتِ ٱللَّهِ مُبَيِّنَـٰتٍۢ لِّيُخْرِجَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ ۚ وَمَن يُؤْمِنۢ بِٱللَّهِ وَيَعْمَلْ صَـٰلِحًۭا يُدْخِلْهُ جَنَّـٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًۭا ۖ قَدْ أَحْسَنَ ٱللَّهُ لَهُۥ رِزْقًا",
-            "verseEn": "[He sent] a Messenger [i.e., Muḥammad (ﷺ)] reciting to you the distinct verses of Allāh that He may bring out those who believe and do righteous deeds from darknesses into the light. And whoever believes in Allāh and does righteousness - He will admit him into gardens beneath which rivers flow to abide therein forever. Allāh will have perfected for him a provision."
+            "ar": "إِبْرَاهِيمَ",
+            "en": "Ibrahim",
+            "ref": "37:109",
+            "verse": "سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ",
+            "verseEn": "\"Peace upon Abraham.\""
           },
           {
-            "ar": "قَرِينُهُ",
-            "en": "his companion",
-            "ref": "50:27",
-            "verse": "۞ قَالَ قَرِينُهُۥ رَبَّنَا مَآ أَطْغَيْتُهُۥ وَلَـٰكِن كَانَ فِى ضَلَـٰلٍۭ بَعِيدٍۢ",
-            "verseEn": "His [devil] companion will say, \"Our Lord, I did not make him transgress, but he [himself] was in extreme error.\""
+            "ar": "رَسُولٍ",
+            "en": "(of) a Messenger",
+            "ref": "69:40",
+            "verse": "إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ",
+            "verseEn": "[That] indeed, it [i.e., the Qur’ān] is the word of a noble Messenger."
           },
           {
-            "ar": "ضَيْفِي",
-            "en": "(are) my guests",
-            "ref": "15:68",
-            "verse": "قَالَ إِنَّ هَـٰٓؤُلَآءِ ضَيْفِى فَلَا تَفْضَحُونِ",
-            "verseEn": "[Lot] said, \"Indeed, these are my guests, so do not shame me."
+            "ar": "نَذِيرٌ",
+            "en": "a warner",
+            "ref": "26:115",
+            "verse": "إِنْ أَنَا۠ إِلَّا نَذِيرٌۭ مُّبِينٌۭ",
+            "verseEn": "I am only a clear warner.\""
           }
         ]
       },
       {
-        "name": "كَلِمَاتُ الْكَثْرَةِ وَالْإِحَاطَةِ",
-        "nameEn": "Words denoting abundance and totality",
+        "name": "أَفْعَالُ النَّجَاةِ وَالجَزَاءِ الإِلَهِيِّ",
+        "nameEn": "Acts of divine rescue and recompense",
         "color": "purple",
         "items": [
           {
-            "ar": "كَثِيرَةً",
-            "en": "much",
-            "ref": "48:20",
-            "verse": "وَعَدَكُمُ ٱللَّهُ مَغَانِمَ كَثِيرَةًۭ تَأْخُذُونَهَا فَعَجَّلَ لَكُمْ هَـٰذِهِۦ وَكَفَّ أَيْدِىَ ٱلنَّاسِ عَنكُمْ وَلِتَكُونَ ءَايَةًۭ لِّلْمُؤْمِنِينَ وَيَهْدِيَكُمْ صِرَٰطًۭا مُّسْتَقِيمًۭا",
-            "verseEn": "Allāh has promised you much booty that you will take [in the future] and has hastened for you this [victory] and withheld the hands of people from you - that it may be a sign for the believers and [that] He may guide you to a straight path."
+            "ar": "فَأَنجَيْنَاهُ",
+            "en": "So We saved him",
+            "ref": "26:119",
+            "verse": "فَأَنجَيْنَـٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+            "verseEn": "So We saved him and those with him in the laden ship."
           },
           {
-            "ar": "أَجْمَعِينَ",
-            "en": "all",
-            "ref": "38:85",
-            "verse": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ",
-            "verseEn": "[That] I will surely fill Hell with you and those of them that follow you all together.\""
+            "ar": "نَصَرْنَاهُمْ",
+            "en": "And We helped them",
+            "ref": "37:116",
+            "verse": "وَنَصَرْنَـٰهُمْ فَكَانُوا۟ هُمُ ٱلْغَـٰلِبِينَ",
+            "verseEn": "And We supported them so it was they who overcame."
           },
           {
-            "ar": "مُّحِيطٌ",
-            "en": "encompasses",
-            "ref": "85:20",
-            "verse": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ",
-            "verseEn": "While Allāh encompasses them from behind."
+            "ar": "يُبْدِلَنَا",
+            "en": "will substitute for us",
+            "ref": "68:32",
+            "verse": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًۭا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+            "verseEn": "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous.\""
           },
           {
-            "ar": "لُّبَدًا",
-            "en": "abundant",
-            "ref": "90:6",
-            "verse": "يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا",
-            "verseEn": "He says, \"I have spent wealth in abundance.\""
+            "ar": "ثُوِّبَ",
+            "en": "been rewarded",
+            "ref": "83:36",
+            "verse": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+            "verseEn": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?"
           }
         ]
       }
