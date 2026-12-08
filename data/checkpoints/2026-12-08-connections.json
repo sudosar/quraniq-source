@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-08",
+  "categories": [
+    {
+      "name": "صِفَاتُ الْمُؤْمِنِينَ الْمَحْمُودَةُ",
+      "nameEn": "Praiseworthy qualities of the believers in the Qur'an",
+      "color": "yellow",
+      "items": [
+        {
+          "ar": "أَمِينٌ",
+          "en": "trustworthy",
+          "ref": "26:125",
+          "verse": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ",
+          "verseEn": "Indeed, I am to you a trustworthy messenger."
+        },
+        {
+          "ar": "الْمُحْسِنِينَ",
+          "en": "the good-doers",
+          "ref": "37:121",
+          "verse": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+          "verseEn": "Indeed, We thus reward the doers of good."
+        },
+        {
+          "ar": "الْمُؤْمِنِينَ",
+          "en": "believing",
+          "ref": "37:122",
+          "verse": "إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+          "verseEn": "Indeed, they were of Our believing servants."
+        },
+        {
+          "ar": "الشَّاكِرِينَ",
+          "en": "the thankful ones",
+          "ref": "39:66",
+          "verse": "بَلِ ٱللَّهَ فَٱعْبُدْ وَكُن مِّنَ ٱلشَّـٰكِرِينَ",
+          "verseEn": "Rather, worship [only] Allāh and be among the grateful."
+        }
+      ]
+    },
+    {
+      "name": "أَفْعَالٌ تُؤَدَّى بِالْفَمِ",
+      "nameEn": "Actions performed with the mouth",
+      "color": "green",
+      "items": [
+        {
+          "ar": "تَأْكُلُونَ",
+          "en": "you eat",
+          "ref": "37:91",
+          "verse": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
+          "verseEn": "Then he turned to their gods and said, \"Do you not eat?"
+        },
+        {
+          "ar": "لَيَقُولُونَ",
+          "en": "[they] say",
+          "ref": "37:151",
+          "verse": "أَلَآ إِنَّهُم مِّنْ إِفْكِهِمْ لَيَقُولُونَ",
+          "verseEn": "Unquestionably, it is out of their [invented] falsehood that they say,"
+        },
+        {
+          "ar": "يَخْتَصِمُونَ",
+          "en": "(are) disputing",
+          "ref": "26:96",
+          "verse": "قَالُوا۟ وَهُمْ فِيهَا يَخْتَصِمُونَ",
+          "verseEn": "They will say while they dispute therein,"
+        },
+        {
+          "ar": "أَوَعَظْتَ",
+          "en": "whether you advise",
+          "ref": "26:136",
+          "verse": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+          "verseEn": "They said, \"It is all the same to us whether you advise or are not of the advisors."
+        }
+      ]
+    },
+    {
+      "name": "أَلْفَاظُ السَّبْقِ وَالتَّخَلُّفِ",
+      "nameEn": "Words denoting precedence and remaining behind",
+      "color": "blue",
+      "items": [
+        {
+          "ar": "أَتُتْرَكُونَ",
+          "en": "Will you be left",
+          "ref": "26:146",
+          "verse": "أَتُتْرَكُونَ فِى مَا هَـٰهُنَآ ءَامِنِينَ",
+          "verseEn": "Will you be left in what is here, secure [from death],"
+        },
+        {
+          "ar": "الْغَابِرِينَ",
+          "en": "those who remained behind",
+          "ref": "37:135",
+          "verse": "إِلَّا عَجُوزًۭا فِى ٱلْغَـٰبِرِينَ",
+          "verseEn": "Except an old woman [i.e., his wife] among those who remained [with the evildoers]."
+        },
+        {
+          "ar": "الْأَوَّلِينَ",
+          "en": "the former (people)",
+          "ref": "37:168",
+          "verse": "لَوْ أَنَّ عِندَنَا ذِكْرًۭا مِّنَ ٱلْأَوَّلِينَ",
+          "verseEn": "\"If we had a message from [those of] the former peoples,"
+        },
+        {
+          "ar": "سَبَقَتْ",
+          "en": "has preceded",
+          "ref": "37:171",
+          "verse": "وَلَقَدْ سَبَقَتْ كَلِمَتُنَا لِعِبَادِنَا ٱلْمُرْسَلِينَ",
+          "verseEn": "And Our word [i.e., decree] has already preceded for Our servants, the messengers,"
+        }
+      ]
+    }
+  ]
+}
