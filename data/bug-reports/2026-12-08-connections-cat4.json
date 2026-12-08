@@ -5,11 +5,11 @@
   "color": "purple",
   "difficulty": "tricky",
   "cycles": 3,
-  "attempts": 37,
+  "attempts": 36,
   "attempts_by_model": {
     "Meta Spark 1.3 Contributor": 9,
     "DeepSeek V4 Pro": 9,
-    "MiniMax M3": 10,
+    "MiniMax M3": 9,
     "Kimi K3": 9
   },
   "chain": [
@@ -19,8 +19,8 @@
     "Kimi K3"
   ],
   "last_violations": [
-    "All 4 items come from one passage (Surah 26, ayahs 127-143) — their only link is the passage, which the player cannot see. Pick words that share a pattern and come from at least two different passages."
+    "Theme 'Words in the genitive case' is an empty container — any 4 words from one passage would fit it. Name the specific pattern the 4 words themselves share instead."
   ],
-  "run_id": "47957189212",
-  "written_at_utc": "2026-12-08T04:06:04.744213Z"
+  "run_id": "48042923943",
+  "written_at_utc": "2026-12-08T13:20:45.275660Z"
 }
