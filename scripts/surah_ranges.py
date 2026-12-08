@@ -108,12 +108,33 @@ MIN_SPAN = 8
 
 # Fallback spans for the offered allowlist. History growth fragments
 # free space: on 1 Nov 2026 the longest free run anywhere was 7 ayahs,
-# so the MIN_SPAN=8 pool collapsed to empty (no prompt guidance, no
-# repair candidates) even though thousands of verses were still
-# unblocked. Cascading keeps the 8-verse preference while it works and
-# degrades gracefully instead of collapsing to nothing.
-OFFERED_SPAN_FALLBACKS = (8, 5, 3)
+# so the MIN_SPAN=8 pool collapsed to empty; on 8 Dec 2026 only Surah
+# 26 had runs >= 3 (all clustered in [126-145], span 20), which deadlocked
+# against passage_anchor_violation() even though 82 surahs had 2-ayah runs
+# and 2,094 verses were free. Cascading down to span 2 and 1, and requiring
+# multi-surah diversity before stopping, avoids collapsing to a single
+# short passage.
+OFFERED_SPAN_FALLBACKS = (8, 5, 3, 2, 1)
+MIN_OFFERED_SURAHS = 6
 _offered_fallback_logged = False
+
+
+def _run_cap_for_span(span):
+    """Max runs kept per surah so short-span pools still offer enough verses."""
+    if span >= 3:
+        return 3
+    if span == 2:
+        return 5
+    return 8
+
+
+def _select_surah_runs(runs, min_span, cap):
+    """Filter runs >= min_span and keep up to `cap` longest runs in ayah order."""
+    qualifying = [r for r in runs if (r[1] - r[0] + 1) >= min_span]
+    if len(qualifying) <= cap:
+        return qualifying
+    top = sorted(qualifying, key=lambda r: (-(r[1] - r[0] + 1), r[0]))[:cap]
+    return sorted(top, key=lambda r: r[0])
 
 
 def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
@@ -123,52 +144,71 @@ def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
     validator's accept/reject decision. `format_allowed_ranges` renders
     these; `_in_allowlist` tests against them.
 
-    When min_span is None (the default), spans cascade (8, then 5,
-    then 3) and the first span with a non-empty pool wins; an explicit
-    min_span is used exactly as given. A fallback is logged once per
-    process.
+    When min_span is None (the default), spans cascade (8, 5, 3, 2, 1)
+    until a pool with at least MIN_OFFERED_SURAHS (capped by max_surahs)
+    is found, falling back to the broadest non-empty pool if fewer surahs
+    remain anywhere; an explicit min_span is used exactly as given. A
+    fallback is logged once per process.
     """
     global _offered_fallback_logged
-    ranges = free_ayah_ranges(blocked_refs)
+    min_free = 1 if min_span is None else max(1, min(3, min_span))
+    ranges = free_ayah_ranges(blocked_refs, min_free=min_free)
     preferred = MIN_SPAN if min_span is None else min_span
     spans = OFFERED_SPAN_FALLBACKS if min_span is None else (min_span,)
+    target_surahs = min(MIN_OFFERED_SURAHS, max_surahs)
+    best = {}
+    best_span = None
     for span in spans:
+        cap = _run_cap_for_span(span)
         offered = {}
         for s, runs in ranges.items():
-            kept = [(lo, hi) for lo, hi in runs if (hi - lo + 1) >= span][:3]
+            kept = _select_surah_runs(runs, span, cap)
             if kept:
                 offered[s] = kept
         # Rank by free space, then cap — same ordering the prompt uses.
         ranked = sorted(offered.items(), key=lambda kv: -sum(b - a + 1 for a, b in kv[1]))
         result = dict(ranked[:max_surahs])
-        if result:
-            if span != preferred and not _offered_fallback_logged:
-                print(f"  \u26a0 Allowlist: no runs \u2265 {preferred}; fell back to span {span} ({len(result)} surahs)")
+        if len(result) > len(best):
+            best = result
+            best_span = span
+        if min_span is not None or len(result) >= target_surahs:
+            if result and span != preferred and not _offered_fallback_logged:
+                print(
+                    f"  \u26a0 Allowlist: no multi-surah pool at span \u2265 {preferred}; "
+                    f"fell back to span {span} ({len(result)} surahs)"
+                )
                 _offered_fallback_logged = True
             return result
-    return {}
+    if best and best_span != preferred and not _offered_fallback_logged:
+        print(
+            f"  \u26a0 Allowlist: no multi-surah pool at span \u2265 {preferred}; "
+            f"fell back to span {best_span} ({len(best)} surahs)"
+        )
+        _offered_fallback_logged = True
+    return best
 
 
-def format_allowed_ranges(ranges, max_surahs=20, min_span=3):
+def format_allowed_ranges(ranges, max_surahs=20, min_span=1):
     """Compact human-readable allowlist for the prompt.
 
     Prefer passing the output of `offered_ranges` directly. The renderer
     must never filter stricter than the pool it is given: offered_ranges
-    is the single source of truth for the pool, and re-filtering at 8
-    hid the span-5 fallback pool entirely — the 1 Nov 2026 live test
-    showed the prompt rendering "(none)" for rule 4 even though the
-    pool held 20 surahs / 325 refs, so the model had no free passages
-    to pick from. min_span=3 is the cascade floor, so every pool span
-    (8, 5, 3) renders in full.
+    is the single source of truth for the pool, and min_span=1 matches the
+    cascade floor so every pool span (8, 5, 3, 2, 1) renders in full.
     """
     if not ranges:
         return "(none)"
+    pool_min_len = min(
+        (r[1] - r[0] + 1 for rs in ranges.values() for r in rs),
+        default=min_span,
+    )
+    cap = _run_cap_for_span(max(min_span, pool_min_len))
     ranked = sorted(ranges.items(), key=lambda kv: -sum(
         b - a + 1 for a, b in kv[1]
     ))[:max_surahs]
     parts = []
     for s, runs in ranked:
-        kept = [r for r in runs if (r[1] - r[0] + 1) >= min_span][:3]
+        kept = _select_surah_runs(runs, min_span, cap)
         if not kept:
             continue
         name = SURAH_NAMES.get(s, f"{s}")
