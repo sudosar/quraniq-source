@@ -119,6 +119,71 @@ def main():
     test("render: span-8 control pool renders",
          format_allowed_ranges(control) != "(none)")
 
+    # Regression (#287, Dec 2026): when only 1 surah has runs >= 3 (all
+    # clustered inside one 20-ayah passage) while other surahs have 2-ayah
+    # runs, offered_ranges must NOT stop at the 1-surah span-3 trap — that
+    # deadlocked against passage_anchor_violation(). It must cascade to
+    # span 2 (and span 1 if needed) so multiple surahs are offered.
+    trap_blocked = set()
+    for s in range(1, 115):
+        total = VERSES_PER_SURAH[s - 1]
+        for a in range(1, total + 1):
+            if s == 26:
+                # Only three 3-4 ayah runs inside 126-145 (span 20)
+                if a not in (126, 127, 128, 138, 139, 140, 141, 143, 144, 145):
+                    trap_blocked.add(f"{s}:{a}")
+            elif a % 3 == 0:
+                trap_blocked.add(f"{s}:{a}")
+    trap_pool = offered_ranges(trap_blocked)
+    trap_rendered = format_allowed_ranges(trap_pool)
+    test("dec-2026 trap: does not collapse to 1-surah span-3 pool",
+         len(trap_pool) >= 6, f"surahs={len(trap_pool)} keys={list(trap_pool)}")
+    test("dec-2026 trap: span-2 pool renders multiple surahs",
+         trap_rendered != "(none)" and trap_rendered.count(";") >= 5, trap_rendered[:120])
+    # Verify items spread across offered surahs pass both allowlist and passage_anchor
+    spread_refs = [f"{s}:{trap_pool[s][0][0]}" for s in list(trap_pool.keys())[:4]]
+    hist_trap = {
+        "connections": {"themes": set(), "verses": set(trap_blocked), "words": set(), "meanings": {}},
+        "all_verses": set(trap_blocked),
+    }
+    trap_cat = {
+        "name": "تست", "nameEn": "Natural Phenomena in the Quran", "color": "purple",
+        "items": [
+            {"ar": "كلمة", "en": f"light{i}", "ref": r, "verse": "", "verseEn": ""}
+            for i, r in enumerate(spread_refs)
+        ],
+    }
+    _, trap_viol, _ = gen.validate_single_category(trap_cat, 3, hist_trap, [])
+    test("dec-2026 trap: spread refs from span-2 pool pass allowlist & passage anchor",
+         not any("outside the available" in v or "one passage" in v for v in trap_viol),
+         f"viol={trap_viol}")
+
+    # Span-1 fallback: block every odd ayah -> max free run anywhere is 1 ayah.
+    odd_blocked = {
+        f"{s}:{a}"
+        for s in range(1, 115)
+        for a in range(1, VERSES_PER_SURAH[s - 1] + 1)
+        if a % 2 == 1
+    }
+    span1_pool = offered_ranges(odd_blocked)
+    span1_rendered = format_allowed_ranges(span1_pool)
+    test("span-1 fallback: non-empty multi-surah pool",
+         len(span1_pool) >= 6 and all(f"{s} (" in span1_rendered for s in span1_pool),
+         f"surahs={len(span1_pool)}")
+    test("span-1 fallback: renders surahs, not (none)",
+         span1_rendered != "(none)" and len(span1_rendered) > 20, span1_rendered[:120])
+
+    # Extreme case: only 1 surah in the entire Quran has any free ayahs -> still returned.
+    only_one = {
+        f"{s}:{a}"
+        for s in range(1, 115)
+        for a in range(1, VERSES_PER_SURAH[s - 1] + 1)
+        if not (s == 26 and 126 <= a <= 128)
+    }
+    one_pool = offered_ranges(only_one)
+    test("single-surah extreme: falls back to best available surah rather than empty",
+         list(one_pool.keys()) == [26], f"got {one_pool}")
+
     print(f"\n{PASS} passed, {FAIL} failed")
     return 1 if FAIL else 0
 
