@@ -1,460 +1,597 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "puzzle": {
-    "center": "ي",
+    "center": "ك",
     "outer": [
-      "و",
       "ن",
-      "غ",
       "ا",
-      "ط",
-      "ه"
+      "ه",
+      "ر",
+      "ي",
+      "م"
     ],
     "root": {
-      "letters": "طغي",
-      "display": "ط غ ي",
-      "translit": "ṭ-gh-y",
-      "meaning": "The core idea is crossing a proper limit and going too far. It grows into willful rebellion and overpowering excess that leads away from truth and justice.",
-      "occurrences": 39,
-      "lemmaCount": 8
+      "letters": "نكر",
+      "display": "ن ك ر",
+      "translit": "n-k-r",
+      "meaning": "The core idea is not knowing or not recognizing something unfamiliar. From this grow meanings like denial, disapproval of wrong, and making something strange or unrecognizable.",
+      "occurrences": 37,
+      "lemmaCount": 10
     },
     "words": [
       {
-        "w": "اوي",
+        "w": "ركن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آوَى",
-            "gloss": "took",
-            "type": "verb",
-            "root": "أوي",
-            "count": 9,
-            "ref": "12:69",
-            "pos": 5,
-            "form": 4
-          },
-          {
-            "lemma": "أَوَى",
-            "gloss": "could take refuge",
-            "type": "verb",
-            "root": "أوي",
-            "count": 5,
+            "lemma": "رُكْن",
+            "gloss": "support",
+            "type": "noun",
+            "root": "ركن",
+            "count": 2,
             "ref": "11:80",
-            "pos": 8,
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "كان",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كانَ",
+            "gloss": "was",
+            "type": "verb",
+            "root": "كون",
+            "count": 1358,
+            "ref": "2:67",
+            "pos": 18,
             "alt": [
-              "retreated"
+              "is",
+              "be"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "ايه",
+        "w": "كرم",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آيَة",
-            "gloss": "sign",
-            "type": "noun",
-            "root": "أيي",
-            "count": 382,
-            "ref": "2:99",
-            "pos": 4,
+            "lemma": "كَرَّمْ",
+            "gloss": "have honored",
+            "type": "verb",
+            "root": "كرم",
+            "count": 2,
+            "ref": "17:62",
+            "pos": 5,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "كره",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَرِهَ",
+            "gloss": "dislike",
+            "type": "verb",
+            "root": "كره",
+            "count": 17,
+            "ref": "8:8",
+            "pos": 6,
             "alt": [
-              "verses",
-              "signs"
+              "disliked",
+              "disbelievers dislike"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "كَرَّة",
+            "gloss": "return",
+            "type": "noun",
+            "root": "كرر",
+            "count": 6,
+            "ref": "2:167",
+            "pos": 7,
+            "alt": [
+              "another chance",
+              "twice"
+            ]
+          },
+          {
+            "lemma": "كَرْه",
+            "gloss": "unwillingly",
+            "type": "noun",
+            "root": "كره",
+            "count": 5,
+            "ref": "4:19",
+            "pos": 10,
+            "alt": [
+              "force"
+            ]
+          },
+          {
+            "lemma": "كُرْه",
+            "gloss": "hardship",
+            "type": "noun",
+            "root": "كره",
+            "count": 3,
+            "ref": "2:216",
+            "pos": 5,
+            "alt": [
+              "hateful"
             ]
           }
         ]
       },
       {
-        "w": "طغي",
+        "w": "مكر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَكَرَ",
+            "gloss": "plotted",
+            "type": "verb",
+            "root": "مكر",
+            "count": 22,
+            "ref": "8:30",
+            "pos": 2,
+            "form": 1
+          },
+          {
+            "lemma": "مَكْر",
+            "gloss": "plan",
+            "type": "noun",
+            "root": "مكر",
+            "count": 19,
+            "ref": "7:99",
+            "pos": 2,
+            "alt": [
+              "plot",
+              "planning"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نكر",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "طَغَى",
-            "gloss": "overflowed",
-            "type": "verb",
-            "root": "طغي",
-            "count": 12,
-            "ref": "20:24",
-            "pos": 5,
+            "lemma": "نُكْر",
+            "gloss": "terrible",
+            "type": "adjective",
+            "root": "نكر",
+            "count": 3,
+            "ref": "18:74",
+            "pos": 16,
             "alt": [
-              "transgressed",
-              "transgress"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "طوي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "طُوًى",
-            "gloss": "tuwa",
-            "type": "noun",
-            "root": "طوي",
-            "count": 2,
-            "ref": "20:12",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "طين",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "طِين",
-            "gloss": "clay",
-            "type": "noun",
-            "root": "طين",
-            "count": 12,
-            "ref": "6:2",
-            "pos": 5
-          }
-        ]
-      },
-      {
-        "w": "غني",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "غَنِيّ",
-            "gloss": "self-sufficient",
-            "type": "noun",
-            "root": "غني",
-            "count": 24,
-            "ref": "2:263",
-            "pos": 10,
-            "alt": [
-              "rich",
-              "free from need"
+              "evil"
             ]
+          },
+          {
+            "lemma": "نُكُر",
+            "gloss": "terrible",
+            "type": "adjective",
+            "root": "نكر",
+            "count": 1,
+            "ref": "54:6",
+            "pos": 8
           }
         ]
       },
       {
-        "w": "غوي",
+        "w": "اكرم",
         "family": false,
-        "points": 1,
+        "points": 2,
         "senses": [
           {
-            "lemma": "غَوَى",
-            "gloss": "has he erred",
+            "lemma": "أَكْرَمَ",
+            "gloss": "make comfortable",
             "type": "verb",
-            "root": "غوي",
-            "count": 3,
-            "ref": "53:2",
-            "pos": 5,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "نهي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نُهَى",
-            "gloss": "intelligence",
-            "type": "noun",
-            "root": "نهي",
-            "count": 2,
-            "ref": "20:54",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "هوي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَوَى",
-            "gloss": "desire",
-            "type": "verb",
-            "root": "هوي",
-            "count": 8,
-            "ref": "2:87",
-            "pos": 22,
-            "alt": [
-              "desired",
-              "incline"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "هين",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَيِّن",
-            "gloss": "easy for",
-            "type": "noun",
-            "root": "هون",
-            "count": 3,
-            "ref": "19:9",
+            "root": "كرم",
+            "count": 4,
+            "ref": "12:21",
             "pos": 7,
             "alt": [
-              "easy",
-              "insignificant"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اطغي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "أَطْغَيْ",
-            "gloss": "made him transgress",
-            "type": "verb",
-            "root": "طغي",
-            "count": 1,
-            "ref": "50:27",
-            "pos": 5,
+              "is generous to",
+              "has honored"
+            ],
             "form": 4
           },
           {
-            "lemma": "أَطْغَى",
-            "gloss": "more rebellious",
+            "lemma": "أَكْرَم",
+            "gloss": "most noble of",
             "type": "noun",
-            "root": "طغي",
-            "count": 1,
-            "ref": "53:52",
-            "pos": 9
+            "root": "كرم",
+            "count": 2,
+            "ref": "49:13",
+            "pos": 13,
+            "alt": [
+              "most generous"
+            ]
           }
         ]
       },
       {
-        "w": "اغني",
+        "w": "اكره",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَغْنَى",
-            "gloss": "availed",
+            "lemma": "أُكْرِهَ",
+            "gloss": "compel",
             "type": "verb",
-            "root": "غني",
-            "count": 15,
-            "ref": "7:48",
-            "pos": 9,
+            "root": "كره",
+            "count": 5,
+            "ref": "10:99",
+            "pos": 11,
             "alt": [
-              "avail",
-              "had flourished"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "اغوي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَغْوَيْ",
-            "gloss": "mislead",
-            "type": "verb",
-            "root": "غوي",
-            "count": 8,
-            "ref": "7:16",
-            "pos": 3,
-            "alt": [
-              "have sent me astray",
-              "let you go astray"
+              "is forced"
             ],
             "form": 4
           }
         ]
       },
       {
-        "w": "انيه",
+        "w": "اكمه",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "آنِيَة",
-            "gloss": "boiling",
-            "type": "active participle",
-            "root": "أني",
+            "lemma": "أَكْمَه",
+            "gloss": "blind",
+            "type": "noun",
+            "root": "كمه",
             "count": 2,
-            "ref": "88:5",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "طاغي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "طاغي",
-            "gloss": "transgressing",
-            "type": "active participle",
-            "root": "طغي",
-            "count": 6,
-            "ref": "37:30",
-            "pos": 10,
+            "ref": "3:49",
+            "pos": 25,
             "alt": [
-              "transgressors"
+              "born blind"
             ]
           }
         ]
       },
       {
-        "w": "طغوي",
+        "w": "اكنن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكْنَن",
+            "gloss": "conceals",
+            "type": "verb",
+            "root": "كنن",
+            "count": 3,
+            "ref": "27:74",
+            "pos": 5,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اكنه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكِنَّة",
+            "gloss": "coverings",
+            "type": "noun",
+            "root": "كنن",
+            "count": 4,
+            "ref": "6:25",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "انكر",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "طَغْوَى",
-            "gloss": "transgression",
+            "lemma": "أَنكَر",
+            "gloss": "harshest",
             "type": "noun",
-            "root": "طغي",
+            "root": "نكر",
             "count": 1,
-            "ref": "91:11",
+            "ref": "31:19",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "كاره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كارِه",
+            "gloss": "averse",
+            "type": "active participle",
+            "root": "كره",
+            "count": 7,
+            "ref": "7:88",
+            "pos": 21,
+            "alt": [
+              "ones who hate",
+              "disliked"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "كاهن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كاهِن",
+            "gloss": "soothsayer",
+            "type": "noun",
+            "root": "كهن",
+            "count": 2,
+            "ref": "69:42",
             "pos": 3
           }
         ]
       },
       {
-        "w": "غاوي",
+        "w": "كريم",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "غاوي",
-            "gloss": "astray",
+            "lemma": "كَرِيم",
+            "gloss": "noble",
+            "type": "adjective",
+            "root": "كرم",
+            "count": 30,
+            "ref": "4:31",
+            "pos": 12,
+            "alt": [
+              "dignified ones",
+              "honorable"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ماكر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ماكِر",
+            "gloss": "planners",
             "type": "active participle",
-            "root": "غوي",
-            "count": 6,
-            "ref": "37:32",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "غايط",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "غائِط",
-            "gloss": "toilet",
-            "type": "noun",
-            "root": "غوط",
+            "root": "مكر",
             "count": 2,
-            "ref": "4:43",
-            "pos": 31
+            "ref": "3:54",
+            "pos": 6
           }
         ]
       },
       {
-        "w": "هنيي",
+        "w": "مكان",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "هَنِيئ",
-            "gloss": "satisfaction",
+            "lemma": "مَكان",
+            "gloss": "place",
             "type": "noun",
-            "root": "هنأ",
+            "root": "كون",
+            "count": 27,
+            "ref": "4:20",
+            "pos": 5,
+            "alt": [
+              "position",
+              "side"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مكرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُكْرَم",
+            "gloss": "honored",
+            "type": "passive participle",
+            "root": "كرم",
+            "count": 5,
+            "ref": "21:26",
+            "pos": 8,
+            "alt": [
+              "be honored"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مكين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَكِين",
+            "gloss": "firmly established",
+            "type": "noun",
+            "root": "مكن",
             "count": 4,
-            "ref": "4:4",
-            "pos": 13
-          }
-        ]
-      },
-      {
-        "w": "هييه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "هَيْئَة",
-            "gloss": "like the form",
-            "type": "noun",
-            "root": "هيأ",
-            "count": 2,
-            "ref": "3:49",
-            "pos": 16,
+            "ref": "12:54",
+            "pos": 13,
             "alt": [
-              "like the shape"
+              "firm",
+              "safe"
             ]
           }
         ]
       },
       {
-        "w": "طاغيه",
+        "w": "منكر",
         "family": true,
-        "points": 5,
+        "points": 4,
         "senses": [
           {
-            "lemma": "طاغِيَة",
-            "gloss": "overpowering",
+            "lemma": "مُنكَر",
+            "gloss": "unknown",
+            "type": "passive participle",
+            "root": "نكر",
+            "count": 18,
+            "ref": "5:79",
+            "pos": 5,
+            "alt": [
+              "wrongdoing",
+              "evil"
+            ]
+          },
+          {
+            "lemma": "مُنكِر",
+            "gloss": "knew him not",
             "type": "active participle",
-            "root": "طغي",
-            "count": 1,
-            "ref": "69:5",
-            "pos": 4
+            "root": "نكر",
+            "count": 3,
+            "ref": "12:58",
+            "pos": 9,
+            "alt": [
+              "rejecters",
+              "rejecting"
+            ]
           }
         ]
       },
       {
-        "w": "طغيان",
+        "w": "نكير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَكِير",
+            "gloss": "denial",
+            "type": "noun",
+            "root": "نكر",
+            "count": 5,
+            "ref": "42:47",
+            "pos": 21
+          }
+        ]
+      },
+      {
+        "w": "ارايك",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَرائِك",
+            "gloss": "couches",
+            "type": "noun",
+            "root": "أرك",
+            "count": 5,
+            "ref": "18:31",
+            "pos": 24,
+            "alt": [
+              "thrones",
+              "adorned couches"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اكرام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِكْرام",
+            "gloss": "honor",
+            "type": "verbal noun",
+            "root": "كرم",
+            "count": 2,
+            "ref": "55:27",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "اكراه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِكْراه",
+            "gloss": "compulsion",
+            "type": "verbal noun",
+            "root": "كره",
+            "count": 2,
+            "ref": "2:256",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اكمام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَكْمام",
+            "gloss": "sheaths",
+            "type": "noun",
+            "root": "كمم",
+            "count": 2,
+            "ref": "41:47",
+            "pos": 10,
+            "alt": [
+              "coverings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "منكره",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "طُغْيان",
-            "gloss": "rebellion",
-            "type": "verbal noun",
-            "root": "طغي",
-            "count": 9,
-            "ref": "5:64",
-            "pos": 25,
-            "alt": [
-              "transgression"
-            ]
+            "lemma": "مُنكِرَة",
+            "gloss": "refuse",
+            "type": "active participle",
+            "root": "نكر",
+            "count": 1,
+            "ref": "16:22",
+            "pos": 9
           }
         ]
       }
     ],
     "otherFamily": [
       {
-        "lemma": "طاغُوت",
-        "gloss": "false deities",
-        "type": "noun",
-        "root": "طغي",
-        "count": 8,
-        "ref": "2:256",
-        "pos": 12,
-        "alt": [
-          "evil ones",
-          "false gods"
-        ]
+        "lemma": "يُنكِرُ",
+        "gloss": "deny",
+        "type": "verb",
+        "root": "نكر",
+        "count": 3,
+        "ref": "13:36",
+        "pos": 11,
+        "form": 4
       }
     ],
-    "maxScore": 48,
-    "featuredRoot": "طغي"
+    "maxScore": 61,
+    "featuredRoot": "نكر"
   },
   "generated": true,
   "model": "auto (chain)"

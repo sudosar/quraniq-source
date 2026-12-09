@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "puzzle": {
     "categories": [
       {
-        "name": "أَدَوَاتُ النَّفْيِ وَالرَّدْعِ",
-        "nameEn": "Words expressing negation and denial",
+        "name": "أَفْعَالٌ يَوْمِيَّةٌ يَقُومُ بِهَا النَّاسُ",
+        "nameEn": "Everyday human actions",
         "color": "yellow",
         "items": [
           {
-            "ar": "لَا",
-            "en": "not",
-            "ref": "7:182",
-            "verse": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ",
-            "verseEn": "But those who deny Our signs - We will progressively lead them [to destruction] from where they do not know."
+            "ar": "تَأْكُلُونَ",
+            "en": "you eat",
+            "ref": "37:91",
+            "verse": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
+            "verseEn": "Then he turned to their gods and said, \"Do you not eat?"
           },
           {
-            "ar": "لَنْ",
-            "en": "never, will not",
-            "ref": "84:14",
-            "verse": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
-            "verseEn": "Indeed, he had thought he would never return [to Allāh]."
+            "ar": "يَخْتَصِمُونَ",
+            "en": "(are) disputing",
+            "ref": "26:96",
+            "verse": "قَالُوا۟ وَهُمْ فِيهَا يَخْتَصِمُونَ",
+            "verseEn": "They will say while they dispute therein,"
           },
           {
-            "ar": "كَلَّا",
-            "en": "Nay",
-            "ref": "78:4",
-            "verse": "كَلَّا سَيَعْلَمُونَ",
-            "verseEn": "No! They are going to know."
+            "ar": "أَتَبْنُونَ",
+            "en": "Do you construct",
+            "ref": "26:128",
+            "verse": "أَتَبْنُونَ بِكُلِّ رِيعٍ ءَايَةًۭ تَعْبَثُونَ",
+            "verseEn": "Do you construct on every elevation a sign, amusing yourselves,"
           },
           {
-            "ar": "مَا",
-            "en": "not",
-            "ref": "26:112",
-            "verse": "قَالَ وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ",
-            "verseEn": "He said, \"And what is my knowledge of what they used to do?"
+            "ar": "تَأْمُرُونِّي",
+            "en": "you order me",
+            "ref": "39:64",
+            "verse": "قُلْ أَفَغَيْرَ ٱللَّهِ تَأْمُرُوٓنِّىٓ أَعْبُدُ أَيُّهَا ٱلْجَـٰهِلُونَ",
+            "verseEn": "Say, [O Muḥammad], \"Is it other than Allāh that you order me to worship, O ignorant ones?\""
           }
         ]
       },
       {
-        "name": "كَلِمَاتٌ بِضَمَائِرَ مُتَّصِلَةٍ",
-        "nameEn": "Words with attached pronoun suffixes meaning his, him, your, my",
+        "name": "أَسْمَاءُ الْأَعْلَامِ: أَنْبِيَاءُ وَأَقْوَامٌ وَاللَّهُ",
+        "nameEn": "Named prophets, nations and Allah (proper names)",
         "color": "green",
         "items": [
           {
-            "ar": "ظَنُّكُم",
-            "en": "(do) you think",
-            "ref": "37:87",
-            "verse": "فَمَا ظَنُّكُم بِرَبِّ ٱلْعَـٰلَمِينَ",
-            "verseEn": "Then what is your thought about the Lord of the worlds?\""
+            "ar": "مُوسَىٰ",
+            "en": "Musa",
+            "ref": "37:120",
+            "verse": "سَلَـٰمٌ عَلَىٰ مُوسَىٰ وَهَـٰرُونَ",
+            "verseEn": "\"Peace upon Moses and Aaron.\""
           },
           {
-            "ar": "أَجْرِيَ",
-            "en": "payment",
-            "ref": "26:109",
+            "ar": "لُوطًا",
+            "en": "Lut",
+            "ref": "37:133",
+            "verse": "وَإِنَّ لُوطًۭا لَّمِنَ ٱلْمُرْسَلِينَ",
+            "verseEn": "And indeed, Lot was among the messengers."
+          },
+          {
+            "ar": "ٱللَّهَ",
+            "en": "Allah",
+            "ref": "26:126",
+            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+            "verseEn": "So fear Allāh and obey me."
+          },
+          {
+            "ar": "ثَمُودُ",
+            "en": "Thamud",
+            "ref": "26:141",
+            "verse": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ",
+            "verseEn": "Thamūd denied the messengers"
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالٌ بِضَمِيرِ مَفْعُولٍ مُتَّصِلٍ",
+        "nameEn": "Verbs with an attached object pronoun",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "وَأَطِيعُونِ",
+            "en": "and obey me",
+            "ref": "26:144",
+            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+            "verseEn": "So fear Allāh and obey me."
+          },
+          {
+            "ar": "أَسْأَلُكُمْ",
+            "en": "I ask you",
+            "ref": "26:145",
             "verse": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ",
             "verseEn": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
           },
           {
-            "ar": "تُؤْوِيهِ",
-            "en": "sheltered him",
-            "ref": "70:13",
-            "verse": "وَفَصِيلَتِهِ ٱلَّتِى تُـْٔوِيهِ",
-            "verseEn": "And his nearest kindred who shelter him."
+            "ar": "نَجَّيْنَاهُ",
+            "en": "We saved him",
+            "ref": "37:134",
+            "verse": "إِذْ نَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+            "verseEn": "[So mention] when We saved him and his family, all,"
           },
           {
-            "ar": "ذَكَرَهُ",
-            "en": "may remember it",
-            "ref": "80:12",
-            "verse": "فَمَن شَآءَ ذَكَرَهُۥ",
-            "verseEn": "So whoever wills may remember it."
+            "ar": "فَكَذَّبُوهُ",
+            "en": "So they denied him",
+            "ref": "26:139",
+            "verse": "فَكَذَّبُوهُ فَأَهْلَكْنَـٰهُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+            "verseEn": "And they denied him, so We destroyed them. Indeed in that is a sign, but most of them were not to be believers."
           }
         ]
       },
       {
-        "name": "أَنْبِيَاءُ وَأَلْقَابُ الْمُرْسَلِينَ",
-        "nameEn": "Prophets and titles of messengers",
-        "color": "blue",
-        "items": [
-          {
-            "ar": "نُوحٍ",
-            "en": "Nuh",
-            "ref": "37:79",
-            "verse": "سَلَـٰمٌ عَلَىٰ نُوحٍۢ فِى ٱلْعَـٰلَمِينَ",
-            "verseEn": "\"Peace upon Noah among the worlds.\""
-          },
-          {
-            "ar": "إِبْرَاهِيمَ",
-            "en": "Ibrahim",
-            "ref": "37:109",
-            "verse": "سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ",
-            "verseEn": "\"Peace upon Abraham.\""
-          },
-          {
-            "ar": "رَسُولٍ",
-            "en": "(of) a Messenger",
-            "ref": "69:40",
-            "verse": "إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ",
-            "verseEn": "[That] indeed, it [i.e., the Qur’ān] is the word of a noble Messenger."
-          },
-          {
-            "ar": "نَذِيرٌ",
-            "en": "a warner",
-            "ref": "26:115",
-            "verse": "إِنْ أَنَا۠ إِلَّا نَذِيرٌۭ مُّبِينٌۭ",
-            "verseEn": "I am only a clear warner.\""
-          }
-        ]
-      },
-      {
-        "name": "أَفْعَالُ النَّجَاةِ وَالجَزَاءِ الإِلَهِيِّ",
-        "nameEn": "Acts of divine rescue and recompense",
+        "name": "أَلْفَاظُ المُقَارَنَةِ وَالنِّسْبَةِ",
+        "nameEn": "Words expressing comparison, likeness or relative standing",
         "color": "purple",
         "items": [
           {
-            "ar": "فَأَنجَيْنَاهُ",
-            "en": "So We saved him",
-            "ref": "26:119",
-            "verse": "فَأَنجَيْنَـٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
-            "verseEn": "So We saved him and those with him in the laden ship."
+            "ar": "سَوَآءٌ",
+            "en": "(It is) same",
+            "ref": "26:136",
+            "verse": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+            "verseEn": "They said, \"It is all the same to us whether you advise or are not of the advisors."
           },
           {
-            "ar": "نَصَرْنَاهُمْ",
-            "en": "And We helped them",
-            "ref": "37:116",
-            "verse": "وَنَصَرْنَـٰهُمْ فَكَانُوا۟ هُمُ ٱلْغَـٰلِبِينَ",
-            "verseEn": "And We supported them so it was they who overcame."
+            "ar": "مِّثْلُنَا",
+            "en": "like us",
+            "ref": "26:154",
+            "verse": "مَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+            "verseEn": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\""
           },
           {
-            "ar": "يُبْدِلَنَا",
-            "en": "will substitute for us",
-            "ref": "68:32",
-            "verse": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًۭا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
-            "verseEn": "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous.\""
+            "ar": "أَكْثَرُهُم",
+            "en": "most of them",
+            "ref": "26:158",
+            "verse": "فَأَخَذَهُمُ ٱلْعَذَابُ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+            "verseEn": "And the punishment seized them. Indeed in that is a sign, but most of them were not to be believers."
           },
           {
-            "ar": "ثُوِّبَ",
-            "en": "been rewarded",
-            "ref": "83:36",
-            "verse": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
-            "verseEn": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?"
+            "ar": "ٱلْأَوَّلِينَ",
+            "en": "the former (people)",
+            "ref": "37:168",
+            "verse": "لَوْ أَنَّ عِندَنَا ذِكْرًۭا مِّنَ ٱلْأَوَّلِينَ",
+            "verseEn": "\"If we had a message from [those of] the former peoples,"
           }
         ]
       }
