@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "puzzle": {
-    "word": "أشهر",
-    "display": "أَشْهُرٍ",
-    "hint": "A plural time-unit; four of them are given as a grace period to journey freely",
-    "verseRef": "9:2",
-    "arabicVerse": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍۢ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَـٰفِرِينَ",
-    "verse": "9:2 - So travel freely, [O disbelievers], throughout the land [during] four months but know that you cannot cause failure to Allāh and that Allāh will disgrace the disbelievers."
+    "word": "جهر",
+    "display": "جَهَرَ",
+    "hint": "Making speech open and public rather than hidden",
+    "verseRef": "13:10",
+    "arabicVerse": "سَوَآءٌۭ مِّنكُم مَّنْ أَسَرَّ ٱلْقَوْلَ وَمَن جَهَرَ بِهِۦ وَمَنْ هُوَ مُسْتَخْفٍۭ بِٱلَّيْلِ وَسَارِبٌۢ بِٱلنَّهَارِ",
+    "verse": "13:10 - It is the same [to Him] concerning you whether one conceals [his] speech or publicizes it and whether one is hidden by night or conspicuous [among others] by day."
   },
   "generated": true,
   "model": "auto (chain)"

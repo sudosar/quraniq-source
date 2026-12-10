@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "puzzle": {
-    "verseRef": "10:58",
-    "reference": "Surah Yunus (10:58)",
+    "verseRef": "11:41",
+    "reference": "Surah Hud (11:41)",
     "segments": [
-      "قُلْ بِفَضْلِ اللَّهِ",
-      "وَبِرَحْمَتِهِ فَبِذَٰلِكَ",
-      "فَلْيَفْرَحُوا هُوَ",
-      "خَيْرٌ مِمَّا",
-      "يَجْمَعُونَ"
+      "وقال اركبوا",
+      "فيها بسم الله",
+      "مجراها ومرساها",
+      "إن ربي",
+      "لغفور رحيم"
     ],
     "translations": [
-      "Say In the Bounty",
-      "(of) Allah and in His Mercy",
-      "so in that let them rejoice",
-      "It (is) better",
-      "than what they accumulate"
+      "And he said Embark in it",
+      "in the name of Allah",
+      "(is) its course and its anchorage",
+      "Indeed my Lord",
+      "(is) certainly Oft-Forgiving Most Merciful"
     ],
-    "hint": "Rejoicing in Allah's grace and mercy as the true treasure",
-    "arabic": "قُلْ بِفَضْلِ ٱللَّهِ وَبِرَحْمَتِهِۦ فَبِذَٰلِكَ فَلْيَفْرَحُوا۟ هُوَ خَيْرٌۭ مِّمَّا يَجْمَعُونَ",
+    "hint": "Prophet Nuh's words when boarding the Ark invoking Allah's name",
+    "arabic": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌۭ رَّحِيمٌۭ",
     "words": [
-      "قُلْ بِفَضْلِ",
-      "ٱللَّهِ وَبِرَحْمَتِهِۦ",
-      "فَبِذَٰلِكَ فَلْيَفْرَحُوا۟",
-      "هُوَ خَيْرٌۭ",
-      "مِّمَّا يَجْمَعُونَ"
+      "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا",
+      "بِسْمِ ٱللَّهِ",
+      "مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ",
+      "إِنَّ رَبِّى",
+      "لَغَفُورٌۭ رَّحِيمٌۭ"
     ],
-    "verseEn": "Say, \"In the bounty of Allāh and in His mercy - in that let them rejoice; it is better than what they accumulate.\""
+    "verseEn": "And [Noah] said, \"Embark therein; in the name of Allāh [are] its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.\""
   },
   "generated": true,
   "model": "auto (chain)"

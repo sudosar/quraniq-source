@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "puzzle": {
     "categories": [
       {
-        "name": "أَفْعَالٌ يَوْمِيَّةٌ يَقُومُ بِهَا النَّاسُ",
-        "nameEn": "Everyday human actions",
+        "name": "جَمَاعَاتٌ بَشَرِيَّةٌ",
+        "nameEn": "Human groups and collectives",
         "color": "yellow",
         "items": [
           {
-            "ar": "تَأْكُلُونَ",
-            "en": "you eat",
-            "ref": "37:91",
-            "verse": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
-            "verseEn": "Then he turned to their gods and said, \"Do you not eat?"
+            "ar": "ٱلذُّكْرَانَ",
+            "en": "the males",
+            "ref": "26:165",
+            "verse": "أَتَأْتُونَ ٱلذُّكْرَانَ مِنَ ٱلْعَـٰلَمِينَ",
+            "verseEn": "Do you approach males among the worlds"
           },
           {
-            "ar": "يَخْتَصِمُونَ",
-            "en": "(are) disputing",
-            "ref": "26:96",
-            "verse": "قَالُوا۟ وَهُمْ فِيهَا يَخْتَصِمُونَ",
-            "verseEn": "They will say while they dispute therein,"
+            "ar": "أَهْلِى",
+            "en": "and my family",
+            "ref": "26:169",
+            "verse": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
+            "verseEn": "My Lord, save me and my family from [the consequence of] what they do.\""
           },
           {
-            "ar": "أَتَبْنُونَ",
-            "en": "Do you construct",
-            "ref": "26:128",
-            "verse": "أَتَبْنُونَ بِكُلِّ رِيعٍ ءَايَةًۭ تَعْبَثُونَ",
-            "verseEn": "Do you construct on every elevation a sign, amusing yourselves,"
+            "ar": "ٱلْبَنَاتِ",
+            "en": "[the] daughters",
+            "ref": "37:153",
+            "verse": "أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ",
+            "verseEn": "Has He chosen daughters over sons?"
           },
           {
-            "ar": "تَأْمُرُونِّي",
-            "en": "you order me",
-            "ref": "39:64",
-            "verse": "قُلْ أَفَغَيْرَ ٱللَّهِ تَأْمُرُوٓنِّىٓ أَعْبُدُ أَيُّهَا ٱلْجَـٰهِلُونَ",
-            "verseEn": "Say, [O Muḥammad], \"Is it other than Allāh that you order me to worship, O ignorant ones?\""
+            "ar": "ٱلْمَنصُورُونَ",
+            "en": "(would be) the victorious",
+            "ref": "37:172",
+            "verse": "إِنَّهُمْ لَهُمُ ٱلْمَنصُورُونَ",
+            "verseEn": "[That] indeed, they would be those given victory"
           }
         ]
       },
       {
-        "name": "أَسْمَاءُ الْأَعْلَامِ: أَنْبِيَاءُ وَأَقْوَامٌ وَاللَّهُ",
-        "nameEn": "Named prophets, nations and Allah (proper names)",
+        "name": "الرَّسَالَةُ وَالتَّصْدِيقُ وَالتَّكْذِيبُ",
+        "nameEn": "Messengers, signs and responses to truth",
         "color": "green",
         "items": [
           {
-            "ar": "مُوسَىٰ",
-            "en": "Musa",
-            "ref": "37:120",
-            "verse": "سَلَـٰمٌ عَلَىٰ مُوسَىٰ وَهَـٰرُونَ",
-            "verseEn": "\"Peace upon Moses and Aaron.\""
+            "ar": "رَسُولٌ",
+            "en": "a Messenger",
+            "ref": "26:178",
+            "verse": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ",
+            "verseEn": "Indeed, I am to you a trustworthy messenger."
           },
           {
-            "ar": "لُوطًا",
-            "en": "Lut",
-            "ref": "37:133",
-            "verse": "وَإِنَّ لُوطًۭا لَّمِنَ ٱلْمُرْسَلِينَ",
-            "verseEn": "And indeed, Lot was among the messengers."
+            "ar": "ٱلْكَٰذِبِينَ",
+            "en": "the liars",
+            "ref": "26:186",
+            "verse": "وَمَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا وَإِن نَّظُنُّكَ لَمِنَ ٱلْكَـٰذِبِينَ",
+            "verseEn": "You are but a man like ourselves, and indeed, we think you are among the liars."
           },
           {
-            "ar": "ٱللَّهَ",
-            "en": "Allah",
-            "ref": "26:126",
-            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
-            "verseEn": "So fear Allāh and obey me."
+            "ar": "ءَايَةً",
+            "en": "a sign",
+            "ref": "26:197",
+            "verse": "أَوَلَمْ يَكُن لَّهُمْ ءَايَةً أَن يَعْلَمَهُۥ عُلَمَـٰٓؤُا۟ بَنِىٓ إِسْرَٰٓءِيلَ",
+            "verseEn": "And has it not been a sign to them that it is recognized by the scholars of the Children of Israel?"
           },
           {
-            "ar": "ثَمُودُ",
-            "en": "Thamud",
-            "ref": "26:141",
-            "verse": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ",
-            "verseEn": "Thamūd denied the messengers"
+            "ar": "مُؤْمِنِينَ",
+            "en": "(be) believers",
+            "ref": "26:199",
+            "verse": "فَقَرَأَهُۥ عَلَيْهِم مَّا كَانُوا۟ بِهِۦ مُؤْمِنِينَ",
+            "verseEn": "And he had recited it to them [perfectly], they would [still] not have been believers in it."
           }
         ]
       },
       {
-        "name": "أَفْعَالٌ بِضَمِيرِ مَفْعُولٍ مُتَّصِلٍ",
-        "nameEn": "Verbs with an attached object pronoun",
+        "name": "الظُّلْمُ وَوَعِيدُ الْعَذَابِ",
+        "nameEn": "Terms of wrongdoing and its promised punishment",
         "color": "blue",
         "items": [
           {
-            "ar": "وَأَطِيعُونِ",
-            "en": "and obey me",
-            "ref": "26:144",
-            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
-            "verseEn": "So fear Allāh and obey me."
+            "ar": "مُفْسِدِينَ",
+            "en": "spreading corruption",
+            "ref": "26:183",
+            "verse": "وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+            "verseEn": "And do not deprive people of their due and do not commit abuse on earth, spreading corruption."
           },
           {
-            "ar": "أَسْأَلُكُمْ",
-            "en": "I ask you",
-            "ref": "26:145",
-            "verse": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ",
-            "verseEn": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+            "ar": "ٱلْعَذَابَ",
+            "en": "the punishment",
+            "ref": "26:201",
+            "verse": "لَا يُؤْمِنُونَ بِهِۦ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+            "verseEn": "They will not believe in it until they see the painful punishment."
           },
           {
-            "ar": "نَجَّيْنَاهُ",
-            "en": "We saved him",
-            "ref": "37:134",
-            "verse": "إِذْ نَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
-            "verseEn": "[So mention] when We saved him and his family, all,"
+            "ar": "يُوعَدُونَ",
+            "en": "promised",
+            "ref": "26:206",
+            "verse": "ثُمَّ جَآءَهُم مَّا كَانُوا۟ يُوعَدُونَ",
+            "verseEn": "And then there came to them that which they were promised?"
           },
           {
-            "ar": "فَكَذَّبُوهُ",
-            "en": "So they denied him",
-            "ref": "26:139",
-            "verse": "فَكَذَّبُوهُ فَأَهْلَكْنَـٰهُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
-            "verseEn": "And they denied him, so We destroyed them. Indeed in that is a sign, but most of them were not to be believers."
+            "ar": "ظَٰلِمِينَ",
+            "en": "unjust",
+            "ref": "26:209",
+            "verse": "ذِكْرَىٰ وَمَا كُنَّا ظَـٰلِمِينَ",
+            "verseEn": "As a reminder; and never have We been unjust."
           }
         ]
       },
       {
-        "name": "أَلْفَاظُ المُقَارَنَةِ وَالنِّسْبَةِ",
-        "nameEn": "Words expressing comparison, likeness or relative standing",
+        "name": "أَفْعَالٌ مُضَارِعَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Verbs in the imperfect tense (المضارع) in the Qur'an",
         "color": "purple",
         "items": [
           {
-            "ar": "سَوَآءٌ",
-            "en": "(It is) same",
-            "ref": "26:136",
-            "verse": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
-            "verseEn": "They said, \"It is all the same to us whether you advise or are not of the advisors."
+            "ar": "يَشْعُرُونَ",
+            "en": "perceive",
+            "ref": "26:202",
+            "verse": "فَيَأْتِيَهُم بَغْتَةًۭ وَهُمْ لَا يَشْعُرُونَ",
+            "verseEn": "And it will come to them suddenly while they perceive [it] not."
           },
           {
-            "ar": "مِّثْلُنَا",
-            "en": "like us",
-            "ref": "26:154",
-            "verse": "مَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
-            "verseEn": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\""
+            "ar": "يَسْتَعْجِلُونَ",
+            "en": "they wish to hasten",
+            "ref": "26:204",
+            "verse": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ",
+            "verseEn": "So for Our punishment are they impatient?"
           },
           {
-            "ar": "أَكْثَرُهُم",
-            "en": "most of them",
-            "ref": "26:158",
-            "verse": "فَأَخَذَهُمُ ٱلْعَذَابُ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
-            "verseEn": "And the punishment seized them. Indeed in that is a sign, but most of them were not to be believers."
+            "ar": "تَنَزَّلُ",
+            "en": "They descend",
+            "ref": "26:222",
+            "verse": "تَنَزَّلُ عَلَىٰ كُلِّ أَفَّاكٍ أَثِيمٍۢ",
+            "verseEn": "They descend upon every sinful liar."
           },
           {
-            "ar": "ٱلْأَوَّلِينَ",
-            "en": "the former (people)",
-            "ref": "37:168",
-            "verse": "لَوْ أَنَّ عِندَنَا ذِكْرًۭا مِّنَ ٱلْأَوَّلِينَ",
-            "verseEn": "\"If we had a message from [those of] the former peoples,"
+            "ar": "أُنَبِّئُكُمْ",
+            "en": "I inform you",
+            "ref": "26:221",
+            "verse": "هَلْ أُنَبِّئُكُمْ عَلَىٰ مَن تَنَزَّلُ ٱلشَّيَـٰطِينُ",
+            "verseEn": "Shall I inform you upon whom the devils descend?"
           }
         ]
       }
