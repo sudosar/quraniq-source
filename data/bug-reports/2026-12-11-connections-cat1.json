@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "game": "connections",
+  "category": 1,
+  "color": "yellow",
+  "difficulty": "easy",
+  "cycles": 3,
+  "attempts": 36,
+  "attempts_by_model": {
+    "Meta Spark 1.3 Contributor": 9,
+    "DeepSeek V4 Pro": 9,
+    "MiniMax M3": 9,
+    "Kimi K3": 9
+  },
+  "chain": [
+    "Meta Spark 1.3 Contributor",
+    "DeepSeek V4 Pro",
+    "MiniMax M3",
+    "Kimi K3"
+  ],
+  "last_violations": [
+    "Verse ref 3:45 reused (cooldown or already used in puzzle)",
+    "Verse ref 20:9 reused (cooldown or already used in puzzle)",
+    "Verse ref 21:51 reused (cooldown or already used in puzzle)",
+    "Verse ref 7:59 reused (cooldown or already used in puzzle)"
+  ],
+  "run_id": "48684924174",
+  "written_at_utc": "2026-12-11T01:57:56.856302Z"
+}
