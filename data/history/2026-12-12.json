@@ -1,0 +1,645 @@
+{
+  "harf": {
+    "word": "أسوة",
+    "display": "أُسْوَةٌ",
+    "hint": "An excellent model or pattern worth imitating",
+    "verseRef": "60:6",
+    "arabicVerse": "لَقَدْ كَانَ لَكُمْ فِيهِمْ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْـَٔاخِرَ ۚ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ",
+    "verse": "60:6 - There has certainly been for you in them an excellent pattern for anyone whose hope is in Allāh and the Last Day. And whoever turns away - then indeed, Allāh is the Free of need, the Praiseworthy."
+  },
+  "deduction": {
+    "title": "The Wind That Carried No Rain",
+    "intro": "In a land of towering strength and carved pride, a lone voice called for worship of One alone. Rejected and mocked by powerful leaders, this figure stood firm while dark clouds gathered — but those clouds carried no mercy, only a decisive end.",
+    "clues": [
+      "I was sent to a mighty and arrogant people who worshipped false gods.",
+      "I called my people to worship Allah alone and to seek forgiveness from Him.",
+      "My people mocked me, calling me foolish and a liar, and demanded my proof.",
+      "I declared that Allah is my Witness and I am free of what they associate with Him.",
+      "I told my people that no harm could touch me except by Allah's permission.",
+      "I and those who believed with me were saved by mercy, while a violent barren wind destroyed the deniers."
+    ],
+    "categories": {
+      "identity": {
+        "label": "Who Am I?",
+        "options": [
+          "Abu Lahab",
+          "Khidr, the Servant of Allah",
+          "Prophet Idris",
+          "Prophet Al-Yasa'",
+          "Prophet Hud"
+        ],
+        "answer": "Prophet Hud"
+      },
+      "trial": {
+        "label": "Trial/Event",
+        "options": [
+          "Building the Ark to survive the Great Flood",
+          "Being swallowed by a great fish in the sea",
+          "Calling the people of 'Ad to worship Allah alone and abandon idols",
+          "Being thrown into a fire for breaking idols",
+          "Interpreting dreams while imprisoned in Egypt"
+        ],
+        "answer": "Calling the people of 'Ad to worship Allah alone and abandon idols"
+      },
+      "location": {
+        "label": "Key Element",
+        "options": [
+          "A she-camel sent as a clear sign",
+          "A violent barren wind for seven nights and eight days",
+          "A calf fashioned from gold jewelry",
+          "Birds carrying stones of baked clay",
+          "A flood that covered the whole earth"
+        ],
+        "answer": "A violent barren wind for seven nights and eight days"
+      },
+      "outcome": {
+        "label": "Outcome",
+        "options": [
+          "I and the believers were saved by mercy while my people were cut off",
+          "I was turned into apes for violating the Sabbath",
+          "I was seized by a mighty blast at dawn",
+          "I was swallowed by the earth with my treasures",
+          "I was drowned with my army in the sea"
+        ],
+        "answer": "I and the believers were saved by mercy while my people were cut off"
+      }
+    },
+    "verseRef": "7:72",
+    "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+    "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+  },
+  "scramble": {
+    "verseRef": "31:5",
+    "reference": "Surah Luqman (31:5)",
+    "segments": [
+      "أُولَٰئِكَ عَلَىٰ",
+      "هُدًى مِّن",
+      "رَّبِّهِمْ",
+      "وَأُولَٰئِكَ هُمُ",
+      "الْمُفْلِحُونَ"
+    ],
+    "translations": [
+      "Those (are) on",
+      "guidance from",
+      "their Lord and those",
+      "[they]",
+      "(are) the successful"
+    ],
+    "hint": "Describes those guided by their Lord as the truly successful",
+    "arabic": "أُو۟لَـٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+    "words": [
+      "أُو۟لَـٰٓئِكَ عَلَىٰ",
+      "هُدًۭى مِّن",
+      "رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ",
+      "هُمُ",
+      "ٱلْمُفْلِحُونَ"
+    ],
+    "verseEn": "Those are on [right] guidance from their Lord, and it is those who are the successful."
+  },
+  "roothive": {
+    "center": "د",
+    "outer": [
+      "ه",
+      "ي",
+      "و",
+      "م",
+      "ت",
+      "ا"
+    ],
+    "root": {
+      "letters": "هدي",
+      "display": "ه د ي",
+      "translit": "h-d-y",
+      "meaning": "The core idea is leading someone gently toward what is right and good. From this grow meanings of giving direction and of accepting it to stay on the right path.",
+      "occurrences": 316,
+      "lemmaCount": 11
+    },
+    "words": [
+      {
+        "w": "ادم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آدَم",
+            "gloss": "adam",
+            "type": "proper noun",
+            "root": "أدم",
+            "count": 25,
+            "ref": "2:31",
+            "pos": 2,
+            "alt": [
+              "children of adam",
+              "adam disobeyed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَدَّ",
+            "gloss": "extend",
+            "type": "verb",
+            "root": "مدد",
+            "count": 10,
+            "ref": "17:20",
+            "pos": 2,
+            "form": 4
+          },
+          {
+            "lemma": "أَمَد",
+            "gloss": "distance",
+            "type": "noun",
+            "root": "أمد",
+            "count": 4,
+            "ref": "3:30",
+            "pos": 19,
+            "alt": [
+              "time",
+              "term"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَيَّدَ",
+            "gloss": "supports",
+            "type": "verb",
+            "root": "أيد",
+            "count": 9,
+            "ref": "3:13",
+            "pos": 20,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "دام",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دامُ",
+            "gloss": "as long as remain",
+            "type": "verb",
+            "root": "دوم",
+            "count": 7,
+            "ref": "11:107",
+            "pos": 4,
+            "alt": [
+              "as long as remains"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ديه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دِيَة",
+            "gloss": "blood money",
+            "type": "noun",
+            "root": "ودي",
+            "count": 2,
+            "ref": "4:92",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "مهد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَهْد",
+            "gloss": "bed",
+            "type": "noun",
+            "root": "مهد",
+            "count": 5,
+            "ref": "20:53",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "هاد",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "هاد",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 7,
+            "ref": "13:7",
+            "pos": 15
+          },
+          {
+            "lemma": "هادُ",
+            "gloss": "are jews",
+            "type": "verb",
+            "root": "هود",
+            "count": 11,
+            "ref": "2:62",
+            "pos": 5,
+            "alt": [
+              "were jews",
+              "became jews"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هدي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "هَدَى",
+            "gloss": "guide",
+            "type": "verb",
+            "root": "هدي",
+            "count": 144,
+            "ref": "2:142",
+            "pos": 16,
+            "alt": [
+              "guides",
+              "guided"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "هُدًى",
+            "gloss": "guidance",
+            "type": "noun",
+            "root": "هدي",
+            "count": 85,
+            "ref": "2:2",
+            "pos": 6,
+            "alt": [
+              "guide",
+              "as guidance"
+            ]
+          },
+          {
+            "lemma": "هَدْي",
+            "gloss": "offering",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "5:95",
+            "pos": 24
+          }
+        ]
+      },
+      {
+        "w": "هود",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هُود",
+            "gloss": "hud",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 10,
+            "ref": "2:111",
+            "pos": 8,
+            "alt": [
+              "jews",
+              "jew"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "واد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "واد",
+            "gloss": "valley",
+            "type": "noun",
+            "root": "ودي",
+            "count": 7,
+            "ref": "26:225",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "اهدي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَهْدَى",
+            "gloss": "better guided",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "4:51",
+            "pos": 16,
+            "alt": [
+              "best guided",
+              "better guide"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اييد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْيد",
+            "gloss": "possessor of strength",
+            "type": "noun",
+            "root": "أيد",
+            "count": 2,
+            "ref": "38:17",
+            "pos": 9,
+            "alt": [
+              "strength"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "دايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "دائِم",
+            "gloss": "everlasting",
+            "type": "active participle",
+            "root": "دوم",
+            "count": 2,
+            "ref": "13:35",
+            "pos": 11,
+            "alt": [
+              "constant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهاد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مِهاد",
+            "gloss": "resting place",
+            "type": "noun",
+            "root": "مهد",
+            "count": 7,
+            "ref": "7:41",
+            "pos": 4,
+            "alt": [
+              "bed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهتد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُهْتَد",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "57:26",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "موده",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوَدَّة",
+            "gloss": "love",
+            "type": "noun",
+            "root": "ودد",
+            "count": 8,
+            "ref": "4:73",
+            "pos": 12,
+            "alt": [
+              "any affection",
+              "affection"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هادي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هادِي",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "7:186",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "هديه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هَدِيَّة",
+            "gloss": "gift",
+            "type": "noun",
+            "root": "هدي",
+            "count": 2,
+            "ref": "27:35",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ودود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "وَدُود",
+            "gloss": "most loving",
+            "type": "adjective",
+            "root": "ودد",
+            "count": 2,
+            "ref": "11:90",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "يهود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَهُود",
+            "gloss": "jew",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 9,
+            "ref": "3:67",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهتدي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اهْتَدَى",
+            "gloss": "guided",
+            "type": "verb",
+            "root": "هدي",
+            "count": 40,
+            "ref": "10:35",
+            "pos": 22,
+            "alt": [
+              "is guided",
+              "accepts guidance"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "اوتاد",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَوْتاد",
+            "gloss": "pegs",
+            "type": "noun",
+            "root": "وتد",
+            "count": 3,
+            "ref": "78:7",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اوديه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَوْدِيَة",
+            "gloss": "valleys",
+            "type": "noun",
+            "root": "ودي",
+            "count": 2,
+            "ref": "13:17",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مايده",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مائِدَة",
+            "gloss": "table spread",
+            "type": "noun",
+            "root": "ميد",
+            "count": 2,
+            "ref": "5:112",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "ممدود",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَمْدُود",
+            "gloss": "extensive",
+            "type": "passive participle",
+            "root": "مدد",
+            "count": 2,
+            "ref": "56:30",
+            "pos": 2,
+            "alt": [
+              "extended"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهتدي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُهْتَدي",
+            "gloss": "guided-ones",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 17,
+            "ref": "2:16",
+            "pos": 11,
+            "alt": [
+              "rightly guided",
+              "guided"
+            ]
+          },
+          {
+            "lemma": "مُهْتَدِي",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 1,
+            "ref": "7:178",
+            "pos": 5
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 64,
+    "featuredRoot": "هدي"
+  }
+}
