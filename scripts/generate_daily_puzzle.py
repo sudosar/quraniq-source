@@ -432,7 +432,7 @@ def load_history(exclude_date=None):
                     if item.get("ref"):
                         if fdate >= cutoff_connections:
                             history["connections"]["verses"].add(item["ref"])
-                        history["all_verses"].add(item["ref"])
+                            history["all_verses"].add(item["ref"])
                     if item.get("ar"):
                         ar = item["ar"]
                         history["connections"]["words"].add(ar)
