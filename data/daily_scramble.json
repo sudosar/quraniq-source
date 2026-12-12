@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "puzzle": {
-    "verseRef": "11:41",
-    "reference": "Surah Hud (11:41)",
+    "verseRef": "31:5",
+    "reference": "Surah Luqman (31:5)",
     "segments": [
-      "وقال اركبوا",
-      "فيها بسم الله",
-      "مجراها ومرساها",
-      "إن ربي",
-      "لغفور رحيم"
+      "أُولَٰئِكَ عَلَىٰ",
+      "هُدًى مِّن",
+      "رَّبِّهِمْ",
+      "وَأُولَٰئِكَ هُمُ",
+      "الْمُفْلِحُونَ"
     ],
     "translations": [
-      "And he said Embark in it",
-      "in the name of Allah",
-      "(is) its course and its anchorage",
-      "Indeed my Lord",
-      "(is) certainly Oft-Forgiving Most Merciful"
+      "Those (are) on",
+      "guidance from",
+      "their Lord and those",
+      "[they]",
+      "(are) the successful"
     ],
-    "hint": "Prophet Nuh's words when boarding the Ark invoking Allah's name",
-    "arabic": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌۭ رَّحِيمٌۭ",
+    "hint": "Describes those guided by their Lord as the truly successful",
+    "arabic": "أُو۟لَـٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
     "words": [
-      "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا",
-      "بِسْمِ ٱللَّهِ",
-      "مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ",
-      "إِنَّ رَبِّى",
-      "لَغَفُورٌۭ رَّحِيمٌۭ"
+      "أُو۟لَـٰٓئِكَ عَلَىٰ",
+      "هُدًۭى مِّن",
+      "رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ",
+      "هُمُ",
+      "ٱلْمُفْلِحُونَ"
     ],
-    "verseEn": "And [Noah] said, \"Embark therein; in the name of Allāh [are] its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.\""
+    "verseEn": "Those are on [right] guidance from their Lord, and it is those who are the successful."
   },
   "generated": true,
   "model": "auto (chain)"

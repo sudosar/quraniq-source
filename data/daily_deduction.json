@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "puzzle": {
-    "title": "The Valley of Two Gardens",
-    "intro": "Imagine entering a valley blessed with abundance on every side, where provision flows without hardship and gratitude is the only price asked. This is the story of a prosperous community given two lush gardens as a sign of divine favor, yet tested by ingratitude and turning away.",
+    "title": "The Wind That Carried No Rain",
+    "intro": "In a land of towering strength and carved pride, a lone voice called for worship of One alone. Rejected and mocked by powerful leaders, this figure stood firm while dark clouds gathered — but those clouds carried no mercy, only a decisive end.",
     "clues": [
-      "We were a community given a clear sign in our dwelling place.",
-      "We lived between two gardens, one on our right and one on our left.",
-      "We were told to eat from the provision of our Lord and be grateful to Him.",
-      "We were blessed with a good land and a Most Forgiving Lord.",
-      "We turned away, so the flood of the dam was sent against us.",
-      "We had our two gardens replaced with gardens of bitter fruit, tamarisks, and sparse lote trees."
+      "I was sent to a mighty and arrogant people who worshipped false gods.",
+      "I called my people to worship Allah alone and to seek forgiveness from Him.",
+      "My people mocked me, calling me foolish and a liar, and demanded my proof.",
+      "I declared that Allah is my Witness and I am free of what they associate with Him.",
+      "I told my people that no harm could touch me except by Allah's permission.",
+      "I and those who believed with me were saved by mercy, while a violent barren wind destroyed the deniers."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The People of Yunus",
-          "The People of Tubba",
-          "The Companions of Ar-Rass",
-          "The People of Saba",
-          "The People of Madyan"
+          "Abu Lahab",
+          "Khidr, the Servant of Allah",
+          "Prophet Idris",
+          "Prophet Al-Yasa'",
+          "Prophet Hud"
         ],
-        "answer": "The People of Saba"
+        "answer": "Prophet Hud"
       },
       "trial": {
-        "label": "Trial / Event",
+        "label": "Trial/Event",
         "options": [
-          "The mighty earthquake that seized us at dawn",
-          "The thunderous blast that left us lifeless in our homes",
-          "Drowning in the sea while pursuing the believers",
-          "Stones of baked clay rained down upon us",
-          "The flood of the dam sent after turning away"
+          "Building the Ark to survive the Great Flood",
+          "Being swallowed by a great fish in the sea",
+          "Calling the people of 'Ad to worship Allah alone and abandon idols",
+          "Being thrown into a fire for breaking idols",
+          "Interpreting dreams while imprisoned in Egypt"
         ],
-        "answer": "The flood of the dam sent after turning away"
+        "answer": "Calling the people of 'Ad to worship Allah alone and abandon idols"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "The two gardens on the right and the left",
-          "A wooden ark built under divine watch",
-          "Lofty pillars unmatched in the lands",
-          "A golden calf that lowed",
-          "Houses carved into the mountains"
+          "A she-camel sent as a clear sign",
+          "A violent barren wind for seven nights and eight days",
+          "A calf fashioned from gold jewelry",
+          "Birds carrying stones of baked clay",
+          "A flood that covered the whole earth"
         ],
-        "answer": "The two gardens on the right and the left"
+        "answer": "A violent barren wind for seven nights and eight days"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "We were transformed into apes for breaking the Sabbath",
-          "We were saved through the parting of the sea",
-          "Our gardens were replaced with bitter fruit, tamarisks and few lote trees",
-          "An army of birds pelted our army with stones",
-          "We were made to sleep in a cave for many years"
+          "I and the believers were saved by mercy while my people were cut off",
+          "I was turned into apes for violating the Sabbath",
+          "I was seized by a mighty blast at dawn",
+          "I was swallowed by the earth with my treasures",
+          "I was drowned with my army in the sea"
         ],
-        "answer": "Our gardens were replaced with bitter fruit, tamarisks and few lote trees"
+        "answer": "I and the believers were saved by mercy while my people were cut off"
       }
     },
-    "verseRef": "34:16",
-    "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
-    "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+    "verseRef": "7:72",
+    "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+    "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
   },
   "generated": true,
   "model": "auto (chain)"

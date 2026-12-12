@@ -1,652 +1,550 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "puzzle": {
-    "center": "ا",
+    "center": "د",
     "outer": [
-      "و",
-      "ت",
+      "ه",
       "ي",
+      "و",
       "م",
-      "س",
-      "ن"
+      "ت",
+      "ا"
     ],
     "root": {
-      "letters": "انس",
-      "display": "ا ن س",
-      "translit": "ʾ-n-s",
-      "meaning": "The core idea is warm familiarity and living together without fear. That is why it gives words for people as social beings and also for noticing a presence or seeking welcome before entering.",
-      "occurrences": 338,
-      "lemmaCount": 7
+      "letters": "هدي",
+      "display": "ه د ي",
+      "translit": "h-d-y",
+      "meaning": "The core idea is leading someone gently toward what is right and good. From this grow meanings of giving direction and of accepting it to stay on the right path.",
+      "occurrences": 316,
+      "lemmaCount": 11
     },
     "words": [
       {
-        "w": "اتم",
+        "w": "ادم",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَتَمَّ",
-            "gloss": "perfect",
-            "type": "verb",
-            "root": "تمم",
-            "count": 16,
-            "ref": "2:233",
-            "pos": 9,
+            "lemma": "آدَم",
+            "gloss": "adam",
+            "type": "proper noun",
+            "root": "أدم",
+            "count": 25,
+            "ref": "2:31",
+            "pos": 2,
             "alt": [
-              "complete",
-              "completes"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اتي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "آتَى",
-            "gloss": "was given",
-            "type": "verb",
-            "root": "أتي",
-            "count": 271,
-            "ref": "2:136",
-            "pos": 16,
-            "alt": [
-              "is given",
-              "has been given"
-            ],
-            "form": 4
-          },
-          {
-            "lemma": "أَتَى",
-            "gloss": "comes",
-            "type": "verb",
-            "root": "أتي",
-            "count": 264,
-            "ref": "2:106",
-            "pos": 7,
-            "alt": [
-              "come",
-              "bring"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "آتِي",
-            "gloss": "come",
-            "type": "active participle",
-            "root": "أتي",
-            "count": 9,
-            "ref": "19:93",
-            "pos": 8,
-            "alt": [
-              "coming"
+              "children of adam",
+              "adam disobeyed"
             ]
           }
         ]
       },
       {
-        "w": "اسس",
+        "w": "امد",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَسَّسَ",
-            "gloss": "founded",
+            "lemma": "أَمَدَّ",
+            "gloss": "extend",
             "type": "verb",
-            "root": "أسس",
-            "count": 3,
-            "ref": "9:108",
-            "pos": 6,
+            "root": "مدد",
+            "count": 10,
+            "ref": "17:20",
+            "pos": 2,
+            "form": 4
+          },
+          {
+            "lemma": "أَمَد",
+            "gloss": "distance",
+            "type": "noun",
+            "root": "أمد",
+            "count": 4,
+            "ref": "3:30",
+            "pos": 19,
+            "alt": [
+              "time",
+              "term"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَيَّدَ",
+            "gloss": "supports",
+            "type": "verb",
+            "root": "أيد",
+            "count": 9,
+            "ref": "3:13",
+            "pos": 20,
             "form": 2
           }
         ]
       },
       {
-        "w": "اسم",
+        "w": "دام",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "اسْم",
-            "gloss": "name",
-            "type": "noun",
-            "root": "سمو",
-            "count": 39,
-            "ref": "5:4",
-            "pos": 23,
-            "alt": [
-              "names",
-              "name of allah"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امن",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "آمَنَ",
-            "gloss": "believe",
+            "lemma": "دامُ",
+            "gloss": "as long as remain",
             "type": "verb",
-            "root": "أمن",
-            "count": 537,
-            "ref": "2:13",
-            "pos": 6,
-            "alt": [
-              "believed",
-              "believes"
-            ],
-            "form": 4
-          },
-          {
-            "lemma": "أَمِنَ",
-            "gloss": "entrusts",
-            "type": "verb",
-            "root": "أمن",
-            "count": 20,
-            "ref": "2:283",
-            "pos": 11,
-            "alt": [
-              "feel secure"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "آمِن",
-            "gloss": "secure",
-            "type": "active participle",
-            "root": "أمن",
-            "count": 16,
-            "ref": "2:126",
-            "pos": 8,
-            "alt": [
-              "safe",
-              "safely"
-            ]
-          },
-          {
-            "lemma": "أَمْن",
-            "gloss": "security",
-            "type": "noun",
-            "root": "أمن",
-            "count": 5,
-            "ref": "24:55",
-            "pos": 26
-          }
-        ]
-      },
-      {
-        "w": "امي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أُمِّيّ",
-            "gloss": "unlettered ones",
-            "type": "noun",
-            "root": "أمم",
-            "count": 6,
-            "ref": "2:78",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "انس",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "إِنس",
-            "gloss": "any man",
-            "type": "noun",
-            "root": "أنس",
-            "count": 18,
-            "ref": "55:39",
-            "pos": 6
-          },
-          {
-            "lemma": "آنَسَ",
-            "gloss": "saw",
-            "type": "verb",
-            "root": "أنس",
-            "count": 5,
-            "ref": "28:29",
-            "pos": 7,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اوي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "آوَى",
-            "gloss": "took",
-            "type": "verb",
-            "root": "أوي",
-            "count": 9,
-            "ref": "12:69",
-            "pos": 5,
-            "form": 4
-          },
-          {
-            "lemma": "أَوَى",
-            "gloss": "could take refuge",
-            "type": "verb",
-            "root": "أوي",
-            "count": 5,
-            "ref": "11:80",
-            "pos": 8,
-            "alt": [
-              "retreated"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "مات",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "ماتَ",
-            "gloss": "die",
-            "type": "verb",
-            "root": "موت",
-            "count": 39,
-            "ref": "3:144",
-            "pos": 11,
-            "alt": [
-              "dies",
-              "died"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "ناس",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "ناس",
-            "gloss": "mankind",
-            "type": "noun",
-            "root": "أنس",
-            "count": 241,
-            "ref": "2:8",
-            "pos": 2,
-            "alt": [
-              "people",
-              "men"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اسوا",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَسْوَأ",
-            "gloss": "worst",
-            "type": "noun",
-            "root": "سوأ",
-            "count": 2,
-            "ref": "39:35",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "امات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَماتَ",
-            "gloss": "causes death",
-            "type": "verb",
-            "root": "موت",
-            "count": 21,
-            "ref": "53:44",
-            "pos": 3,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "امام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "إِمام",
-            "gloss": "leaders",
-            "type": "noun",
-            "root": "أمم",
-            "count": 12,
-            "ref": "2:124",
-            "pos": 11,
-            "alt": [
-              "leader",
-              "guide"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَمِين",
-            "gloss": "trustworthy",
-            "type": "adjective",
-            "root": "أمن",
-            "count": 14,
-            "ref": "7:68",
-            "pos": 7,
-            "alt": [
-              "trusted",
-              "secure"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "انسي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "إِنسِيّ",
-            "gloss": "human being",
-            "type": "noun",
-            "root": "أنس",
-            "count": 1,
-            "ref": "19:26",
-            "pos": 18
-          },
-          {
-            "lemma": "أَنسَى",
-            "gloss": "made them forget",
-            "type": "verb",
-            "root": "نسي",
+            "root": "دوم",
             "count": 7,
-            "ref": "2:106",
-            "pos": 6,
+            "ref": "11:107",
+            "pos": 4,
             "alt": [
-              "cause it to be forgotten",
-              "causes you to forget"
+              "as long as remains"
             ],
-            "form": 4
+            "form": 1
           }
         ]
       },
       {
-        "w": "ايمن",
+        "w": "ديه",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "أَيْمَن",
-            "gloss": "right",
-            "type": "adjective",
-            "root": "يمن",
-            "count": 3,
-            "ref": "19:52",
+            "lemma": "دِيَة",
+            "gloss": "blood money",
+            "type": "noun",
+            "root": "ودي",
+            "count": 2,
+            "ref": "4:92",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "مهد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَهْد",
+            "gloss": "bed",
+            "type": "noun",
+            "root": "مهد",
+            "count": 5,
+            "ref": "20:53",
             "pos": 5
           }
         ]
       },
       {
-        "w": "سيما",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "سِيما",
-            "gloss": "marks",
-            "type": "noun",
-            "root": "سوم",
-            "count": 6,
-            "ref": "2:273",
-            "pos": 18,
-            "alt": [
-              "mark"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ماوي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَأْوَى",
-            "gloss": "abode",
-            "type": "noun",
-            "root": "أوي",
-            "count": 22,
-            "ref": "3:151",
-            "pos": 15,
-            "alt": [
-              "refuge"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ممات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَمات",
-            "gloss": "dying",
-            "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "6:162",
-            "pos": 6,
-            "alt": [
-              "death"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "منام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَنام",
-            "gloss": "dream",
-            "type": "noun",
-            "root": "نوم",
-            "count": 4,
-            "ref": "8:43",
-            "pos": 5,
-            "alt": [
-              "sleep"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نايم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "نائِم",
-            "gloss": "asleep",
-            "type": "active participle",
-            "root": "نوم",
-            "count": 2,
-            "ref": "7:97",
-            "pos": 9,
-            "alt": [
-              "were asleep"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "استوي",
-        "family": false,
+        "w": "هاد",
+        "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "اسْتَوَى",
-            "gloss": "equal",
+            "lemma": "هاد",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 7,
+            "ref": "13:7",
+            "pos": 15
+          },
+          {
+            "lemma": "هادُ",
+            "gloss": "are jews",
             "type": "verb",
-            "root": "سوي",
-            "count": 35,
-            "ref": "2:29",
-            "pos": 10,
+            "root": "هود",
+            "count": 11,
+            "ref": "2:62",
+            "pos": 5,
             "alt": [
-              "established",
-              "established himself"
+              "were jews",
+              "became jews"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هدي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "هَدَى",
+            "gloss": "guide",
+            "type": "verb",
+            "root": "هدي",
+            "count": 144,
+            "ref": "2:142",
+            "pos": 16,
+            "alt": [
+              "guides",
+              "guided"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "هُدًى",
+            "gloss": "guidance",
+            "type": "noun",
+            "root": "هدي",
+            "count": 85,
+            "ref": "2:2",
+            "pos": 6,
+            "alt": [
+              "guide",
+              "as guidance"
+            ]
+          },
+          {
+            "lemma": "هَدْي",
+            "gloss": "offering",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "5:95",
+            "pos": 24
+          }
+        ]
+      },
+      {
+        "w": "هود",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هُود",
+            "gloss": "hud",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 10,
+            "ref": "2:111",
+            "pos": 8,
+            "alt": [
+              "jews",
+              "jew"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "واد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "واد",
+            "gloss": "valley",
+            "type": "noun",
+            "root": "ودي",
+            "count": 7,
+            "ref": "26:225",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "اهدي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَهْدَى",
+            "gloss": "better guided",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "4:51",
+            "pos": 16,
+            "alt": [
+              "best guided",
+              "better guide"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اييد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْيد",
+            "gloss": "possessor of strength",
+            "type": "noun",
+            "root": "أيد",
+            "count": 2,
+            "ref": "38:17",
+            "pos": 9,
+            "alt": [
+              "strength"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "دايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "دائِم",
+            "gloss": "everlasting",
+            "type": "active participle",
+            "root": "دوم",
+            "count": 2,
+            "ref": "13:35",
+            "pos": 11,
+            "alt": [
+              "constant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهاد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مِهاد",
+            "gloss": "resting place",
+            "type": "noun",
+            "root": "مهد",
+            "count": 7,
+            "ref": "7:41",
+            "pos": 4,
+            "alt": [
+              "bed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهتد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُهْتَد",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "57:26",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "موده",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوَدَّة",
+            "gloss": "love",
+            "type": "noun",
+            "root": "ودد",
+            "count": 8,
+            "ref": "4:73",
+            "pos": 12,
+            "alt": [
+              "any affection",
+              "affection"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هادي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هادِي",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "7:186",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "هديه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هَدِيَّة",
+            "gloss": "gift",
+            "type": "noun",
+            "root": "هدي",
+            "count": 2,
+            "ref": "27:35",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ودود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "وَدُود",
+            "gloss": "most loving",
+            "type": "adjective",
+            "root": "ودد",
+            "count": 2,
+            "ref": "11:90",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "يهود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَهُود",
+            "gloss": "jew",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 9,
+            "ref": "3:67",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهتدي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اهْتَدَى",
+            "gloss": "guided",
+            "type": "verb",
+            "root": "هدي",
+            "count": 40,
+            "ref": "10:35",
+            "pos": 22,
+            "alt": [
+              "is guided",
+              "accepts guidance"
             ],
             "form": 8
           }
         ]
       },
       {
-        "w": "امانت",
+        "w": "اوتاد",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "أَمانَت",
-            "gloss": "trust",
+            "lemma": "أَوْتاد",
+            "gloss": "pegs",
             "type": "noun",
-            "root": "أمن",
-            "count": 2,
-            "ref": "2:283",
-            "pos": 17
+            "root": "وتد",
+            "count": 3,
+            "ref": "78:7",
+            "pos": 2
           }
         ]
       },
       {
-        "w": "امنيت",
+        "w": "اوديه",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "أُمْنِيَّت",
-            "gloss": "wishful thinking",
+            "lemma": "أَوْدِيَة",
+            "gloss": "valleys",
             "type": "noun",
-            "root": "مني",
-            "count": 6,
-            "ref": "2:78",
-            "pos": 7,
+            "root": "ودي",
+            "count": 2,
+            "ref": "13:17",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مايده",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مائِدَة",
+            "gloss": "table spread",
+            "type": "noun",
+            "root": "ميد",
+            "count": 2,
+            "ref": "5:112",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "ممدود",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَمْدُود",
+            "gloss": "extensive",
+            "type": "passive participle",
+            "root": "مدد",
+            "count": 2,
+            "ref": "56:30",
+            "pos": 2,
             "alt": [
-              "desire"
+              "extended"
             ]
           }
         ]
       },
       {
-        "w": "انسان",
+        "w": "مهتدي",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "إِنسان",
-            "gloss": "people",
-            "type": "noun",
-            "root": "أنس",
-            "count": 71,
-            "ref": "2:60",
-            "pos": 17,
-            "alt": [
-              "man",
-              "human beings"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ايمان",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "إِيمان",
-            "gloss": "faith",
-            "type": "verbal noun",
-            "root": "أمن",
-            "count": 45,
-            "ref": "3:173",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "استياس",
-        "family": false,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "اسْتَيْأَسَ",
-            "gloss": "gave up hope",
-            "type": "verb",
-            "root": "يأس",
-            "count": 2,
-            "ref": "12:110",
-            "pos": 3,
-            "form": 10
-          }
-        ]
-      },
-      {
-        "w": "مستانس",
-        "family": true,
-        "points": 6,
-        "senses": [
-          {
-            "lemma": "مُسْتَأْنِس",
-            "gloss": "seeking to remain",
+            "lemma": "مُهْتَدي",
+            "gloss": "guided-ones",
             "type": "active participle",
-            "root": "أنس",
+            "root": "هدي",
+            "count": 17,
+            "ref": "2:16",
+            "pos": 11,
+            "alt": [
+              "rightly guided",
+              "guided"
+            ]
+          },
+          {
+            "lemma": "مُهْتَدِي",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
             "count": 1,
-            "ref": "33:53",
-            "pos": 25
+            "ref": "7:178",
+            "pos": 5
           }
         ]
       }
     ],
-    "otherFamily": [
-      {
-        "lemma": "تَسْتَأْنِسُ",
-        "gloss": "have asked permission",
-        "type": "verb",
-        "root": "أنس",
-        "count": 1,
-        "ref": "24:27",
-        "pos": 10,
-        "form": 10
-      }
-    ],
-    "maxScore": 65,
-    "featuredRoot": "أنس"
+    "otherFamily": [],
+    "maxScore": 64,
+    "featuredRoot": "هدي"
   },
   "generated": true,
   "model": "auto (chain)"

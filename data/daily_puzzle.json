@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "puzzle": {
     "categories": [
       {
-        "name": "جَمَاعَاتٌ بَشَرِيَّةٌ",
-        "nameEn": "Human groups and collectives",
+        "name": "حَيَوَانَاتٌ ذُكِرَتْ فِي الْقُرْآنِ",
+        "nameEn": "Animals mentioned in the Qur'an",
         "color": "yellow",
         "items": [
           {
-            "ar": "ٱلذُّكْرَانَ",
-            "en": "the males",
-            "ref": "26:165",
-            "verse": "أَتَأْتُونَ ٱلذُّكْرَانَ مِنَ ٱلْعَـٰلَمِينَ",
-            "verseEn": "Do you approach males among the worlds"
+            "ar": "نَاقَةٌ",
+            "en": "(is) a she-camel",
+            "ref": "7:73",
+            "verse": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًۭا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌۭ مِّن رَّبِّكُمْ ۖ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةًۭ ۖ فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوٓءٍۢ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌۭ",
+            "verseEn": "And to the Thamūd [We sent] their brother Ṣāliḥ. He said, \"O my people, worship Allāh; you have no deity other than Him. There has come to you clear evidence from your Lord. This is the she-camel of Allāh [sent] to you as a sign. So leave her to eat within Allāh's land and do not touch her with harm, lest there seize you a painful punishment."
           },
           {
-            "ar": "أَهْلِى",
-            "en": "and my family",
-            "ref": "26:169",
-            "verse": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
-            "verseEn": "My Lord, save me and my family from [the consequence of] what they do.\""
+            "ar": "الْخَيْلَ",
+            "en": "And horses",
+            "ref": "16:8",
+            "verse": "وَٱلْخَيْلَ وَٱلْبِغَالَ وَٱلْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةًۭ ۚ وَيَخْلُقُ مَا لَا تَعْلَمُونَ",
+            "verseEn": "And [He created] the horses, mules and donkeys for you to ride and [as] adornment. And He creates that which you do not know."
           },
           {
-            "ar": "ٱلْبَنَاتِ",
-            "en": "[the] daughters",
-            "ref": "37:153",
-            "verse": "أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ",
-            "verseEn": "Has He chosen daughters over sons?"
+            "ar": "الْهُدْهُدَ",
+            "en": "the hoopoe",
+            "ref": "27:20",
+            "verse": "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ أَمْ كَانَ مِنَ ٱلْغَآئِبِينَ",
+            "verseEn": "And he took attendance of the birds and said, \"Why do I not see the hoopoe - or is he among the absent?"
           },
           {
-            "ar": "ٱلْمَنصُورُونَ",
-            "en": "(would be) the victorious",
-            "ref": "37:172",
-            "verse": "إِنَّهُمْ لَهُمُ ٱلْمَنصُورُونَ",
-            "verseEn": "[That] indeed, they would be those given victory"
+            "ar": "كَلْبُهُم",
+            "en": "while their dog",
+            "ref": "18:18",
+            "verse": "وَتَحْسَبُهُمْ أَيْقَاظًۭا وَهُمْ رُقُودٌۭ ۚ وَنُقَلِّبُهُمْ ذَاتَ ٱلْيَمِينِ وَذَاتَ ٱلشِّمَالِ ۖ وَكَلْبُهُم بَـٰسِطٌۭ ذِرَاعَيْهِ بِٱلْوَصِيدِ ۚ لَوِ ٱطَّلَعْتَ عَلَيْهِمْ لَوَلَّيْتَ مِنْهُمْ فِرَارًۭا وَلَمُلِئْتَ مِنْهُمْ رُعْبًۭا",
+            "verseEn": "And you would think them awake, while they were asleep. And We turned them to the right and to the left, while their dog stretched his forelegs at the entrance. If you had looked at them, you would have turned from them in flight and been filled by them with terror."
           }
         ]
       },
       {
-        "name": "الرَّسَالَةُ وَالتَّصْدِيقُ وَالتَّكْذِيبُ",
-        "nameEn": "Messengers, signs and responses to truth",
+        "name": "أَنْبِيَاءُ مَذْكُورُونَ فِي الْقُرْآنِ",
+        "nameEn": "Prophets named in the Qur'an",
         "color": "green",
         "items": [
           {
-            "ar": "رَسُولٌ",
-            "en": "a Messenger",
-            "ref": "26:178",
-            "verse": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ",
-            "verseEn": "Indeed, I am to you a trustworthy messenger."
+            "ar": "إِبْرَاهِيمُ",
+            "en": "Ibrahim",
+            "ref": "6:74",
+            "verse": "۞ وَإِذْ قَالَ إِبْرَٰهِيمُ لِأَبِيهِ ءَازَرَ أَتَتَّخِذُ أَصْنَامًا ءَالِهَةً ۖ إِنِّىٓ أَرَىٰكَ وَقَوْمَكَ فِى ضَلَـٰلٍۢ مُّبِينٍۢ",
+            "verseEn": "And [mention, O Muḥammad], when Abraham said to his father Āzar, \"Do you take idols as deities? Indeed, I see you and your people to be in manifest error.\""
           },
           {
-            "ar": "ٱلْكَٰذِبِينَ",
-            "en": "the liars",
-            "ref": "26:186",
-            "verse": "وَمَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا وَإِن نَّظُنُّكَ لَمِنَ ٱلْكَـٰذِبِينَ",
-            "verseEn": "You are but a man like ourselves, and indeed, we think you are among the liars."
+            "ar": "مُوسَىٰ",
+            "en": "O Musa",
+            "ref": "20:19",
+            "verse": "قَالَ أَلْقِهَا يَـٰمُوسَىٰ",
+            "verseEn": "[Allāh] said, \"Throw it down, O Moses.\""
           },
           {
-            "ar": "ءَايَةً",
-            "en": "a sign",
-            "ref": "26:197",
-            "verse": "أَوَلَمْ يَكُن لَّهُمْ ءَايَةً أَن يَعْلَمَهُۥ عُلَمَـٰٓؤُا۟ بَنِىٓ إِسْرَٰٓءِيلَ",
-            "verseEn": "And has it not been a sign to them that it is recognized by the scholars of the Children of Israel?"
+            "ar": "بِعِيسَى",
+            "en": "Isa",
+            "ref": "5:46",
+            "verse": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَـٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَـٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+            "verseEn": "And We sent, following in their footsteps, Jesus, the son of Mary, confirming that which came before him in the Torah; and We gave him the Gospel, in which was guidance and light and confirming that which preceded it of the Torah as guidance and instruction for the righteous."
           },
           {
-            "ar": "مُؤْمِنِينَ",
-            "en": "(be) believers",
-            "ref": "26:199",
-            "verse": "فَقَرَأَهُۥ عَلَيْهِم مَّا كَانُوا۟ بِهِۦ مُؤْمِنِينَ",
-            "verseEn": "And he had recited it to them [perfectly], they would [still] not have been believers in it."
+            "ar": "وَيَعْقُوبَ",
+            "en": "and Yaqub",
+            "ref": "19:49",
+            "verse": "فَلَمَّا ٱعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ وَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۖ وَكُلًّۭا جَعَلْنَا نَبِيًّۭا",
+            "verseEn": "So when he had left them and those they worshipped other than Allāh, We gave him Isaac and Jacob, and each [of them] We made a prophet."
           }
         ]
       },
       {
-        "name": "الظُّلْمُ وَوَعِيدُ الْعَذَابِ",
-        "nameEn": "Terms of wrongdoing and its promised punishment",
+        "name": "أَعْدَادٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Numbers mentioned in the Qur'an",
         "color": "blue",
         "items": [
           {
-            "ar": "مُفْسِدِينَ",
-            "en": "spreading corruption",
-            "ref": "26:183",
-            "verse": "وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
-            "verseEn": "And do not deprive people of their due and do not commit abuse on earth, spreading corruption."
+            "ar": "سَبْعَ",
+            "en": "seven",
+            "ref": "2:29",
+            "verse": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًۭا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَـٰوَٰتٍۢ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+            "verseEn": "It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things."
           },
           {
-            "ar": "ٱلْعَذَابَ",
-            "en": "the punishment",
-            "ref": "26:201",
-            "verse": "لَا يُؤْمِنُونَ بِهِۦ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
-            "verseEn": "They will not believe in it until they see the painful punishment."
+            "ar": "ثَمَانِيَةَ",
+            "en": "and eight",
+            "ref": "69:7",
+            "verse": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًۭا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ",
+            "verseEn": "Which He [i.e., Allāh] imposed upon them for seven nights and eight days in succession, so you would see the people therein fallen as if they were hollow trunks of palm trees."
           },
           {
-            "ar": "يُوعَدُونَ",
-            "en": "promised",
-            "ref": "26:206",
-            "verse": "ثُمَّ جَآءَهُم مَّا كَانُوا۟ يُوعَدُونَ",
-            "verseEn": "And then there came to them that which they were promised?"
+            "ar": "بِأَرْبَعَةِ",
+            "en": "four",
+            "ref": "24:13",
+            "verse": "لَّوْلَا جَآءُو عَلَيْهِ بِأَرْبَعَةِ شُهَدَآءَ ۚ فَإِذْ لَمْ يَأْتُوا۟ بِٱلشُّهَدَآءِ فَأُو۟لَـٰٓئِكَ عِندَ ٱللَّهِ هُمُ ٱلْكَـٰذِبُونَ",
+            "verseEn": "Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allāh, who are the liars."
           },
           {
-            "ar": "ظَٰلِمِينَ",
-            "en": "unjust",
-            "ref": "26:209",
-            "verse": "ذِكْرَىٰ وَمَا كُنَّا ظَـٰلِمِينَ",
-            "verseEn": "As a reminder; and never have We been unjust."
+            "ar": "عَشْرًا",
+            "en": "ten",
+            "ref": "20:103",
+            "verse": "يَتَخَـٰفَتُونَ بَيْنَهُمْ إِن لَّبِثْتُمْ إِلَّا عَشْرًۭا",
+            "verseEn": "They will murmur among themselves, \"You remained not but ten [days in the world].\""
           }
         ]
       },
       {
-        "name": "أَفْعَالٌ مُضَارِعَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Verbs in the imperfect tense (المضارع) in the Qur'an",
+        "name": "الأَقَارِبُ وَأَفْرَادُ الأُسْرَةِ",
+        "nameEn": "Family members and relatives",
         "color": "purple",
         "items": [
           {
-            "ar": "يَشْعُرُونَ",
-            "en": "perceive",
-            "ref": "26:202",
-            "verse": "فَيَأْتِيَهُم بَغْتَةًۭ وَهُمْ لَا يَشْعُرُونَ",
-            "verseEn": "And it will come to them suddenly while they perceive [it] not."
+            "ar": "وَزَوْجُكَ",
+            "en": "and your wife",
+            "ref": "7:19",
+            "verse": "وَيَـٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَـٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّـٰلِمِينَ",
+            "verseEn": "And \"O Adam, dwell, you and your wife, in Paradise and eat from wherever you will but do not approach this tree, lest you be among the wrongdoers.\""
           },
           {
-            "ar": "يَسْتَعْجِلُونَ",
-            "en": "they wish to hasten",
-            "ref": "26:204",
-            "verse": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ",
-            "verseEn": "So for Our punishment are they impatient?"
+            "ar": "بَنَاتِي",
+            "en": "(are) my daughters",
+            "ref": "11:78",
+            "verse": "وَجَآءَهُۥ قَوْمُهُۥ يُهْرَعُونَ إِلَيْهِ وَمِن قَبْلُ كَانُوا۟ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ ۚ قَالَ يَـٰقَوْمِ هَـٰٓؤُلَآءِ بَنَاتِى هُنَّ أَطْهَرُ لَكُمْ ۖ فَٱتَّقُوا۟ ٱللَّهَ وَلَا تُخْزُونِ فِى ضَيْفِىٓ ۖ أَلَيْسَ مِنكُمْ رَجُلٌۭ رَّشِيدٌۭ",
+            "verseEn": "And his people came hastening to him, and before [this] they had been doing evil deeds. He said, \"O my people, these are my daughters; they are purer for you. So fear Allāh and do not disgrace me concerning my guests. Is there not among you a man of reason?\""
           },
           {
-            "ar": "تَنَزَّلُ",
-            "en": "They descend",
-            "ref": "26:222",
-            "verse": "تَنَزَّلُ عَلَىٰ كُلِّ أَفَّاكٍ أَثِيمٍۢ",
-            "verseEn": "They descend upon every sinful liar."
+            "ar": "إِخْوَةٌ",
+            "en": "brothers and sisters",
+            "ref": "4:11",
+            "verse": "يُوصِيكُمُ ٱللَّهُ فِىٓ أَوْلَـٰدِكُمْ ۖ لِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۚ فَإِن كُنَّ نِسَآءًۭ فَوْقَ ٱثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ ۖ وَإِن كَانَتْ وَٰحِدَةًۭ فَلَهَا ٱلنِّصْفُ ۚ وَلِأَبَوَيْهِ لِكُلِّ وَٰحِدٍۢ مِّنْهُمَا ٱلسُّدُسُ مِمَّا تَرَكَ إِن كَانَ لَهُۥ وَلَدٌۭ ۚ فَإِن لَّمْ يَكُن لَّهُۥ وَلَدٌۭ وَوَرِثَهُۥٓ أَبَوَاهُ فَلِأُمِّهِ ٱلثُّلُثُ ۚ فَإِن كَانَ لَهُۥٓ إِخْوَةٌۭ فَلِأُمِّهِ ٱلسُّدُسُ ۚ مِنۢ بَعْدِ وَصِيَّةٍۢ يُوصِى بِهَآ أَوْ دَيْنٍ ۗ ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ لَا تَدْرُونَ أَيُّهُمْ أَقْرَبُ لَكُمْ نَفْعًۭا ۚ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًۭا",
+            "verseEn": "Allāh instructs you concerning your children [i.e., their portions of inheritance]: for the male, what is equal to the share of two females. But if there are [only] daughters, two or more, for them is two thirds of one's estate. And if there is only one, for her is half. And for one's parents, to each one of them is a sixth of his estate if he left children. But if he had no children and the parents [alone] inherit from him, then for his mother is one third. And if he had brothers [and/or sisters], for his mother is a sixth, after any bequest he [may have] made or debt. Your parents or your children - you know not which of them are nearest to you in benefit. [These shares are] an obligation [imposed] by Allāh. Indeed, Allāh is ever Knowing and Wise."
           },
           {
-            "ar": "أُنَبِّئُكُمْ",
-            "en": "I inform you",
-            "ref": "26:221",
-            "verse": "هَلْ أُنَبِّئُكُمْ عَلَىٰ مَن تَنَزَّلُ ٱلشَّيَـٰطِينُ",
-            "verseEn": "Shall I inform you upon whom the devils descend?"
+            "ar": "أُمِّكَ",
+            "en": "your mother",
+            "ref": "20:38",
+            "verse": "إِذْ أَوْحَيْنَآ إِلَىٰٓ أُمِّكَ مَا يُوحَىٰٓ",
+            "verseEn": "When We inspired to your mother what We inspired,"
           }
         ]
       }
