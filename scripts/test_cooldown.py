@@ -432,6 +432,53 @@ finally:
     shutil.rmtree(tmpdir)
 
 
+print("\n26. Connections refs leave all_verses after the 60-day Connections cooldown")
+tmpdir = tempfile.mkdtemp()
+old_history_dir = gen.HISTORY_DIR
+gen.HISTORY_DIR = tmpdir
+try:
+    def _conn_fixture(ref, theme):
+        return {"connections": {"categories": [{
+            "name": "تست", "nameEn": theme, "color": "yellow",
+            "items": [{"ar": f"كلمة{ref}", "en": "word", "verse": "v", "ref": ref, "verseEn": ""}],
+        }]}}
+
+    old_date = (datetime.utcnow() - timedelta(days=90)).strftime("%Y-%m-%d")
+    recent_date = (datetime.utcnow() - timedelta(days=5)).strftime("%Y-%m-%d")
+    with open(os.path.join(tmpdir, f"{old_date}.json"), "w") as f:
+        json.dump(_conn_fixture("80:28", "Old Conn Theme"), f, ensure_ascii=False)
+    with open(os.path.join(tmpdir, f"{recent_date}.json"), "w") as f:
+        json.dump(_conn_fixture("95:1", "Recent Conn Theme"), f, ensure_ascii=False)
+
+    history = gen.load_history()
+    test("Recent (5d) Connections ref 95:1 in all_verses", "95:1" in history["all_verses"],
+         f"all_verses={history['all_verses']}")
+    test("Old (90d) Connections ref 80:28 NOT in all_verses", "80:28" not in history["all_verses"],
+         f"all_verses={history['all_verses']}")
+
+    def _cat_with(ref):
+        return {
+            "name": "فواكه", "nameEn": "Fruits Test Category", "color": "yellow",
+            "items": [
+                {"ar": "عنب", "en": "Grapes", "verse": "v", "ref": ref, "verseEn": ""},
+                {"ar": "زيتون", "en": "Olive", "verse": "v", "ref": "6:99", "verseEn": ""},
+                {"ar": "رمان", "en": "Pomegranate", "verse": "v", "ref": "55:68", "verseEn": ""},
+                {"ar": "تين", "en": "Fig", "verse": "v", "ref": "16:11", "verseEn": ""},
+            ],
+        }
+
+    _, viol_old, _ = gen.validate_single_category(_cat_with("80:28"), 0, history, [])
+    reused_old = [v for v in viol_old if "80:28" in v and "reused" in v]
+    test("80:28 (past 60d) not rejected as reused", not reused_old, f"violations={viol_old}")
+
+    _, viol_new, _ = gen.validate_single_category(_cat_with("95:1"), 0, history, [])
+    reused_new = [v for v in viol_new if "95:1" in v and "reused" in v]
+    test("95:1 (within 60d) still rejected as reused", bool(reused_new), f"violations={viol_new}")
+finally:
+    gen.HISTORY_DIR = old_history_dir
+    shutil.rmtree(tmpdir)
+
+
 # ═══════════════════════════════════════════════════════════════
 # SUMMARY
 # ═══════════════════════════════════════════════════════════════
