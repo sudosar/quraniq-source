@@ -525,8 +525,8 @@ function showHelpModal() {
             <p><strong>Play at your level.</strong> Experts can chase every word unaided. If you’re learning, tap 💡 (or press ?) for a clue — each press clues a new word — or open the <strong>Hints</strong> tab to pick one:</p>
             <ul style="text-align:left;margin:8px auto;max-width:320px">
                 <li><strong>Free:</strong> a map of how many words are left, by first letter and length</li>
-                <li><strong>Meaning</strong> (−1 point on that word): its English meaning and word type. Too many hints can cost you a 🌙</li>
-                <li><strong>First letter</strong> (−1 more)</li>
+                <li><strong>Meaning</strong> (free): its English meaning and word type</li>
+                <li><strong>First letter</strong> (−1 point on that word). Too many can cost you a 🌙</li>
                 <li><strong>Show word</strong>: adds it to your list for 0 points, so you can still learn it</li>
             </ul>
             <p>Tap any word you find to learn its meaning, pattern, and a verse where it appears.</p>

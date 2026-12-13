@@ -15,7 +15,7 @@ const HIVE_RANKS = [
 
 const HIVE_MIN_LEN = 3;
 const HIVE_FAMILY_BONUS = 2;
-const HIVE_HINT_MEANING = 1;   // hint levels per word; each step costs 1 point on that word
+const HIVE_HINT_MEANING = 1;   // hint levels per word; Meaning is free, First letter costs 1 point on that word
 const HIVE_HINT_LETTER = 2;
 const HIVE_HINT_SHOWN = 3;     // word revealed: added to the list, scores 0
 
@@ -142,7 +142,8 @@ function hiveHintLevel(w) {
 function hiveWordPoints(entry) {
     const level = hiveHintLevel(entry.w);
     if (level >= HIVE_HINT_SHOWN) return 0;
-    return Math.max(0, entry.points - level);
+    if (level >= HIVE_HINT_LETTER) return Math.max(0, entry.points - 1);
+    return entry.points;
 }
 
 function hiveHintsUsed() {
@@ -458,7 +459,7 @@ function quickHiveHint() {
 function hiveHintButton(entry) {
     const level = hiveHintLevel(entry.w);
     const w = hiveEsc(entry.w);
-    if (level === 0) return `<button type="button" class="rh-hint-btn" data-hint="${w}">Meaning <small>−1</small></button>`;
+    if (level === 0) return `<button type="button" class="rh-hint-btn" data-hint="${w}">Meaning <small>free</small></button>`;
     if (level === HIVE_HINT_MEANING) return `<button type="button" class="rh-hint-btn" data-hint="${w}">First letter <small>−1</small></button>`;
     return `<button type="button" class="rh-hint-btn strong" data-hint="${w}">Show word <small>0 pts</small></button>`;
 }
@@ -899,7 +900,7 @@ function renderHiveHintsTab() {
         return `<h4 class="rh-subhead">${L} letters</h4><div class="rh-slots">${group.map(hiveSlot).join('')}</div>`;
     }).join('');
 
-    return `<p class="rh-subnote"><strong class="rh-free">Free:</strong> the map counts the words you still need. Want a clue? Each step — meaning, then first letter — costs 1 point on that word, so lean on them too much and you may miss a 🌙. “Show word” adds it for 0 points. Each 💡 press clues a new word.</p>
+    return `<p class="rh-subnote"><strong class="rh-free">Free:</strong> the map counts the words you still need. Want a clue? The meaning is free; the first letter costs 1 point on that word, so lean on it too much and you may miss a 🌙. “Show word” adds it for 0 points. Each 💡 press clues a new word.</p>
         ${map}${groups}`;
 }
 
