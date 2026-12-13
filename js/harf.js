@@ -15,7 +15,8 @@ const harf = {
     keydownHandler: null,
     validWords: null,  // Set of valid Quranic words for current length
     hintsUsed: 0,      // Number of hints used (each costs 1 turn + 1 extra crescent)
-    hintRows: []       // Which rows were hint reveals (for emoji grid)
+    hintRows: [],      // Which rows were hint reveals (for emoji grid)
+    animating: false   // True while a guess/hint reveal animation runs (#296)
 };
 
 /* ---------- Quranic word list loader ---------- */
@@ -207,6 +208,7 @@ function updateHarfHintButton() {
     if (!btn) return;
 
     const canHint = !harf.gameOver &&
+        !harf.animating &&
         harf.currentRow < harf.maxRows - 1 && // Must have at least 1 row left to play after hint
         getUnrevealedHarfPositions().length > 0;
 
@@ -252,8 +254,29 @@ function getUnrevealedHarfPositions() {
     return unrevealed;
 }
 
+/**
+ * Pick the positions a hint should choose from (#296). Prefer unrevealed
+ * positions whose letter is not already green anywhere, so a repeated
+ * letter (e.g. the second د in شديد) is not "revealed" when the player
+ * already has it. Falls back to any unrevealed position when every
+ * remaining letter is already green.
+ */
+function getHarfHintCandidates() {
+    const unrevealed = getUnrevealedHarfPositions();
+    const greenLetters = new Set();
+    for (let r = 0; r < harf.evaluations.length; r++) {
+        for (let c = 0; c < harf.wordLen; c++) {
+            if (harf.evaluations[r][c] === 'correct') {
+                greenLetters.add(harf.word[c]);
+            }
+        }
+    }
+    const fresh = unrevealed.filter(c => !greenLetters.has(harf.word[c]));
+    return fresh.length > 0 ? fresh : unrevealed;
+}
+
 function useHarfHint() {
-    if (harf.gameOver) return;
+    if (harf.gameOver || harf.animating) return;
 
     // Need at least 1 row after the hint row to still play
     if (harf.currentRow >= harf.maxRows - 1) {
@@ -278,8 +301,9 @@ function useHarfHint() {
     harf.board[harf.currentRow] = [];
     harf.currentCol = 0;
 
-    // Pick a random unrevealed position
-    const pos = unrevealed[Math.floor(Math.random() * unrevealed.length)];
+    // Pick a random unrevealed position, preferring letters not already green
+    const candidates = getHarfHintCandidates();
+    const pos = candidates[Math.floor(Math.random() * candidates.length)];
     const letter = harf.word[pos];
 
     // Fill the entire row with the correct word but mark it as a hint row
@@ -302,6 +326,10 @@ function useHarfHint() {
     harf.evaluations.push(hintEval);
     harf.hintRows.push(harf.currentRow);
     harf.hintsUsed++;
+
+    // Lock input until the reveal finishes (#296)
+    harf.animating = true;
+    updateHarfHintButton();
 
     // Animate the hint reveal
     for (let c = 0; c < harf.wordLen; c++) {
@@ -338,27 +366,31 @@ function useHarfHint() {
     }
 
     setTimeout(() => {
-        announce(`Hint used: letter ${letter} revealed at position ${pos + 1}. Turn consumed.`);
+        try {
+            announce(`Hint used: letter ${letter} revealed at position ${pos + 1}. Turn consumed.`);
 
-        harf.currentRow++;
-        harf.currentCol = 0;
+            harf.currentRow++;
+            harf.currentCol = 0;
 
-        // Check if this was the last available row (shouldn't happen due to guard, but just in case)
-        if (harf.currentRow >= harf.maxRows) {
-            harf.gameOver = true;
-            const displayWord = harf.puzzle.display || harf.word;
-            showToast(displayWord);
-            announce(`Game over. The word was ${displayWord}.`);
-            setTimeout(() => showHarfResult(false), 300);
+            // Check if this was the last available row (shouldn't happen due to guard, but just in case)
+            if (harf.currentRow >= harf.maxRows) {
+                harf.gameOver = true;
+                const displayWord = harf.puzzle.display || harf.word;
+                showToast(displayWord);
+                announce(`Game over. The word was ${displayWord}.`);
+                setTimeout(() => showHarfResult(false), 300);
+            }
+
+            saveHarfState();
+        } finally {
+            harf.animating = false;
+            updateHarfHintButton();
         }
-
-        saveHarfState();
-        updateHarfHintButton();
     }, harf.wordLen * 150 + 100);
 }
 
 function addHarfLetter(letter) {
-    if (harf.gameOver || harf.currentCol >= harf.wordLen) return;
+    if (harf.gameOver || harf.animating || harf.currentCol >= harf.wordLen) return;
     const cell = document.getElementById(`hc-${harf.currentRow}-${harf.currentCol}`);
     if (!cell) return;
     cell.textContent = letter;
@@ -370,7 +402,7 @@ function addHarfLetter(letter) {
 }
 
 function deleteHarfLetter() {
-    if (harf.gameOver || harf.currentCol <= 0) return;
+    if (harf.gameOver || harf.animating || harf.currentCol <= 0) return;
     harf.currentCol--;
     const cell = document.getElementById(`hc-${harf.currentRow}-${harf.currentCol}`);
     if (!cell) return;
@@ -389,7 +421,7 @@ function handleHarfKey(e) {
 }
 
 function submitHarfGuess() {
-    if (harf.gameOver || harf.currentCol < harf.wordLen) return;
+    if (harf.gameOver || harf.animating || harf.currentCol < harf.wordLen) return;
 
     const guess = normalizeArabic(harf.board[harf.currentRow].join(''));
 
@@ -416,6 +448,10 @@ function submitHarfGuess() {
     harf.evaluations.push(evaluation);
     const isCorrect = evaluation.every(e => e === 'correct');
     trackHarfGuess(harf.evaluations.length, isCorrect);
+
+    // Lock input until the colouring animation finishes (#296)
+    harf.animating = true;
+    updateHarfHintButton();
 
     // Animate reveal
     const statusLabels = { correct: 'correct position', present: 'wrong position', absent: 'not in word' };
@@ -444,50 +480,54 @@ function submitHarfGuess() {
     }
 
     setTimeout(() => {
-        // Announce result to screen reader
-        const correctCount = evaluation.filter(e => e === 'correct').length;
-        const presentCount = evaluation.filter(e => e === 'present').length;
-        announce(`Row ${harf.currentRow + 1}: ${correctCount} correct, ${presentCount} in wrong position.`);
+        try {
+            // Announce result to screen reader
+            const correctCount = evaluation.filter(e => e === 'correct').length;
+            const presentCount = evaluation.filter(e => e === 'present').length;
+            announce(`Row ${harf.currentRow + 1}: ${correctCount} correct, ${presentCount} in wrong position.`);
 
-        // Check win
-        if (guess === harf.word) {
-            harf.gameOver = true;
-            saveHarfState();
+            // Check win
+            if (guess === harf.word) {
+                harf.gameOver = true;
+                saveHarfState();
 
-            // Submit score immediately
-            if (typeof submitFirebaseScore === 'function') {
-                const totalRows = harf.evaluations.length; // includes hint rows
-                const baseMoons = Math.max(1, 6 - totalRows);
-                const moons = Math.max(0, baseMoons - harf.hintsUsed);
-                submitFirebaseScore('harf', moons).catch(console.error);
+                // Submit score immediately
+                if (typeof submitFirebaseScore === 'function') {
+                    const totalRows = harf.evaluations.length; // includes hint rows
+                    const baseMoons = Math.max(1, 6 - totalRows);
+                    const moons = Math.max(0, baseMoons - harf.hintsUsed);
+                    submitFirebaseScore('harf', moons).catch(console.error);
+                }
+
+                announce('Congratulations! You guessed the word!');
+                setTimeout(() => showHarfResult(true), 300);
+                return;
             }
 
-            announce('Congratulations! You guessed the word!');
-            setTimeout(() => showHarfResult(true), 300);
-            return;
-        }
+            harf.currentRow++;
+            harf.currentCol = 0;
 
-        harf.currentRow++;
-        harf.currentCol = 0;
+            if (harf.currentRow >= harf.maxRows) {
+                harf.gameOver = true;
+                saveHarfState();
+                const displayWord = harf.puzzle.display || harf.word;
 
-        if (harf.currentRow >= harf.maxRows) {
-            harf.gameOver = true;
-            saveHarfState();
-            const displayWord = harf.puzzle.display || harf.word;
+                // Submit score immediately (0 for loss)
+                if (typeof submitFirebaseScore === 'function') {
+                    submitFirebaseScore('harf', 0).catch(console.error);
+                }
 
-            // Submit score immediately (0 for loss)
-            if (typeof submitFirebaseScore === 'function') {
-                submitFirebaseScore('harf', 0).catch(console.error);
+                showToast(displayWord);
+                announce(`Game over. The word was ${displayWord}.`);
+                setTimeout(() => showHarfResult(false), 300);
+                return;
             }
 
-            showToast(displayWord);
-            announce(`Game over. The word was ${displayWord}.`);
-            setTimeout(() => showHarfResult(false), 300);
-            return;
+            saveHarfState();
+        } finally {
+            harf.animating = false;
+            updateHarfHintButton();
         }
-
-        saveHarfState();
-        updateHarfHintButton();
     }, harf.wordLen * 250 + 100);
 }
 
