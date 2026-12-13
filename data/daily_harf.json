@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "puzzle": {
-    "word": "أسوة",
-    "display": "أُسْوَةٌ",
-    "hint": "An excellent model or pattern worth imitating",
-    "verseRef": "60:6",
-    "arabicVerse": "لَقَدْ كَانَ لَكُمْ فِيهِمْ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْـَٔاخِرَ ۚ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ",
-    "verse": "60:6 - There has certainly been for you in them an excellent pattern for anyone whose hope is in Allāh and the Last Day. And whoever turns away - then indeed, Allāh is the Free of need, the Praiseworthy."
+    "word": "يكور",
+    "display": "يُكَوِّرُ",
+    "hint": "The divine act of winding night over day described in Az-Zumar",
+    "verseRef": "39:5",
+    "arabicVerse": "خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ",
+    "verse": "39:5 - He created the heavens and earth in truth. He wraps the night over the day and wraps the day over the night and has subjected the sun and the moon, each running [its course] for a specified term. Unquestionably, He is the Exalted in Might, the Perpetual Forgiver."
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,32 +1,35 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "puzzle": {
-    "verseRef": "31:5",
-    "reference": "Surah Luqman (31:5)",
+    "verseRef": "2:183",
+    "reference": "Surah Al-Baqarah (2:183)",
     "segments": [
-      "أُولَٰئِكَ عَلَىٰ",
-      "هُدًى مِّن",
-      "رَّبِّهِمْ",
-      "وَأُولَٰئِكَ هُمُ",
-      "الْمُفْلِحُونَ"
+      "يَا أَيُّهَا الَّذِينَ",
+      "آمَنُوا كُتِبَ عَلَيْكُمُ",
+      "الصِّيَامُ كَمَا",
+      "كُتِبَ عَلَى الَّذِينَ",
+      "مِن قَبْلِكُمْ لَعَلَّكُمْ",
+      "تَتَّقُونَ"
     ],
     "translations": [
-      "Those (are) on",
-      "guidance from",
-      "their Lord and those",
-      "[they]",
-      "(are) the successful"
+      "O you who believe[d]",
+      "Is prescribed for you [the] fasting",
+      "as was prescribed",
+      "to those",
+      "from before you",
+      "so that you may (become) righteous"
     ],
-    "hint": "Describes those guided by their Lord as the truly successful",
-    "arabic": "أُو۟لَـٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+    "hint": "The command prescribing fasting in Ramadan to attain God-consciousness",
+    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
     "words": [
-      "أُو۟لَـٰٓئِكَ عَلَىٰ",
-      "هُدًۭى مِّن",
-      "رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ",
-      "هُمُ",
-      "ٱلْمُفْلِحُونَ"
+      "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟",
+      "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ",
+      "كَمَا كُتِبَ",
+      "عَلَى ٱلَّذِينَ",
+      "مِن قَبْلِكُمْ",
+      "لَعَلَّكُمْ تَتَّقُونَ"
     ],
-    "verseEn": "Those are on [right] guidance from their Lord, and it is those who are the successful."
+    "verseEn": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -"
   },
   "generated": true,
   "model": "auto (chain)"

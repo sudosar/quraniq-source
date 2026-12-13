@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "puzzle": {
-    "title": "The Wind That Carried No Rain",
-    "intro": "In a land of towering strength and carved pride, a lone voice called for worship of One alone. Rejected and mocked by powerful leaders, this figure stood firm while dark clouds gathered — but those clouds carried no mercy, only a decisive end.",
+    "title": "The Blaze Kindled by Pride",
+    "intro": "Imagine being so close to the light of revelation that kinship offered a front-row seat, yet choosing pride and mockery instead. This is the story of a figure whose wealth and status promised protection, but whose hostility toward truth sealed a fate immortalized in a short, piercing chapter.",
     "clues": [
-      "I was sent to a mighty and arrogant people who worshipped false gods.",
-      "I called my people to worship Allah alone and to seek forgiveness from Him.",
-      "My people mocked me, calling me foolish and a liar, and demanded my proof.",
-      "I declared that Allah is my Witness and I am free of what they associate with Him.",
-      "I told my people that no harm could touch me except by Allah's permission.",
-      "I and those who believed with me were saved by mercy, while a violent barren wind destroyed the deniers."
+      "I was of the closest blood ties to the final Messenger, yet I became one of the fiercest enemies.",
+      "I used my hands, my tongue, and my wealth to mock, harm, and block the call to Allah.",
+      "I was warned that neither my riches nor what I earned would ever save me.",
+      "I am paired in ruin with my spouse, the carrier of firewood who fueled hostility.",
+      "An entire Surah was revealed about me, declaring perish to my hands.",
+      "I am known as the Father of Flame, destined for a blazing Fire with a rope of twisted palm fibre around her neck."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Abu Lahab",
-          "Khidr, the Servant of Allah",
-          "Prophet Idris",
-          "Prophet Al-Yasa'",
-          "Prophet Hud"
+          "Walid ibn al-Mughira",
+          "Utbah ibn Rabi'ah",
+          "Umayyah ibn Khalaf",
+          "Abu Jahl",
+          "Abu Lahab"
         ],
-        "answer": "Prophet Hud"
+        "answer": "Abu Lahab"
       },
       "trial": {
-        "label": "Trial/Event",
+        "label": "Notorious Deed",
         "options": [
-          "Building the Ark to survive the Great Flood",
-          "Being swallowed by a great fish in the sea",
-          "Calling the people of 'Ad to worship Allah alone and abandon idols",
-          "Being thrown into a fire for breaking idols",
-          "Interpreting dreams while imprisoned in Egypt"
+          "Led an army with elephants against the Kaaba",
+          "Argued with Ibrahim about giving life and death",
+          "Persistently opposed, mocked, and harmed the Prophet Muhammad",
+          "Slept in a cave for centuries to escape persecution",
+          "Carved homes into the mountains at Al-Hijr"
         ],
-        "answer": "Calling the people of 'Ad to worship Allah alone and abandon idols"
+        "answer": "Persistently opposed, mocked, and harmed the Prophet Muhammad"
       },
       "location": {
-        "label": "Key Element",
+        "label": "Key Element of Ruin",
         "options": [
-          "A she-camel sent as a clear sign",
-          "A violent barren wind for seven nights and eight days",
-          "A calf fashioned from gold jewelry",
-          "Birds carrying stones of baked clay",
-          "A flood that covered the whole earth"
+          "A golden calf that lowed",
+          "A glass palace with a smooth floor",
+          "A rope of twisted palm fibre",
+          "A staff that parted the sea",
+          "An ark built under divine instruction"
         ],
-        "answer": "A violent barren wind for seven nights and eight days"
+        "answer": "A rope of twisted palm fibre"
       },
       "outcome": {
-        "label": "Outcome",
+        "label": "Divine Outcome",
         "options": [
-          "I and the believers were saved by mercy while my people were cut off",
-          "I was turned into apes for violating the Sabbath",
-          "I was seized by a mighty blast at dawn",
-          "I was swallowed by the earth with my treasures",
-          "I was drowned with my army in the sea"
+          "Granted a kingdom of wind, jinn, and birds",
+          "Raised alive to the heavens and honored",
+          "Made to sleep for a hundred years then resurrected",
+          "Saved with believers aboard the ark from the flood",
+          "Condemned to enter a blazing Fire, with wealth of no benefit"
         ],
-        "answer": "I and the believers were saved by mercy while my people were cut off"
+        "answer": "Condemned to enter a blazing Fire, with wealth of no benefit"
       }
     },
-    "verseRef": "7:72",
-    "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
-    "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+    "verseRef": "111:1",
+    "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+    "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
   },
   "generated": true,
   "model": "auto (chain)"
