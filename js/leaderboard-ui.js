@@ -113,7 +113,7 @@ function renderNoGroupsView() {
         <div class="lb-onboarding">
             <div class="lb-onboarding-icon">👥</div>
             <h3>Family & Group Leaderboard</h3>
-            <p>Compete with family and friends during Ramadan! Create a group or join one with a code.</p>
+            <p>Compete with family and friends all year round! Create a group or join one with a code.</p>
             <div class="lb-onboarding-actions">
                 <button id="lb-create-btn" class="btn btn-primary lb-btn">
                     <span>✨</span> Create a Group
@@ -572,7 +572,7 @@ function attachLeaderboardHandlers(activeCode) {
     document.getElementById('lb-share-invite')?.addEventListener('click', async () => {
         const groupName = FB_STATE.groups[activeCode]?.name || 'our QuranIQ group';
         const inviteLink = `https://sudosar.github.io/quraniq/#join=${activeCode}`;
-        const inviteMsg = `Join ${groupName} on QuranIQ! \u{1F319}\n\nLet's explore the Quran together this Ramadan through daily puzzles.\n\n\u{1F449} ${inviteLink}\n\nOr open QuranIQ and enter code: ${activeCode}`;
+        const inviteMsg = `Join ${groupName} on QuranIQ! \u{1F319}\n\nLet's explore the Quran together through daily puzzles.\n\n\u{1F449} ${inviteLink}\n\nOr open QuranIQ and enter code: ${activeCode}`;
 
         // Try native share first (mobile), fall back to clipboard
         if (navigator.share) {
