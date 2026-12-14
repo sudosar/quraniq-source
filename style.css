@@ -1957,12 +1957,15 @@ textarea {
     font-size: 0.85rem;
 }
 
-/* Enter / Delete: words, not bare ⏎ / ⌫ symbols */
+/* Enter / Delete: words, not bare ⏎ / ⌫ symbols. Blue (the Connections
+   blue from the palette) so they stand out from the letter keys; never
+   green/yellow/grey, which are the correct/present/absent feedback. */
 .key.key-action {
     flex-direction: column;
     gap: 0;
     line-height: 1.05;
-    background: var(--key-action-bg, #b9bec7);
+    background: var(--conn-blue);
+    color: var(--conn-blue-text);
 }
 
 .key-label-ar {
@@ -1978,7 +1981,8 @@ textarea {
 }
 
 [data-theme="dark"] .key.key-action {
-    background: #6e6e73;
+    background: var(--conn-blue);
+    color: var(--conn-blue-text);
 }
 
 .key.correct {
