@@ -36,6 +36,7 @@ cleanupOldState(app.state);
 document.addEventListener('DOMContentLoaded', () => {
     initTTS();
     initTheme();
+    hideJuzOutOfSeason();
     initModeSelector();
     initSidebar();
     initModals();
@@ -90,6 +91,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (app.currentMode !== 'connections') {
         switchMode(app.currentMode);
     }
+    document.body.dataset.mode = app.currentMode;
+
+    // First visit to the starting game: open its How to Play
+    maybeShowFirstTimeHelp(app.currentMode);
 
     // Track if app is running as installed PWA
     if (window.matchMedia('(display-mode: standalone)').matches) {
@@ -116,21 +121,43 @@ function initFontSizeControl() {
     // Apply initial size
     applyFontSize(currentSize);
 
-    btn.addEventListener('click', () => {
-        currentSize = (currentSize + 1) % 3;
+    const setSize = (size) => {
+        currentSize = size;
         applyFontSize(currentSize);
         localStorage.setItem('quraniq-font-size', currentSize);
 
         // Show brief toast/feedback
-        const sizeNames = ['Normal', 'Large', 'Extra Large'];
         if (typeof showToast === 'function') {
-            showToast(`Text Size: ${sizeNames[currentSize]}`);
+            showToast(`Text Size: ${FONT_SIZE_NAMES[currentSize]}`);
         }
+    };
+
+    btn.addEventListener('click', () => setSize((currentSize + 1) % 3));
+
+    // Explicit A / A+ / A++ choice in the menu
+    document.querySelectorAll('.text-size-option').forEach(opt => {
+        opt.addEventListener('click', () => setSize(parseInt(opt.dataset.size, 10) || 0));
     });
 }
 
+const FONT_SIZE_NAMES = ['Normal', 'Large', 'Extra Large'];
+
 function applyFontSize(sizeIndex) {
     document.documentElement.setAttribute('data-font-size', sizeIndex);
+    // Header button shows the current size (A, A+, A++)
+    const btn = document.getElementById('font-size-btn');
+    if (btn) {
+        const plus = btn.querySelector('.font-size-btn-plus');
+        if (plus) plus.textContent = '+'.repeat(sizeIndex);
+        btn.setAttribute('aria-label', `Text size: ${FONT_SIZE_NAMES[sizeIndex]}. Tap to change`);
+    }
+    document.querySelectorAll('.text-size-option').forEach(opt => {
+        const active = parseInt(opt.dataset.size, 10) === sizeIndex;
+        opt.classList.toggle('active', active);
+        opt.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    // Harf boxes and keys scale with text size; re-fit them to the screen
+    if (typeof scheduleHarfFit === 'function') scheduleHarfFit();
 }
 
 // ==================== THEME ====================
@@ -192,8 +219,61 @@ function switchMode(mode) {
     });
     document.querySelectorAll('.game-mode').forEach(g => g.classList.toggle('active', g.id === `${mode}-game`));
     document.querySelectorAll('.sidebar-link').forEach(l => l.classList.toggle('active', l.dataset.mode === mode));
+    // Lets CSS adapt per game (e.g. move the bug button off the Harf keyboard)
+    document.body.dataset.mode = mode;
+    if (mode === 'harf' && typeof scheduleHarfFit === 'function') scheduleHarfFit();
     announce(`Switched to ${mode} challenge`);
     trackModeSwitch(mode);
+    maybeShowFirstTimeHelp(mode);
+}
+
+// ==================== JUZ JOURNEY SEASON ====================
+/** Juz Journey only runs in Ramadan (plus a two-week countdown before it). */
+function isJuzSeason() {
+    if (typeof RAMADAN_START === 'undefined' || typeof RAMADAN_END === 'undefined') return false;
+    const now = Date.now();
+    return now >= RAMADAN_START.getTime() - 14 * DAY_MS && now < RAMADAN_END.getTime();
+}
+
+/**
+ * Outside the season the Juz tab only led to a "Ramadan complete" dead end,
+ * so remove the tab and menu link. Explicit #juz links (e.g. shared /juz/
+ * pages) still open it; only a saved Juz mode is reset.
+ */
+function hideJuzOutOfSeason() {
+    if (isJuzSeason()) return;
+    document.getElementById('tab-juz')?.remove();
+    document.querySelectorAll('.juz-sidebar-link').forEach(l => l.remove());
+    if (app.currentMode === 'juz' && window.location.hash !== '#juz') {
+        app.currentMode = 'connections';
+        localStorage.setItem(MODE_KEY, 'connections');
+    }
+}
+
+// ==================== FIRST-TIME HELP ====================
+const HELP_SEEN_KEY = 'quraniq_help_seen';
+const MODE_STATE_PREFIX = { connections: 'conn_', harf: 'harf_', deduction: 'ded_', scramble: 'scr_' };
+
+/**
+ * Open a game's How to Play the first time the player opens that game.
+ * Skipped while the welcome card or another dialog is showing, and for
+ * players who have already played that game.
+ */
+function maybeShowFirstTimeHelp(mode) {
+    if (typeof shouldShowOnboarding === 'function' && shouldShowOnboarding()) return;
+    if (document.getElementById('onboarding-overlay')) return;
+    if (document.querySelector('.modal:not(.hidden)')) return;
+    let seen = {};
+    try { seen = JSON.parse(localStorage.getItem(HELP_SEEN_KEY)) || {}; } catch { seen = {}; }
+    if (seen[mode]) return;
+    seen[mode] = true;
+    localStorage.setItem(HELP_SEEN_KEY, JSON.stringify(seen));
+
+    const prefix = MODE_STATE_PREFIX[mode];
+    const playedBefore = (app.stats[mode] && app.stats[mode].played > 0) ||
+        (prefix && Object.keys(app.state).some(k => k.startsWith(prefix)));
+    if (playedBefore) return;
+    showHelpModal();
 }
 
 // ==================== SIDEBAR ====================
@@ -220,6 +300,17 @@ function initSidebar() {
     };
 
     document.getElementById('sidebar-close').addEventListener('click', closeSidebar);
+
+    // Bug report from the menu (the floating button is hidden in Harf,
+    // where it used to cover keyboard keys)
+    const bugBtn = document.getElementById('sidebar-bug-btn');
+    if (bugBtn) {
+        bugBtn.addEventListener('click', () => {
+            closeSidebar();
+            if (typeof trackBugReportOpen === 'function') trackBugReportOpen();
+            if (typeof openBugReportModal === 'function') openBugReportModal();
+        });
+    }
     overlay.addEventListener('click', closeSidebar);
 
     // Close sidebar on Escape
@@ -494,7 +585,11 @@ function showHelpModal() {
                 <div class="example-cell" style="background:var(--absent)">ة</div>
             </div>
             <p><strong style="color:var(--correct)">Green</strong> = correct letter & position. <strong style="color:var(--present)">Yellow</strong> = correct letter, wrong position. <strong style="color:var(--absent)">Gray</strong> = not in the word.</p>
-            <p>An English hint is shown to help you guess the Arabic word!</p>
+            <p>The same colour key is shown under the board while you play.</p>
+            <p>An English hint is shown to help you guess the Arabic word. The answer is a dictionary form without ال.</p>
+            <p>Hamza and letter forms don't matter: ا = أ = إ = آ, ي = ى, ه = ة. Type the word as you normally would.</p>
+            <p><strong>💡 Reveal a Letter</strong> shows one correct letter in its own row. It uses one of your 6 tries and one 🌙.</p>
+            <p>Press <strong>إدخال / Enter</strong> to check a word and <strong>حذف / Delete</strong> to remove a letter.</p>
         `,
         deduction: `
             <h3>Who Am I?</h3>

@@ -46,7 +46,7 @@ def run_test(font_size, vp, page):
     page.goto(BASE_URL, wait_until="domcontentloaded", timeout=10000)
     page.evaluate("(fs) => { document.documentElement.setAttribute('data-font-size', fs); }", font_size)
     # Dismiss onboarding overlay if present
-    page.evaluate("() => { localStorage.setItem('quraniq_onboarded', 'true'); const o = document.getElementById('onboarding-overlay'); if(o) o.remove(); }")
+    page.evaluate("() => { localStorage.setItem('quraniq_onboarded', 'true'); localStorage.setItem('quraniq_help_seen', JSON.stringify({connections: true})); const h = document.getElementById('help-modal'); if (h) h.classList.add('hidden'); const o = document.getElementById('onboarding-overlay'); if(o) o.remove(); }")
 
     # Wait for Connections grid to appear
     try:

@@ -13,7 +13,7 @@ const harf = {
     wordLen: 5,
     evaluations: [],
     keydownHandler: null,
-    validWords: null,  // Set of valid Quranic words for current length
+    validWords: null,  // Folded word index ({keys, skeletons}) from buildHarfWordIndex
     hintsUsed: 0,      // Number of hints used (each costs 1 turn + 1 extra crescent)
     hintRows: [],      // Which rows were hint reveals (for emoji grid)
     animating: false   // True while a guess/hint reveal animation runs (#296)
@@ -21,9 +21,17 @@ const harf = {
 
 /* ---------- Quranic word list loader ---------- */
 let _quranWordsCache = null;
+let _quranWordsPromise = null;
 
-async function loadQuranWords() {
-    if (_quranWordsCache) return _quranWordsCache;
+function loadQuranWords() {
+    if (_quranWordsCache) return Promise.resolve(_quranWordsCache);
+    if (!_quranWordsPromise) {
+        _quranWordsPromise = fetchQuranWords().finally(() => { _quranWordsPromise = null; });
+    }
+    return _quranWordsPromise;
+}
+
+async function fetchQuranWords() {
     try {
         const resp = await fetch('data/quran_words.json');
         if (!resp.ok) throw new Error('Failed to load word list');
@@ -38,7 +46,8 @@ async function loadQuranWords() {
 function isValidHarfWord(guess) {
     // If word list didn't load, accept any word (graceful fallback)
     if (!harf.validWords) return true;
-    return harf.validWords.has(guess);
+    // Fold letter variants (ٱأإآ→ا, ى→ي, ة→ه, Uthmani spellings) on both sides
+    return harfIndexHas(harf.validWords, guess);
 }
 
 function initHarf() {
@@ -51,12 +60,17 @@ function initHarf() {
         'Harf by Harf',
         (puzzle) => {
             harf.puzzle = puzzle;
-            // Build valid word set for the target word's length
-            const targetLen = normalizeArabic(puzzle.word).length;
-            if (_quranWordsCache && _quranWordsCache[String(targetLen)]) {
-                harf.validWords = new Set(_quranWordsCache[String(targetLen)]);
-                harf.validWords.add(normalizeArabic(puzzle.word));
-            }
+            // Build the folded validation index from every list length:
+            // folding can change a word's length (قرءان → قران), and the
+            // typed guess length is already enforced separately.
+            const buildIndex = (words) => {
+                if (!words || harf.puzzle !== puzzle) return;
+                harf.validWords = buildHarfWordIndex(words);
+                harf.validWords.keys.add(harfWordKey(puzzle.word));
+                harf.validWords.skeletons.add(harfWordSkeleton(puzzle.word));
+            };
+            if (_quranWordsCache) buildIndex(_quranWordsCache);
+            else loadQuranWords().then(buildIndex);
             setupHarfGame();
         }
     );
@@ -123,9 +137,12 @@ function setupHarfGame() {
 
     // Restore View Results button for completed games
     if (harf.gameOver && harf.evaluations.length > 0) {
-        const won = normalizeArabic(harf.board[harf.evaluations.length - 1]?.join('') || '') === harf.word;
+        const won = foldArabicLetters(normalizeArabic(harf.board[harf.evaluations.length - 1]?.join('') || '')) === foldArabicLetters(harf.word);
         showHarfResult(won, true);
     }
+
+    // Size the board so it and the full keyboard fit on one screen
+    scheduleHarfFit();
 }
 
 function renderHarfBoard() {
@@ -154,24 +171,35 @@ function renderHarfKeyboard() {
     if (!kb) return;
     kb.innerHTML = '';
     kb.setAttribute('dir', 'rtl');
+    // At most 10 keys per row so every key stays >= 36px wide on a phone.
+    // Rows 1-3 follow the standard Arabic layout order; the letters that
+    // don't fit (ج د ط) share the bottom row with the hamza forms and the
+    // word-labelled Enter / Delete keys.
     const rows = [
-        ['ض', 'ص', 'ث', 'ق', 'ف', 'غ', 'ع', 'ه', 'خ', 'ح', 'ج'],
+        ['ض', 'ص', 'ث', 'ق', 'ف', 'غ', 'ع', 'ه', 'خ', 'ح'],
         ['ش', 'س', 'ي', 'ب', 'ل', 'ا', 'ت', 'ن', 'م', 'ك'],
-        ['⏎', 'ئ', 'ء', 'ؤ', 'ر', 'ى', 'ة', 'و', 'ز', 'د', 'ذ', '⌫'],
-        ['ظ', 'ط', 'أ', 'إ', 'آ']
+        ['ئ', 'ء', 'ؤ', 'ر', 'ى', 'ة', 'و', 'ز', 'ظ', 'ذ'],
+        ['⏎', 'ج', 'د', 'ط', 'أ', 'إ', 'آ', '⌫']
     ];
+    const actionLabels = {
+        '⏎': { ar: 'إدخال', en: 'Enter', aria: 'Enter: check my word' },
+        '⌫': { ar: 'حذف', en: 'Delete', aria: 'Delete last letter' }
+    };
     rows.forEach(row => {
         const rowEl = document.createElement('div');
         rowEl.className = 'keyboard-row';
         row.forEach(key => {
             const btn = document.createElement('button');
-            const isAction = key === '⏎' || key === '⌫';
-            btn.className = 'key' + (isAction ? ' wide' : '');
-            btn.textContent = key;
+            const action = actionLabels[key];
+            btn.className = 'key' + (action ? ' wide key-action' : '');
+            if (action) {
+                btn.innerHTML = `<span class="key-label-ar">${action.ar}</span><span class="key-label-en">${action.en}</span>`;
+                btn.setAttribute('aria-label', action.aria);
+            } else {
+                btn.textContent = key;
+                btn.setAttribute('aria-label', key);
+            }
             btn.id = `hk-${key}`;
-            if (key === '⏎') btn.setAttribute('aria-label', 'Submit guess');
-            else if (key === '⌫') btn.setAttribute('aria-label', 'Delete letter');
-            else btn.setAttribute('aria-label', key);
             btn.addEventListener('click', () => {
                 if (key === '⏎') submitHarfGuess();
                 else if (key === '⌫') deleteHarfLetter();
@@ -181,6 +209,48 @@ function renderHarfKeyboard() {
         });
         kb.appendChild(rowEl);
     });
+}
+
+/**
+ * Colour the keyboard key(s) for a letter. Scoring folds letter variants
+ * (ٱأإآ→ا, ى→ي, ة→ه), so every key in the same variant group gets the
+ * same colour: if the answer has أ and the player typed ا, both turn green.
+ * Never downgrades a key (correct > present > absent).
+ */
+function colorHarfKey(letter, status) {
+    const priority = { correct: 3, present: 2, absent: 1 };
+    if (!priority[status] || !letter) return;
+    const folded = foldArabicLetter(letter);
+    document.querySelectorAll('#harf-keyboard .key').forEach(keyBtn => {
+        const key = keyBtn.id.replace(/^hk-/, '');
+        if (key !== letter && foldArabicLetter(key) !== folded) return;
+        const current = keyBtn.classList.contains('correct') ? 3 :
+            keyBtn.classList.contains('present') ? 2 :
+                keyBtn.classList.contains('absent') ? 1 : 0;
+        if (priority[status] > current) {
+            keyBtn.classList.remove('correct', 'present', 'absent');
+            keyBtn.classList.add(status);
+        }
+    });
+}
+
+/* ---------- Inline message under the board ----------
+   Errors used to flash as a 1.8s toast at the top of the screen, far from
+   the keyboard the player is looking at. They now stay under the board
+   until the next key press. */
+function showHarfMessage(msg, kind = 'error') {
+    const el = document.getElementById('harf-message');
+    if (!el) { showToast(msg, 4000); return; }
+    el.textContent = msg;
+    el.className = `harf-message visible ${kind}`;
+}
+
+function clearHarfMessage() {
+    const el = document.getElementById('harf-message');
+    if (el && el.classList.contains('visible')) {
+        el.textContent = '';
+        el.className = 'harf-message';
+    }
 }
 
 /* ---------- Hint Button ---------- */
@@ -277,16 +347,17 @@ function getHarfHintCandidates() {
 
 function useHarfHint() {
     if (harf.gameOver || harf.animating) return;
+    clearHarfMessage();
 
     // Need at least 1 row after the hint row to still play
     if (harf.currentRow >= harf.maxRows - 1) {
-        showToast('No turns left for a hint');
+        showHarfMessage('No turns left for a hint');
         return;
     }
 
     const unrevealed = getUnrevealedHarfPositions();
     if (unrevealed.length === 0) {
-        showToast('All letters already revealed');
+        showHarfMessage('All letters already revealed');
         return;
     }
 
@@ -330,6 +401,7 @@ function useHarfHint() {
     // Lock input until the reveal finishes (#296)
     harf.animating = true;
     updateHarfHintButton();
+    markHarfHintRow(harf.currentRow);
 
     // Animate the hint reveal
     for (let c = 0; c < harf.wordLen; c++) {
@@ -343,17 +415,7 @@ function useHarfHint() {
                         `Row ${harf.currentRow + 1}, Column ${c + 1}: ${letter}, hint revealed`);
 
                     // Update keyboard for the revealed letter
-                    const keyBtn = document.getElementById(`hk-${letter}`);
-                    if (keyBtn) {
-                        const priority = { correct: 3, present: 2, absent: 1 };
-                        const current = keyBtn.classList.contains('correct') ? 3 :
-                            keyBtn.classList.contains('present') ? 2 :
-                                keyBtn.classList.contains('absent') ? 1 : 0;
-                        if (priority['correct'] > current) {
-                            keyBtn.classList.remove('correct', 'present', 'absent');
-                            keyBtn.classList.add('correct');
-                        }
-                    }
+                    colorHarfKey(letter, 'correct');
                 } else {
                     // Empty cell for non-revealed positions
                     cell.textContent = '';
@@ -376,7 +438,7 @@ function useHarfHint() {
             if (harf.currentRow >= harf.maxRows) {
                 harf.gameOver = true;
                 const displayWord = harf.puzzle.display || harf.word;
-                showToast(displayWord);
+                showHarfMessage(`The word was: ${displayWord}`, 'info');
                 announce(`Game over. The word was ${displayWord}.`);
                 setTimeout(() => showHarfResult(false), 300);
             }
@@ -390,7 +452,9 @@ function useHarfHint() {
 }
 
 function addHarfLetter(letter) {
-    if (harf.gameOver || harf.animating || harf.currentCol >= harf.wordLen) return;
+    if (harf.gameOver || harf.animating) return;
+    clearHarfMessage();
+    if (harf.currentCol >= harf.wordLen) return;
     const cell = document.getElementById(`hc-${harf.currentRow}-${harf.currentCol}`);
     if (!cell) return;
     cell.textContent = letter;
@@ -402,7 +466,9 @@ function addHarfLetter(letter) {
 }
 
 function deleteHarfLetter() {
-    if (harf.gameOver || harf.animating || harf.currentCol <= 0) return;
+    if (harf.gameOver || harf.animating) return;
+    clearHarfMessage();
+    if (harf.currentCol <= 0) return;
     harf.currentCol--;
     const cell = document.getElementById(`hc-${harf.currentRow}-${harf.currentCol}`);
     if (!cell) return;
@@ -421,18 +487,22 @@ function handleHarfKey(e) {
 }
 
 function submitHarfGuess() {
-    if (harf.gameOver || harf.animating || harf.currentCol < harf.wordLen) return;
+    if (harf.gameOver || harf.animating) return;
+    if (harf.currentCol < harf.wordLen) {
+        showHarfMessage(`Type all ${harf.wordLen} letters, then press Enter (إدخال)`, 'info');
+        return;
+    }
 
     const guess = normalizeArabic(harf.board[harf.currentRow].join(''));
 
     if (guess.length !== harf.wordLen) {
-        showToast('Word must be ' + harf.wordLen + ' letters');
+        showHarfMessage('Word must be ' + harf.wordLen + ' letters');
         return;
     }
 
     // Validate against Quranic word list
     if (!isValidHarfWord(guess)) {
-        showToast('Not a Quranic word');
+        showHarfMessage("This word isn't in our Quranic word list. Try another word, or tap 💡 Reveal a Letter.");
         // Shake the current row to indicate invalid
         const row = document.querySelector(`#hc-${harf.currentRow}-0`)?.parentElement;
         if (row) {
@@ -464,18 +534,7 @@ function submitHarfGuess() {
                     `Row ${harf.currentRow + 1}, Column ${c + 1}: ${harf.board[harf.currentRow][c]}, ${statusLabels[evaluation[c]]}`);
             }
             // Update keyboard
-            const letter = harf.board[harf.currentRow][c];
-            const keyBtn = document.getElementById(`hk-${letter}`);
-            if (keyBtn) {
-                const priority = { correct: 3, present: 2, absent: 1 };
-                const current = keyBtn.classList.contains('correct') ? 3 :
-                    keyBtn.classList.contains('present') ? 2 :
-                        keyBtn.classList.contains('absent') ? 1 : 0;
-                if (priority[evaluation[c]] > current) {
-                    keyBtn.classList.remove('correct', 'present', 'absent');
-                    keyBtn.classList.add(evaluation[c]);
-                }
-            }
+            colorHarfKey(harf.board[harf.currentRow][c], evaluation[c]);
         }, c * 250);
     }
 
@@ -487,7 +546,7 @@ function submitHarfGuess() {
             announce(`Row ${harf.currentRow + 1}: ${correctCount} correct, ${presentCount} in wrong position.`);
 
             // Check win
-            if (guess === harf.word) {
+            if (isCorrect) {
                 harf.gameOver = true;
                 saveHarfState();
 
@@ -517,7 +576,7 @@ function submitHarfGuess() {
                     submitFirebaseScore('harf', 0).catch(console.error);
                 }
 
-                showToast(displayWord);
+                showHarfMessage(`The word was: ${displayWord}`, 'info');
                 announce(`Game over. The word was ${displayWord}.`);
                 setTimeout(() => showHarfResult(false), 300);
                 return;
@@ -533,8 +592,10 @@ function submitHarfGuess() {
 
 function evaluateHarfGuess(guess) {
     const result = Array(harf.wordLen).fill('absent');
-    const targetLetters = [...harf.word];
-    const guessLetters = [...guess];
+    // Compare folded letters so a plain ا scores against أ/إ/آ in the
+    // answer (and ى/ي, ة/ه). The letters shown on the board are unchanged.
+    const targetLetters = [...harf.word].map(foldArabicLetter);
+    const guessLetters = [...guess].map(foldArabicLetter);
 
     // First pass: correct positions
     for (let i = 0; i < harf.wordLen; i++) {
@@ -558,9 +619,18 @@ function evaluateHarfGuess(guess) {
     return result;
 }
 
+/** Mark a row as a hint row so it looks different from an empty row. */
+function markHarfHintRow(r) {
+    const row = document.getElementById(`hc-${r}-0`)?.parentElement;
+    if (!row) return;
+    row.classList.add('hint-row');
+    row.setAttribute('title', 'Hint row: one letter revealed');
+}
+
 function replayHarfState() {
     for (let r = 0; r < harf.evaluations.length; r++) {
         const isHintRow = harf.hintRows.includes(r);
+        if (isHintRow) markHarfHintRow(r);
 
         for (let c = 0; c < harf.wordLen; c++) {
             const cell = document.getElementById(`hc-${r}-${c}`);
@@ -574,12 +644,7 @@ function replayHarfState() {
                     cell.classList.add('filled', 'correct', 'hint-reveal');
 
                     // Update keyboard
-                    const letter = harf.board[r][c];
-                    const keyBtn = document.getElementById(`hk-${letter}`);
-                    if (keyBtn) {
-                        keyBtn.classList.remove('correct', 'present', 'absent');
-                        keyBtn.classList.add('correct');
-                    }
+                    colorHarfKey(harf.board[r][c], 'correct');
                 } else {
                     // hint-blank: empty cell
                     cell.textContent = '';
@@ -592,17 +657,7 @@ function replayHarfState() {
                 cell.classList.add('filled', evalResult);
 
                 // Update keyboard
-                const keyBtn = document.getElementById(`hk-${letter}`);
-                if (keyBtn) {
-                    const priority = { correct: 3, present: 2, absent: 1 };
-                    const current = keyBtn.classList.contains('correct') ? 3 :
-                        keyBtn.classList.contains('present') ? 2 :
-                            keyBtn.classList.contains('absent') ? 1 : 0;
-                    if (priority[evalResult] > current) {
-                        keyBtn.classList.remove('correct', 'present', 'absent');
-                        keyBtn.classList.add(evalResult);
-                    }
-                }
+                colorHarfKey(letter, evalResult);
             }
         }
     }
@@ -681,3 +736,55 @@ function showHarfResult(won, cacheOnly) {
         trackVerses([harf.puzzle.verse]);
     }
 }
+
+/* ---------- Fit the board and keyboard on one screen ----------
+   Cells used to be a fixed 56px, so on a phone the keyboard's bottom rows
+   were pushed off screen. The cell size is now the largest that lets the
+   whole game (board, legend, hint, keyboard) fit in the visible viewport,
+   capped at 56px × the text-size scale (so Large / Extra Large give
+   bigger boxes where there is room) and by the available width. */
+const HARF_BASE_CELL = 56;
+const HARF_MIN_CELL = 34;
+
+function fitHarfLayout() {
+    const game = document.getElementById('harf-game');
+    const board = document.getElementById('harf-board');
+    if (!game || !board || !game.classList.contains('active') || !harf.wordLen) return;
+
+    const rootStyle = getComputedStyle(document.documentElement);
+    const scale = parseFloat(rootStyle.getPropertyValue('--arabic-font-scale')) || 1;
+    const gap = parseFloat(getComputedStyle(board).rowGap) || 6;
+    const maxCell = Math.round(HARF_BASE_CELL * scale);
+
+    // Width: the board must fit inside the game column
+    const widthLimit = Math.floor((game.clientWidth - gap * (harf.wordLen - 1)) / harf.wordLen);
+
+    // Height: everything from the board's top down to the bottom of the
+    // keyboard must fit in the visible viewport. Measure the board's top
+    // in page coordinates and the heights of everything after the board
+    // (sticky keyboard included, at its natural size).
+    const viewportH = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    const boardTop = board.getBoundingClientRect().top + window.scrollY;
+    let below = parseFloat(getComputedStyle(board).marginBottom) || 0;
+    for (let el = board.nextElementSibling; el; el = el.nextElementSibling) {
+        const cs = getComputedStyle(el);
+        if (cs.display === 'none' || cs.position === 'absolute' || cs.position === 'fixed') continue;
+        below += el.offsetHeight + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0);
+    }
+    const sectionPad = parseFloat(getComputedStyle(game).paddingBottom) || 0;
+    const avail = viewportH - boardTop - below - sectionPad - 4;
+    const heightLimit = Math.floor((avail - gap * (harf.maxRows - 1)) / harf.maxRows);
+
+    const cell = Math.max(HARF_MIN_CELL, Math.min(maxCell, widthLimit, heightLimit));
+    game.style.setProperty('--harf-cell', `${cell}px`);
+}
+
+let _harfFitRaf = 0;
+function scheduleHarfFit() {
+    cancelAnimationFrame(_harfFitRaf);
+    _harfFitRaf = requestAnimationFrame(fitHarfLayout);
+}
+
+window.addEventListener('resize', scheduleHarfFit);
+if (window.visualViewport) window.visualViewport.addEventListener('resize', scheduleHarfFit);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleHarfFit);

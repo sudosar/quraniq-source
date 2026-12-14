@@ -42,7 +42,7 @@ function showOnboarding() {
                         <div class="onboarding-mode-desc">Group 16 Quranic items into 4 categories</div>
                     </div>
                     <div class="onboarding-mode">
-                        <div class="onboarding-mode-icon" aria-hidden="true">🔤</div>
+                        <div class="onboarding-mode-icon onboarding-mode-icon-letter" aria-hidden="true">ح</div>
                         <div class="onboarding-mode-name">Harf by Harf</div>
                         <div class="onboarding-mode-desc">Guess the Arabic word in 6 tries</div>
                     </div>
@@ -142,7 +142,11 @@ function completeOnboarding() {
     if (overlay) {
         overlay.style.opacity = '0';
         overlay.style.transition = 'opacity 0.3s ease';
-        setTimeout(() => overlay.remove(), 300);
+        setTimeout(() => {
+            overlay.remove();
+            // Then open the current game's How to Play (first visit only)
+            if (typeof maybeShowFirstTimeHelp === 'function') maybeShowFirstTimeHelp(app.currentMode);
+        }, 300);
     }
 }
 

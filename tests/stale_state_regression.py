@@ -101,6 +101,7 @@ def main():
         # every reload starts deterministically on Connections.
         page.add_init_script(
             "localStorage.setItem('quraniq_onboarded', '1');"
+            "localStorage.setItem('quraniq_help_seen', JSON.stringify({connections: true, harf: true, deduction: true, scramble: true, roothive: true, juz: true}));"
             "localStorage.setItem('quraniq_current_mode', 'connections')"
         )
         page.goto(BASE_URL, wait_until="domcontentloaded")

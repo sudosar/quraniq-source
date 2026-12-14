@@ -478,6 +478,99 @@ textarea {
     font-size: 1rem;
 }
 
+.mode-name-short {
+    display: none;
+}
+
+/* Harf's tab icon: an Arabic letter, not the English "🔤 abc" emoji */
+.mode-icon-letter,
+.onboarding-mode-icon-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.35em;
+    height: 1.35em;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font-arabic);
+    font-weight: 700;
+    line-height: 1;
+    padding-bottom: 0.1em;
+}
+
+.mode-tab.active .mode-icon-letter {
+    background: #fff;
+    color: var(--accent);
+}
+
+.onboarding-mode-icon-letter {
+    font-size: 1.2rem;
+}
+
+/* Text-size button: a visible "A / A+ / A++" instead of a cryptic icon */
+.font-size-btn-label {
+    font-family: var(--font-main);
+    font-size: 1.1rem;
+    font-weight: 800;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.font-size-btn-plus {
+    font-size: 0.75em;
+    vertical-align: super;
+}
+
+/* Text-size choice in the menu */
+.sidebar-text-size {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px 16px;
+    border-top: 1px solid var(--border);
+}
+
+.sidebar-text-size-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.text-size-options {
+    display: flex;
+    gap: 6px;
+}
+
+.text-size-option {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 0 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg-hover);
+    color: var(--text);
+    font-family: var(--font-main);
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.text-size-option[data-size="1"] {
+    font-size: 1.05rem;
+}
+
+.text-size-option[data-size="2"] {
+    font-size: 1.2rem;
+}
+
+.text-size-option.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
 /* ============ GAME AREA ============ */
 #game-area {
     max-width: var(--max-width);
@@ -1551,9 +1644,15 @@ textarea {
     gap: 6px;
 }
 
+/* Cell size comes from --harf-cell, set by fitHarfLayout() in harf.js so the
+   board and the whole keyboard fit on one screen (max 56px × text scale). */
+#harf-game {
+    --harf-cell: 56px;
+}
+
 .harf-cell {
-    width: 56px;
-    height: 56px;
+    width: var(--harf-cell, 56px);
+    height: var(--harf-cell, 56px);
     border: 2px solid var(--border);
     border-radius: 4px;
     display: flex;
@@ -1567,7 +1666,8 @@ textarea {
 
 .harf-cell.arabic-cell {
     font-family: var(--font-arabic);
-    font-size: 1.8rem;
+    /* Letter grows with the box and with the text-size setting */
+    font-size: calc(var(--harf-cell, 56px) * min(0.6, calc(0.5 * var(--arabic-font-scale, 1))));
     text-transform: none;
 }
 
@@ -1696,22 +1796,119 @@ textarea {
     }
 }
 
-/* Hint row empty cells — subtle dashed border */
-.wordle-cell.hint-empty {
-    background: transparent;
-    border: 2px dashed var(--border);
+/* Hint row empty cells — dashed and hatched so a hint row never looks
+   like an empty row waiting for input (was the dead .wordle-cell selector) */
+.harf-cell.hint-empty {
+    background: repeating-linear-gradient(45deg,
+            transparent 0 5px,
+            rgba(128, 128, 128, 0.14) 5px 10px);
+    border: 2px dashed var(--text-secondary);
+    opacity: 0.6;
     animation: none;
 }
 
-.wordle-keyboard {
+/* 💡 marker at the end of a hint row */
+.harf-row.hint-row {
+    position: relative;
+}
+
+.harf-row.hint-row::after {
+    content: '💡';
+    position: absolute;
+    left: -1.5em;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.95rem;
+}
+
+/* Colour key + inline messages, in one fixed-height slot under the board */
+.harf-status {
+    position: relative;
+    min-height: 2.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2px 0;
+}
+
+.harf-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 12px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.harf-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.harf-legend-swatch {
+    display: inline-block;
+    width: 0.95em;
+    height: 0.95em;
+    border-radius: 3px;
+}
+
+.harf-legend-swatch.correct { background: var(--correct); }
+.harf-legend-swatch.present { background: var(--present); }
+.harf-legend-swatch.absent { background: var(--absent); }
+
+.harf-message {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2px 8px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.harf-message.visible {
+    display: flex;
+}
+
+.harf-message.error {
+    background: #fdecea;
+    color: #9b1c1c;
+    border: 1px solid #f3b8b4;
+}
+
+.harf-message.info {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+[data-theme="dark"] .harf-message.error {
+    background: #3a1d1d;
+    color: #ffb4ab;
+    border-color: #6b2b2b;
+}
+
+/* Keyboard stays pinned to the bottom of the screen so its last row is
+   never cut off (was styled through the dead .wordle-keyboard class) */
+.harf-keyboard {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     width: 100%;
     max-width: 540px;
     margin: 0 auto;
-    padding: 4px;
+    padding: 6px 2px calc(6px + env(safe-area-inset-bottom, 0px));
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    background: var(--bg);
 }
 
 .keyboard-row {
@@ -1724,14 +1921,15 @@ textarea {
 .key {
     flex: 1;
     max-width: 44px;
-    min-width: 0;
-    height: 52px;
+    /* >= 36px wide on phones (row width allowing) */
+    min-width: min(36px, 9vw);
+    height: 3.1rem;
     border: none;
     border-radius: 8px;
     background: var(--key-bg);
     color: var(--key-text);
     font-family: var(--font-arabic);
-    font-size: 1.25rem;
+    font-size: calc(1.2rem * var(--arabic-font-scale, 1));
     font-weight: 600;
     cursor: pointer;
     display: flex;
@@ -1755,8 +1953,32 @@ textarea {
 
 .key.wide {
     flex: 1.6;
-    max-width: 64px;
+    max-width: 72px;
     font-size: 0.85rem;
+}
+
+/* Enter / Delete: words, not bare ⏎ / ⌫ symbols */
+.key.key-action {
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.05;
+    background: var(--key-action-bg, #b9bec7);
+}
+
+.key-label-ar {
+    font-family: var(--font-arabic);
+    font-size: calc(0.95rem * var(--arabic-font-scale, 1));
+    font-weight: 700;
+}
+
+.key-label-en {
+    font-family: var(--font-main);
+    font-size: 0.62rem;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .key.key-action {
+    background: #6e6e73;
 }
 
 .key.correct {
@@ -1775,7 +1997,7 @@ textarea {
 }
 
 /* Center the hint button below the hint text */
-#wordle-game .wordle-hint-btn {
+#harf-game .harf-hint-btn {
     display: flex;
     margin-left: auto;
     margin-right: auto;
@@ -3218,16 +3440,46 @@ textarea {
 }
 
 /* ============ RESPONSIVE ============ */
-@media (max-width: 480px) {
-    .wordle-cell {
-        width: 48px;
-        height: 48px;
-        font-size: 1.3rem;
+@media (max-width: 480px), (max-height: 920px) {
+    /* Harf on a phone (or any short screen): trim everything above the board
+       so the board and the full keyboard fit on one screen */
+    body[data-mode="harf"] #game-area {
+        padding: 6px 10px 0;
     }
 
-    .wordle-keyboard {
-        gap: 6px;
-        padding: 2px;
+    /* The highlighted "Harf" tab already names the game, so the title,
+       description and ✦ divider give their height to the board */
+    #harf-game .game-header {
+        display: none;
+    }
+
+    #harf-game .harf-hint {
+        margin: 4px 0;
+        font-size: 0.8rem;
+        min-height: 0;
+        line-height: 1.3;
+    }
+
+    #harf-game .harf-hint-btn {
+        margin: 2px auto 4px;
+        padding: 5px 14px;
+    }
+
+    #harf-game .harf-board {
+        gap: 5px;
+        margin-bottom: 2px;
+    }
+
+    #harf-game .harf-row {
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Harf cells are sized by fitHarfLayout() (--harf-cell); the old
+       .wordle-cell rule here no longer matched anything. */
+    .harf-keyboard {
+        gap: 5px;
     }
 
     .keyboard-row {
@@ -3235,17 +3487,25 @@ textarea {
     }
 
     .key {
-        height: 48px;
-        font-size: 1.15rem;
+        height: 2.75rem;
+        font-size: calc(1.1rem * var(--arabic-font-scale, 1));
         border-radius: 6px;
     }
 
-    .key.wide {
-        font-size: 0.8rem;
+
+    /* Game tabs: short names under the icons (were emoji-only) */
+    #mode-selector {
+        padding: 4px 6px;
+        gap: 2px;
     }
 
     .mode-tab {
-        padding: 6px 12px;
+        flex: 1 1 0;
+        min-width: 0;
+        flex-direction: column;
+        gap: 1px;
+        padding: 3px 4px;
+        border-radius: 12px;
         font-size: 0.78rem;
     }
 
@@ -3253,8 +3513,16 @@ textarea {
         display: none;
     }
 
+    .mode-name-short {
+        display: block;
+        font-size: 0.68rem;
+        line-height: 1.1;
+        white-space: nowrap;
+    }
+
     .mode-icon {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
+        line-height: 1.2;
     }
 
     .conn-tile {
@@ -3272,12 +3540,6 @@ textarea {
 }
 
 @media (max-width: 360px) {
-    .wordle-cell {
-        width: 42px;
-        height: 42px;
-        font-size: 1.1rem;
-    }
-
     .connections-grid {
         gap: 4px;
     }
@@ -3830,6 +4092,11 @@ textarea {
 }
 
 /* ===== Bug Report Nub ===== */
+/* Hidden in Harf, where it covered keyboard keys; "Report a Bug" is in the ☰ menu */
+body[data-mode="harf"] .bug-nub {
+    display: none !important;
+}
+
 .bug-nub {
     position: fixed;
     bottom: 160px;

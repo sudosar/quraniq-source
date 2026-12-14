@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261112-connections-xl">
+    <link rel="stylesheet" href="style.css?v=20261214-harf-ux">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20260212">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -113,11 +113,9 @@
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
                 </svg>
             </button>
-            <button id="font-size-btn" class="icon-btn" aria-label="Adjust font size">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    aria-hidden="true">
-                    <path d="M4 19V6h6v13M9 6v13M15 19v-8h5v8M17.5 11v8" />
-                </svg>
+            <button id="font-size-btn" class="icon-btn font-size-btn" aria-label="Text size: Normal. Tap to change"
+                title="Text size">
+                <span class="font-size-btn-label" aria-hidden="true">A<span class="font-size-btn-plus"></span></span>
             </button>
         </div>
     </header>
@@ -128,31 +126,37 @@
             aria-controls="connections-game" id="tab-connections">
             <span class="mode-icon" aria-hidden="true">🔗</span>
             <span class="mode-name">Connections</span>
+            <span class="mode-name-short" aria-hidden="true">Connect</span>
         </button>
         <button class="mode-tab" data-mode="harf" role="tab" aria-selected="false" aria-controls="harf-game"
             id="tab-harf">
-            <span class="mode-icon" aria-hidden="true">🔤</span>
+            <span class="mode-icon mode-icon-letter" aria-hidden="true">ح</span>
             <span class="mode-name">Harf by Harf</span>
+            <span class="mode-name-short" aria-hidden="true">Harf</span>
         </button>
         <button class="mode-tab" data-mode="deduction" role="tab" aria-selected="false" aria-controls="deduction-game"
             id="tab-deduction">
             <span class="mode-icon" aria-hidden="true">🔍</span>
             <span class="mode-name">Who Am I?</span>
+            <span class="mode-name-short" aria-hidden="true">Who Am I?</span>
         </button>
         <button class="mode-tab" data-mode="scramble" role="tab" aria-selected="false" aria-controls="scramble-game"
             id="tab-scramble">
             <span class="mode-icon" aria-hidden="true">🧩</span>
             <span class="mode-name">Tarteeb</span>
+            <span class="mode-name-short" aria-hidden="true">Tarteeb</span>
         </button>
         <button class="mode-tab" data-mode="roothive" role="tab" aria-selected="false" aria-controls="roothive-game"
             id="tab-roothive">
             <span class="mode-icon" aria-hidden="true">🐝</span>
             <span class="mode-name">Root Hive</span>
+            <span class="mode-name-short" aria-hidden="true">Root Hive</span>
         </button>
         <button class="mode-tab juz-tab" data-mode="juz" role="tab" aria-selected="false" aria-controls="juz-game"
             id="tab-juz">
             <span class="mode-icon" aria-hidden="true">🌙</span>
             <span class="mode-name">Juz Journey</span>
+            <span class="mode-name-short" aria-hidden="true">Juz</span>
         </button>
     </nav>
 
@@ -188,6 +192,14 @@
                 <p class="game-desc">Discover the Quranic word in 6 attempts</p>
             </div>
             <div id="harf-board" class="harf-board" role="grid" aria-label="Harf by Harf game board"></div>
+            <div class="harf-status">
+                <div class="harf-legend" aria-label="Colour key">
+                    <span class="harf-legend-item"><span class="harf-legend-swatch correct" aria-hidden="true"></span>Right place</span>
+                    <span class="harf-legend-item"><span class="harf-legend-swatch present" aria-hidden="true"></span>In word, wrong place</span>
+                    <span class="harf-legend-item"><span class="harf-legend-swatch absent" aria-hidden="true"></span>Not in word</span>
+                </div>
+                <div id="harf-message" class="harf-message" role="status" aria-live="assertive"></div>
+            </div>
             <div id="harf-hint" class="harf-hint" aria-live="polite"></div>
             <div id="harf-keyboard" class="harf-keyboard" role="group" aria-label="Arabic keyboard"></div>
         </section>
@@ -446,6 +458,14 @@
                     <span aria-hidden="true">🌙</span> Juz Journey
                 </a>
             </nav>
+            <div class="sidebar-text-size" role="group" aria-labelledby="sidebar-text-size-label">
+                <span id="sidebar-text-size-label" class="sidebar-text-size-label">Text size</span>
+                <div class="text-size-options">
+                    <button class="text-size-option" data-size="0" aria-label="Normal text">A</button>
+                    <button class="text-size-option" data-size="1" aria-label="Large text">A+</button>
+                    <button class="text-size-option" data-size="2" aria-label="Extra large text">A++</button>
+                </div>
+            </div>
             <div class="sidebar-actions">
                 <button id="save-progress-btn" class="sidebar-action-btn">
                     <span aria-hidden="true">💾</span> Save Progress
@@ -460,6 +480,9 @@
                 </button>
                 <button id="shukr-btn" class="sidebar-action-btn" aria-label="Thanks and credits">
                     <span aria-hidden="true">🤲</span> Shukr &amp; Thanks
+                </button>
+                <button id="sidebar-bug-btn" class="sidebar-action-btn" aria-label="Report a bug">
+                    <span aria-hidden="true">🐛</span> Report a Bug
                 </button>
                 <button id="sidebar-install-btn" class="sidebar-action-btn pwa-install-btn hidden"
                     aria-label="Install QuranIQ app">
@@ -637,12 +660,12 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
 
     <script src="puzzles.js?v=20260210m"></script>
-    <script src="js/utils.js?v=20261202-audio-retry"></script>
+    <script src="js/utils.js?v=20261214-harf-ux"></script>
     <script src="js/connections.js?v=20261202-audio-retry"></script>
-    <script src="js/harf.js?v=20261213-harf-296"></script>
+    <script src="js/harf.js?v=20261214-harf-ux"></script>
     <script src="js/deduction.js?v=20261202-stale-state"></script>
     <script src="js/scramble.js?v=20261202-stale-state"></script>
-    <script src="js/onboarding.js?v=20260210m"></script>
+    <script src="js/onboarding.js?v=20261214-harf-ux"></script>
     <script src="js/bugreport.js?v=46"></script>
     <script src="js/analytics.js?v=20260210m"></script>
     <script src="js/juz-puzzle.js?v=20260212"></script>
@@ -650,7 +673,7 @@
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=50"></script>
     <script src="js/leaderboard-ui.js?v=20260605-scorequeue"></script>
-    <script src="js/app.js?v=47"></script>
+    <script src="js/app.js?v=20261214-harf-ux"></script>
     <script>
         // Register Service Worker for PWA
         if ('serviceWorker' in navigator) {

@@ -933,6 +933,64 @@ function normalizeArabic(str) {
     return str.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED]/g, '');
 }
 
+/* ---------- Harf letter-variant folding ----------
+   The Harf word list uses Uthmani spelling (\u0671, \u0621\u0627 for \u0622, \u0635\u0644\u0648\u0629 for \u0635\u0644\u0627\u0629,
+   dropped long alifs such as \u0627\u0646\u0633\u0646 for \u0627\u0646\u0633\u0627\u0646) and has no \u0623/\u0625/\u0622 at all, while
+   the keyboard offers \u0623 \u0625 \u0622 but no \u0671. Folding both sides lets normal
+   spellings match. Display letters are never changed \u2014 only comparisons. */
+const ARABIC_LETTER_FOLD = { '\u0671': '\u0627', '\u0623': '\u0627', '\u0625': '\u0627', '\u0622': '\u0627', '\u0649': '\u064A', '\u0629': '\u0647' };
+
+/** Fold a single letter (\u0671\u0623\u0625\u0622\u2192\u0627, \u0649\u2192\u064A, \u0629\u2192\u0647). Length-preserving; used for scoring. */
+function foldArabicLetter(ch) {
+    return ARABIC_LETTER_FOLD[ch] || ch;
+}
+
+/** Fold every letter of a word, preserving length (positions stay aligned). */
+function foldArabicLetters(str) {
+    return [...str].map(foldArabicLetter).join('');
+}
+
+/**
+ * Lookup key for checking a word against the Quranic list. Not
+ * length-preserving: drops tatweel and Uthmani marks (\u0640 \u06E5 \u06E6 \u06DE \u06E9), reads the
+ * Uthmani \u0621\u0627 as \u0622 and the final \u0648\u0629 of \u0635\u0644\u0648\u0629/\u0632\u0643\u0648\u0629/\u062D\u064A\u0648\u0629 as \u0627\u0629, then folds letters.
+ */
+function harfWordKey(str) {
+    return foldArabicLetters(
+        normalizeArabic(str)
+            .replace(/[\u0640\u06DE\u06E5\u06E6\u06E9]/g, '')
+            .replace(/\u0621\u0627/g, '\u0627')
+            .replace(/\u0648\u0629$/, '\u0627\u0629')
+    );
+}
+
+/**
+ * Looser key: harfWordKey without any alif. Uthmani spelling often omits
+ * the long alif (\u0627\u0646\u0633\u0646, \u0627\u064A\u0645\u0646, \u0643\u062A\u0628, \u0633\u0645\u0648\u062A), so \u0627\u0646\u0633\u0627\u0646 / \u0627\u064A\u0645\u0627\u0646 / \u0643\u062A\u0627\u0628 only
+ * match the list once alifs are ignored.
+ */
+function harfWordSkeleton(str) {
+    return harfWordKey(str).replace(/\u0627/g, '');
+}
+
+/** Build the validation index ({keys, skeletons}) from the length-keyed word list. */
+function buildHarfWordIndex(wordsByLength) {
+    const keys = new Set();
+    const skeletons = new Set();
+    Object.values(wordsByLength || {}).forEach(list => {
+        list.forEach(w => {
+            keys.add(harfWordKey(w));
+            skeletons.add(harfWordSkeleton(w));
+        });
+    });
+    return { keys, skeletons };
+}
+
+/** True if the guess matches a list word once letter variants are folded. */
+function harfIndexHas(index, guess) {
+    return index.keys.has(harfWordKey(guess)) || index.skeletons.has(harfWordSkeleton(guess));
+}
+
 // Common short Arabic particles (normalized) that should only match exactly
 const SHORT_ARABIC_PARTICLES = new Set([
     'في', 'و', 'ل', 'ب', 'من', 'الى', 'على', 'ان', 'لا', 'ما', 'ثم', 'او', 'كل', 'الا', 'قد', 'هل', 'اذ', 'حتى', 'لكن', 'ام', 'بل', 'غير', 'اي', 'اذا', 'فا', 'ماذا', 'كلما', 'لما', 'انما', 'اينما', 'حيثما', 'كيفما']
