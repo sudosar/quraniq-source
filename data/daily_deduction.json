@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "puzzle": {
-    "title": "The Blaze Kindled by Pride",
-    "intro": "Imagine being so close to the light of revelation that kinship offered a front-row seat, yet choosing pride and mockery instead. This is the story of a figure whose wealth and status promised protection, but whose hostility toward truth sealed a fate immortalized in a short, piercing chapter.",
+    "title": "The Measure That Betrayed a City",
+    "intro": "Picture a thriving trade town tucked between rugged valleys, where caravans arrive daily and markets overflow with wealth. Yet beneath the prosperity, cheating and corruption have taken root. From within the community, a familiar voice rises, calling for honest dealing and devotion to Allah alone, warning of a terrible day overshadowed by reckoning.",
     "clues": [
-      "I was of the closest blood ties to the final Messenger, yet I became one of the fiercest enemies.",
-      "I used my hands, my tongue, and my wealth to mock, harm, and block the call to Allah.",
-      "I was warned that neither my riches nor what I earned would ever save me.",
-      "I am paired in ruin with my spouse, the carrier of firewood who fueled hostility.",
-      "An entire Surah was revealed about me, declaring perish to my hands.",
-      "I am known as the Father of Flame, destined for a blazing Fire."
+      "I was sent to my own people as a brother, sharing their lineage and their town.",
+      "I called my people to worship Allah alone and to abandon what they worshipped besides Him.",
+      "I warned my people not to cheat in measure and weight and not to spread corruption in the land.",
+      "My people mocked my prayer and my counsel, asking if my devotion ordered them to abandon the ways of their forefathers in trade.",
+      "I told them I only desired reform as much as I was able, and that my success is only through Allah.",
+      "I warned them that rejection would bring a punishment like that of former nations, and in the end a mighty earthquake seized those who denied and they lay lifeless in their homes."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Walid ibn al-Mughira",
-          "Utbah ibn Rabi'ah",
-          "Umayyah ibn Khalaf",
-          "Abu Jahl",
-          "Abu Lahab"
+          "Prophet Idris",
+          "Jalut (Goliath)",
+          "Prophet Al-Yasa",
+          "Prophet Shuayb",
+          "Namrud"
         ],
-        "answer": "Abu Lahab"
+        "answer": "Prophet Shuayb"
       },
       "trial": {
-        "label": "Notorious Deed",
+        "label": "Trial/Event",
         "options": [
-          "Led an army with elephants against the Kaaba",
-          "Argued with Ibrahim about giving life and death",
-          "Persistently opposed, mocked, and harmed the Prophet Muhammad",
-          "Slept in a cave for centuries to escape persecution",
-          "Carved homes into the mountains at Al-Hijr"
+          "Building the Ark to survive the Flood",
+          "Calling Madyan to fair measure and worship of Allah",
+          "Being thrown into fire for breaking idols",
+          "Interpreting dreams in prison in Egypt",
+          "Confronting Pharaoh with staff and white hand"
         ],
-        "answer": "Persistently opposed, mocked, and harmed the Prophet Muhammad"
+        "answer": "Calling Madyan to fair measure and worship of Allah"
       },
       "location": {
-        "label": "Key Element of Ruin",
+        "label": "Key Element",
         "options": [
-          "A golden calf that lowed",
-          "A glass palace with a smooth floor",
-          "A rope of twisted palm fibre",
-          "A staff that parted the sea",
-          "An ark built under divine instruction"
+          "The Sacred Valley of Tuwa",
+          "The City of Iram of the Pillars",
+          "The Well of Zamzam",
+          "The Nile River",
+          "Madyan - town of trade and cheating"
         ],
-        "answer": "A rope of twisted palm fibre"
+        "answer": "Madyan - town of trade and cheating"
       },
       "outcome": {
-        "label": "Divine Outcome",
+        "label": "Outcome",
         "options": [
-          "Granted a kingdom of wind, jinn, and birds",
-          "Raised alive to the heavens and honored",
-          "Made to sleep for a hundred years then resurrected",
-          "Saved with believers aboard the ark from the flood",
-          "Condemned to enter a blazing Fire, with wealth of no benefit"
+          "Swallowed by the earth for pride in treasure",
+          "Healed after long suffering and loss",
+          "Saved in the Ark from the Flood",
+          "Destroyed by earthquake for rejecting their messenger",
+          "Drowned in the sea while pursuing believers"
         ],
-        "answer": "Condemned to enter a blazing Fire, with wealth of no benefit"
+        "answer": "Destroyed by earthquake for rejecting their messenger"
       }
     },
-    "verseRef": "111:1",
-    "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
-    "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+    "verseRef": "29:36",
+    "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+    "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
   },
   "generated": true,
   "model": "auto (chain)"

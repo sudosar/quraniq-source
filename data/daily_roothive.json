@@ -1,436 +1,302 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "puzzle": {
-    "center": "ب",
+    "center": "و",
     "outer": [
-      "ي",
-      "غ",
-      "ا",
-      "و",
       "ت",
-      "ه"
+      "ا",
+      "ه",
+      "ص",
+      "م",
+      "ي"
     ],
     "root": {
-      "letters": "غيب",
-      "display": "غ ي ب",
-      "translit": "gh-y-b",
-      "meaning": "The core idea is being hidden or absent from sight and knowledge. It grows into unseen realities, someone absent, a hidden bottom of a well, and talking about a person behind their back.",
-      "occurrences": 60,
-      "lemmaCount": 6
+      "letters": "وصي",
+      "display": "و ص ي",
+      "translit": "w-ṣ-y",
+      "meaning": "The core idea is giving a firm instruction or bequest to guide others after you. Its words grow from family wills to mutual encouragement to do good.",
+      "occurrences": 32,
+      "lemmaCount": 7
     },
     "words": [
       {
-        "w": "ابي",
+        "w": "اوي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَبَى",
-            "gloss": "refused",
+            "lemma": "آوَى",
+            "gloss": "took",
             "type": "verb",
-            "root": "أبي",
-            "count": 13,
-            "ref": "2:34",
-            "pos": 9,
-            "alt": [
-              "refuse"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "باب",
-        "family": false,
-        "points": 1,
-        "senses": [
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
+          },
           {
-            "lemma": "باب",
-            "gloss": "gates",
-            "type": "noun",
-            "root": "بوب",
-            "count": 27,
-            "ref": "6:44",
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
+            "type": "verb",
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
             "pos": 8,
             "alt": [
-              "gate",
-              "doors"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "باغ",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "باغ",
-            "gloss": "disobedient",
-            "type": "active participle",
-            "root": "بغي",
-            "count": 3,
-            "ref": "2:173",
-            "pos": 16,
-            "alt": [
-              "desiring"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بغي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بَغَى",
-            "gloss": "oppresses",
-            "type": "verb",
-            "root": "بغي",
-            "count": 25,
-            "ref": "6:164",
-            "pos": 4,
-            "alt": [
-              "seek",
-              "desire"
+              "retreated"
             ],
             "form": 1
-          },
+          }
+        ]
+      },
+      {
+        "w": "صوت",
+        "family": false,
+        "points": 1,
+        "senses": [
           {
-            "lemma": "بَغْي",
-            "gloss": "grudging",
+            "lemma": "صَوْت",
+            "gloss": "voice",
             "type": "noun",
-            "root": "بغي",
+            "root": "صوت",
+            "count": 8,
+            "ref": "49:2",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "موت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَوْت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 50,
+            "ref": "25:3",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "موص",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُوص",
+            "gloss": "testator",
+            "type": "active participle",
+            "root": "وصي",
+            "count": 1,
+            "ref": "2:182",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "هوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَوَى",
+            "gloss": "desire",
+            "type": "verb",
+            "root": "هوي",
+            "count": 8,
+            "ref": "2:87",
+            "pos": 22,
+            "alt": [
+              "desired",
+              "incline"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "وصي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "وَصَّى",
+            "gloss": "enjoined",
+            "type": "verb",
+            "root": "وصي",
             "count": 11,
-            "ref": "2:90",
-            "pos": 10,
-            "alt": [
-              "jealousy",
-              "out of envy"
-            ]
-          },
-          {
-            "lemma": "بَغِيّ",
-            "gloss": "unchaste",
-            "type": "noun",
-            "root": "بغي",
-            "count": 2,
-            "ref": "19:20",
-            "pos": 11
-          }
-        ]
-      },
-      {
-        "w": "بهت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بُهِتَ",
-            "gloss": "became dumbfounded",
-            "type": "verb",
-            "root": "بهت",
-            "count": 2,
-            "ref": "2:258",
-            "pos": 36,
-            "alt": [
-              "bewilder"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "بوا",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بَوَّأَ",
-            "gloss": "to post",
-            "type": "verb",
-            "root": "بوأ",
-            "count": 6,
-            "ref": "3:121",
-            "pos": 5,
+            "ref": "42:13",
+            "pos": 6,
             "form": 2
           }
         ]
       },
       {
-        "w": "بيت",
+        "w": "يوم",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "بَيْت",
-            "gloss": "houses",
+            "lemma": "يَوْم",
+            "gloss": "day",
             "type": "noun",
-            "root": "بيت",
-            "count": 65,
-            "ref": "3:96",
-            "pos": 3,
-            "alt": [
-              "house",
-              "homes"
-            ]
-          },
-          {
-            "lemma": "بَيَّتَ",
-            "gloss": "plan by night",
-            "type": "verb",
-            "root": "بيت",
-            "count": 4,
-            "ref": "4:81",
-            "pos": 7,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "غيب",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "غَيْب",
-            "gloss": "unseen",
-            "type": "noun",
-            "root": "غيب",
-            "count": 49,
-            "ref": "2:33",
-            "pos": 14
-          }
-        ]
-      },
-      {
-        "w": "وهب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "وَهَبَ",
-            "gloss": "grant",
-            "type": "verb",
-            "root": "وهب",
-            "count": 22,
-            "ref": "3:38",
-            "pos": 7,
-            "alt": [
-              "has granted",
-              "gives"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "اواب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَوّاب",
-            "gloss": "repeatedly turning",
-            "type": "noun",
-            "root": "أوب",
-            "count": 6,
-            "ref": "38:17",
-            "pos": 11,
-            "alt": [
-              "one who repeatedly turned",
-              "repeatedly turned"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بغته",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "بَغْتَة",
-            "gloss": "suddenly",
-            "type": "noun",
-            "root": "بغت",
-            "count": 13,
-            "ref": "6:31",
-            "pos": 11,
-            "alt": [
-              "unexpectedly"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بيات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "بَيات",
-            "gloss": "night",
-            "type": "noun",
-            "root": "بيت",
-            "count": 3,
-            "ref": "7:4",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "تواب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَوّاب",
-            "gloss": "oft-returning",
-            "type": "active participle",
-            "root": "توب",
-            "count": 12,
-            "ref": "4:16",
-            "pos": 13,
-            "alt": [
-              "oft-forgiving"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "توبه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَوْبَة",
-            "gloss": "repentance",
-            "type": "noun",
-            "root": "توب",
-            "count": 7,
-            "ref": "4:92",
-            "pos": 54
-          }
-        ]
-      },
-      {
-        "w": "غايب",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "غائِب",
-            "gloss": "absent",
-            "type": "active participle",
-            "root": "غيب",
-            "count": 3,
-            "ref": "7:7",
-            "pos": 6
-          }
-        ]
-      },
-      {
-        "w": "غيوب",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "غُيُوب",
-            "gloss": "unseen",
-            "type": "noun",
-            "root": "غيب",
-            "count": 4,
-            "ref": "5:109",
-            "pos": 15
-          }
-        ]
-      },
-      {
-        "w": "وهاب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "وَهّاب",
-            "gloss": "bestower",
-            "type": "noun",
-            "root": "وهب",
-            "count": 3,
-            "ref": "3:8",
-            "pos": 15
-          }
-        ]
-      },
-      {
-        "w": "ابتغي",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "ابْتَغَى",
-            "gloss": "seeks",
-            "type": "verb",
-            "root": "بغي",
-            "count": 34,
-            "ref": "3:85",
+            "root": "يوم",
+            "count": 475,
+            "ref": "1:4",
             "pos": 2,
             "alt": [
-              "seek",
-              "seeking"
-            ],
-            "form": 8
+              "days",
+              "periods"
+            ]
           }
         ]
       },
       {
-        "w": "غايبه",
-        "family": true,
-        "points": 5,
+        "w": "اواه",
+        "family": false,
+        "points": 2,
         "senses": [
           {
-            "lemma": "غائِبَة",
-            "gloss": "hidden",
-            "type": "active participle",
-            "root": "غيب",
-            "count": 1,
-            "ref": "27:75",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "غيابت",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "غَيابَت",
-            "gloss": "bottom",
+            "lemma": "أَوّاه",
+            "gloss": "imploring",
             "type": "noun",
-            "root": "غيب",
+            "root": "أوه",
             "count": 2,
-            "ref": "12:10",
-            "pos": 9
+            "ref": "11:75",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اوصا",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَوْصا",
+            "gloss": "has made",
+            "type": "verb",
+            "root": "وصي",
+            "count": 5,
+            "ref": "4:11",
+            "pos": 52,
+            "alt": [
+              "was made"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تواص",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَواصَ",
+            "gloss": "enjoin",
+            "type": "verb",
+            "root": "وصي",
+            "count": 5,
+            "ref": "51:53",
+            "pos": 1,
+            "alt": [
+              "have they transmitted it to"
+            ],
+            "form": 6
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "موتت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْتَت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "37:59",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "وصيه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "وَصِيَّة",
+            "gloss": "ordinance",
+            "type": "noun",
+            "root": "وصي",
+            "count": 8,
+            "ref": "2:240",
+            "pos": 6,
+            "alt": [
+              "any will",
+              "will"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "توصيه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَوْصِيَة",
+            "gloss": "make a will",
+            "type": "verbal noun",
+            "root": "وصي",
+            "count": 1,
+            "ref": "36:50",
+            "pos": 3
           }
         ]
       }
     ],
     "otherFamily": [
       {
-        "lemma": "يَغْتَب",
-        "gloss": "backbite",
+        "lemma": "يُوصِي",
+        "gloss": "have made",
         "type": "verb",
-        "root": "غيب",
+        "root": "وصي",
         "count": 1,
-        "ref": "49:12",
-        "pos": 15,
-        "form": 8
+        "ref": "4:12",
+        "pos": 22,
+        "form": 4
       }
     ],
-    "maxScore": 44,
-    "featuredRoot": "غيب"
+    "maxScore": 34,
+    "featuredRoot": "وصي"
   },
   "generated": true,
   "model": "auto (chain)"

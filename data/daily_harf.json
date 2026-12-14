@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "puzzle": {
-    "word": "يكور",
-    "display": "يُكَوِّرُ",
-    "hint": "The divine act of winding night over day described in Az-Zumar",
-    "verseRef": "39:5",
-    "arabicVerse": "خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ",
-    "verse": "39:5 - He created the heavens and earth in truth. He wraps the night over the day and wraps the day over the night and has subjected the sun and the moon, each running [its course] for a specified term. Unquestionably, He is the Exalted in Might, the Perpetual Forgiver."
+    "word": "كوثر",
+    "display": "كَوْثَرَ",
+    "hint": "A river in Paradise and abundant blessing granted to the Prophet",
+    "verseRef": "108:1",
+    "arabicVerse": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+    "verse": "108:1 - Indeed, We have granted you, [O Muḥammad], al-Kawthar."
   },
   "generated": true,
   "model": "auto (chain)"

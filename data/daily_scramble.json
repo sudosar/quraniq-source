@@ -1,35 +1,29 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "puzzle": {
-    "verseRef": "2:183",
-    "reference": "Surah Al-Baqarah (2:183)",
+    "verseRef": "48:1",
+    "reference": "Surah Al-Fath (48:1)",
     "segments": [
-      "يَا أَيُّهَا الَّذِينَ",
-      "آمَنُوا كُتِبَ عَلَيْكُمُ",
-      "الصِّيَامُ كَمَا",
-      "كُتِبَ عَلَى الَّذِينَ",
-      "مِن قَبْلِكُمْ لَعَلَّكُمْ",
-      "تَتَّقُونَ"
+      "إِنَّا فَتَحْنَا",
+      "لَكَ",
+      "فَتْحًا",
+      "مُّبِينًا"
     ],
     "translations": [
-      "O you who believe[d]",
-      "Is prescribed for you [the] fasting",
-      "as was prescribed",
-      "to those",
-      "from before you",
-      "so that you may (become) righteous"
+      "Indeed We have given victory",
+      "to you",
+      "a victory",
+      "clear"
     ],
-    "hint": "The command prescribing fasting in Ramadan to attain God-consciousness",
-    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+    "hint": "Opening verse announcing a clear victory and divine favor",
+    "arabic": "إِنَّا فَتَحْنَا لَكَ فَتْحًۭا مُّبِينًۭا",
     "words": [
-      "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟",
-      "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ",
-      "كَمَا كُتِبَ",
-      "عَلَى ٱلَّذِينَ",
-      "مِن قَبْلِكُمْ",
-      "لَعَلَّكُمْ تَتَّقُونَ"
+      "إِنَّا فَتَحْنَا",
+      "لَكَ",
+      "فَتْحًۭا",
+      "مُّبِينًۭا"
     ],
-    "verseEn": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -"
+    "verseEn": "Indeed, We have given you, [O Muḥammad], a clear conquest"
   },
   "generated": true,
   "model": "auto (chain)"
