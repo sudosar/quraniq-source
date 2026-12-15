@@ -1,302 +1,527 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "puzzle": {
-    "center": "و",
+    "center": "ي",
     "outer": [
-      "ت",
-      "ا",
       "ه",
-      "ص",
-      "م",
-      "ي"
+      "ا",
+      "ن",
+      "ق",
+      "ت",
+      "س"
     ],
     "root": {
-      "letters": "وصي",
-      "display": "و ص ي",
-      "translit": "w-ṣ-y",
-      "meaning": "The core idea is giving a firm instruction or bequest to guide others after you. Its words grow from family wills to mutual encouragement to do good.",
-      "occurrences": 32,
-      "lemmaCount": 7
+      "letters": "سقي",
+      "display": "س ق ي",
+      "translit": "s-q-y",
+      "meaning": "The core idea is giving water to drink. Its forms extend this to asking for water, causing others to drink, and the duty of providing water.",
+      "occurrences": 25,
+      "lemmaCount": 5
     },
     "words": [
       {
-        "w": "اوي",
+        "w": "اتي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آوَى",
-            "gloss": "took",
+            "lemma": "آتَى",
+            "gloss": "was given",
             "type": "verb",
-            "root": "أوي",
-            "count": 9,
-            "ref": "12:69",
-            "pos": 5,
+            "root": "أتي",
+            "count": 271,
+            "ref": "2:136",
+            "pos": 16,
+            "alt": [
+              "is given",
+              "has been given"
+            ],
             "form": 4
           },
           {
-            "lemma": "أَوَى",
-            "gloss": "could take refuge",
+            "lemma": "أَتَى",
+            "gloss": "comes",
             "type": "verb",
-            "root": "أوي",
-            "count": 5,
-            "ref": "11:80",
+            "root": "أتي",
+            "count": 264,
+            "ref": "2:106",
+            "pos": 7,
+            "alt": [
+              "come",
+              "bring"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آتِي",
+            "gloss": "come",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 9,
+            "ref": "19:93",
             "pos": 8,
             "alt": [
-              "retreated"
+              "coming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آيَة",
+            "gloss": "sign",
+            "type": "noun",
+            "root": "أيي",
+            "count": 382,
+            "ref": "2:99",
+            "pos": 4,
+            "alt": [
+              "verses",
+              "signs"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "تَقِيّ",
+            "gloss": "righteous",
+            "type": "noun",
+            "root": "وقي",
+            "count": 4,
+            "ref": "19:13",
+            "pos": 6,
+            "alt": [
+              "god fearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سقي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "سَقَى",
+            "gloss": "water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 12,
+            "ref": "2:71",
+            "pos": 11,
+            "alt": [
+              "watered",
+              "cannot water"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "صوت",
+        "w": "سيق",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "صَوْت",
-            "gloss": "voice",
-            "type": "noun",
-            "root": "صوت",
-            "count": 8,
-            "ref": "49:2",
+            "lemma": "سِيقَ",
+            "gloss": "drive",
+            "type": "verb",
+            "root": "سوق",
+            "count": 7,
+            "ref": "32:27",
+            "pos": 4,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سيي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَيِّئ",
+            "gloss": "evil",
+            "type": "adjective",
+            "root": "سوأ",
+            "count": 4,
+            "ref": "9:102",
             "pos": 8
           }
         ]
       },
       {
-        "w": "موت",
+        "w": "نهي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "مَوْت",
-            "gloss": "death",
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
             "type": "noun",
-            "root": "موت",
-            "count": 50,
-            "ref": "25:3",
-            "pos": 18
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
           }
         ]
       },
       {
-        "w": "موص",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مُوص",
-            "gloss": "testator",
-            "type": "active participle",
-            "root": "وصي",
-            "count": 1,
-            "ref": "2:182",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "هوي",
+        "w": "هين",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "هَوَى",
-            "gloss": "desire",
-            "type": "verb",
-            "root": "هوي",
-            "count": 8,
-            "ref": "2:87",
-            "pos": 22,
-            "alt": [
-              "desired",
-              "incline"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "وصي",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "وَصَّى",
-            "gloss": "enjoined",
-            "type": "verb",
-            "root": "وصي",
-            "count": 11,
-            "ref": "42:13",
-            "pos": 6,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "يوم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "يَوْم",
-            "gloss": "day",
+            "lemma": "هَيِّن",
+            "gloss": "easy",
             "type": "noun",
-            "root": "يوم",
-            "count": 475,
-            "ref": "1:4",
-            "pos": 2,
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
             "alt": [
-              "days",
-              "periods"
+              "easy for",
+              "insignificant"
             ]
           }
         ]
       },
       {
-        "w": "اواه",
+        "w": "اتقي",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَوّاه",
-            "gloss": "imploring",
+            "lemma": "اتَّقَى",
+            "gloss": "fears",
+            "type": "verb",
+            "root": "وقي",
+            "count": 166,
+            "ref": "2:189",
+            "pos": 19,
+            "alt": [
+              "fear",
+              "fears allah"
+            ],
+            "form": 8
+          },
+          {
+            "lemma": "أَتْقَى",
+            "gloss": "most righteous of",
             "type": "noun",
-            "root": "أوه",
+            "root": "وقي",
             "count": 2,
-            "ref": "11:75",
-            "pos": 4
+            "ref": "49:13",
+            "pos": 16,
+            "alt": [
+              "righteous"
+            ]
           }
         ]
       },
       {
-        "w": "اوصا",
+        "w": "اسقي",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "أَوْصا",
-            "gloss": "has made",
+            "lemma": "أَسْقَيْ",
+            "gloss": "be given to drink",
             "type": "verb",
-            "root": "وصي",
-            "count": 5,
-            "ref": "4:11",
-            "pos": 52,
+            "root": "سقي",
+            "count": 8,
+            "ref": "15:22",
+            "pos": 8,
             "alt": [
-              "was made"
+              "gave it to you to drink",
+              "give you to drink"
             ],
             "form": 4
           }
         ]
       },
       {
-        "w": "تواص",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تَواصَ",
-            "gloss": "enjoin",
-            "type": "verb",
-            "root": "وصي",
-            "count": 5,
-            "ref": "51:53",
-            "pos": 1,
-            "alt": [
-              "have they transmitted it to"
-            ],
-            "form": 6
-          }
-        ]
-      },
-      {
-        "w": "ماوي",
+        "w": "انسي",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَأْوَى",
-            "gloss": "abode",
-            "type": "noun",
-            "root": "أوي",
-            "count": 22,
-            "ref": "3:151",
-            "pos": 15,
+            "lemma": "أَنسَى",
+            "gloss": "made them forget",
+            "type": "verb",
+            "root": "نسي",
+            "count": 7,
+            "ref": "2:106",
+            "pos": 6,
             "alt": [
-              "refuge"
+              "cause it to be forgotten",
+              "causes you to forget"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ساهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ساهي",
+            "gloss": "heedlessness",
+            "type": "active participle",
+            "root": "سهو",
+            "count": 2,
+            "ref": "51:11",
+            "pos": 5,
+            "alt": [
+              "neglectful"
             ]
           }
         ]
       },
       {
-        "w": "موتت",
+        "w": "سقيا",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "سُقْيا",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "سقي",
+            "count": 1,
+            "ref": "91:13",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "سنين",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَوْتَت",
-            "gloss": "death",
+            "lemma": "سِنِين",
+            "gloss": "years",
             "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "37:59",
+            "root": "سنو",
+            "count": 12,
+            "ref": "12:42",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "سييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سَيِّئَة",
+            "gloss": "misfortune",
+            "type": "noun",
+            "root": "سوأ",
+            "count": 58,
+            "ref": "2:81",
+            "pos": 4,
+            "alt": [
+              "evil",
+              "evils"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "هييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَيْئَة",
+            "gloss": "like the shape",
+            "type": "noun",
+            "root": "هيأ",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 16,
+            "alt": [
+              "like the form"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يقين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَقِين",
+            "gloss": "certainly",
+            "type": "noun",
+            "root": "يقن",
+            "count": 8,
+            "ref": "4:157",
+            "pos": 34,
+            "alt": [
+              "certain"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انتهي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "انتَهَى",
+            "gloss": "desist",
+            "type": "verb",
+            "root": "نهي",
+            "count": 16,
+            "ref": "19:46",
+            "pos": 9,
+            "alt": [
+              "cease",
+              "desists"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "سقايه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "سِقايَة",
+            "gloss": "providing of water",
+            "type": "noun",
+            "root": "سقي",
+            "count": 2,
+            "ref": "9:19",
             "pos": 2
           }
         ]
       },
       {
-        "w": "وصيه",
-        "family": true,
-        "points": 4,
+        "w": "قاسيه",
+        "family": false,
+        "points": 3,
         "senses": [
           {
-            "lemma": "وَصِيَّة",
-            "gloss": "ordinance",
-            "type": "noun",
-            "root": "وصي",
-            "count": 8,
-            "ref": "2:240",
-            "pos": 6,
-            "alt": [
-              "any will",
-              "will"
-            ]
+            "lemma": "قاسِيَة",
+            "gloss": "hard",
+            "type": "active participle",
+            "root": "قسو",
+            "count": 3,
+            "ref": "5:13",
+            "pos": 7
           }
         ]
       },
       {
-        "w": "توصيه",
+        "w": "استسقي",
         "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "اسْتَسْقَى",
+            "gloss": "asked water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 2,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استياس",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْأَسَ",
+            "gloss": "gave up hope",
+            "type": "verb",
+            "root": "يأس",
+            "count": 2,
+            "ref": "12:110",
+            "pos": 3,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استيقنت",
+        "family": false,
         "points": 5,
         "senses": [
           {
-            "lemma": "تَوْصِيَة",
-            "gloss": "make a will",
-            "type": "verbal noun",
-            "root": "وصي",
-            "count": 1,
-            "ref": "36:50",
-            "pos": 3
+            "lemma": "اسْتَيْقَنَتْ",
+            "gloss": "though were convinced with",
+            "type": "verb",
+            "root": "يقن",
+            "count": 2,
+            "ref": "27:14",
+            "pos": 3,
+            "alt": [
+              "may be certain"
+            ],
+            "form": 10
           }
         ]
       }
     ],
-    "otherFamily": [
-      {
-        "lemma": "يُوصِي",
-        "gloss": "have made",
-        "type": "verb",
-        "root": "وصي",
-        "count": 1,
-        "ref": "4:12",
-        "pos": 22,
-        "form": 4
-      }
-    ],
-    "maxScore": 34,
-    "featuredRoot": "وصي"
+    "otherFamily": [],
+    "maxScore": 62,
+    "featuredRoot": "سقي"
   },
   "generated": true,
   "model": "auto (chain)"

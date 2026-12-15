@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "puzzle": {
-    "word": "كوثر",
-    "display": "كَوْثَرَ",
-    "hint": "A river in Paradise and abundant blessing granted to the Prophet",
-    "verseRef": "108:1",
-    "arabicVerse": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
-    "verse": "108:1 - Indeed, We have granted you, [O Muḥammad], al-Kawthar."
+    "word": "الصمد",
+    "display": "الصَّمَدُ",
+    "hint": "The Eternal Refuge upon whom all depend",
+    "verseRef": "112:2",
+    "arabicVerse": "ٱللَّهُ ٱلصَّمَدُ",
+    "verse": "112:2 - Allāh, the Eternal Refuge."
   },
   "generated": true,
   "model": "auto (chain)"

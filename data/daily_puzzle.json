@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "puzzle": {
     "categories": [
       {
-        "name": "مَعَادِنُ وَجَوَاهِرُ مَذْكُورَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Metals and gemstones mentioned in the Qur'an",
+        "name": "أَصْنَافُ النَّاسِ بِحَسَبِ الْإِيمَانِ",
+        "nameEn": "People grouped by their belief and disbelief",
         "color": "yellow",
         "items": [
           {
-            "ar": "اللُّؤْلُؤُ",
-            "en": "the pearl",
-            "ref": "55:22",
-            "verse": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
-            "verseEn": "From both of them emerge pearl and coral."
+            "ar": "مُؤْمِنٌ",
+            "en": "(is) a believer",
+            "ref": "20:112",
+            "verse": "وَمَن يَعْمَلْ مِنَ ٱلصَّـٰلِحَـٰتِ وَهُوَ مُؤْمِنٌۭ فَلَا يَخَافُ ظُلْمًۭا وَلَا هَضْمًۭا",
+            "verseEn": "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation."
           },
           {
-            "ar": "الْمَرْجَانُ",
-            "en": "and coral",
-            "ref": "55:58",
-            "verse": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
-            "verseEn": "As if they were rubies and coral."
+            "ar": "ٱلْكَافِرُ",
+            "en": "the disbeliever",
+            "ref": "25:55",
+            "verse": "وَيَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُهُمْ وَلَا يَضُرُّهُمْ ۗ وَكَانَ ٱلْكَافِرُ عَلَىٰ رَبِّهِۦ ظَهِيرًۭا",
+            "verseEn": "But they worship rather than Allāh that which does not benefit them or harm them, and the disbeliever is ever, against his Lord, an assistant [to Satan]."
           },
           {
-            "ar": "الذَّهَبَ",
-            "en": "the gold",
-            "ref": "9:34",
-            "verse": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ كَثِيرًۭا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَـٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ ۗ وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍۢ",
-            "verseEn": "O you who have believed, indeed many of the scholars and the monks devour the wealth of people unjustly and avert [them] from the way of Allāh. And those who hoard gold and silver and spend it not in the way of Allāh - give them tidings of a painful punishment."
+            "ar": "ٱلْمُشْرِكُونَ",
+            "en": "the polytheists",
+            "ref": "9:28",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْمُشْرِكُونَ نَجَسٌۭ فَلَا يَقْرَبُوا۟ ٱلْمَسْجِدَ ٱلْحَرَامَ بَعْدَ عَامِهِمْ هَـٰذَا ۚ وَإِنْ خِفْتُمْ عَيْلَةًۭ فَسَوْفَ يُغْنِيكُمُ ٱللَّهُ مِن فَضْلِهِۦٓ إِن شَآءَ ۚ إِنَّ ٱللَّهَ عَلِيمٌ حَكِيمٌۭ",
+            "verseEn": "O you who have believed, indeed the polytheists are unclean, so let them not approach al-Masjid al-Ḥarām after this, their [final] year. And if you fear privation, Allāh will enrich you from His bounty if He wills. Indeed, Allāh is Knowing and Wise."
           },
           {
-            "ar": "حَدِيدٍ",
-            "en": "iron",
-            "ref": "22:21",
-            "verse": "وَلَهُم مَّقَـٰمِعُ مِنْ حَدِيدٍۢ",
-            "verseEn": "And for [striking] them are maces of iron."
+            "ar": "ٱلْمُنَافِقِينَ",
+            "en": "the hypocrites",
+            "ref": "4:61",
+            "verse": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا۟ إِلَىٰ مَآ أَنزَلَ ٱللَّهُ وَإِلَى ٱلرَّسُولِ رَأَيْتَ ٱلْمُنَـٰفِقِينَ يَصُدُّونَ عَنكَ صُدُودًۭا",
+            "verseEn": "And when it is said to them, \"Come to what Allāh has revealed and to the Messenger,\" you see the hypocrites turning away from you in aversion."
           }
         ]
       },
       {
-        "name": "مَخْلُوقَاتٌ غَيْبِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Unseen beings mentioned in the Qur'an",
+        "name": "أَسْمَاءُ اللَّهِ الْحُسْنَىٰ",
+        "nameEn": "Names of Allah mentioned in the Qur'an",
         "color": "green",
         "items": [
           {
-            "ar": "لِلْمَلَائِكَةِ",
-            "en": "to the angels",
-            "ref": "2:34",
-            "verse": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَـٰفِرِينَ",
-            "verseEn": "And [mention] when We said to the angels, \"Prostrate before Adam\"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers."
+            "ar": "ٱلْعَزِيزُ",
+            "en": "the All-Mighty",
+            "ref": "3:6",
+            "verse": "هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+            "verseEn": "It is He who forms you in the wombs however He wills. There is no deity except Him, the Exalted in Might, the Wise."
           },
           {
-            "ar": "الْجِنِّ",
-            "en": "(of) [the] jinn",
-            "ref": "6:128",
-            "verse": "وَيَوْمَ يَحْشُرُهُمْ جَمِيعًۭا يَـٰمَعْشَرَ ٱلْجِنِّ قَدِ ٱسْتَكْثَرْتُم مِّنَ ٱلْإِنسِ ۖ وَقَالَ أَوْلِيَآؤُهُم مِّنَ ٱلْإِنسِ رَبَّنَا ٱسْتَمْتَعَ بَعْضُنَا بِبَعْضٍۢ وَبَلَغْنَآ أَجَلَنَا ٱلَّذِىٓ أَجَّلْتَ لَنَا ۚ قَالَ ٱلنَّارُ مَثْوَىٰكُمْ خَـٰلِدِينَ فِيهَآ إِلَّا مَا شَآءَ ٱللَّهُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌۭ",
-            "verseEn": "And [mention, O Muḥammad], the Day when He will gather them together [and say], \"O company of jinn, you have [misled] many of mankind.\" And their allies among mankind will say, \"Our Lord, some of us made use of others, and we have [now] reached our term which You appointed for us.\" He will say, \"The Fire is your residence, wherein you will abide eternally, except for what Allāh wills. Indeed, your Lord is Wise and Knowing.\""
+            "ar": "حَكِيمٌ",
+            "en": "All-Wise",
+            "ref": "4:26",
+            "verse": "يُرِيدُ ٱللَّهُ لِيُبَيِّنَ لَكُمْ وَيَهْدِيَكُمْ سُنَنَ ٱلَّذِينَ مِن قَبْلِكُمْ وَيَتُوبَ عَلَيْكُمْ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+            "verseEn": "Allāh wants to make clear to you [the lawful from the unlawful] and guide you to the [good] practices of those before you and to accept your repentance. And Allāh is Knowing and Wise."
           },
           {
-            "ar": "إِبْلِيسَ",
-            "en": "Iblis",
-            "ref": "7:11",
-            "verse": "وَلَقَدْ خَلَقْنَـٰكُمْ ثُمَّ صَوَّرْنَـٰكُمْ ثُمَّ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ لَمْ يَكُن مِّنَ ٱلسَّـٰجِدِينَ",
-            "verseEn": "And We have certainly created you, [O mankind], and given you [human] form. Then We said to the angels, \"Prostrate to Adam\"; so they prostrated, except for Iblees. He was not of those who prostrated."
+            "ar": "ٱلْغَفُورُ",
+            "en": "(is) the Oft-Forgiving",
+            "ref": "12:98",
+            "verse": "قَالَ سَوْفَ أَسْتَغْفِرُ لَكُمْ رَبِّىٓ ۖ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+            "verseEn": "He said, \"I will ask forgiveness for you from my Lord. Indeed, it is He who is the Forgiving, the Merciful.\""
           },
           {
-            "ar": "الشَّيْطَانُ",
-            "en": "the Shaitaan",
-            "ref": "4:60",
-            "verse": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ يَزْعُمُونَ أَنَّهُمْ ءَامَنُوا۟ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ يُرِيدُونَ أَن يَتَحَاكَمُوٓا۟ إِلَى ٱلطَّـٰغُوتِ وَقَدْ أُمِرُوٓا۟ أَن يَكْفُرُوا۟ بِهِۦ وَيُرِيدُ ٱلشَّيْطَـٰنُ أَن يُضِلَّهُمْ ضَلَـٰلًۢا بَعِيدًۭا",
-            "verseEn": "Have you not seen those who claim to have believed in what was revealed to you, [O Muḥammad], and what was revealed before you? They wish to refer legislation to ṭāghūt, while they were commanded to reject it; and Satan wishes to lead them far astray."
+            "ar": "ٱلرَّحْمَٰنِ",
+            "en": "the Most Gracious",
+            "ref": "78:37",
+            "verse": "رَّبِّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَـٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًۭا",
+            "verseEn": "[From] the Lord of the heavens and the earth and whatever is between them, the Most Merciful. They possess not from Him [authority for] speech."
           }
         ]
       },
       {
-        "name": "عُهُودٌ وَمَوَاثِيقُ مَذْكُورَةٌ فِي الْقُرْآن",
-        "nameEn": "Binding covenants and pledges mentioned in the Qur'an",
+        "name": "أَسْمَاءُ يَوْمِ الْقِيَامَةِ",
+        "nameEn": "Names for the Day of Judgment in the Qur'an",
         "color": "blue",
         "items": [
           {
-            "ar": "مِيثَاقًا",
-            "en": "covenant",
-            "ref": "4:21",
-            "verse": "وَكَيْفَ تَأْخُذُونَهُۥ وَقَدْ أَفْضَىٰ بَعْضُكُمْ إِلَىٰ بَعْضٍۢ وَأَخَذْنَ مِنكُم مِّيثَـٰقًا غَلِيظًۭا",
-            "verseEn": "And how could you take it while you have gone in unto each other and they have taken from you a solemn covenant?"
+            "ar": "ٱلْوَاقِعَةُ",
+            "en": "the Event",
+            "ref": "56:1",
+            "verse": "إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+            "verseEn": "When the Occurrence occurs,"
           },
           {
-            "ar": "عَهْدَ",
-            "en": "(the) Covenant",
-            "ref": "2:27",
-            "verse": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَـٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
-            "verseEn": "Who break the covenant of Allāh after contracting it and sever that which Allāh has ordered to be joined and cause corruption on earth. It is those who are the losers."
+            "ar": "ٱلْفَصْلِ",
+            "en": "(of) the Judgment",
+            "ref": "78:17",
+            "verse": "إِنَّ يَوْمَ ٱلْفَصْلِ كَانَ مِيقَـٰتًۭا",
+            "verseEn": "Indeed, the Day of Judgement is an appointed time -"
           },
           {
-            "ar": "لِأَمَانَاتِهِمْ",
-            "en": "of their trusts",
-            "ref": "23:8",
-            "verse": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
-            "verseEn": "And they who are to their trusts and their promises attentive"
+            "ar": "ٱلطَّامَّةُ",
+            "en": "the Overwhelming Calamity",
+            "ref": "79:34",
+            "verse": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+            "verseEn": "But when there comes the greatest Overwhelming Calamity -"
           },
           {
-            "ar": "وَعْدَ",
-            "en": "(It is the) Promise",
-            "ref": "30:6",
-            "verse": "وَعْدَ ٱللَّهِ ۖ لَا يُخْلِفُ ٱللَّهُ وَعْدَهُۥ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
-            "verseEn": "[It is] the promise of Allāh. Allāh does not fail in His promise, but most of the people do not know."
+            "ar": "ٱلسَّاعَةُ",
+            "en": "the Hour",
+            "ref": "15:85",
+            "verse": "وَمَا خَلَقْنَا ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَآ إِلَّا بِٱلْحَقِّ ۗ وَإِنَّ ٱلسَّاعَةَ لَـَٔاتِيَةٌۭ ۖ فَٱصْفَحِ ٱلصَّفْحَ ٱلْجَمِيلَ",
+            "verseEn": "And We have not created the heavens and earth and that between them except in truth. And indeed, the Hour is coming; so forgive with gracious forgiveness."
           }
         ]
       },
       {
-        "name": "أَجْرَامٌ سَمَاوِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Heavenly bodies and sky-structures mentioned in the Qur'an",
+        "name": "سُوَرُ ٱلْقُرْآنِ",
+        "nameEn": "Chapters (Surahs) of the Qur'an",
         "color": "purple",
         "items": [
           {
-            "ar": "وَالنَّجْمِ",
-            "en": "By the star",
-            "ref": "53:1",
-            "verse": "وَٱلنَّجْمِ إِذَا هَوَىٰ",
-            "verseEn": "By the star when it descends,"
+            "ar": "بَقَرَةً",
+            "en": "a cow",
+            "ref": "2:67",
+            "verse": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةًۭ ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًۭا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَـٰهِلِينَ",
+            "verseEn": "And [recall] when Moses said to his people, \"Indeed, Allāh commands you to slaughter a cow.\" They said, \"Do you take us in ridicule?\" He said, \"I seek refuge in Allāh from being among the ignorant.\""
           },
           {
-            "ar": "وَالشَّمْسُ",
-            "en": "And the sun",
-            "ref": "36:38",
-            "verse": "وَٱلشَّمْسُ تَجْرِى لِمُسْتَقَرٍّۢ لَّهَا ۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ",
-            "verseEn": "And the sun runs [on course] toward its stopping point. That is the determination of the Exalted in Might, the Knowing."
+            "ar": "ٱلنَّمْلُ",
+            "en": "(of) the ants",
+            "ref": "27:18",
+            "verse": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌۭ يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+            "verseEn": "Until, when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\""
           },
           {
-            "ar": "سِرَاجًا",
-            "en": "a lamp",
-            "ref": "25:61",
-            "verse": "تَبَارَكَ ٱلَّذِى جَعَلَ فِى ٱلسَّمَآءِ بُرُوجًۭا وَجَعَلَ فِيهَا سِرَٰجًۭا وَقَمَرًۭا مُّنِيرًۭا",
-            "verseEn": "Blessed is He who has placed in the sky great stars and placed therein a [burning] lamp and luminous moon."
+            "ar": "ٱلْكَهْفِ",
+            "en": "(of) the cave",
+            "ref": "18:9",
+            "verse": "أَمْ حَسِبْتَ أَنَّ أَصْحَـٰبَ ٱلْكَهْفِ وَٱلرَّقِيمِ كَانُوا۟ مِنْ ءَايَـٰتِنَا عَجَبًا",
+            "verseEn": "Or have you thought that the companions of the cave and the inscription were, among Our signs, a wonder?"
           },
           {
-            "ar": "بُرُوجًا",
-            "en": "constellations",
-            "ref": "15:16",
-            "verse": "وَلَقَدْ جَعَلْنَا فِى ٱلسَّمَآءِ بُرُوجًۭا وَزَيَّنَّـٰهَا لِلنَّـٰظِرِينَ",
-            "verseEn": "And We have placed within the heaven great stars and have beautified it for the observers."
+            "ar": "ٱلْحِجْرِ",
+            "en": "(of) the Rocky Tract",
+            "ref": "15:80",
+            "verse": "وَلَقَدْ كَذَّبَ أَصْحَـٰبُ ٱلْحِجْرِ ٱلْمُرْسَلِينَ",
+            "verseEn": "And certainly did the companions of al-Ḥijr [i.e., the Thamūd] deny the messengers."
           }
         ]
       }

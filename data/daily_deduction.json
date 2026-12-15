@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "puzzle": {
-    "title": "The Measure That Betrayed a City",
-    "intro": "Picture a thriving trade town tucked between rugged valleys, where caravans arrive daily and markets overflow with wealth. Yet beneath the prosperity, cheating and corruption have taken root. From within the community, a familiar voice rises, calling for honest dealing and devotion to Allah alone, warning of a terrible day overshadowed by reckoning.",
+    "title": "The Throne That Claimed Divinity",
+    "intro": "Picture a court of unmatched splendor, where power and dominion have blurred the line between ruler and deity. A humble servant of Allah stands forth with a simple truth, and the air grows heavy with pride, logic, and defiance. Can they who claimed control over life itself withstand the power of a single sunrise?",
     "clues": [
-      "I was sent to my own people as a brother, sharing their lineage and their town.",
-      "I called my people to worship Allah alone and to abandon what they worshipped besides Him.",
-      "I warned my people not to cheat in measure and weight and not to spread corruption in the land.",
-      "My people mocked my prayer and my counsel, asking if my devotion ordered them to abandon the ways of their forefathers in trade.",
-      "I told them I only desired reform as much as I was able, and that my success is only through Allah.",
-      "I warned them that rejection would bring a punishment like that of former nations, and in the end a mighty earthquake seized those who denied and they lay lifeless in their homes."
+      "I was given a kingdom and dominion by Allah, yet I let it fill me with pride.",
+      "I disputed with Ibrahim about his Lord, because of what Allah had granted me.",
+      "I claimed that I too give life and cause death, bringing forth those I spared and condemned.",
+      "Ibrahim told me that Allah brings the sun from the east, and challenged me to bring it from the west.",
+      "I was left utterly confounded and silenced, with no answer to that challenge.",
+      "My story stands as proof that Allah does not guide the wrongdoing people."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Idris",
-          "Jalut (Goliath)",
-          "Prophet Al-Yasa",
-          "Prophet Shuayb",
-          "Namrud"
+          "Abu Lahab, the Opponent of the Prophet Muhammad",
+          "Qarun, the Wealthy Oppressor of Musa's People",
+          "Jalut (Goliath), the Giant Warrior Faced by Talut",
+          "Haman, the Chief Builder of Pharaoh",
+          "Namrud, the Tyrant who Argued with Ibrahim"
         ],
-        "answer": "Prophet Shuayb"
+        "answer": "Namrud, the Tyrant who Argued with Ibrahim"
       },
       "trial": {
-        "label": "Trial/Event",
+        "label": "My Great Dispute",
         "options": [
-          "Building the Ark to survive the Flood",
-          "Calling Madyan to fair measure and worship of Allah",
-          "Being thrown into fire for breaking idols",
-          "Interpreting dreams in prison in Egypt",
-          "Confronting Pharaoh with staff and white hand"
+          "Leading an army of elephants against the Kaaba",
+          "Carving a calf from gold for worship in the wilderness",
+          "Hoarding treasures whose keys burdened strong men",
+          "Building a lofty tower to look at the god of Musa",
+          "Claiming lordship and arguing I give life and death before Ibrahim"
         ],
-        "answer": "Calling Madyan to fair measure and worship of Allah"
+        "answer": "Claiming lordship and arguing I give life and death before Ibrahim"
       },
       "location": {
-        "label": "Key Element",
+        "label": "Key Sign in the Debate",
         "options": [
-          "The Sacred Valley of Tuwa",
-          "The City of Iram of the Pillars",
-          "The Well of Zamzam",
-          "The Nile River",
-          "Madyan - town of trade and cheating"
+          "The sea parted for Musa to cross",
+          "The birds that pelted the army with stones",
+          "The fire made cool and safe for Ibrahim",
+          "The sun which Allah brings from the east",
+          "The she-camel sent as a sign to Thamud"
         ],
-        "answer": "Madyan - town of trade and cheating"
+        "answer": "The sun which Allah brings from the east"
       },
       "outcome": {
-        "label": "Outcome",
+        "label": "How My Argument Ended",
         "options": [
-          "Swallowed by the earth for pride in treasure",
-          "Healed after long suffering and loss",
-          "Saved in the Ark from the Flood",
-          "Destroyed by earthquake for rejecting their messenger",
-          "Drowned in the sea while pursuing believers"
+          "I was turned to stone with my carved idols",
+          "I was confounded and left speechless, for Allah guides not wrongdoers",
+          "I was drowned in the sea with my hosts",
+          "I was destroyed by a mighty scream from heaven",
+          "I was swallowed by the earth with my treasures"
         ],
-        "answer": "Destroyed by earthquake for rejecting their messenger"
+        "answer": "I was confounded and left speechless, for Allah guides not wrongdoers"
       }
     },
-    "verseRef": "29:36",
-    "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
-    "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+    "verseRef": "2:258",
+    "arabic": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ إِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّىَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ قَالَ أَنَا۠ أُحْىِۦ وَأُمِيتُ ۖ قَالَ إِبْرَٰهِـۧمُ فَإِنَّ ٱللَّهَ يَأْتِى بِٱلشَّمْسِ مِنَ ٱلْمَشْرِقِ فَأْتِ بِهَا مِنَ ٱلْمَغْرِبِ فَبُهِتَ ٱلَّذِى كَفَرَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
+    "verse": "Have you not considered the one who argued with Abraham about his Lord [merely] because Allāh had given him kingship? When Abraham said, \"My Lord is the one who gives life and causes death,\" he said, \"I give life and cause death.\" Abraham said, \"Indeed, Allāh brings up the sun from the east, so bring it up from the west.\" So the disbeliever was overwhelmed [by astonishment], and Allāh does not guide the wrongdoing people. (2:258)"
   },
   "generated": true,
   "model": "auto (chain)"
