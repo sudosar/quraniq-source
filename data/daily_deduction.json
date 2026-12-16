@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "puzzle": {
-    "title": "The Throne That Claimed Divinity",
-    "intro": "Picture a court of unmatched splendor, where power and dominion have blurred the line between ruler and deity. A humble servant of Allah stands forth with a simple truth, and the air grows heavy with pride, logic, and defiance. Can they who claimed control over life itself withstand the power of a single sunrise?",
+    "title": "The Supplication in the Sacred Chamber",
+    "intro": "Imagine standing in a quiet sanctuary, where years of devotion have never dimmed hope. Before you is a faithful servant of Allah, advanced in years, still turning in earnest prayer for a righteous successor to carry the mission forward. In a place of worship, a whispered plea rises, and the answer arrives in a way no one could have expected.",
     "clues": [
-      "I was given a kingdom and dominion by Allah, yet I let it fill me with pride.",
-      "I disputed with Ibrahim about his Lord, because of what Allah had granted me.",
-      "I claimed that I too give life and cause death, bringing forth those I spared and condemned.",
-      "Ibrahim told me that Allah brings the sun from the east, and challenged me to bring it from the west.",
-      "I was left utterly confounded and silenced, with no answer to that challenge.",
-      "My story stands as proof that Allah does not guide the wrongdoing people."
+      "I am one whose bones grew weak and whose head glistened with white hair, yet I never grew weary in supplication to my Lord.",
+      "I was entrusted as a guardian over a devout soul dedicated in the sanctuary, and I found provision with that charge.",
+      "I feared for those who would come after me, for my spouse was barren and I longed for a righteous heir.",
+      "I called upon my Lord in a secret, private supplication, asking for a pure offspring from His presence.",
+      "I was standing in prayer in the mihrab when the angels called out to me with glad tidings of Yahya.",
+      "I asked for a sign, and my sign was that I would not speak to people for three nights, though in sound health, and I left the sanctuary pointing to them to glorify morning and evening."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Abu Lahab, the Opponent of the Prophet Muhammad",
-          "Qarun, the Wealthy Oppressor of Musa's People",
-          "Jalut (Goliath), the Giant Warrior Faced by Talut",
-          "Haman, the Chief Builder of Pharaoh",
-          "Namrud, the Tyrant who Argued with Ibrahim"
+          "Prophet Idris",
+          "Prophet Al-Yasa",
+          "Prophet Dhul-Kifl",
+          "Prophet Zakariya",
+          "Prophet Ilyas"
         ],
-        "answer": "Namrud, the Tyrant who Argued with Ibrahim"
+        "answer": "Prophet Zakariya"
       },
       "trial": {
-        "label": "My Great Dispute",
+        "label": "Trial/Event",
         "options": [
-          "Leading an army of elephants against the Kaaba",
-          "Carving a calf from gold for worship in the wilderness",
-          "Hoarding treasures whose keys burdened strong men",
-          "Building a lofty tower to look at the god of Musa",
-          "Claiming lordship and arguing I give life and death before Ibrahim"
+          "Confronted Pharaoh with a staff and shining hand",
+          "Built an ark to survive a great flood",
+          "Was swallowed by a great fish in the sea",
+          "Was thrown into a blazing fire by idolaters",
+          "Prayed for a righteous heir in old age despite barrenness"
         ],
-        "answer": "Claiming lordship and arguing I give life and death before Ibrahim"
+        "answer": "Prayed for a righteous heir in old age despite barrenness"
       },
       "location": {
-        "label": "Key Sign in the Debate",
+        "label": "Key Element",
         "options": [
-          "The sea parted for Musa to cross",
-          "The birds that pelted the army with stones",
-          "The fire made cool and safe for Ibrahim",
-          "The sun which Allah brings from the east",
-          "The she-camel sent as a sign to Thamud"
+          "The sacred valley of Tuwa",
+          "The belly of the great fish",
+          "The ark upon the waters",
+          "The blazing fire of the idolaters",
+          "The mihrab of prayer"
         ],
-        "answer": "The sun which Allah brings from the east"
+        "answer": "The mihrab of prayer"
       },
       "outcome": {
-        "label": "How My Argument Ended",
+        "label": "Outcome",
         "options": [
-          "I was turned to stone with my carved idols",
-          "I was confounded and left speechless, for Allah guides not wrongdoers",
-          "I was drowned in the sea with my hosts",
-          "I was destroyed by a mighty scream from heaven",
-          "I was swallowed by the earth with my treasures"
+          "Saved from the fire made cool and safe",
+          "Granted Yahya as a righteous son and prophet",
+          "Granted Isaac as a son after Ishmael",
+          "Swallowed then delivered from distress in darkness",
+          "Saved from the flood with believers in the ark"
         ],
-        "answer": "I was confounded and left speechless, for Allah guides not wrongdoers"
+        "answer": "Granted Yahya as a righteous son and prophet"
       }
     },
-    "verseRef": "2:258",
-    "arabic": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ إِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّىَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ قَالَ أَنَا۠ أُحْىِۦ وَأُمِيتُ ۖ قَالَ إِبْرَٰهِـۧمُ فَإِنَّ ٱللَّهَ يَأْتِى بِٱلشَّمْسِ مِنَ ٱلْمَشْرِقِ فَأْتِ بِهَا مِنَ ٱلْمَغْرِبِ فَبُهِتَ ٱلَّذِى كَفَرَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
-    "verse": "Have you not considered the one who argued with Abraham about his Lord [merely] because Allāh had given him kingship? When Abraham said, \"My Lord is the one who gives life and causes death,\" he said, \"I give life and cause death.\" Abraham said, \"Indeed, Allāh brings up the sun from the east, so bring it up from the west.\" So the disbeliever was overwhelmed [by astonishment], and Allāh does not guide the wrongdoing people. (2:258)"
+    "verseRef": "19:7",
+    "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+    "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
   },
   "generated": true,
   "model": "auto (chain)"

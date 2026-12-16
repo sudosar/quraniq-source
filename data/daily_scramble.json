@@ -1,32 +1,29 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "puzzle": {
-    "verseRef": "3:134",
-    "reference": "Aal-e-Imran (3:134)",
+    "verseRef": "55:27",
+    "reference": "Surah Ar-Rahman (55:27)",
     "segments": [
-      "الَّذِينَ يُنفِقُونَ",
-      "فِي السَّرَّاءِ وَالضَّرَّاءِ",
-      "وَالْكَاظِمِينَ الْغَيْظَ",
-      "وَالْعَافِينَ عَنِ النَّاسِ",
-      "وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ"
+      "وَيَبْقَىٰ وَجْهُ",
+      "رَبِّكَ ذُو",
+      "الْجَلَالِ",
+      "وَالْإِكْرَامِ"
     ],
     "translations": [
-      "Those who spend in",
-      "[the] ease and (in) the hardship and those who restrain",
-      "the anger and those who pardon [from]",
-      "the people  and Allah",
-      "loves the good-doers"
+      "But will remain (the) Face",
+      "(of) your Lord (the) Owner",
+      "(of) Majesty",
+      "and Honor"
     ],
-    "hint": "Describes the qualities of the God-conscious: generosity, controlling anger, and forgiveness",
-    "arabic": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+    "hint": "Only Allah is Everlasting while everything else perishes - His Majestic Face remains",
+    "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
     "words": [
-      "ٱلَّذِينَ يُنفِقُونَ فِى",
-      "ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ",
-      "ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ",
-      "ٱلنَّاسِ ۗ وَٱللَّهُ",
-      "يُحِبُّ ٱلْمُحْسِنِينَ"
+      "وَيَبْقَىٰ وَجْهُ",
+      "رَبِّكَ ذُو",
+      "ٱلْجَلَـٰلِ",
+      "وَٱلْإِكْرَامِ"
     ],
-    "verseEn": "Who spend [in the cause of Allāh] during ease and hardship and who restrain anger and who pardon the people - and Allāh loves the doers of good;"
+    "verseEn": "And there will remain the Face of your Lord, Owner of Majesty and Honor."
   },
   "generated": true,
   "model": "auto (chain)"

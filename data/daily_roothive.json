@@ -1,71 +1,24 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "puzzle": {
-    "center": "ي",
+    "center": "ه",
     "outer": [
-      "ه",
-      "ا",
+      "ر",
+      "ظ",
       "ن",
-      "ق",
+      "ا",
       "ت",
-      "س"
+      "ي"
     ],
     "root": {
-      "letters": "سقي",
-      "display": "س ق ي",
-      "translit": "s-q-y",
-      "meaning": "The core idea is giving water to drink. Its forms extend this to asking for water, causing others to drink, and the duty of providing water.",
-      "occurrences": 25,
-      "lemmaCount": 5
+      "letters": "ظهر",
+      "display": "ظ ه ر",
+      "translit": "ẓ-h-r",
+      "meaning": "The core idea is coming to the surface and becoming visible and raised above. That grows into backs as the outer side, things seen clearly, winning over others, showing something, and backing each other.",
+      "occurrences": 59,
+      "lemmaCount": 10
     },
     "words": [
-      {
-        "w": "اتي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "آتَى",
-            "gloss": "was given",
-            "type": "verb",
-            "root": "أتي",
-            "count": 271,
-            "ref": "2:136",
-            "pos": 16,
-            "alt": [
-              "is given",
-              "has been given"
-            ],
-            "form": 4
-          },
-          {
-            "lemma": "أَتَى",
-            "gloss": "comes",
-            "type": "verb",
-            "root": "أتي",
-            "count": 264,
-            "ref": "2:106",
-            "pos": 7,
-            "alt": [
-              "come",
-              "bring"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "آتِي",
-            "gloss": "come",
-            "type": "active participle",
-            "root": "أتي",
-            "count": 9,
-            "ref": "19:93",
-            "pos": 8,
-            "alt": [
-              "coming"
-            ]
-          }
-        ]
-      },
       {
         "w": "ايه",
         "family": false,
@@ -87,75 +40,55 @@
         ]
       },
       {
-        "w": "تقي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "تَقِيّ",
-            "gloss": "righteous",
-            "type": "noun",
-            "root": "وقي",
-            "count": 4,
-            "ref": "19:13",
-            "pos": 6,
-            "alt": [
-              "god fearing"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "سقي",
+        "w": "ظهر",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "سَقَى",
-            "gloss": "water",
-            "type": "verb",
-            "root": "سقي",
-            "count": 12,
-            "ref": "2:71",
-            "pos": 11,
+            "lemma": "ظَهْر",
+            "gloss": "loins",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 15,
+            "ref": "2:101",
+            "pos": 19,
             "alt": [
-              "watered",
-              "cannot water"
+              "backs",
+              "back"
+            ]
+          },
+          {
+            "lemma": "ظَهَرَ",
+            "gloss": "apparent",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 10,
+            "ref": "6:151",
+            "pos": 26,
+            "alt": [
+              "is apparent",
+              "has appeared"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "سيق",
+        "w": "نهر",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "سِيقَ",
-            "gloss": "drive",
-            "type": "verb",
-            "root": "سوق",
-            "count": 7,
-            "ref": "32:27",
-            "pos": 4,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "سيي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَيِّئ",
-            "gloss": "evil",
-            "type": "adjective",
-            "root": "سوأ",
-            "count": 4,
-            "ref": "9:102",
-            "pos": 8
+            "lemma": "نَهَر",
+            "gloss": "rivers",
+            "type": "noun",
+            "root": "نهر",
+            "count": 54,
+            "ref": "18:33",
+            "pos": 11,
+            "alt": [
+              "river"
+            ]
           }
         ]
       },
@@ -176,95 +109,60 @@
         ]
       },
       {
+        "w": "هات",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هاتُ",
+            "gloss": "bring",
+            "type": "verb",
+            "root": "هات",
+            "count": 4,
+            "ref": "2:111",
+            "pos": 14,
+            "alt": [
+              "bring forth"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
         "w": "هين",
         "family": false,
         "points": 1,
         "senses": [
           {
             "lemma": "هَيِّن",
-            "gloss": "easy",
+            "gloss": "easy for",
             "type": "noun",
             "root": "هون",
             "count": 3,
             "ref": "19:9",
             "pos": 7,
             "alt": [
-              "easy for",
+              "easy",
               "insignificant"
             ]
           }
         ]
       },
       {
-        "w": "اتقي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "اتَّقَى",
-            "gloss": "fears",
-            "type": "verb",
-            "root": "وقي",
-            "count": 166,
-            "ref": "2:189",
-            "pos": 19,
-            "alt": [
-              "fear",
-              "fears allah"
-            ],
-            "form": 8
-          },
-          {
-            "lemma": "أَتْقَى",
-            "gloss": "most righteous of",
-            "type": "noun",
-            "root": "وقي",
-            "count": 2,
-            "ref": "49:13",
-            "pos": 16,
-            "alt": [
-              "righteous"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اسقي",
+        "w": "اظهر",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "أَسْقَيْ",
-            "gloss": "be given to drink",
+            "lemma": "أَظْهَرَ",
+            "gloss": "may cause to appear",
             "type": "verb",
-            "root": "سقي",
+            "root": "ظهر",
             "count": 8,
-            "ref": "15:22",
-            "pos": 8,
+            "ref": "40:26",
+            "pos": 15,
             "alt": [
-              "gave it to you to drink",
-              "give you to drink"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "انسي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنسَى",
-            "gloss": "made them forget",
-            "type": "verb",
-            "root": "نسي",
-            "count": 7,
-            "ref": "2:106",
-            "pos": 6,
-            "alt": [
-              "cause it to be forgotten",
-              "causes you to forget"
+              "reveals"
             ],
             "form": 4
           }
@@ -287,73 +185,124 @@
         ]
       },
       {
-        "w": "ساهي",
+        "w": "اهان",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "ساهي",
-            "gloss": "heedlessness",
-            "type": "active participle",
-            "root": "سهو",
+            "lemma": "أَهانَ",
+            "gloss": "allah humiliates",
+            "type": "verb",
+            "root": "هون",
             "count": 2,
-            "ref": "51:11",
-            "pos": 5,
+            "ref": "22:18",
+            "pos": 27,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تاره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تارَة",
+            "gloss": "another time",
+            "type": "noun",
+            "root": "تور",
+            "count": 2,
+            "ref": "17:69",
+            "pos": 6,
             "alt": [
-              "neglectful"
+              "time"
             ]
           }
         ]
       },
       {
-        "w": "سقيا",
+        "w": "ظاهر",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "سُقْيا",
-            "gloss": "drink",
-            "type": "noun",
-            "root": "سقي",
-            "count": 1,
-            "ref": "91:13",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "سنين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "سِنِين",
-            "gloss": "years",
-            "type": "noun",
-            "root": "سنو",
-            "count": 12,
-            "ref": "12:42",
-            "pos": 18
-          }
-        ]
-      },
-      {
-        "w": "سييه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "سَيِّئَة",
-            "gloss": "misfortune",
-            "type": "noun",
-            "root": "سوأ",
-            "count": 58,
-            "ref": "2:81",
-            "pos": 4,
+            "lemma": "ظاهِر",
+            "gloss": "dominant",
+            "type": "active participle",
+            "root": "ظهر",
+            "count": 8,
+            "ref": "6:120",
+            "pos": 2,
             "alt": [
-              "evil",
-              "evils"
+              "open",
+              "obvious"
             ]
+          },
+          {
+            "lemma": "ظاهَرُ",
+            "gloss": "pronounce zihar",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 6,
+            "ref": "9:4",
+            "pos": 11,
+            "alt": [
+              "have supported",
+              "declare unlawful"
+            ],
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "ظهري",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ظِهْرِيّ",
+            "gloss": "backs",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 1,
+            "ref": "11:92",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "ظهير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ظَهِير",
+            "gloss": "assistants",
+            "type": "adjective",
+            "root": "ظهر",
+            "count": 6,
+            "ref": "17:88",
+            "pos": 19,
+            "alt": [
+              "supporter",
+              "helper"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نهار",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَهار",
+            "gloss": "day",
+            "type": "noun",
+            "root": "نهر",
+            "count": 57,
+            "ref": "10:24",
+            "pos": 32
           }
         ]
       },
@@ -380,33 +329,14 @@
         "senses": [
           {
             "lemma": "هَيْئَة",
-            "gloss": "like the shape",
+            "gloss": "like the form",
             "type": "noun",
             "root": "هيأ",
             "count": 2,
             "ref": "3:49",
             "pos": 16,
             "alt": [
-              "like the form"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "يقين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "يَقِين",
-            "gloss": "certainly",
-            "type": "noun",
-            "root": "يقن",
-            "count": 8,
-            "ref": "4:157",
-            "pos": 34,
-            "alt": [
-              "certain"
+              "like the shape"
             ]
           }
         ]
@@ -433,95 +363,80 @@
         ]
       },
       {
-        "w": "سقايه",
+        "w": "تظاهر",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "سِقايَة",
-            "gloss": "providing of water",
-            "type": "noun",
-            "root": "سقي",
+            "lemma": "تَظاهَرُ",
+            "gloss": "support one another",
+            "type": "verb",
+            "root": "ظهر",
             "count": 2,
-            "ref": "9:19",
-            "pos": 2
+            "ref": "2:85",
+            "pos": 11,
+            "alt": [
+              "backup each other"
+            ],
+            "form": 6
           }
         ]
       },
       {
-        "w": "قاسيه",
+        "w": "ظاهره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ظاهِرَة",
+            "gloss": "apparent",
+            "type": "active participle",
+            "root": "ظهر",
+            "count": 2,
+            "ref": "31:20",
+            "pos": 16,
+            "alt": [
+              "visible"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ظهيره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ظَهِيرَة",
+            "gloss": "noon",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 1,
+            "ref": "24:58",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "ناظره",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "قاسِيَة",
-            "gloss": "hard",
+            "lemma": "ناظِرَة",
+            "gloss": "looking",
             "type": "active participle",
-            "root": "قسو",
-            "count": 3,
-            "ref": "5:13",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "استسقي",
-        "family": true,
-        "points": 6,
-        "senses": [
-          {
-            "lemma": "اسْتَسْقَى",
-            "gloss": "asked water",
-            "type": "verb",
-            "root": "سقي",
+            "root": "نظر",
             "count": 2,
-            "ref": "2:60",
-            "pos": 2,
-            "form": 10
-          }
-        ]
-      },
-      {
-        "w": "استياس",
-        "family": false,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "اسْتَيْأَسَ",
-            "gloss": "gave up hope",
-            "type": "verb",
-            "root": "يأس",
-            "count": 2,
-            "ref": "12:110",
-            "pos": 3,
-            "form": 10
-          }
-        ]
-      },
-      {
-        "w": "استيقنت",
-        "family": false,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "اسْتَيْقَنَتْ",
-            "gloss": "though were convinced with",
-            "type": "verb",
-            "root": "يقن",
-            "count": 2,
-            "ref": "27:14",
-            "pos": 3,
-            "alt": [
-              "may be certain"
-            ],
-            "form": 10
+            "ref": "75:23",
+            "pos": 3
           }
         ]
       }
     ],
     "otherFamily": [],
-    "maxScore": 62,
-    "featuredRoot": "سقي"
+    "maxScore": 57,
+    "featuredRoot": "ظهر"
   },
   "generated": true,
   "model": "auto (chain)"
