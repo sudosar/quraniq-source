@@ -1,29 +1,35 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "puzzle": {
-    "verseRef": "55:27",
-    "reference": "Surah Ar-Rahman (55:27)",
+    "verseRef": "16:90",
+    "reference": "Surah An-Nahl (16:90)",
     "segments": [
-      "وَيَبْقَىٰ وَجْهُ",
-      "رَبِّكَ ذُو",
-      "الْجَلَالِ",
-      "وَالْإِكْرَامِ"
+      "إِنَّ اللَّهَ يَأْمُرُ",
+      "بِالْعَدْلِ وَالْإِحْسَانِ",
+      "وَإِيتَاءِ ذِي الْقُرْبَىٰ",
+      "وَيَنْهَىٰ عَنِ الْفَحْشَاءِ",
+      "وَالْمُنكَرِ وَالْبَغْيِ",
+      "يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ"
     ],
     "translations": [
-      "But will remain (the) Face",
-      "(of) your Lord (the) Owner",
-      "(of) Majesty",
-      "and Honor"
+      "Indeed Allah commands",
+      "justice and the good and giving",
+      "(to) relatives (to) relatives and forbids",
+      "[from] the immorality and the bad",
+      "and the oppression He admonishes you",
+      "so that you may take heed"
     ],
-    "hint": "Only Allah is Everlasting while everything else perishes - His Majestic Face remains",
-    "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
+    "hint": "This verse is often called the verse of justice and kindness, summarizing core moral obligations.",
+    "arabic": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
     "words": [
-      "وَيَبْقَىٰ وَجْهُ",
-      "رَبِّكَ ذُو",
-      "ٱلْجَلَـٰلِ",
-      "وَٱلْإِكْرَامِ"
+      "۞ إِنَّ ٱللَّهَ يَأْمُرُ",
+      "بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ",
+      "ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ",
+      "عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ",
+      "وَٱلْبَغْىِ ۚ يَعِظُكُمْ",
+      "لَعَلَّكُمْ تَذَكَّرُونَ"
     ],
-    "verseEn": "And there will remain the Face of your Lord, Owner of Majesty and Honor."
+    "verseEn": "Indeed, Allāh orders justice and good conduct and giving [help] to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded."
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "puzzle": {
     "categories": [
       {
-        "name": "أَسْمَاءُ الْقُرْآنِ فِي الْقُرْآنِ",
-        "nameEn": "Names of the Qur'an mentioned in the Qur'an",
+        "name": "صِفَاتُ اللَّهِ تَعَالَى",
+        "nameEn": "Attributes of Allah mentioned in the Qur'an",
         "color": "yellow",
         "items": [
           {
-            "ar": "الْقُرْآنَ",
-            "en": "the Quran",
-            "ref": "17:9",
-            "verse": "إِنَّ هَـٰذَا ٱلْقُرْءَانَ يَهْدِى لِلَّتِى هِىَ أَقْوَمُ وَيُبَشِّرُ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّـٰلِحَـٰتِ أَنَّ لَهُمْ أَجْرًۭا كَبِيرًۭا",
-            "verseEn": "Indeed, this Qur’ān guides to that which is most suitable and gives good tidings to the believers who do righteous deeds that they will have a great reward"
+            "ar": "عَلِيمٌ",
+            "en": "All-Knowing",
+            "ref": "3:73",
+            "verse": "وَلَا تُؤْمِنُوٓا۟ إِلَّا لِمَن تَبِعَ دِينَكُمْ قُلْ إِنَّ ٱلْهُدَىٰ هُدَى ٱللَّهِ أَن يُؤْتَىٰٓ أَحَدٌۭ مِّثْلَ مَآ أُوتِيتُمْ أَوْ يُحَآجُّوكُمْ عِندَ رَبِّكُمْ ۗ قُلْ إِنَّ ٱلْفَضْلَ بِيَدِ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
+            "verseEn": "And do not trust except those who follow your religion.\" Say, \"Indeed, the [true] guidance is the guidance of Allāh. [Do you fear] lest someone be given [knowledge] like you were given or that they would [thereby] argue with you before your Lord?\" Say, \"Indeed, [all] bounty is in the hand of Allāh - He grants it to whom He wills. And Allāh is all-Encompassing and Wise.\""
           },
           {
-            "ar": "الْفُرْقَانَ",
-            "en": "and the Criterion",
-            "ref": "2:53",
-            "verse": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
-            "verseEn": "And [recall] when We gave Moses the Scripture and criterion that perhaps you would be guided."
+            "ar": "حَكِيمٍ",
+            "en": "the All-Wise",
+            "ref": "27:6",
+            "verse": "وَإِنَّكَ لَتُلَقَّى ٱلْقُرْءَانَ مِن لَّدُنْ حَكِيمٍ عَلِيمٍ",
+            "verseEn": "And indeed, [O Muḥammad], you receive the Qur’ān from one Wise and Knowing."
           },
           {
-            "ar": "الذِّكْرَ",
-            "en": "the Reminder",
-            "ref": "36:11",
-            "verse": "إِنَّمَا تُنذِرُ مَنِ ٱتَّبَعَ ٱلذِّكْرَ وَخَشِىَ ٱلرَّحْمَـٰنَ بِٱلْغَيْبِ ۖ فَبَشِّرْهُ بِمَغْفِرَةٍۢ وَأَجْرٍۢ كَرِيمٍ",
-            "verseEn": "You can only warn one who follows the message and fears the Most Merciful unseen. So give him good tidings of forgiveness and noble reward."
+            "ar": "الْعَزِيزُ",
+            "en": "(are) the All-Mighty",
+            "ref": "40:8",
+            "verse": "رَبَّنَا وَأَدْخِلْهُمْ جَنَّـٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّـٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+            "verseEn": "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their forefathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise."
           },
           {
-            "ar": "الْكِتَابَ",
-            "en": "the Book",
-            "ref": "3:7",
-            "verse": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَـٰبَ مِنْهُ ءَايَـٰتٌۭ مُّحْكَمَـٰتٌ هُنَّ أُمُّ ٱلْكِتَـٰبِ وَأُخَرُ مُتَشَـٰبِهَـٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَـٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
-            "verseEn": "It is He who has sent down to you, [O Muḥammad], the Book; in it are verses [that are] precise - they are the foundation of the Book - and others unspecific. As for those in whose hearts is deviation [from truth], they will follow that of it which is unspecific, seeking discord and seeking an interpretation [suitable to them]. And no one knows its [true] interpretation except Allāh. But those firm in knowledge say, \"We believe in it. All [of it] is from our Lord.\" And no one will be reminded except those of understanding."
+            "ar": "غَفُورٌ",
+            "en": "Oft-Forgiving",
+            "ref": "35:28",
+            "verse": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ وَٱلْأَنْعَـٰمِ مُخْتَلِفٌ أَلْوَٰنُهُۥ كَذَٰلِكَ ۗ إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَـٰٓؤُا۟ ۗ إِنَّ ٱللَّهَ عَزِيزٌ غَفُورٌ",
+            "verseEn": "And among people and moving creatures and grazing livestock are various colors similarly. Only those fear Allāh, from among His servants, who have knowledge. Indeed, Allāh is Exalted in Might and Forgiving."
           }
         ]
       },
       {
-        "name": "الأَوْعِيَةُ وَالْمَرَاكِبُ الْمَذْكُورَةُ فِي الْقُرْآنِ",
-        "nameEn": "Vessels and containers mentioned in the Qur'an",
+        "name": "أَنْبِيَاءٌ مَذْكُورُونَ فِي الْقُرْآنِ",
+        "nameEn": "Prophets mentioned in the Qur'an",
         "color": "green",
         "items": [
           {
-            "ar": "الْفُلْكِ",
-            "en": "the ship",
-            "ref": "36:41",
-            "verse": "وَءَايَةٌۭ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
-            "verseEn": "And a sign for them is that We carried their forefathers in a laden ship."
+            "ar": "نُوحًا",
+            "en": "and Nuh",
+            "ref": "3:33",
+            "verse": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًۭا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ",
+            "verseEn": "Indeed, Allāh chose Adam and Noah and the family of Abraham and the family of ʿImrān over the worlds -"
           },
           {
-            "ar": "وَكَأْسٍ",
-            "en": "and a cup",
-            "ref": "56:18",
-            "verse": "بِأَكْوَابٍۢ وَأَبَارِيقَ وَكَأْسٍۢ مِّن مَّعِينٍۢ",
-            "verseEn": "With vessels, pitchers and a cup [of wine] from a flowing spring -"
+            "ar": "مُوسَىٰ",
+            "en": "Musa",
+            "ref": "27:7",
+            "verse": "إِذْ قَالَ مُوسَىٰ لِأَهْلِهِۦٓ إِنِّىٓ ءَانَسْتُ نَارًۭا سَـَٔاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ ءَاتِيكُم بِشِهَابٍۢ قَبَسٍۢ لَّعَلَّكُمْ تَصْطَلُونَ",
+            "verseEn": "[Mention] when Moses said to his family, \"Indeed, I have perceived a fire. I will bring you from there information or will bring you a burning torch that you may warm yourselves.\""
           },
           {
-            "ar": "دَلْوَهُ",
-            "en": "his bucket",
-            "ref": "12:19",
-            "verse": "وَجَآءَتْ سَيَّارَةٌۭ فَأَرْسَلُوا۟ وَارِدَهُمْ فَأَدْلَىٰ دَلْوَهُۥ ۖ قَالَ يَـٰبُشْرَىٰ هَـٰذَا غُلَـٰمٌۭ ۚ وَأَسَرُّوهُ بِضَـٰعَةًۭ ۚ وَٱللَّهُ عَلِيمٌۢ بِمَا يَعْمَلُونَ",
-            "verseEn": "And there came a company of travelers; then they sent their water drawer, and he let down his bucket. He said, \"Good news! Here is a boy.\" And they concealed him, [taking him] as merchandise; and Allāh was Knowing of what they did."
+            "ar": "يُوسُفُ",
+            "en": "Yusuf",
+            "ref": "12:46",
+            "verse": "يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ أَفْتِنَا فِى سَبْعِ بَقَرَٰتٍۢ سِمَانٍۢ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌۭ وَسَبْعِ سُنۢبُلَـٰتٍ خُضْرٍۢ وَأُخَرَ يَابِسَـٰتٍۢ لَّعَلِّىٓ أَرْجِعُ إِلَى ٱلنَّاسِ لَعَلَّهُمْ يَعْلَمُونَ",
+            "verseEn": "[He said], \"Joseph, O man of truth, explain to us about seven fat cows eaten by seven [that were] lean, and seven green spikes [of grain] and others [that were] dry - that I may return to the people [i.e., the king and his court]; perhaps they will know [about you].\""
           },
           {
-            "ar": "السَّفِينَةِ",
-            "en": "the ship",
-            "ref": "18:71",
-            "verse": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا رَكِبَا فِى ٱلسَّفِينَةِ خَرَقَهَا ۖ قَالَ أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا لَقَدْ جِئْتَ شَيْـًٔا إِمْرًۭا",
-            "verseEn": "So they set out, until when they had embarked on the ship, he [i.e., al-Khiḍr] tore it open. [Moses] said, \"Have you torn it open to drown its people? You have certainly done a grave thing.\""
+            "ar": "لُوطًا",
+            "en": "And Lut",
+            "ref": "7:80",
+            "verse": "وَلُوطًا إِذْ قَالَ لِقَوْمِهِۦٓ أَتَأْتُونَ ٱلْفَـٰحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍۢ مِّنَ ٱلْعَـٰلَمِينَ",
+            "verseEn": "And [We had sent] Lot when he said to his people, \"Do you commit such immorality as no one has preceded you with from among the worlds [i.e., peoples]?"
           }
         ]
       },
       {
-        "name": "مُتَرَادِفَاتُ الطَّرِيقِ وَالسَّبِيلِ",
-        "nameEn": "Synonyms for path or way mentioned in the Qur'an",
+        "name": "مَوَادُّ خَلْقِ الْإِنْسَانِ فِي الْقُرْآنِ",
+        "nameEn": "Substances from which humans were created in the Qur'an",
         "color": "blue",
         "items": [
           {
-            "ar": "صِرَاطًا",
-            "en": "(to the) way",
-            "ref": "4:68",
-            "verse": "وَلَهَدَيْنَـٰهُمْ صِرَٰطًۭا مُّسْتَقِيمًۭا",
-            "verseEn": "And We would have guided them to a straight path."
+            "ar": "تُرَابٍ",
+            "en": "dust",
+            "ref": "3:59",
+            "verse": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+            "verseEn": "Indeed, the example of Jesus to Allāh is like that of Adam. He created him from dust; then He said to him, \"Be,\" and he was."
           },
           {
-            "ar": "سَبِيلًا",
-            "en": "way",
-            "ref": "17:32",
-            "verse": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ ۖ إِنَّهُۥ كَانَ فَـٰحِشَةًۭ وَسَآءَ سَبِيلًۭا",
-            "verseEn": "And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way."
+            "ar": "طِينٍ",
+            "en": "clay",
+            "ref": "23:12",
+            "verse": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ مِن سُلَـٰلَةٍۢ مِّن طِينٍۢ",
+            "verseEn": "And certainly did We create man from an extract of clay."
           },
           {
-            "ar": "مِنْهَاجًا",
-            "en": "and a clear way",
-            "ref": "5:48",
-            "verse": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَـٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَـٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَـٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
-            "verseEn": "And We have revealed to you, [O Muḥammad], the Book [i.e., the Qur’ān] in truth, confirming that which preceded it of the Scripture and as a criterion over it. So judge between them by what Allāh has revealed and do not follow their inclinations away from what has come to you of the truth. To each of you We prescribed a law and a method. Had Allāh willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you; so race to [all that is] good. To Allāh is your return all together, and He will [then] inform you concerning that over which you used to differ."
+            "ar": "مَاءً",
+            "en": "water",
+            "ref": "2:22",
+            "verse": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًۭا وَٱلسَّمَآءَ بِنَآءًۭ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًۭا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًۭا وَأَنتُمْ تَعْلَمُونَ",
+            "verseEn": "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allāh equals while you know [that there is nothing similar to Him]."
           },
           {
-            "ar": "طَرِيقَةً",
-            "en": "(in) conduct",
-            "ref": "20:104",
-            "verse": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ إِذْ يَقُولُ أَمْثَلُهُمْ طَرِيقَةً إِن لَّبِثْتُمْ إِلَّا يَوْمًۭا",
-            "verseEn": "We are most knowing of what they say when the best of them in manner [i.e., wisdom or speech] will say, \"You remained not but one day.\""
+            "ar": "نُطْفَةٍ",
+            "en": "a minute quantity of semen",
+            "ref": "18:37",
+            "verse": "قَالَ لَهُۥ صَاحِبُهُۥ وَهُوَ يُحَاوِرُهُۥٓ أَكَفَرْتَ بِٱلَّذِى خَلَقَكَ مِن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ سَوَّىٰكَ رَجُلًۭا",
+            "verseEn": "His companion said to him while he was conversing with him, \"Have you disbelieved in He who created you from dust and then from a sperm-drop and then proportioned you [as] a man?"
           }
         ]
       },
       {
-        "name": "فَوَاكِهُ مَذْكُورَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Fruits mentioned in the Qur'an",
+        "name": "عُقُوبَاتٌ مُنَاخِيَّةٌ أَرْسَلَهَا اللهُ",
+        "nameEn": "Weather-related punishments sent by Allah",
         "color": "purple",
         "items": [
           {
-            "ar": "وَعِنَبًا",
-            "en": "And grapes",
-            "ref": "80:28",
-            "verse": "وَعِنَبًۭا وَقَضْبًۭا",
-            "verseEn": "And grapes and herbage"
+            "ar": "مَطَرًا",
+            "en": "a rain",
+            "ref": "7:84",
+            "verse": "وَأَمْطَرْنَا عَلَيْهِم مَّطَرًۭا ۖ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُجْرِمِينَ",
+            "verseEn": "And We rained upon them a rain [of stones]. Then see how was the end of the criminals."
           },
           {
-            "ar": "وَرُمَّانٌ",
-            "en": "and pomegranates",
-            "ref": "55:68",
-            "verse": "فِيهِمَا فَـٰكِهَةٌۭ وَنَخْلٌۭ وَرُمَّانٌۭ",
-            "verseEn": "In both of them are fruit and palm trees and pomegranates."
+            "ar": "حَاصِبًا",
+            "en": "a storm of stones",
+            "ref": "17:68",
+            "verse": "أَفَأَمِنتُمْ أَن يَخْسِفَ بِكُمْ جَانِبَ ٱلْبَرِّ أَوْ يُرْسِلَ عَلَيْكُمْ حَاصِبًۭا ثُمَّ لَا تَجِدُوا۟ لَكُمْ وَكِيلًا",
+            "verseEn": "Then do you feel secure that [instead] He will not cause a part of the land to swallow you or send against you a storm of stones? Then you would not find for yourselves an advocate."
           },
           {
-            "ar": "وَطَلْحٍ",
-            "en": "And banana trees",
-            "ref": "56:29",
-            "verse": "وَطَلْحٍۢ مَّنضُودٍۢ",
-            "verseEn": "And [banana] trees layered [with fruit]."
+            "ar": "قَاصِفًا",
+            "en": "a hurricane",
+            "ref": "17:69",
+            "verse": "أَمْ أَمِنتُمْ أَن يُعِيدَكُمْ فِيهِ تَارَةً أُخْرَىٰ فَيُرْسِلَ عَلَيْكُمْ قَاصِفًۭا مِّنَ ٱلرِّيحِ فَيُغْرِقَكُم بِمَا كَفَرْتُمْ ۙ ثُمَّ لَا تَجِدُوا۟ لَكُمْ عَلَيْنَا بِهِۦ تَبِيعًۭا",
+            "verseEn": "Or do you feel secure that He will not send you back into it [i.e., the sea] another time and send upon you a hurricane of wind and drown you for what you denied? Then you would not find for yourselves against Us an avenger."
           },
           {
-            "ar": "نَخِيلٍ",
-            "en": "date-palms",
-            "ref": "36:34",
-            "verse": "وَجَعَلْنَا فِيهَا جَنَّـٰتٍۢ مِّن نَّخِيلٍۢ وَأَعْنَـٰبٍۢ وَفَجَّرْنَا فِيهَا مِنَ ٱلْعُيُونِ",
-            "verseEn": "And We placed therein gardens of palm trees and grapevines and caused to burst forth therefrom some springs -"
+            "ar": "الطُّوفَانَ",
+            "en": "the flood",
+            "ref": "7:133",
+            "verse": "فَأَرْسَلْنَا عَلَيْهِمُ ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ وَٱلدَّمَ ءَايَـٰتٍۢ مُّفَصَّلَـٰتٍۢ فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًۭا مُّجْرِمِينَ",
+            "verseEn": "So We sent upon them the flood and locusts and lice and frogs and blood as distinct signs, but they were arrogant and were a criminal people."
           }
         ]
       }
