@@ -4,6 +4,9 @@
 
 // ==================== LEADERBOARD TAB/MODAL ====================
 
+let _lbReady = false;         // Firebase is up and the user's groups have loaded
+let _unusedInviteCode = '';   // Invite not joined yet; prefills the manual join field
+
 /**
  * Initialize the leaderboard system.
  * Called from DOMContentLoaded in app.js.
@@ -16,6 +19,9 @@ async function initLeaderboard() {
     const ok = await initFirebase();
     if (!ok) {
         console.warn('[LB] Firebase not available — leaderboard disabled');
+        if (window._pendingJoinCode) {
+            showToast('Could not open the group invite. Check your connection and tap the link again.', 5000);
+        }
         return;
     }
 
@@ -38,11 +44,11 @@ async function initLeaderboard() {
     if (lbBtn) lbBtn.classList.remove('lb-hidden');
 
     // Process pending join code from invite link (#join=CODE)
-    if (window._pendingJoinCode) {
-        const code = window._pendingJoinCode;
-        delete window._pendingJoinCode;
-        processInviteJoin(code);
-    }
+    // Let the startup group load finish first (max 5s): it replaces
+    // FB_STATE.groups and redraws the leaderboard, which wiped the invite.
+    await Promise.race([FB_STATE.groupsLoaded, new Promise(r => setTimeout(r, 5000))]);
+    _lbReady = true;
+    processPendingInvite();
 
     // Check for notifications after a short delay
     setTimeout(async () => {
@@ -50,6 +56,17 @@ async function initLeaderboard() {
         showGroupNotificationBadge();
         showInAppNotifications();
     }, 3000);
+}
+
+/**
+ * Open the invite captured from the URL, if any. Does nothing until the
+ * leaderboard is ready; initLeaderboard calls it again at that point.
+ */
+function processPendingInvite() {
+    if (!_lbReady || !window._pendingJoinCode) return;
+    const code = window._pendingJoinCode;
+    delete window._pendingJoinCode;
+    processInviteJoin(code);
 }
 
 /**
@@ -412,6 +429,7 @@ function showJoinGroupDialog() {
 
         const ok = await joinGroup(code);
         if (ok) {
+            _unusedInviteCode = '';
             // Prompt for display name if not set
             const name = await getDisplayName();
             if (!name) {
@@ -427,7 +445,9 @@ function showJoinGroupDialog() {
         }
     });
 
-    document.getElementById('lb-join-code-input').focus();
+    const codeInput = document.getElementById('lb-join-code-input');
+    codeInput.value = _unusedInviteCode;
+    codeInput.focus();
 }
 
 function showAddGroupDialog() {
@@ -730,6 +750,9 @@ async function processInviteJoin(code) {
         return;
     }
 
+    // Keep the code in case the invite is closed before joining
+    _unusedInviteCode = code;
+
     // Check group limit
     if (Object.keys(groups).length >= MAX_GROUPS_PER_USER) {
         showToast(`You can only be in ${MAX_GROUPS_PER_USER} groups. Leave one first.`);
@@ -779,6 +802,7 @@ async function processInviteJoin(code) {
             // Now join the group
             const joinOk = await joinGroup(code);
             if (joinOk) {
+                _unusedInviteCode = '';
                 showToast(`Welcome, ${n}! You joined the group.`);
                 trackEvent('group_joined_via_invite', { code });
                 setActiveGroup(code);
@@ -804,6 +828,7 @@ async function processInviteJoin(code) {
 
         const joinOk = await joinGroup(code);
         if (joinOk) {
+            _unusedInviteCode = '';
             showToast('You joined the group!');
             trackEvent('group_joined_via_invite', { code });
             setActiveGroup(code);

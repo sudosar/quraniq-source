@@ -25,6 +25,7 @@ const FB_STATE = {
     leaderboardCache: {},  // { groupCode: { data, timestamp } }
     listeners: [],       // Active Firebase listeners to clean up
     initialized: false,
+    groupsLoaded: null,  // Promise: startup loadUserGroups() has settled
     notifications: []    // In-app notification queue
 };
 
@@ -72,7 +73,7 @@ async function initFirebase() {
                     // Existing user found - restore session
                     FB_STATE.user = user;
                     console.log('[FB] Restored session:', user.uid.substring(0, 8) + '...');
-                    loadUserGroups().catch(() => { });
+                    FB_STATE.groupsLoaded = loadUserGroups().catch(() => { });
                     resolved = true;
                     unsubscribe();
                     resolve();
@@ -1033,8 +1034,10 @@ async function loadUserGroups() {
         // Also load display name
         await getDisplayName();
 
-        // Trigger UI update if leaderboard is visible
-        if (typeof renderLeaderboardUI === 'function') {
+        // Trigger UI update if leaderboard is visible, but never draw over an
+        // open dialog (invite, join, create, rename) the player is using
+        if (typeof renderLeaderboardUI === 'function' &&
+            !document.querySelector('#leaderboard-content .lb-dialog')) {
             renderLeaderboardUI();
         }
     } catch (err) {

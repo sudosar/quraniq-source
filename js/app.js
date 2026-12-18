@@ -66,21 +66,14 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (hash === 'help') openModal('help-modal');
     else if (hash === 'stats') showStatsModal();
     else if (hash === 'leaderboard') openModal('leaderboard-modal');
-    else if (hash.startsWith('join=')) {
-        // Auto-join group from invite link: #join=UMBFUF
-        const joinCode = hash.replace('join=', '').trim().toUpperCase();
-        if (joinCode.length === 6) {
-            // Store pending join code — will be processed after Firebase initializes
-            window._pendingJoinCode = joinCode;
-            // Clear the hash so it doesn't re-trigger on refresh
-            history.replaceState(null, '', window.location.pathname);
-        }
-    }
+    else captureInviteLink(hash); // Opened by initLeaderboard once Firebase is ready
 
     // Keep mode and URL hash in sync on back/forward navigation (#276).
     window.addEventListener('hashchange', () => {
         const h = window.location.hash.replace('#', '');
-        if (GAME_MODES.includes(h) && h !== app.currentMode) switchMode(h);
+        // Invite link tapped while the app is already open: no page load happens
+        if (captureInviteLink(h)) processPendingInvite();
+        else if (GAME_MODES.includes(h) && h !== app.currentMode) switchMode(h);
         else if (h === 'wordle' && app.currentMode !== 'harf') switchMode('harf');
     });
 
@@ -103,6 +96,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+// ==================== INVITE LINKS ====================
+/**
+ * Store the group code from an invite hash (join=UMBFUF) for
+ * processPendingInvite(). Tolerates chat apps encoding the "=" or
+ * attaching trailing punctuation. Returns true if a code was found.
+ */
+function captureInviteLink(hash) {
+    const match = /^join(?:=|%3D)([A-Z0-9]{6})(?![A-Z0-9])/i.exec(hash);
+    if (!match) return false;
+    window._pendingJoinCode = match[1].toUpperCase();
+    // Clear the hash so it doesn't re-trigger on refresh
+    history.replaceState(null, '', window.location.pathname);
+    return true;
+}
 
 // ==================== FONT SIZE CONTROL ====================
 function initFontSizeControl() {
