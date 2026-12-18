@@ -530,6 +530,7 @@ textarea {
     gap: 8px;
     padding: 6px 16px;
     border-top: 1px solid var(--border);
+    flex: 1 0 auto;
 }
 
 .sidebar-text-size-label {
@@ -2776,7 +2777,9 @@ textarea {
 }
 
 /* Sidebar: spacing is kept tight so the whole menu fits a phone screen at every
-   text size. Tap targets stay at least 44px tall. */
+   text size. Tap targets stay at least 44px tall. On taller screens the spare
+   height is shared out by flex-grow: most goes to the game links, the rest to the
+   other sections, so no blank gap opens up. On short screens it all collapses. */
 .sidebar {
     position: fixed;
     top: 0;
@@ -2857,14 +2860,23 @@ textarea {
     line-height: 1.8;
     border-bottom: 1px solid var(--border);
     position: relative;
+    flex: 1 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .sidebar-nav {
-    flex: 1;
+    flex: 6 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
     padding: 4px 0;
 }
 
 .sidebar-link {
+    flex: 1 0 auto;
+    max-height: 76px;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -3033,6 +3045,7 @@ textarea {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 6px;
+    flex: 1 0 auto;
 }
 
 .sidebar-action-btn {
