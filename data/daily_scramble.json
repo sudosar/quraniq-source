@@ -1,35 +1,32 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "puzzle": {
-    "verseRef": "16:90",
-    "reference": "Surah An-Nahl (16:90)",
+    "verseRef": "62:10",
+    "reference": "Surah Al-Jumu'ah (62:10)",
     "segments": [
-      "إِنَّ اللَّهَ يَأْمُرُ",
-      "بِالْعَدْلِ وَالْإِحْسَانِ",
-      "وَإِيتَاءِ ذِي الْقُرْبَىٰ",
-      "وَيَنْهَىٰ عَنِ الْفَحْشَاءِ",
-      "وَالْمُنكَرِ وَالْبَغْيِ",
-      "يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ"
+      "words 1-2",
+      "words 3-4",
+      "words 5-7",
+      "words 8-9",
+      "words 10-11"
     ],
     "translations": [
-      "Indeed Allah commands",
-      "justice and the good and giving",
-      "(to) relatives (to) relatives and forbids",
-      "[from] the immorality and the bad",
-      "and the oppression He admonishes you",
-      "so that you may take heed"
+      "Then when is concluded the prayer",
+      "then disperse in the land",
+      "and seek from (the) Bounty",
+      "(of) Allah and remember Allah",
+      "much so that you may succeed"
     ],
-    "hint": "This verse is often called the verse of justice and kindness, summarizing core moral obligations.",
-    "arabic": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+    "hint": "Believers are commanded to glorify Allah and abundantly praise Him, with success presented as the goal.",
+    "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
     "words": [
-      "۞ إِنَّ ٱللَّهَ يَأْمُرُ",
-      "بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ",
-      "ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ",
-      "عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ",
-      "وَٱلْبَغْىِ ۚ يَعِظُكُمْ",
-      "لَعَلَّكُمْ تَذَكَّرُونَ"
+      "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ",
+      "فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ",
+      "وَٱبْتَغُوا۟ مِن فَضْلِ",
+      "ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ",
+      "كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ"
     ],
-    "verseEn": "Indeed, Allāh orders justice and good conduct and giving [help] to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded."
+    "verseEn": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allāh, and remember Allāh often that you may succeed."
   },
   "generated": true,
   "model": "auto (chain)"

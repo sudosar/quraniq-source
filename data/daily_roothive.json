@@ -1,578 +1,542 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "puzzle": {
-    "center": "ر",
+    "center": "ب",
     "outer": [
-      "ح",
-      "ض",
-      "ه",
+      "ص",
       "ا",
-      "ت",
-      "م"
+      "م",
+      "ل",
+      "ن",
+      "ح"
     ],
     "root": {
-      "letters": "حضر",
-      "display": "ح ض ر",
-      "translit": "ḥ-ḍ-r",
-      "meaning": "This root centers on being present or attending rather than absent. From that core come verbs and nouns for bringing something forth, coming near, or someone who is there, like a present person or an attended event.",
-      "occurrences": 25,
+      "letters": "صبح",
+      "display": "ص ب ح",
+      "translit": "ṣ-b-ḥ",
+      "meaning": "The root points to dawn and to something becoming clear, like the first light that makes the night visible. Its words grow from that: some mean morning or daybreak, some describe a lamp's light, and one means to seize someone at dawn.",
+      "occurrences": 45,
       "lemmaCount": 7
     },
     "words": [
       {
-        "w": "ارض",
+        "w": "ابل",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَرْض",
-            "gloss": "earth",
+            "lemma": "إِبِل",
+            "gloss": "camels",
             "type": "noun",
-            "root": "أرض",
-            "count": 461,
-            "ref": "4:97",
-            "pos": 18,
-            "alt": [
-              "land"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امر",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَمْر",
-            "gloss": "command",
-            "type": "noun",
-            "root": "أمر",
-            "count": 166,
-            "ref": "2:117",
-            "pos": 6,
-            "alt": [
-              "matter",
-              "affair"
-            ]
-          },
-          {
-            "lemma": "أَمَرَ",
-            "gloss": "commands",
-            "type": "verb",
-            "root": "أمر",
-            "count": 77,
-            "ref": "2:27",
-            "pos": 10,
-            "alt": [
-              "commanded",
-              "has ordered"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "حرض",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حَرِّضِ",
-            "gloss": "urge",
-            "type": "verb",
-            "root": "حرض",
+            "root": "أبل",
             "count": 2,
-            "ref": "8:65",
-            "pos": 3,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "حرم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حَرَّمَ",
-            "gloss": "allah has made unlawful",
-            "type": "verb",
-            "root": "حرم",
-            "count": 39,
-            "ref": "2:173",
-            "pos": 2,
-            "alt": [
-              "forbidden",
-              "has forbidden"
-            ],
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "حضر",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "حَضَرَ",
-            "gloss": "approaches",
-            "type": "verb",
-            "root": "حضر",
-            "count": 7,
-            "ref": "2:133",
-            "pos": 5,
-            "alt": [
-              "came to",
-              "present"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "رحم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "رَحِمَ",
-            "gloss": "has mercy",
-            "type": "verb",
-            "root": "رحم",
-            "count": 28,
-            "ref": "11:43",
-            "pos": 17,
-            "alt": [
-              "lord has bestowed mercy",
-              "bestows mercy"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "ضار",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "ضارّ",
-            "gloss": "at all harm",
-            "type": "active participle",
-            "root": "ضرر",
-            "count": 2,
-            "ref": "2:102",
-            "pos": 45,
-            "alt": [
-              "harm"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مرح",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَرَح",
-            "gloss": "insolence",
-            "type": "noun",
-            "root": "مرح",
-            "count": 2,
-            "ref": "17:37",
-            "pos": 5,
-            "alt": [
-              "exultantly"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مرض",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَرَض",
-            "gloss": "disease",
-            "type": "noun",
-            "root": "مرض",
-            "count": 13,
-            "ref": "2:10",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "مره",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَرَّة",
-            "gloss": "twice",
-            "type": "noun",
-            "root": "مرر",
-            "count": 20,
-            "ref": "2:229",
-            "pos": 2,
-            "alt": [
-              "time",
-              "times"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ارحم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَرْحَم",
-            "gloss": "most merciful",
-            "type": "noun",
-            "root": "رحم",
-            "count": 4,
-            "ref": "7:151",
-            "pos": 10
-          }
-        ]
-      },
-      {
-        "w": "تاره",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تارَة",
-            "gloss": "another time",
-            "type": "noun",
-            "root": "تور",
-            "count": 2,
-            "ref": "17:69",
-            "pos": 6,
-            "alt": [
-              "time"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "تراض",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَراضَ",
-            "gloss": "agree",
-            "type": "verb",
-            "root": "رضو",
-            "count": 2,
-            "ref": "2:232",
-            "pos": 12,
-            "alt": [
-              "mutually agree"
-            ],
-            "form": 6
-          },
-          {
-            "lemma": "تَراض",
-            "gloss": "mutual consent",
-            "type": "verbal noun",
-            "root": "رضو",
-            "count": 2,
-            "ref": "2:233",
-            "pos": 38
-          }
-        ]
-      },
-      {
-        "w": "حاضر",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "حاضِر",
-            "gloss": "presented",
-            "type": "active participle",
-            "root": "حضر",
-            "count": 1,
-            "ref": "18:49",
-            "pos": 23
-          }
-        ]
-      },
-      {
-        "w": "حرام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حَرام",
-            "gloss": "ihram",
-            "type": "adjective",
-            "root": "حرم",
-            "count": 33,
-            "ref": "5:1",
-            "pos": 18,
-            "alt": [
-              "sanctuary",
-              "sacred"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "حرمه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حُرُمَة",
-            "gloss": "sacred rites",
-            "type": "noun",
-            "root": "حرم",
-            "count": 2,
-            "ref": "22:30",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "حمار",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حِمار",
-            "gloss": "donkeys",
-            "type": "noun",
-            "root": "حمر",
-            "count": 5,
-            "ref": "74:50",
+            "ref": "6:144",
             "pos": 2
           }
         ]
       },
       {
-        "w": "راحم",
+        "w": "ابن",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "راحِم",
-            "gloss": "show mercy",
-            "type": "active participle",
-            "root": "رحم",
-            "count": 6,
-            "ref": "7:151",
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
             "pos": 11,
             "alt": [
-              "merciful"
+              "sons",
+              "children"
             ]
           }
         ]
       },
       {
-        "w": "رحمه",
+        "w": "احب",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "رَحْمَة",
-            "gloss": "mercy of allah",
+            "lemma": "أَحَبّ",
+            "gloss": "more beloved",
             "type": "noun",
-            "root": "رحم",
-            "count": 114,
-            "ref": "2:218",
-            "pos": 12,
+            "root": "حبب",
+            "count": 3,
+            "ref": "9:24",
+            "pos": 16,
             "alt": [
-              "mercy",
-              "mercy from"
+              "dearer"
             ]
           }
         ]
       },
       {
-        "w": "ضرار",
+        "w": "باب",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "ضِرار",
-            "gloss": "hurt",
-            "type": "verbal noun",
-            "root": "ضرر",
-            "count": 2,
-            "ref": "2:231",
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بال",
+            "gloss": "case",
+            "type": "noun",
+            "root": "بول",
+            "count": 4,
+            "ref": "12:50",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "حبل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَبْل",
+            "gloss": "jugular vein",
+            "type": "noun",
+            "root": "حبل",
+            "count": 7,
+            "ref": "50:16",
             "pos": 13,
             "alt": [
-              "harm"
+              "rope"
             ]
           }
         ]
       },
       {
-        "w": "محرم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُحَرَّم",
-            "gloss": "forbidden",
-            "type": "passive participle",
-            "root": "حرم",
-            "count": 4,
-            "ref": "2:85",
-            "pos": 20
-          }
-        ]
-      },
-      {
-        "w": "محضر",
+        "w": "صبح",
         "family": true,
-        "points": 4,
+        "points": 3,
         "senses": [
           {
-            "lemma": "مُحْضَر",
-            "gloss": "brought",
-            "type": "passive participle",
-            "root": "حضر",
-            "count": 10,
-            "ref": "3:30",
-            "pos": 9,
-            "alt": [
-              "presented",
-              "brought forth"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "احضرت",
-        "family": true,
-        "points": 5,
-        "senses": [
+            "lemma": "صُبْح",
+            "gloss": "dawn",
+            "type": "noun",
+            "root": "صبح",
+            "count": 5,
+            "ref": "100:3",
+            "pos": 2
+          },
           {
-            "lemma": "أَحْضَرَتْ",
-            "gloss": "has brought",
+            "lemma": "صَبَّحَ",
+            "gloss": "seized them in the morning",
             "type": "verb",
-            "root": "حضر",
-            "count": 3,
-            "ref": "81:14",
-            "pos": 4,
-            "form": 4
+            "root": "صبح",
+            "count": 1,
+            "ref": "54:38",
+            "pos": 2,
+            "form": 2
           }
         ]
       },
       {
-        "w": "ارحام",
+        "w": "صلب",
         "family": false,
-        "points": 3,
+        "points": 1,
         "senses": [
           {
-            "lemma": "أَرْحام",
-            "gloss": "wombs",
+            "lemma": "صُلْب",
+            "gloss": "loins",
             "type": "noun",
-            "root": "رحم",
-            "count": 12,
-            "ref": "6:143",
-            "pos": 17
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:23",
+            "pos": 41,
+            "alt": [
+              "backbone"
+            ]
+          },
+          {
+            "lemma": "صَلَبُ",
+            "gloss": "crucified",
+            "type": "verb",
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:157",
+            "pos": 13,
+            "alt": [
+              "be crucified"
+            ],
+            "form": 1
           }
         ]
       },
       {
-        "w": "امرات",
+        "w": "لبن",
         "family": false,
-        "points": 3,
+        "points": 1,
         "senses": [
           {
-            "lemma": "امْرَأَت",
-            "gloss": "wife",
+            "lemma": "لَبَن",
+            "gloss": "milk",
             "type": "noun",
-            "root": "مرأ",
-            "count": 26,
-            "ref": "3:35",
+            "root": "لبن",
+            "count": 2,
+            "ref": "16:66",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
             "pos": 3,
             "alt": [
-              "woman",
-              "women"
+              "story"
             ]
           }
         ]
       },
       {
-        "w": "حاضره",
-        "family": true,
-        "points": 5,
+        "w": "نصب",
+        "family": false,
+        "points": 1,
         "senses": [
           {
-            "lemma": "حاضِرَة",
-            "gloss": "situated",
-            "type": "active participle",
-            "root": "حضر",
-            "count": 2,
-            "ref": "2:282",
-            "pos": 100,
+            "lemma": "نَصَب",
+            "gloss": "fatigue",
+            "type": "noun",
+            "root": "نصب",
+            "count": 4,
+            "ref": "9:120",
+            "pos": 25,
             "alt": [
-              "present"
+              "any fatigue"
             ]
-          }
-        ]
-      },
-      {
-        "w": "محتضر",
-        "family": true,
-        "points": 5,
-        "senses": [
+          },
           {
-            "lemma": "مُحْتَضَر",
-            "gloss": "attended",
-            "type": "passive participle",
-            "root": "حضر",
-            "count": 1,
-            "ref": "54:28",
+            "lemma": "نُصُب",
+            "gloss": "goal",
+            "type": "noun",
+            "root": "نصب",
+            "count": 3,
+            "ref": "70:43",
             "pos": 8
           }
         ]
       },
       {
-        "w": "مرضات",
+        "w": "احبب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَحْبَبْ",
+            "gloss": "love",
+            "type": "verb",
+            "root": "حبب",
+            "count": 64,
+            "ref": "2:190",
+            "pos": 12,
+            "alt": [
+              "loves",
+              "like"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَصابَ",
+            "gloss": "strikes",
+            "type": "verb",
+            "root": "صوب",
+            "count": 64,
+            "ref": "3:117",
+            "pos": 12,
+            "alt": [
+              "struck",
+              "afflict"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَصْبَحَ",
+            "gloss": "become",
+            "type": "verb",
+            "root": "صبح",
+            "count": 28,
+            "ref": "18:41",
+            "pos": 2,
+            "alt": [
+              "becomes"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حاصب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حاصِب",
+            "gloss": "storm of stones",
+            "type": "active participle",
+            "root": "حصب",
+            "count": 4,
+            "ref": "17:68",
+            "pos": 10,
+            "alt": [
+              "violent storm"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صاحب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "صاحِب",
+            "gloss": "companion",
+            "type": "noun",
+            "root": "صحب",
+            "count": 12,
+            "ref": "4:36",
+            "pos": 18,
+            "alt": [
+              "to his companion",
+              "o my two companions"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صباح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "صَباح",
+            "gloss": "morning",
+            "type": "noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "37:177",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُصْبِح",
+            "gloss": "morning",
+            "type": "active participle",
+            "root": "صبح",
+            "count": 5,
+            "ref": "15:66",
+            "pos": 9,
+            "alt": [
+              "early morning"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِصْباح",
+            "gloss": "daybreak",
+            "type": "verbal noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "6:96",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اصحاب",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "مَرْضات",
-            "gloss": "pleasure",
-            "type": "verbal noun",
-            "root": "رضو",
-            "count": 5,
-            "ref": "2:207",
-            "pos": 7,
+            "lemma": "أَصْحاب",
+            "gloss": "keepers",
+            "type": "noun",
+            "root": "صحب",
+            "count": 78,
+            "ref": "2:39",
+            "pos": 6,
             "alt": [
-              "please"
+              "companions"
             ]
+          }
+        ]
+      },
+      {
+        "w": "الباب",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَلْباب",
+            "gloss": "understanding",
+            "type": "noun",
+            "root": "لبب",
+            "count": 16,
+            "ref": "2:179",
+            "pos": 6,
+            "alt": [
+              "men of understanding"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مِصْباح",
+            "gloss": "lamp",
+            "type": "noun",
+            "root": "صبح",
+            "count": 4,
+            "ref": "24:35",
+            "pos": 9
           }
         ]
       }
     ],
-    "otherFamily": [
-      {
-        "lemma": "حاضِرِي",
-        "gloss": "present",
-        "type": "noun",
-        "root": "حضر",
-        "count": 1,
-        "ref": "2:196",
-        "pos": 64
-      }
-    ],
-    "maxScore": 64,
-    "featuredRoot": "حضر"
+    "otherFamily": [],
+    "maxScore": 56,
+    "featuredRoot": "صبح"
   },
   "generated": true,
   "model": "auto (chain)"
