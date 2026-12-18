@@ -11,6 +11,11 @@ while DeepSeek is 4/4 in 5-10 min. M3 stays in the chain as
 fallback (the token-plan quota is prepaid, so near-zero marginal
 cost). Order only changes which model's success is found first,
 never whether a category is accepted.
+
+18 Dec 2026: the third slot (minimax_m3 api branch) now runs
+DeepSeek-Flash on MiniMax's endpoint instead of MiniMax-M3, which
+timed out and failed validation that day. DeepSeek-Flash beat
+MiniMax-M4 (reasoning_effort low) on real Connections + Harf prompts.
 """
 import sys
 import os
@@ -41,15 +46,16 @@ def main():
          apis == ["meta", "deepseek", "minimax_m3", "kimi"], str(apis))
     test("chain model ids in order",
          ids == ["muse-ember-1.0", "deepseek-v4-pro",
-                 "MiniMax-M3", "kimi-k3"], str(ids))
+                 "DeepSeek-Flash", "kimi-k3"], str(ids))
     test("chain still has all four providers",
          set(apis) == {"kimi", "deepseek", "minimax_m3", "meta"})
     test("Meta contributor is first (cheapest per token)",
          apis[0] == "meta" and ids[0] == "muse-ember-1.0")
     test("DeepSeek is second (4/4 in 5-10 min, 30 Nov-2 Dec runs)",
          apis[1] == "deepseek")
-    test("M3 is third (0/4 when reached, 43-111 min per exhaustion)",
-         apis[2] == "minimax_m3")
+    test("DeepSeek Flash via MiniMax is third (replaced M3, 18 Dec 2026)",
+         apis[2] == "minimax_m3" and ids[2] == "DeepSeek-Flash"
+         and gen.MODEL_CHAIN[2]["label"] == "DeepSeek Flash via MiniMax")
     test("Kimi is last (most expensive output by far)",
          apis[-1] == "kimi")
     print(f"\n{PASS} passed, {FAIL} failed")

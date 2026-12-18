@@ -309,7 +309,7 @@ MINIMAX_M3_API_URL = "https://api.minimax.io/v1/chat/completions"
 KIMI_API_URL = "https://api.moonshot.ai/v1/chat/completions"
 META_API_URL = "https://api.meta.ai/v1/chat/completions"
 
-# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek V4 Pro -> MiniMax M3 -> Kimi K3
+# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek V4 Pro -> DeepSeek Flash via MiniMax -> Kimi K3
 # Cheapest-first by list price (user direction, 3 Nov 2026): Meta
 # contributor $0.20/M out ($0.10/M in), M3 $1.20/M out ($0.30/M in),
 # DeepSeek $1.98/M out off-peak ($3.96/M peak), Kimi $15.00/M out.
@@ -325,6 +325,22 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # muse-spark-1.3-contributor on 17 Dec 2026 (404 model_not_found);
 # muse-ember-1.0 replaces it as a model-ID-only drop-in (smoke-tested
 # 12 Dec 2026 with the same payload: valid JSON, passed the validator).
+# DeepSeek Flash via MiniMax replaced MiniMax M3 in the third slot on
+# 18 Dec 2026 (M3 timed out at 900s and failed Connections + Harf
+# validation that day). It is a third-party model served on MiniMax's
+# endpoint (model ID "DeepSeek-Flash", list $0.15/$0.60 per 1M off-peak,
+# $0.30/$1.20 peak), so it rides the existing minimax_m3 api branch and
+# the same MINIMAX_API_KEY (the Token Plan key returned 200 for it).
+# Head-to-head on real generator prompts with that branch's payload
+# (temperature 0.6, top_p 0.95, max_tokens 131072, response_format
+# json_object), 300s per-call cap: DeepSeek-Flash passed a hard
+# Connections category end to end in 70s (11.1k out, mostly reasoning)
+# and Harf in 9s, and timed out once on a tricky category; MiniMax-M4 at
+# reasoning_effort low passed Harf in 8s but timed out on the hard
+# Connections category, so it did not go in.
+# Its list price is below direct DeepSeek's, but it stays third: that
+# slot swap was the approved change, and the chain order is otherwise
+# unchanged.
 # Cycles: a category gets up to _MAX_CATEGORY_PASSES full chain cycles;
 # giving up after the last writes a bug report (see _write_bug_report)
 # and the run fails, which the workflow's Notify step turns into a
@@ -332,7 +348,7 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 MODEL_CHAIN = [
     {"id": "muse-ember-1.0", "api": "meta", "label": "Muse Ember 1.0"},
     {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
-    {"id": "MiniMax-M3", "api": "minimax_m3", "label": "MiniMax M3"},
+    {"id": "DeepSeek-Flash", "api": "minimax_m3", "label": "DeepSeek Flash via MiniMax"},
     {"id": "kimi-k3", "api": "kimi", "label": "Kimi K3"},
 ]
 
@@ -4442,7 +4458,7 @@ def main():
 
     print(f"Available APIs:")
     if MINIMAX_API_KEY:
-        print(f"  ✓ MiniMax API (M3)")
+        print(f"  ✓ MiniMax API (DeepSeek-Flash)")
     else:
         print(f"  ✗ MiniMax API (MINIMAX_API_KEY not set)")
     if KIMI_API_KEY:

@@ -3,7 +3,8 @@
 Round-robin tests (Nov 2026).
 
 Chain order (2 Dec 2026): Meta contributor, DeepSeek, MiniMax M3,
-Kimi, cycling round robin. DeepSeek moved ahead of M3 because the
+Kimi, cycling round robin (since 18 Dec 2026 M3's slot runs DeepSeek
+Flash via MiniMax). DeepSeek moved ahead of M3 because the
 last three daily runs (30 Nov-2 Dec) show M3 is 0/4 when reached,
 burning 43-111 min per exhaustion, while DeepSeek is 4/4 in 5-10 min. A category
 gets up to 3 full cycles; giving up after 3 writes a bug report file
@@ -71,7 +72,7 @@ def main():
              cat is not None, "None" if cat is None else "")
         test("round robin: Meta retried on cycle 2, others once",
              st.calls.get("Muse Ember 1.0") == 2
-             and st.calls.get("MiniMax M3") == 1
+             and st.calls.get("DeepSeek Flash via MiniMax") == 1
              and st.calls.get("DeepSeek V4 Pro") == 1
              and st.calls.get("Kimi K3") == 1, str(st.calls))
 
@@ -85,7 +86,7 @@ def main():
         test("give-up: exhausted category returns None", cat is None)
         test("give-up: each model visited 3 times (3 cycles)",
              all(st.calls.get(lbl) == 9 for lbl in
-                 ["Muse Ember 1.0", "MiniMax M3",
+                 ["Muse Ember 1.0", "DeepSeek Flash via MiniMax",
                   "DeepSeek V4 Pro", "Kimi K3"]),
              str(st.calls))
         test("give-up: 36 attempts total (12 visits x early switch at 3)",
@@ -102,7 +103,7 @@ def main():
                  rep.get("attempts") == 36 and rep.get("cycles") == 3, str(rep))
             test("bug file: chain labels in order",
                  rep.get("chain") == ["Muse Ember 1.0", "DeepSeek V4 Pro",
-                                      "MiniMax M3", "Kimi K3"],
+                                      "DeepSeek Flash via MiniMax", "Kimi K3"],
                  str(rep.get("chain")))
             test("bug file: last violations recorded",
                  bool(rep.get("last_violations")), str(rep.get("last_violations")))
