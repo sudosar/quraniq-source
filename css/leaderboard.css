@@ -423,6 +423,13 @@
     max-width: 100%;
 }
 
+.lb-level {
+    flex-shrink: 0;
+    font-size: 0.9rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
 .lb-player-name {
     font-weight: 600;
     font-size: 0.9rem;

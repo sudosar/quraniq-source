@@ -2712,8 +2712,14 @@ textarea {
     font-size: 0.85rem;
 }
 
+.dist-hint {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
 .dist-label {
-    width: 14px;
+    width: 20px;
     text-align: right;
     font-weight: 600;
 }
@@ -2999,8 +3005,40 @@ textarea {
     font-style: italic;
 }
 
+/* Level card: next-level progress and the one-time "levels changed" note */
+.level-note {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-hover);
+}
+
+.level-next-text {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.level-gate {
+    margin-bottom: 8px;
+}
+
+.level-gate-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
+.level-hint {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+}
+
 .percentile-bar-container {
-    margin-top: 12px;
+    margin-top: 16px;
 }
 
 .percentile-label {

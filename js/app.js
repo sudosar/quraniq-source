@@ -30,6 +30,9 @@ const app = {
     if (changed) saveState(app.state);
 })();
 
+// Start the days-played record from past stats before today's games add to them
+loadProgress();
+
 // Cleanup old state entries (older than 7 days)
 cleanupOldState(app.state);
 
@@ -526,20 +529,45 @@ function renderStatsContent() {
 
     const s = app.stats[app.statsViewMode] || createDefaultModeStats();
     document.getElementById('stat-played').textContent = s.played;
-    document.getElementById('stat-win-pct').textContent = s.played ? Math.round((s.won / s.played) * 100) : 0;
-    document.getElementById('stat-streak').textContent = s.streak;
+    // Root Hive never records a loss, so a win rate would always read 100%
+    const isHive = app.statsViewMode === 'roothive';
+    const winPctEl = document.getElementById('stat-win-pct');
+    winPctEl.textContent = isHive ? averageHiveCrescents(s)
+        : (s.played ? Math.round((s.won / s.played) * 100) : 0);
+    winPctEl.nextElementSibling.textContent = isHive ? 'Average 🌙' : 'Win %';
+    document.getElementById('stat-streak').textContent = liveStreak(s);
     document.getElementById('stat-max-streak').textContent = s.maxStreak;
 
+    const chart = DIST_CHARTS[app.statsViewMode] || DIST_CHARTS.harf;
     const maxDist = Math.max(1, ...Object.values(s.distribution));
-    distEl.innerHTML = '';
-    // Root Hive records crescents earned (1-5) rather than a guess number
-    const isHive = app.statsViewMode === 'roothive';
-    distHeading.textContent = isHive ? 'Crescents Earned' : 'Score Distribution';
-    for (let i = 1; i <= (isHive ? 5 : 6); i++) {
+    distHeading.textContent = chart.heading;
+    distEl.innerHTML = `<p class="dist-hint">${chart.hint}</p>`;
+    for (let i = 1; i <= 6; i++) {
         const count = s.distribution[i] || 0;
+        const label = chart.labels[i - 1];
+        if (label === undefined) continue; // this game can never score here
         const pct = Math.max(8, (count / maxDist) * 100);
-        distEl.innerHTML += `<div class="dist-row"><div class="dist-label">${i}</div><div class="dist-bar" style="width:${pct}%" role="progressbar" aria-valuenow="${count}" aria-valuemin="0" aria-valuemax="${maxDist}">${count}</div></div>`;
+        distEl.innerHTML += `<div class="dist-row"><div class="dist-label">${label}</div><div class="dist-bar" style="width:${pct}%" role="progressbar" aria-valuenow="${count}" aria-valuemin="0" aria-valuemax="${maxDist}">${count}</div></div>`;
     }
+}
+
+// What each game stores in its 1-6 distribution. labels[i] is the row for stored value i + 1.
+const DIST_CHARTS = {
+    connections: { heading: 'Wins by Mistakes Left', hint: 'Higher is better: 4 means no mistakes', labels: ['1', '2', '3', '4'] },
+    harf: { heading: 'Wins by Guesses Used', hint: 'Lower is better', labels: ['1', '2', '3', '4', '5', '6'] },
+    deduction: { heading: 'Wins by Clues Used', hint: 'Lower is better', labels: ['0', '1', '2', '3', '4', '5+'] },
+    scramble: { heading: 'Wins by Hints Used', hint: 'Lower is better', labels: ['0', '1', '2', '3'] },
+    roothive: { heading: 'Crescents Earned', hint: 'Higher is better', labels: ['1', '2', '3', '4', '5'] }
+};
+
+/** Average crescents (out of 5) per Root Hive day, to 1 decimal. */
+function averageHiveCrescents(s) {
+    let days = 0, total = 0;
+    for (let i = 1; i <= 5; i++) {
+        days += s.distribution[i] || 0;
+        total += i * (s.distribution[i] || 0);
+    }
+    return days ? Math.round((total / days) * 10) / 10 : 0;
 }
 
 function updateModeStats(mode, won, guessNum) {
@@ -553,6 +581,7 @@ function updateModeStats(mode, won, guessNum) {
     // Prevent double-counting same day for same mode
     if (s.lastDay === today) return;
 
+    recordDayPlayed(today);
     s.played++;
     if (won) {
         s.won++;
@@ -566,6 +595,7 @@ function updateModeStats(mode, won, guessNum) {
     }
     s.lastDay = today;
     saveStats(app.stats);
+    getPlayerLevel(); // bank any level this game just earned
     // Submit score to leaderboard (async, non-blocking)
     submitScore().catch(() => { });
 }
@@ -940,45 +970,8 @@ function startCountdown() {
 
 // ==================== PERFORMANCE INSIGHTS ====================
 
-/**
- * Calculate a performance score (0-100) based on 5 factors:
- * 25% win rate, 15% best streak, 20% games played, 20% Quran % explored, 20% days active.
- * Rewards skill, consistency, volume, and Quranic exploration.
- * This is a local-only score — no server needed.
- */
-function calculateScore(winRate, maxStreak, played, quranPercent, daysActive) {
-    if (played === 0) return 0;
-    const streakFactor = Math.min(maxStreak / 15, 1);
-    const gamesFactor = Math.min(played / 100, 1);
-    const quranFactor = Math.min((quranPercent || 0) / 100, 1);
-    const daysFactor = Math.min((daysActive || 0) / 60, 1);
-    const raw = (winRate * 0.25) + (streakFactor * 0.15) + (gamesFactor * 0.20) + (quranFactor * 0.20) + (daysFactor * 0.20);
-    return Math.max(1, Math.min(99, Math.round(raw * 100)));
-}
-
-/**
- * Determine the scholar title based on score AND minimum milestone requirements.
- * Each tier requires both a minimum score and minimum engagement thresholds.
- */
-function getScholarTitle(score, totalPlayed, maxStreak, quranPercent, daysActive) {
-    if (totalPlayed === 0) return { title: 'New Student', emoji: '📖', desc: 'Complete your first challenge to begin your journey!' };
-    if (score >= 85 && totalPlayed >= 200 && daysActive >= 60 && quranPercent >= 10 && maxStreak >= 15)
-        return { title: 'Hafiz', emoji: '🌟', desc: 'Exceptional mastery across all challenges' };
-    if (score >= 70 && totalPlayed >= 100 && daysActive >= 30 && quranPercent >= 5 && maxStreak >= 10)
-        return { title: 'Quranic Scholar', emoji: '🏆', desc: 'Deep understanding and consistent excellence' };
-    if (score >= 55 && totalPlayed >= 40 && daysActive >= 14 && quranPercent >= 2 && maxStreak >= 5)
-        return { title: 'Dedicated Learner', emoji: '📚', desc: 'Strong performance with room to grow' };
-    if (score >= 35 && totalPlayed >= 16 && daysActive >= 7 && quranPercent >= 0.5 && maxStreak >= 3)
-        return { title: 'Rising Student', emoji: '🌱', desc: 'Building a solid foundation' };
-    if (score >= 20 && totalPlayed >= 4 && daysActive >= 2 && maxStreak >= 1)
-        return { title: 'Eager Seeker', emoji: '🔍', desc: 'Every puzzle brings you closer to knowledge' };
-    return { title: 'Beginner', emoji: '✨', desc: 'The journey of a thousand miles begins with a single step' };
-}
-
 function getGameInsight(mode, stats) {
     if (stats.played === 0) return null;
-    const winRate = stats.won / stats.played;
-    const score = calculateScore(winRate, stats.maxStreak, stats.played, 0, 0);
 
     const modeNames = {
         connections: 'Ayah Connections',
@@ -996,10 +989,15 @@ function getGameInsight(mode, stats) {
         roothive: '🐝'
     };
 
-    // Determine strength descriptor
+    // Root Hive never records a loss, so it is rated on crescents instead
+    const isHive = mode === 'roothive';
+    const avgCrescents = isHive ? averageHiveCrescents(stats) : null;
+    const score = isHive ? Math.round(avgCrescents * 20) : getPlayScore({ [mode]: stats });
+
+    // Same bars as the level gates: 85 Scholar, 60 Distinguished, 30 Advanced
     let strength = '';
-    if (score >= 70) strength = 'Excellent';
-    else if (score >= 50) strength = 'Strong';
+    if (score >= 85) strength = 'Excellent';
+    else if (score >= 60) strength = 'Strong';
     else if (score >= 30) strength = 'Developing';
     else strength = 'Needs Practice';
 
@@ -1008,12 +1006,89 @@ function getGameInsight(mode, stats) {
         name: modeNames[mode],
         emoji: modeEmojis[mode],
         score,
-        winRate: Math.round(winRate * 100),
+        scoreText: isHive ? `${avgCrescents}/5 🌙` : `${score}/100`,
+        winRate: isHive ? null : Math.round((stats.won / stats.played) * 100),
         strength,
         played: stats.played,
-        streak: stats.streak,
         maxStreak: stats.maxStreak
     };
+}
+
+/** "today", "yesterday", "12 days ago", "10 months ago"; null if the date is unusable. */
+function describeAge(iso) {
+    const then = Date.parse(iso);
+    if (!Number.isFinite(then)) return null;
+    const days = Math.max(0, Math.floor((Date.now() - then) / DAY_MS));
+    if (days === 0) return 'today';
+    if (days === 1) return 'yesterday';
+    if (days < 60) return `${days} days ago`;
+    return `${Math.floor(days / 30.44)} months ago`;
+}
+
+/** "41 players", plus the activity window when the leaderboard reports one. */
+function describePlayers({ totalPlayers, activeDays }) {
+    const players = `${totalPlayers.toLocaleString('en-US')} player${totalPlayers === 1 ? '' : 's'}`;
+    return Number.isFinite(activeDays)
+        ? `${players} active in the last ${activeDays} days`
+        : `${players} on record`;
+}
+
+/**
+ * The "how you compare" block. Figures only ever come from a real leaderboard
+ * reply; a saved reply is always labelled with its age.
+ * @param {'pending'|'live'|'failed'} status
+ * @param {object|null} ranking - live reply when 'live', otherwise the saved one
+ */
+function renderRanking(status, ranking) {
+    const compare = r => r.totalPlayers > 1 ? `Better than ${r.percentile}% of players` : 'First player on the board';
+
+    if (status === 'live') {
+        return `
+            <div class="percentile-label">${compare(ranking)}</div>
+            <div class="percentile-bar"><div class="percentile-fill" style="width:${ranking.percentile}%"></div></div>
+            <div class="players-count">${describePlayers(ranking)}</div>`;
+    }
+    const headline = status === 'pending' ? 'Checking the leaderboard…' : 'Leaderboard unavailable right now';
+    const age = ranking && describeAge(ranking.updated);
+    const detail = ranking
+        ? `Last result, ${age || 'date unknown'}: ${compare(ranking).toLowerCase()} (${describePlayers(ranking)})`
+        : (status === 'failed' ? 'Your ranking will appear here once it can be reached.' : '');
+    return `
+        <div class="percentile-label">${headline}</div>
+        ${detail ? `<div class="players-count">${detail}</div>` : ''}`;
+}
+
+/** One bar for each requirement still standing between the player and the next level. */
+function renderNextLevel(player) {
+    if (!player.next) return '<div class="level-next-text">You have reached the highest level. Ma sha Allah!</div>';
+    const names = { days: 'Days played', verses: 'Verses explored', surahs: 'Surahs touched', play: 'Play score' };
+    const bars = player.unmet.map(({ gate, have, need }) => `
+        <div class="level-gate" data-gate="${gate}">
+            <div class="level-gate-label"><span>${names[gate]}</span><span>${have.toLocaleString('en-US')} / ${need.toLocaleString('en-US')}</span></div>
+            <div class="quran-progress-bar"><div class="quran-progress-fill" style="width:${(have / need) * 100}%"></div></div>
+        </div>`).join('');
+    const playHint = player.unmet.some(u => u.gate === 'play')
+        ? '<div class="level-hint">Play score: up to 70 for your win rate, plus up to 30 for your best streak (30 wins in a row).</div>'
+        : '';
+    return `
+        <div class="level-next">
+            <div class="level-next-text">${player.next.icon} ${nextLevelText(player)}</div>
+            ${bars}
+            ${playHint}
+        </div>`;
+}
+
+// Set once the "levels have changed" note is shown, so it stays up for this visit only
+let _levelNoteThisVisit = false;
+
+function consumeLevelNote() {
+    const progress = loadProgress();
+    if (progress.showNote) {
+        _levelNoteThisVisit = true;
+        progress.showNote = false;
+        saveProgress(progress);
+    }
+    return _levelNoteThisVisit;
 }
 
 function renderPerformanceInsights() {
@@ -1021,124 +1096,98 @@ function renderPerformanceInsights() {
     const modes = ['connections', 'harf', 'deduction', 'scramble', 'roothive'];
 
     // Calculate overall stats
-    let totalPlayed = 0, totalWon = 0, bestStreak = 0;
+    let totalPlayed = 0, bestStreak = 0;
     const gameInsights = [];
 
     modes.forEach(mode => {
         const s = app.stats[mode] || createDefaultModeStats();
         totalPlayed += s.played;
-        totalWon += s.won;
         bestStreak = Math.max(bestStreak, s.maxStreak);
         const insight = getGameInsight(mode, s);
         if (insight) gameInsights.push(insight);
     });
 
-    const overallWinRate = totalPlayed > 0 ? totalWon / totalPlayed : 0;
-    const verseStats = getVerseStats();
-    const daysActive = Math.ceil(totalPlayed / 4); // approximate: 4 games per day
-    const overallScore = calculateScore(overallWinRate, bestStreak, totalPlayed, verseStats.quranPercent, daysActive);
-    const scholar = getScholarTitle(overallScore, totalPlayed, bestStreak, verseStats.quranPercent, daysActive);
+    const player = getPlayerLevel();
 
-    // Find strongest and weakest games
-    let strongest = null, weakest = null;
-    if (gameInsights.length >= 2) {
-        gameInsights.sort((a, b) => b.score - a.score);
-        strongest = gameInsights[0];
-        weakest = gameInsights[gameInsights.length - 1];
-    }
-
-    // Verses are tracked only on active engagement (audio play, word tap)
-    // Cooling period uses server-side history in data/history/, not client-side tracking
-
-    // Build HTML
-    let html = '';
-
-    // Try to get real percentile from leaderboard
-    let displayPercentile = overallScore;
-    let totalPlayersOnline = 0;
-    let percentileSource = 'estimated';
-
-    // Check cached percentile first (instant)
-    const cached = getCachedPercentile();
-    if (cached && cached.percentile !== undefined) {
-        displayPercentile = cached.percentile;
-        totalPlayersOnline = cached.totalPlayers || 0;
-        percentileSource = 'real';
-    }
-
-    // Submit score and get fresh percentile (async, updates UI when ready)
-    if (totalPlayed > 0) {
-        submitScore().then(result => {
-            if (result && result.percentile !== undefined) {
-                const label = el.querySelector('.percentile-label');
-                const fill = el.querySelector('.percentile-fill');
-                const playersCount = el.querySelector('.players-count');
-                if (label) label.textContent = `Better than ${result.percentile}% of players`;
-                if (fill) fill.style.width = `${result.percentile}%`;
-                if (playersCount) playersCount.textContent = `${result.totalPlayers} players worldwide`;
-            }
-        }).catch(() => { });
-    }
-
-    const playersCountHtml = totalPlayersOnline > 0
-        ? `<div class="players-count">${totalPlayersOnline} players worldwide</div>`
-        : (SCORE_ENDPOINT ? '<div class="players-count">Connecting to leaderboard...</div>' : '');
-
-    // Scholar rank card
-    html += `
-        <div class="insight-card scholar-card">
-            <div class="scholar-emoji">${scholar.emoji}</div>
-            <div class="scholar-title">${scholar.title}</div>
-            <div class="scholar-desc">${scholar.desc}</div>
-            <div class="percentile-bar-container">
-                <div class="percentile-label">Better than ${displayPercentile}% of players</div>
-                <div class="percentile-bar">
-                    <div class="percentile-fill" style="width:${displayPercentile}%"></div>
-                </div>
-                ${playersCountHtml}
+    // No finished games yet
+    if (!player.level) {
+        el.innerHTML = `
+            <div class="insight-card scholar-card">
+                <div class="scholar-emoji">📖</div>
+                <div class="scholar-title">Welcome!</div>
+                <div class="scholar-desc">Finish your first game to become a ${PLAYER_LEVELS[0].icon} ${PLAYER_LEVELS[0].title} and start climbing the levels.</div>
             </div>
+        `;
+        return;
+    }
+
+    const verseStats = getVerseStats();
+    gameInsights.sort((a, b) => b.score - a.score);
+    // Root Hive is rated on a different scale, so it isn't compared
+    const comparable = gameInsights.filter(g => g.mode !== 'roothive');
+    const strongest = comparable[0], weakest = comparable[comparable.length - 1];
+
+    // Ask the leaderboard for a live ranking. Until it answers, show only what is
+    // really known: nothing, or the last reply labelled with its age.
+    let liveRanking = null;
+    if (SCORE_ENDPOINT && totalPlayed > 0) {
+        const showRanking = result => {
+            liveRanking = result;
+            const box = el.querySelector('.percentile-bar-container');
+            if (box) box.innerHTML = result ? renderRanking('live', result) : renderRanking('failed', getCachedPercentile());
+        };
+        submitScore().then(showRanking, () => showRanking(null));
+    }
+
+    // Level card
+    let html = `
+        <div class="insight-card scholar-card">
+            ${consumeLevelNote() ? '<div class="level-note">Levels now reflect how much of the Quran you\'ve explored.</div>' : ''}
+            <div class="scholar-emoji">${player.info.icon}</div>
+            <div class="scholar-title">${player.info.title}</div>
+            <div class="scholar-desc">Level ${player.level} of ${PLAYER_LEVELS.length} · ${player.info.desc}</div>
+            ${renderNextLevel(player)}
+            ${SCORE_ENDPOINT && totalPlayed > 0 ? `<div class="percentile-bar-container" aria-live="polite">${renderRanking('pending', getCachedPercentile())}</div>` : ''}
         </div>
     `;
 
-    // Quran Journey card (show if player has played any games OR has tracked verses)
-    if (verseStats.totalVerses > 0 || totalPlayed > 0) {
-        html += `
-            <div class="insight-section-title">Quran Journey</div>
-            <div class="insight-card quran-journey-card">
-                <div class="quran-journey-stats">
-                    <div class="quran-stat">
-                        <div class="quran-stat-number">${verseStats.totalVerses}</div>
-                        <div class="quran-stat-label">Verses Explored</div>
-                    </div>
-                    <div class="quran-stat">
-                        <div class="quran-stat-number">${verseStats.uniqueSurahs}</div>
-                        <div class="quran-stat-label">Surahs Touched</div>
-                    </div>
-                    <div class="quran-stat">
-                        <div class="quran-stat-number">${verseStats.quranPercent}%</div>
-                        <div class="quran-stat-label">of the Quran</div>
-                    </div>
+    // Quran Journey card
+    html += `
+        <div class="insight-section-title">Quran Journey</div>
+        <div class="insight-card quran-journey-card">
+            <div class="quran-journey-stats">
+                <div class="quran-stat">
+                    <div class="quran-stat-number">${verseStats.totalVerses}</div>
+                    <div class="quran-stat-label">Verses Explored</div>
                 </div>
-                <div class="quran-progress-container">
-                    <div class="quran-progress-label">Quran Progress</div>
-                    <div class="quran-progress-bar">
-                        <div class="quran-progress-fill" style="width:${Math.min(verseStats.quranPercent, 100)}%"></div>
-                    </div>
-                    <div class="quran-progress-text">${verseStats.totalVerses} of 6,236 verses</div>
+                <div class="quran-stat">
+                    <div class="quran-stat-number">${verseStats.uniqueSurahs}</div>
+                    <div class="quran-stat-label">Surahs Touched</div>
+                </div>
+                <div class="quran-stat">
+                    <div class="quran-stat-number">${player.metrics.days}</div>
+                    <div class="quran-stat-label">Days Played</div>
                 </div>
             </div>
-        `;
-    }
+            <div class="quran-progress-container">
+                <div class="quran-progress-label">Quran Progress</div>
+                <div class="quran-progress-bar">
+                    <div class="quran-progress-fill" style="width:${Math.min(verseStats.quranPercent, 100)}%"></div>
+                </div>
+                <div class="quran-progress-text">${verseStats.totalVerses} of 6,236 verses (${verseStats.quranPercent}%)</div>
+            </div>
+        </div>
+    `;
 
     // Per-game breakdown
     if (gameInsights.length > 0) {
         html += '<div class="insight-section-title">Challenge Performance</div>';
         html += '<div class="game-insights-grid">';
         gameInsights.forEach(g => {
-            const barColor = g.score >= 70 ? 'var(--correct)' :
-                g.score >= 40 ? 'var(--present)' : 'var(--absent)';
+            const barColor = g.score >= 60 ? 'var(--correct)' :
+                g.score >= 30 ? 'var(--present)' : 'var(--absent)';
             html += `
-                <div class="game-insight-card">
+                <div class="game-insight-card" data-mode="${g.mode}">
                     <div class="game-insight-header">
                         <span class="game-insight-emoji">${g.emoji}</span>
                         <span class="game-insight-name">${g.name}</span>
@@ -1147,10 +1196,10 @@ function renderPerformanceInsights() {
                         <div class="mini-bar">
                             <div class="mini-bar-fill" style="width:${g.score}%;background:${barColor}"></div>
                         </div>
-                        <span class="mini-pct">${g.score}%</span>
+                        <span class="mini-pct" title="${g.winRate === null ? 'Average crescents' : 'Play score'}">${g.scoreText}</span>
                     </div>
                     <div class="game-insight-stats">
-                        <span>${g.winRate}% wins</span>
+                        ${g.winRate === null ? '' : `<span>${g.winRate}% wins</span>`}
                         <span>${g.played} played</span>
                         <span>${g.maxStreak} best streak</span>
                     </div>
@@ -1162,7 +1211,7 @@ function renderPerformanceInsights() {
     }
 
     // Strengths & tips
-    if (strongest && weakest && strongest.mode !== weakest.mode) {
+    if (comparable.length >= 2) {
         html += `
             <div class="insight-section-title">Your Profile</div>
             <div class="insight-tips">
@@ -1172,79 +1221,63 @@ function renderPerformanceInsights() {
                 </div>
                 <div class="insight-tip growth">
                     <span class="tip-icon">${weakest.emoji}</span>
-                    <span>Try focusing on <strong>${weakest.name}</strong> to improve your overall rank.</span>
+                    <span>Try focusing on <strong>${weakest.name}</strong> to raise your play score.</span>
                 </div>
             </div>
         `;
     }
 
     // Share button
-    if (totalPlayed > 0) {
-        html += `
-            <div class="insight-share-actions">
-                <button id="share-insights-btn" class="btn btn-primary btn-share">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-                    Share My Journey
-                </button>
-                <button id="copy-insights-btn" class="btn btn-secondary">Copy to Clipboard</button>
-            </div>
-        `;
-    }
-
-    // No data message
-    if (totalPlayed === 0) {
-        html = `
-            <div class="insight-card scholar-card">
-                <div class="scholar-emoji">📖</div>
-                <div class="scholar-title">Welcome!</div>
-                <div class="scholar-desc">Complete some challenges to unlock your performance insights and discover your Quranic Scholar rank.</div>
-            </div>
-        `;
-    }
+    html += `
+        <div class="insight-share-actions">
+            <button id="share-insights-btn" class="btn btn-primary btn-share">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                Share My Journey
+            </button>
+            <button id="copy-insights-btn" class="btn btn-secondary">Copy to Clipboard</button>
+        </div>
+    `;
 
     el.innerHTML = html;
 
-    // Attach share button event if present
-    const shareInsightsBtn = el.querySelector('#share-insights-btn');
-    const copyInsightsBtn = el.querySelector('#copy-insights-btn');
-    if (shareInsightsBtn || copyInsightsBtn) {
-        const shareText = generateInsightsShareText(scholar, displayPercentile, gameInsights, totalPlayed, bestStreak, totalPlayersOnline);
-        if (shareInsightsBtn) {
-            shareInsightsBtn.addEventListener('click', async () => {
-                if (navigator.share) {
-                    try { await navigator.share({ text: shareText }); } catch { }
-                } else {
-                    await navigator.clipboard.writeText(shareText);
-                    showToast('Copied to clipboard!');
-                }
-            });
+    // Built on tap, so it includes the ranking only if a live one has arrived
+    const shareText = () => generateInsightsShareText(player, liveRanking, gameInsights, totalPlayed, bestStreak);
+    const copyShareText = async () => {
+        await navigator.clipboard.writeText(shareText());
+        showToast('Copied to clipboard!');
+    };
+    el.querySelector('#share-insights-btn').addEventListener('click', async () => {
+        if (navigator.share) {
+            try { await navigator.share({ text: shareText() }); } catch { }
+        } else {
+            await copyShareText();
         }
-        if (copyInsightsBtn) {
-            copyInsightsBtn.addEventListener('click', async () => {
-                await navigator.clipboard.writeText(shareText);
-                showToast('Copied to clipboard!');
-            });
-        }
-    }
+    });
+    el.querySelector('#copy-insights-btn').addEventListener('click', copyShareText);
 }
 
 /**
  * Generate a WhatsApp/social media friendly emoji share text for Insights.
+ * @param {object|null} ranking - a live leaderboard reply; never a saved one
  */
-function generateInsightsShareText(scholar, overallScore, gameInsights, totalPlayed, bestStreak, totalPlayersOnline) {
+function generateInsightsShareText(player, ranking, gameInsights, totalPlayed, bestStreak) {
     const progressBar = (pct) => {
         const filled = Math.round(pct / 10);
         return '█'.repeat(filled) + '░'.repeat(10 - filled);
     };
 
     let text = `📖 QuranIQ - My Journey\n\n`;
-    text += `${scholar.emoji} ${scholar.title} | Better than ${overallScore}% of users\n`;
-    if (totalPlayersOnline > 0) text += `👥 ${totalPlayersOnline} users worldwide\n`;
+    text += `${player.info.icon} ${player.info.title}\n`;
+    if (ranking && ranking.totalPlayers > 1) {
+        text += `👥 Better than ${ranking.percentile}% of players (${describePlayers(ranking)})\n`;
+    }
     text += `\n`;
 
     if (gameInsights.length > 0) {
         gameInsights.forEach(g => {
-            text += `${g.emoji} ${g.name}: ${g.winRate}% success ${progressBar(g.winRate)}\n`;
+            text += g.winRate === null
+                ? `${g.emoji} ${g.name}: ${g.scoreText} average\n`
+                : `${g.emoji} ${g.name}: ${g.winRate}% success ${progressBar(g.winRate)}\n`;
         });
         text += `\n`;
     }
@@ -1254,6 +1287,7 @@ function generateInsightsShareText(scholar, overallScore, gameInsights, totalPla
         text += `📖 ${verseStats.totalVerses} Verses Explored | ${verseStats.uniqueSurahs} Surahs | ${verseStats.quranPercent}% of Quran\n`;
     }
     text += `🏆 Best Streak: ${bestStreak}\n`;
+    text += `📅 Days Played: ${player.metrics.days}\n`;
     text += `📊 Challenges Completed: ${totalPlayed}\n\n`;
     text += `https://sudosar.github.io/quraniq/#connections`;
 

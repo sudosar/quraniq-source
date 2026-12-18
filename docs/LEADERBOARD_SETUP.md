@@ -44,13 +44,13 @@ This sets up a free anonymous leaderboard using Google Sheets as a database and 
 ### 5. Test
 - Open the Web App URL in a browser — you should see:
   ```json
-  {"totalPlayers":0,"brackets":[],"updated":"2026-02-09"}
+  {"totalPlayers":0,"activeDays":30,"brackets":[],"updated":"2026-02-09"}
   ```
 - Play a game on QuranIQ — check the Google Sheet for a new row
 
 ## How It Works
 - **Anonymous:** Each player gets a random hash ID (no personal info collected)
-- **Real-time percentiles:** After each score submission, the API returns the player's actual percentile among all players
+- **Real-time percentiles:** After each score submission, the API returns the player's actual percentile among players active in the last 30 days (`ACTIVE_DAYS` in the script)
 - **Free forever:** Google Sheets + Apps Script has no usage limits for this scale
 - **You can see all data:** Just open the Google Sheet to see all player scores
 
@@ -62,3 +62,14 @@ If you need to update the Apps Script code:
 4. Click the pencil icon ✏️ on the active deployment
 5. Set **Version** to "New version"
 6. Click **Deploy**
+
+Editing `docs/google_apps_script.js` in this repo does not change the live script; it has to be pasted in and redeployed as above.
+
+## If the Endpoint Returns "403 Access denied"
+1. Go to **Deploy → Manage deployments** and open the active deployment with the pencil icon
+2. Check **Execute as** is "Me" and **Who has access** is "Anyone" (not "Anyone with a Google account")
+3. Set **Version** to "New version", click **Deploy**, and approve any permission prompt
+4. Open the Web App URL in a private window. It should show JSON, not a Google page
+5. If you created a new deployment instead, its URL is different: update `SCORE_ENDPOINT` in `js/utils.js`
+
+While the endpoint is unreachable the app says so and shows no ranking, apart from the player's last real result with its age.

@@ -585,6 +585,7 @@ async function drainPendingScores() {
             break;
         }
     }
+    await syncLevelToFirebase();
 }
 
 /**
@@ -636,7 +637,7 @@ async function submitFirebaseScoreRaw(gameMode, crescents, dateStr, uid) {
             const allModes = ['connections', 'harf', 'deduction', 'scramble', 'roothive'];
             let bestStreak = 0;
             if (stats) {
-                allModes.forEach(m => { if (stats[m]) bestStreak = Math.max(bestStreak, stats[m].streak); });
+                allModes.forEach(m => { if (stats[m]) bestStreak = Math.max(bestStreak, liveStreak(stats[m])); });
             }
             await FB_STATE.db.ref(scorePath).update({
                 streak: bestStreak,
@@ -758,6 +759,7 @@ async function fetchGroupLeaderboard(groupCode) {
                 let daysPlayed = 0;
                 let currentStreak = 0;
                 let maxStreak = 0;
+                let level = 0; // 0 = never synced (older app version): no icon
 
                 // Per-game all-time totals (for badge tiebreaking)
                 const allTimeScores = { connections: 0, harf: 0, deduction: 0, scramble: 0, juz: 0, roothive: 0 };
@@ -778,6 +780,8 @@ async function fetchGroupLeaderboard(groupCode) {
                         allTimeScores.scramble += s.scramble || 0;
                         allTimeScores.juz += s.juz || 0;
                         allTimeScores.roothive += s.roothive || 0;
+                        // Levels are kept once earned, so the highest synced one stands
+                        if (Number.isInteger(s.level)) level = Math.max(level, s.level);
                     }
                 });
 
@@ -816,6 +820,7 @@ async function fetchGroupLeaderboard(groupCode) {
                     streak: currentStreak,
                     versesExplored: verseSnap.val() || 0,
                     quranPercent: pctSnap.val() || 0,
+                    level,
                     isMe: uid === FB_STATE.user.uid
                 };
             } catch {
@@ -857,6 +862,7 @@ async function fetchGroupLeaderboard(groupCode) {
                 keeper.daysPlayed = (keeper.daysPlayed || 0) + (ghost.daysPlayed || 0);
                 if ((ghost.todayTotal || 0) > (keeper.todayTotal || 0)) { keeper.todayTotal = ghost.todayTotal; keeper.todayScores = ghost.todayScores; }
                 if ((ghost.quranPercent || 0) > (keeper.quranPercent || 0)) { keeper.quranPercent = ghost.quranPercent; keeper.versesExplored = ghost.versesExplored; }
+                keeper.level = Math.max(keeper.level || 0, ghost.level || 0);
                 if (ghost.streak > keeper.streak) keeper.streak = ghost.streak;
                 if (ghost.allTimeScores && keeper.allTimeScores) {
                     for (const g of Object.keys(ghost.allTimeScores)) {
@@ -1204,7 +1210,7 @@ async function backfillTodayScores() {
             const stats = loadStats();
             const allModes = ['connections', 'harf', 'deduction', 'scramble', 'roothive'];
             let bestStreak = 0;
-            allModes.forEach(m => { if (stats[m]) bestStreak = Math.max(bestStreak, stats[m].streak); });
+            allModes.forEach(m => { if (stats[m]) bestStreak = Math.max(bestStreak, liveStreak(stats[m])); });
             await FB_STATE.db.ref(scorePath).update({
                 streak: bestStreak,
                 timestamp: firebase.database.ServerValue.TIMESTAMP
@@ -1241,5 +1247,27 @@ async function syncVerseStatsToFirebase() {
         await FB_STATE.db.ref(`users/${uid}/quranPercent`).set(stats.quranPercent);
     } catch (err) {
         console.error('[FB] Verse stats sync failed:', err);
+    }
+    await syncLevelToFirebase();
+}
+
+/**
+ * Sync the player's level so group members see its icon. Stored on the newest
+ * score entry (users/{uid}/scores/{date}/level): group members can already read
+ * scores, so this needs no database rule change. Only ever added to an existing
+ * entry, because an entry without a total would read as a day with no score.
+ */
+async function syncLevelToFirebase() {
+    if (!FB_STATE.user || !FB_STATE.initialized) return;
+    try {
+        const { level } = getPlayerLevel();
+        if (!level) return;
+        const scoresRef = FB_STATE.db.ref(`users/${FB_STATE.user.uid}/scores`);
+        const latest = (await scoresRef.orderByKey().limitToLast(1).once('value')).val();
+        const date = latest && Object.keys(latest)[0];
+        if (!date || latest[date].level === level) return;
+        await scoresRef.child(`${date}/level`).set(level);
+    } catch (err) {
+        console.error('[FB] Level sync failed:', err);
     }
 }

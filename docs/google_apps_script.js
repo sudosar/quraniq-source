@@ -15,6 +15,23 @@
  * 7. Copy the Web App URL and paste it into js/utils.js as SCORE_ENDPOINT
  */
 
+// Only players who sent a score within this many days are counted and compared.
+// Older rows stay in the sheet; the player counts again as soon as they return.
+const ACTIVE_DAYS = 30;
+
+// All rows [id, score, games, wins, streak, versesExplored, timestamp] that
+// belong to recently active players. Sheets may store the timestamp as text or
+// as a date; new Date() accepts both, and an unreadable one counts as inactive.
+function getActiveRows(sheet) {
+  const lastRow = sheet.getLastRow();
+  if (lastRow < 2) return [];
+  const cutoff = Date.now() - ACTIVE_DAYS * 24 * 60 * 60 * 1000;
+  return sheet.getRange('A2:G' + lastRow).getValues().filter(row =>
+    typeof row[1] === 'number' && row[1] >= 0 &&
+    row[6] && new Date(row[6]).getTime() >= cutoff
+  );
+}
+
 // Handle POST requests (score submissions)
 function doPost(e) {
   try {
@@ -50,10 +67,8 @@ function doPost(e) {
       sheet.appendRow(row);
     }
     
-    // Calculate percentiles from all scores
-    const allScores = sheet.getRange('B2:B' + sheet.getLastRow()).getValues()
-      .flat()
-      .filter(s => typeof s === 'number' && s >= 0);
+    // Calculate percentiles among recently active players
+    const allScores = getActiveRows(sheet).map(row => row[1]);
     
     allScores.sort((a, b) => a - b);
     
@@ -75,6 +90,7 @@ function doPost(e) {
       success: true,
       percentile: percentile,
       totalPlayers: totalPlayers,
+      activeDays: ACTIVE_DAYS,
       brackets: brackets,
       updated: new Date().toISOString().split('T')[0]
     };
@@ -92,19 +108,18 @@ function doPost(e) {
 function doGet(e) {
   try {
     const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Scores');
-    const lastRow = sheet.getLastRow();
+    const activeRows = getActiveRows(sheet);
     
-    if (lastRow < 2) {
+    if (activeRows.length === 0) {
       return ContentService.createTextOutput(JSON.stringify({
         totalPlayers: 0,
+        activeDays: ACTIVE_DAYS,
         brackets: [],
         updated: new Date().toISOString().split('T')[0]
       })).setMimeType(ContentService.MimeType.JSON);
     }
     
-    const allScores = sheet.getRange('B2:B' + lastRow).getValues()
-      .flat()
-      .filter(s => typeof s === 'number' && s >= 0);
+    const allScores = activeRows.map(row => row[1]);
     
     allScores.sort((a, b) => a - b);
     
@@ -116,12 +131,11 @@ function doGet(e) {
     }
     
     // Also return basic stats
-    const allData = sheet.getRange('A2:F' + lastRow).getValues();
-    const totalGames = allData.reduce((sum, row) => sum + (row[2] || 0), 0);
-    const totalVerses = allData.reduce((max, row) => Math.max(max, row[5] || 0), 0);
+    const totalGames = activeRows.reduce((sum, row) => sum + (row[2] || 0), 0);
     
     const response = {
       totalPlayers: totalPlayers,
+      activeDays: ACTIVE_DAYS,
       totalGamesPlayed: totalGames,
       brackets: brackets,
       avgScore: totalPlayers > 0 ? Math.round(allScores.reduce((a, b) => a + b, 0) / totalPlayers) : 0,

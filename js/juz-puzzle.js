@@ -1156,6 +1156,7 @@ function showFinalResults() {
     stats.totalScore += Math.max(0, totalRaw - cappedPenalty);
     stats.juzCompleted.push(juzState.puzzle.juz_number);
     saveJuzStats(stats);
+    recordDayPlayed(getDayNumber());
   }
 
   const container = document.getElementById(JUZ_CONTAINER_ID);

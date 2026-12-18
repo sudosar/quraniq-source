@@ -675,6 +675,7 @@ function trackVerses(newRefs) {
     if (added > 0) {
         tracker.refs = Array.from(existing);
         localStorage.setItem(VERSES_KEY, JSON.stringify(tracker));
+        getPlayerLevel(); // bank any level these verses just earned
     }
     return { total: existing.size, added };
 }
@@ -688,13 +689,174 @@ function getVerseStats() {
     const surahs = new Set();
     tracker.refs.forEach(ref => {
         const match = ref.match(/(\d+):/);
-        if (match) surahs.add(parseInt(match[1]));
+        const surah = match ? parseInt(match[1]) : 0;
+        if (surah >= 1 && surah <= 114) surahs.add(surah); // a few puzzles cited impossible refs
     });
     return {
         totalVerses: tracker.refs.length,
         uniqueSurahs: surahs.size,
         quranPercent: Math.round((tracker.refs.length / 6236) * 1000) / 10 // 1 decimal
     };
+}
+
+// ==================== PLAYER LEVELS ====================
+/*
+ * A player holds the highest level where EVERY gate is met; there is no
+ * blended score. Levels are kept once earned (see getPlayerLevel).
+ *
+ * Gates: days = distinct days played, verses = verses explored (of 6,236),
+ * surahs = surahs touched, play = getPlayScore() (0-100).
+ *
+ * Hafiz is the one level whose coverage is below 100% on purpose: verses are
+ * only credited when a daily puzzle features them, and roughly a third of the
+ * Quran had never been featured as of Dec 2026 (4,213 of 6,236 had). 80% is
+ * the highest bar the puzzles can realistically reach. Play score 100 is
+ * rounded, so it allows about one loss in every 140 games.
+ */
+const PLAYER_LEVELS = [
+    { level: 1, icon: '🔍', title: 'Seeker', desc: 'Your journey has begun', gates: { days: 1 } },
+    { level: 2, icon: '🌱', title: 'Growing Reader', desc: 'Coming back and exploring', gates: { verses: 10, days: 2 } },
+    { level: 3, icon: '📗', title: 'Steady Student', desc: 'Building a steady habit', gates: { verses: 60, days: 10 } },
+    { level: 4, icon: '📚', title: 'Devoted Learner', desc: 'A month of exploring the Quran', gates: { verses: 312, days: 30 } },
+    { level: 5, icon: '🌙', title: 'Advanced Student', desc: 'A fifth of the Quran explored', gates: { verses: 1248, days: 60, play: 30 } },
+    { level: 6, icon: '🌟', title: 'Distinguished Student', desc: 'Half of the Quran explored', gates: { verses: 3118, days: 120, play: 60 } },
+    { level: 7, icon: '🏆', title: 'Quranic Scholar', desc: 'Three quarters of the Quran, across every surah', gates: { verses: 4677, days: 200, surahs: 114, play: 85 } },
+    { level: 8, icon: '👑', title: 'Hafiz', desc: 'A full year of perfect play', gates: { verses: 4989, days: 365, surahs: 114, play: 100 } }
+];
+
+/** Look up a level by number. Returns null for anything unknown (e.g. synced data). */
+function getLevelInfo(level) {
+    return PLAYER_LEVELS.find(l => l.level === level) || null;
+}
+
+/**
+ * Play score (0-100) = 70 x win rate + 30 x (best streak / 30, capped at 1).
+ * Root Hive never records a loss, so it counts towards the streak but not
+ * the win rate.
+ */
+function getPlayScore(stats) {
+    let played = 0, won = 0, bestStreak = 0;
+    Object.keys(stats).forEach(mode => {
+        const s = stats[mode];
+        if (!s) return;
+        bestStreak = Math.max(bestStreak, s.maxStreak || 0);
+        if (mode === 'roothive') return;
+        played += s.played || 0;
+        won += s.won || 0;
+    });
+    const winPart = played > 0 ? (70 * won) / played : 0;
+    return Math.round(winPart + 30 * Math.min(bestStreak / 30, 1));
+}
+
+/** Highest level whose every gate is met by { days, verses, surahs, play }; 0 if none. */
+function computeLevel(metrics) {
+    let best = 0;
+    PLAYER_LEVELS.forEach(l => {
+        if (Object.keys(l.gates).every(g => metrics[g] >= l.gates[g])) best = l.level;
+    });
+    return best;
+}
+
+const PROGRESS_KEY = 'quraniq_progress_v1';
+
+/**
+ * Starting record for a player with no saved progress. Each game counts at
+ * most once a day, so the most-played game's count is a safe minimum for the
+ * number of days played.
+ */
+function seedProgress(stats) {
+    let days = 0, lastDay = -1;
+    Object.values(stats || {}).forEach(s => {
+        if (!s) return;
+        days = Math.max(days, s.played || 0);
+        lastDay = Math.max(lastDay, s.lastDay ?? -1);
+    });
+    // Anyone with history had a title under the old scheme: explain the change once
+    return { days, lastDay, highestLevel: 0, showNote: days > 0 };
+}
+
+/** Days played and highest level: { days, lastDay, highestLevel, showNote }. */
+function loadProgress() {
+    try {
+        const p = JSON.parse(localStorage.getItem(PROGRESS_KEY));
+        if (p && Number.isFinite(p.days)) return p;
+    } catch { /* fall through and re-seed */ }
+    const seeded = seedProgress(loadStats());
+    saveProgress(seeded);
+    return seeded;
+}
+
+function saveProgress(progress) {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+}
+
+/** Count a day as played. Safe to call for every game: a day counts once. */
+function recordDayPlayed(day) {
+    const p = loadProgress();
+    if (day <= p.lastDay) return;
+    p.days++;
+    p.lastDay = day;
+    saveProgress(p);
+}
+
+/** Combine two records of the same player without counting any day twice. */
+function mergeProgress(a, b) {
+    const [more, less] = b.days > a.days ? [b, a] : [a, b];
+    const extraDay = less.lastDay > more.lastDay;
+    return {
+        days: more.days + (extraDay ? 1 : 0),
+        lastDay: Math.max(a.lastDay, b.lastDay),
+        highestLevel: Math.max(a.highestLevel || 0, b.highestLevel || 0),
+        showNote: !!(a.showNote || b.showNote)
+    };
+}
+
+/**
+ * The player's level and the figures behind it. Banks the level when it is a
+ * new best, so an earned level survives a later bad run.
+ * Returns { level, info, metrics, next, unmet: [{ gate, have, need }] }
+ */
+function getPlayerLevel() {
+    const progress = loadProgress();
+    const verses = getVerseStats();
+    const metrics = {
+        days: progress.days,
+        verses: verses.totalVerses,
+        surahs: verses.uniqueSurahs,
+        play: getPlayScore(loadStats())
+    };
+    const level = Math.min(PLAYER_LEVELS.length, Math.max(computeLevel(metrics), progress.highestLevel || 0));
+    if (level > (progress.highestLevel || 0)) {
+        progress.highestLevel = level;
+        saveProgress(progress);
+    }
+    const next = getLevelInfo(level + 1);
+    const unmet = next
+        ? Object.keys(next.gates)
+            .filter(g => metrics[g] < next.gates[g])
+            .map(g => ({ gate: g, have: metrics[g], need: next.gates[g] }))
+        : [];
+    return { level, info: getLevelInfo(level), metrics, next, unmet };
+}
+
+/** "1,289 more verses and 31 more days to Distinguished Student", or '' at the top level. */
+function nextLevelText({ next, unmet }) {
+    if (!next) return '';
+    const parts = unmet.map(({ gate, have, need }) => {
+        if (gate === 'play') return `a play score of ${need} (yours is ${have})`;
+        const left = need - have;
+        const noun = { days: 'day', verses: 'verse', surahs: 'surah' }[gate];
+        return `${left.toLocaleString('en-US')} more ${noun}${left === 1 ? '' : 's'}`;
+    });
+    const list = parts.length > 1
+        ? `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`
+        : parts[0];
+    return `${list} to ${next.title}`;
+}
+
+/** A game's current streak, or 0 once a full day has been missed. */
+function liveStreak(s) {
+    return s && s.lastDay >= getDayNumber() - 1 ? s.streak : 0;
 }
 
 // ==================== ANONYMOUS LEADERBOARD ====================
@@ -726,7 +888,7 @@ function calculatePlayerScore() {
     const verseStats = getVerseStats();
     // Include roothive so daily root-hive plays count toward the overall score.
     // Mirrors the fix in submitScore() for issue #191.
-    const modes = ['connections', 'wordle', 'deduction', 'scramble', 'roothive'];
+    const modes = ['connections', 'harf', 'deduction', 'scramble', 'roothive'];
     let totalPlayed = 0, totalWon = 0, bestStreak = 0;
     modes.forEach(m => {
         const s = stats[m];
@@ -743,19 +905,30 @@ function calculatePlayerScore() {
     return Math.round(winRate * 25 + streakFactor * 15 + gamesFactor * 20 + quranFactor * 20 + daysFactor * 20);
 }
 
+/** True only for a real reply from the leaderboard (not an error body or a partial save). */
+function isRealRanking(r) {
+    return !!r && Number.isFinite(r.percentile) && r.percentile >= 0 && r.percentile <= 100 &&
+        Number.isFinite(r.totalPlayers) && r.totalPlayers >= 1;
+}
+
+const SCORE_TIMEOUT_MS = 15000;
+
 /**
  * Submit the player's score to the leaderboard and get real percentile.
- * Returns { percentile, totalPlayers } or null if endpoint not configured.
+ * Returns { percentile, totalPlayers, activeDays? }, or null if the endpoint is
+ * not configured, refuses, times out, or replies with anything but a ranking.
  */
 async function submitScore() {
     if (!SCORE_ENDPOINT) return null;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), SCORE_TIMEOUT_MS);
     try {
         const stats = loadStats();
         const verseStats = getVerseStats();
         // Include roothive so daily root-hive plays count toward leaderboard "games".
         // Fix for issue #191 ("player count feels stagnant"): root-hive was played
         // and stored locally but never summed into the leaderboard submission.
-        const modes = ['connections', 'wordle', 'deduction', 'scramble', 'roothive'];
+        const modes = ['connections', 'harf', 'deduction', 'scramble', 'roothive'];
         let totalPlayed = 0, totalWon = 0, bestStreak = 0;
         modes.forEach(m => {
             totalPlayed += stats[m].played;
@@ -774,10 +947,12 @@ async function submitScore() {
         const resp = await fetch(SCORE_ENDPOINT, {
             method: 'POST',
             headers: { 'Content-Type': 'text/plain' }, // Apps Script requires text/plain for CORS
-            body: JSON.stringify(payload)
+            body: JSON.stringify(payload),
+            signal: controller.signal
         });
         if (!resp.ok) return null;
         const result = await resp.json();
+        if (!isRealRanking(result)) return null;
         // Cache the result locally
         localStorage.setItem('quraniq_percentile', JSON.stringify({
             percentile: result.percentile,
@@ -788,16 +963,20 @@ async function submitScore() {
     } catch (e) {
         console.warn('Score submission failed:', e);
         return null;
+    } finally {
+        clearTimeout(timer);
     }
 }
 
 /**
- * Get the cached percentile data (from last submission).
+ * Get the last ranking the leaderboard sent. It may be months old, so anything
+ * shown from it must carry its age (`updated`).
  * Returns { percentile, totalPlayers, updated } or null.
  */
 function getCachedPercentile() {
     try {
-        return JSON.parse(localStorage.getItem('quraniq_percentile'));
+        const cached = JSON.parse(localStorage.getItem('quraniq_percentile'));
+        return isRealRanking(cached) ? cached : null;
     } catch { return null; }
 }
 
@@ -818,7 +997,7 @@ async function fetchLeaderboard() {
 
 /**
  * Export all player data as a compact Base64 string.
- * Includes: stats, verses, player ID, theme.
+ * Includes: stats, verses, days played, highest level, player ID, theme.
  */
 function exportProgress() {
     // Collect Firebase group data for restore
@@ -843,6 +1022,7 @@ function exportProgress() {
         v: 2, // version 2: includes Firebase group data
         stats: JSON.parse(localStorage.getItem(STATS_KEY) || '{}'),
         verses: JSON.parse(localStorage.getItem(VERSES_KEY) || '{"refs":[]}'),
+        progress: loadProgress(),
         playerId: getPlayerId(),
         theme: localStorage.getItem('quraniq_theme') || 'dark',
         percentile: JSON.parse(localStorage.getItem('quraniq_percentile') || 'null'),
@@ -871,6 +1051,13 @@ function importProgress(saveString) {
         if (!data.v || !data.stats) {
             return { success: false, message: 'Invalid or corrupted save data.' };
         }
+
+        // Restore days played and highest level. Backups made before levels existed
+        // have no progress record, so start from their stats. Read this device's
+        // record before its stats are replaced.
+        const restored = data.progress && Number.isFinite(data.progress.days)
+            ? data.progress : seedProgress(data.stats);
+        saveProgress(mergeProgress(loadProgress(), restored));
 
         // Restore stats
         if (data.stats) {

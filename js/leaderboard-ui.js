@@ -271,6 +271,12 @@ function renderLeaderboardTable(data, activeCode) {
             ? `<span class="lb-badges">${badges.map(b => `<span class="lb-badge" title="Top ${b.label} ${badgeContext}">${b.icon}</span>`).join('')}</span>`
             : '';
 
+        // Level icon. Our own level is known locally; nobody synced = no icon.
+        const levelInfo = getLevelInfo(player.isMe ? getPlayerLevel().level : player.level);
+        const levelIcon = levelInfo
+            ? `<span class="lb-level" role="img" title="${levelInfo.title}" aria-label="${levelInfo.title}">${levelInfo.icon}</span>`
+            : '';
+
         // Edit icon for self
         const editIcon = player.isMe ? '<span class="lb-edit-name" title="Edit Name" role="button">✏️</span>' : '';
 
@@ -279,6 +285,7 @@ function renderLeaderboardTable(data, activeCode) {
                 <div class="lb-rank">${rankEmoji}</div>
                 <div class="lb-player">
                     <span class="lb-player-top">
+                        ${levelIcon}
                         <span class="lb-player-name">${escapeHtml(player.displayName)}</span>
                         ${editIcon}
                         ${player.isMe ? '<span class="lb-you-badge">you</span>' : ''}
@@ -665,6 +672,14 @@ function attachLeaderboardTableHandlers(container) {
         btn.addEventListener('click', (e) => {
             e.stopPropagation();
             showRenameDialog();
+        });
+    });
+
+    // Tapping a level icon names the level (phones have no hover title)
+    container.querySelectorAll('.lb-level').forEach(el => {
+        el.addEventListener('click', (e) => {
+            e.stopPropagation();
+            showToast(`${el.textContent} ${el.title}`);
         });
     });
 
