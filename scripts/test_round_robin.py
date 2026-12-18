@@ -2,11 +2,10 @@
 """
 Round-robin tests (Nov 2026).
 
-Chain order (2 Dec 2026): Meta contributor, DeepSeek, MiniMax M3,
-Kimi, cycling round robin (since 18 Dec 2026 M3's slot runs DeepSeek
-Flash via MiniMax). DeepSeek moved ahead of M3 because the
-last three daily runs (30 Nov-2 Dec) show M3 is 0/4 when reached,
-burning 43-111 min per exhaustion, while DeepSeek is 4/4 in 5-10 min. A category
+Chain order (18 Dec 2026): Meta, DeepSeek Flash via MiniMax, direct
+DeepSeek V4 Pro, Kimi, cycling round robin. Plan-covered/working models
+go first; direct DeepSeek (402 until topped up) and Kimi (suspended)
+are last-resort only. A category
 gets up to 3 full cycles; giving up after 3 writes a bug report file
 under data/bug-reports (committed by the workflow's always() step) and
 the run fails, which the workflow's Notify step turns into a GitHub
@@ -44,9 +43,9 @@ REUSED = "prophets named in the qur'an"
 def main():
     test("max cycles is 3",
          gen._MAX_CATEGORY_PASSES == 3, str(gen._MAX_CATEGORY_PASSES))
-    test("chain order is meta, deepseek, minimax_m3, kimi",
-         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "deepseek",
-                                                "minimax_m3", "kimi"],
+    test("chain order is meta, minimax_m3, deepseek, kimi",
+         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "minimax_m3",
+                                                "deepseek", "kimi"],
          str([m["api"] for m in gen.MODEL_CHAIN]))
 
     # Meta tried first on a clean category.
@@ -102,8 +101,8 @@ def main():
             test("bug file: attempts and cycles recorded",
                  rep.get("attempts") == 36 and rep.get("cycles") == 3, str(rep))
             test("bug file: chain labels in order",
-                 rep.get("chain") == ["Muse Ember 1.0", "DeepSeek V4 Pro",
-                                      "DeepSeek Flash via MiniMax", "Kimi K3"],
+                 rep.get("chain") == ["Muse Ember 1.0", "DeepSeek Flash via MiniMax",
+                                      "DeepSeek V4 Pro", "Kimi K3"],
                  str(rep.get("chain")))
             test("bug file: last violations recorded",
                  bool(rep.get("last_violations")), str(rep.get("last_violations")))

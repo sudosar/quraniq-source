@@ -7,11 +7,12 @@ Generates daily puzzles for:
   3. Deduction (Who Am I?)
   4. Scramble (Ayah Scramble)
 
-Model fallback chain (based on Feb 2026 benchmark)
+Model fallback chain (18 Dec 2026, see MODEL_CHAIN)
 ──────────────────────────────────────────────────
-1. Gemini 2.5 Flash (Google Gemini API - fastest, best verse avoidance)
-2. DeepSeek-R1      (GitHub Models - perfect avoidance, slow but thorough)
-3. GPT-4.1          (OpenAI - fast, great diversity, weaker avoidance)
+1. Muse Ember 1.0             (Meta)
+2. DeepSeek Flash via MiniMax (Token Plan)
+3. DeepSeek V4 Pro            (direct - last resort, 402 until topped up)
+4. Kimi K3                    (last resort, suspended)
 
 Each game uses 1 API call (up to 5 retries), so worst case = 25 calls/day.
 A 60-second pause between games respects rate limits.
@@ -309,15 +310,12 @@ MINIMAX_M3_API_URL = "https://api.minimax.io/v1/chat/completions"
 KIMI_API_URL = "https://api.moonshot.ai/v1/chat/completions"
 META_API_URL = "https://api.meta.ai/v1/chat/completions"
 
-# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek V4 Pro -> DeepSeek Flash via MiniMax -> Kimi K3
-# Cheapest-first by list price (user direction, 3 Nov 2026): Meta
-# contributor $0.20/M out ($0.10/M in), M3 $1.20/M out ($0.30/M in),
-# DeepSeek $1.98/M out off-peak ($3.96/M peak), Kimi $15.00/M out.
-# The order is the same on input prices. M3 sits second despite the
-# user's MiniMax token plan: the plan quota is prepaid but finite
-# (it bound on 1 Nov 2026), and list-price order is what was asked
-# for. Order only changes which model's success is found first,
-# never whether a category is accepted.
+# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek Flash via MiniMax -> DeepSeek V4 Pro (direct) -> Kimi K3
+# Plan-covered/working models first (user direction, 18 Dec 2026):
+# direct DeepSeek (balance empty, 402 until topped up) and Kimi
+# (suspended; quota-429 stalls ~8 min/pass) are last-resort only, kept
+# in the chain but after everything else. Order only changes which
+# model's success is found first, never whether a category is accepted.
 # Meta uses the contributor tier (user consented to Meta training on
 # prompts, 3 Nov 2026): muse-spark-1.3-contributor, verified 3 Nov 2026
 # with the generator payload (temperature 0.6, response_format
@@ -325,7 +323,7 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # muse-spark-1.3-contributor on 17 Dec 2026 (404 model_not_found);
 # muse-ember-1.0 replaces it as a model-ID-only drop-in (smoke-tested
 # 12 Dec 2026 with the same payload: valid JSON, passed the validator).
-# DeepSeek Flash via MiniMax replaced MiniMax M3 in the third slot on
+# DeepSeek Flash via MiniMax replaced MiniMax M3 in the MiniMax slot on
 # 18 Dec 2026 (M3 timed out at 900s and failed Connections + Harf
 # validation that day). It is a third-party model served on MiniMax's
 # endpoint (model ID "DeepSeek-Flash", list $0.15/$0.60 per 1M off-peak,
@@ -338,17 +336,16 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # and Harf in 9s, and timed out once on a tricky category; MiniMax-M4 at
 # reasoning_effort low passed Harf in 8s but timed out on the hard
 # Connections category, so it did not go in.
-# Its list price is below direct DeepSeek's, but it stays third: that
-# slot swap was the approved change, and the chain order is otherwise
-# unchanged.
+# It moved from third to second later the same day (see the order note
+# above).
 # Cycles: a category gets up to _MAX_CATEGORY_PASSES full chain cycles;
 # giving up after the last writes a bug report (see _write_bug_report)
 # and the run fails, which the workflow's Notify step turns into a
 # GitHub issue. Later cycles keep the narrowed 6-surah passages.
 MODEL_CHAIN = [
     {"id": "muse-ember-1.0", "api": "meta", "label": "Muse Ember 1.0"},
-    {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
     {"id": "DeepSeek-Flash", "api": "minimax_m3", "label": "DeepSeek Flash via MiniMax"},
+    {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
     {"id": "kimi-k3", "api": "kimi", "label": "Kimi K3"},
 ]
 
@@ -3616,7 +3613,7 @@ def _shuffle_deduction_options(puzzle):
 def generate_game(game_type, history, today):
     """Generate a single game puzzle with retries and model fallback chain.
 
-    Fallback chain: MODEL_CHAIN (cheapest first). Each model gets up to MAX_RETRIES attempts before falling back.
+    Fallback chain: MODEL_CHAIN (plan-covered/working models first). Each model gets up to MAX_RETRIES attempts before falling back.
     Each model gets up to MAX_RETRIES attempts before falling back.
     Rate limiting immediately triggers fallback to the next model.
     """

@@ -197,7 +197,7 @@ def main():
         test("transport: dead model tried once, not 5 retries",
              st.calls.get("Muse Ember 1.0") == 1, str(st.calls))
         test("transport: next model tried once and accepted",
-             st.calls.get("DeepSeek V4 Pro") == 1, str(st.calls))
+             st.calls.get("DeepSeek Flash via MiniMax") == 1, str(st.calls))
 
     # --- parse early-switch ------------------------------------------
     def parse_fn(label, n):
