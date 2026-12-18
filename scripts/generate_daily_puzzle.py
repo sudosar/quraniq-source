@@ -588,7 +588,14 @@ def is_json_truncated(text):
 #  1. Transport/rate-limit retries happen INSIDE the HTTP layer with
 #     exponential backoff, and only a *persistent* failure is reported up.
 #  2. A provider that fails twice in a row is marked unhealthy and skipped
-#     for the rest of the run, instead of being re-tried every category.
+#     until the next category cycle, instead of being re-tried every category.
+#  3. A provider that cannot recover within a run (401 bad key, 402 no
+#     balance, 404 model/endpoint gone, or a 429 that really means quota or
+#     suspension) is dead for the whole run after one response, with no
+#     waiting. Dead state is kept apart from the failure counts so the
+#     between-cycle reset only forgives transient trouble (18 Dec 2026:
+#     Kimi's suspension 429 was waited out again on every cycle, and the
+#     run stalled for 3h16m).
 
 _TRANSPORT_BACKOFF_S = (5, 15, 45)      # per transport attempt, in seconds
 _RATE_LIMIT_BACKOFF_S = (30, 60, 120)    # per rate-limit wait, in seconds
@@ -596,11 +603,59 @@ _PROVIDER_UNHEALTHY_AFTER = 2            # consecutive failures before skip
 _SECOND_PASS_COOLDOWN_S = 300  # wait before each later cycle of a category
 _MAX_CATEGORY_PASSES = 3  # full MODEL_CHAIN cycles per category, max; give up + bug report after 3
 _NARROW_PASS_SURAHS = 6  # surahs advertised on later cycles (vs 20 normally)
-_PROVIDER_FAILURES = {}                  # label -> consecutive failure count
+_PROVIDER_FAILURES = {}                  # label -> consecutive transient failures
+_DEAD_PROVIDERS = {}                     # label -> reason; never cleared during a run
+
+_FATAL_STATUSES = {
+    401: "authentication failed",
+    402: "payment required",
+    404: "model or endpoint not found",
+}
+# Matched against a 429 body's error type, code and message. Deliberately
+# specific: a bare "quota" or "limit" also appears in genuine rate limits.
+_QUOTA_429_RE = re.compile(
+    r"exceeded_current_quota|insufficient[_ ](?:quota|balance|funds|credits?)"
+    r"|balance (?:is )?(?:insufficient|not enough)"
+    r"|account\b.{0,120}\bsuspended",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _error_text(resp):
+    """Return the provider's error type, code and message as one string."""
+    try:
+        body = resp.json()
+    except Exception:
+        return str(resp.text or "")
+    err = body.get("error") if isinstance(body, dict) else None
+    if isinstance(err, dict):
+        return " ".join(str(err[k]) for k in ("type", "code", "message") if err.get(k))
+    return str(resp.text or "")
+
+
+def _fatal_provider_reason(resp):
+    """Return why this response rules the provider out for the run, else None."""
+    if resp.status_code in _FATAL_STATUSES:
+        return f"HTTP {resp.status_code} {_FATAL_STATUSES[resp.status_code]}"
+    if resp.status_code == 429 and _QUOTA_429_RE.search(_error_text(resp)):
+        return "HTTP 429 quota/balance exhausted or account suspended"
+    return None
+
+
+def _mark_provider_dead(label, reason, resp):
+    _DEAD_PROVIDERS[label] = reason
+    # Error messages can name the account and key; keep those out of the log.
+    detail = re.sub(r"\b(org|ak|sk)-[\w-]+", r"\1-***", _error_text(resp))[:300]
+    print(f"  ✗ {label} is dead for the rest of this run: {reason} ({detail!r})")
+
+
+def _reset_transient_provider_failures():
+    """Give flaky providers a fresh chance; dead providers stay dead."""
+    _PROVIDER_FAILURES.clear()
 
 
 def _provider_is_unhealthy(label):
-    return _PROVIDER_FAILURES.get(label, 0) >= _PROVIDER_UNHEALTHY_AFTER
+    return label in _DEAD_PROVIDERS or _PROVIDER_FAILURES.get(label, 0) >= _PROVIDER_UNHEALTHY_AFTER
 
 
 def _note_provider_success(label):
@@ -611,7 +666,7 @@ def _note_provider_failure(label):
     _PROVIDER_FAILURES[label] = _PROVIDER_FAILURES.get(label, 0) + 1
     if _provider_is_unhealthy(label):
         print(f"  ⚠ {label} marked unhealthy after "
-              f"{_PROVIDER_FAILURES[label]} consecutive failures — skipping for the rest of this run")
+              f"{_PROVIDER_FAILURES[label]} consecutive failures — skipping until the next category cycle")
 
 
 def _post_with_retries(api_url, headers, payload, timeout, label):
@@ -619,6 +674,8 @@ def _post_with_retries(api_url, headers, payload, timeout, label):
 
     Returns the response object, the string "RATE_LIMITED" if the provider
     stayed rate-limited after backoff, or None if transport kept failing.
+    A 429 that means quota/suspension is returned at once, without waiting,
+    for the caller to classify with _fatal_provider_reason.
     Never raises for transport problems.
     """
     for attempt, wait in enumerate([0] + list(_TRANSPORT_BACKOFF_S)):
@@ -631,6 +688,8 @@ def _post_with_retries(api_url, headers, payload, timeout, label):
             print(f"  ✗ Transport error calling {label}: {e}")
             continue
         if resp.status_code == 429:
+            if _fatal_provider_reason(resp):
+                return resp
             # Log the 429 body once: the provider's error.type names the cause
             # (quota exhaustion vs overload vs tier limit). Previously the body
             # was never printed, so chronic Kimi 429s stayed undiagnosed.
@@ -658,11 +717,11 @@ def _post_with_retries(api_url, headers, payload, timeout, label):
                     print(f"  ✗ Transport error during rate-limit retry for {label}: {e}")
                     resp = None
                     break
-                if resp.status_code != 429:
+                if resp.status_code != 429 or _fatal_provider_reason(resp):
                     break
             if resp is None:
                 continue  # transport trouble during the rate-limit wait: retry at transport level
-            if resp.status_code == 429:
+            if resp.status_code == 429 and not _fatal_provider_reason(resp):
                 return "RATE_LIMITED"
             return resp
         if 500 <= resp.status_code < 600:
@@ -823,9 +882,10 @@ def call_model(prompt, model_config, system_msg=None):
         if resp == "RATE_LIMITED":
             _note_provider_failure(model_config["label"])
             return "RATE_LIMITED"
-        if resp.status_code == 401:
-            print(f"  ✗ Authentication failed for {model_config['label']}")
-            return None
+        fatal_reason = _fatal_provider_reason(resp)
+        if fatal_reason:
+            _mark_provider_dead(model_config["label"], fatal_reason, resp)
+            return "SKIP"  # callers move straight to the next model
         if resp.status_code == 400:
             print(f"  ✗ Bad request for {model_config['label']}: {resp.text[:400]}")
             return None
@@ -3649,7 +3709,10 @@ def generate_game(game_type, history, today):
             # Malformed/unparseable response → skip this model entirely
             # (retrying with the same model returns the same broken shape)
             if raw == "SKIP":
-                print(f"  → Skipping {model_label} (malformed response, won't improve with retry)")
+                if _provider_is_unhealthy(model_label):
+                    print(f"  → Skipping {model_label} (marked unhealthy earlier this run)")
+                else:
+                    print(f"  → Skipping {model_label} (malformed response, won't improve with retry)")
                 break
 
             # Other failure (timeout, auth, etc.) → try next model
@@ -4040,7 +4103,7 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
         if narrow_pass:
             print(f"  ↻ Cycle {pass_no} of {_MAX_CATEGORY_PASSES} for category {cat_index+1} after {_SECOND_PASS_COOLDOWN_S}s cooldown (narrowed passages)...")
             time.sleep(_SECOND_PASS_COOLDOWN_S)
-            _PROVIDER_FAILURES.clear()
+            _reset_transient_provider_failures()
         for model_config in MODEL_CHAIN:
             model_label = model_config["label"]
             print(f"    Trying: {model_label}")

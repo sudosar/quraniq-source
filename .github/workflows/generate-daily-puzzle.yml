@@ -18,6 +18,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     outputs:
       generated: ${{ steps.check.outputs.generated }}
     steps:
