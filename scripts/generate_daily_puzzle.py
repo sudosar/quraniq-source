@@ -309,7 +309,7 @@ MINIMAX_M3_API_URL = "https://api.minimax.io/v1/chat/completions"
 KIMI_API_URL = "https://api.moonshot.ai/v1/chat/completions"
 META_API_URL = "https://api.meta.ai/v1/chat/completions"
 
-# Model fallback chain: Meta Spark 1.3 Contributor -> MiniMax M3 -> DeepSeek V4 Pro -> Kimi K3
+# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek V4 Pro -> MiniMax M3 -> Kimi K3
 # Cheapest-first by list price (user direction, 3 Nov 2026): Meta
 # contributor $0.20/M out ($0.10/M in), M3 $1.20/M out ($0.30/M in),
 # DeepSeek $1.98/M out off-peak ($3.96/M peak), Kimi $15.00/M out.
@@ -321,13 +321,16 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # Meta uses the contributor tier (user consented to Meta training on
 # prompts, 3 Nov 2026): muse-spark-1.3-contributor, verified 3 Nov 2026
 # with the generator payload (temperature 0.6, response_format
-# json_object, reasoning_effort low all accepted).
+# json_object, reasoning_effort low all accepted). Meta removed
+# muse-spark-1.3-contributor on 17 Dec 2026 (404 model_not_found);
+# muse-ember-1.0 replaces it as a model-ID-only drop-in (smoke-tested
+# 12 Dec 2026 with the same payload: valid JSON, passed the validator).
 # Cycles: a category gets up to _MAX_CATEGORY_PASSES full chain cycles;
 # giving up after the last writes a bug report (see _write_bug_report)
 # and the run fails, which the workflow's Notify step turns into a
 # GitHub issue. Later cycles keep the narrowed 6-surah passages.
 MODEL_CHAIN = [
-    {"id": "muse-spark-1.3-contributor", "api": "meta", "label": "Meta Spark 1.3 Contributor"},
+    {"id": "muse-ember-1.0", "api": "meta", "label": "Muse Ember 1.0"},
     {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
     {"id": "MiniMax-M3", "api": "minimax_m3", "label": "MiniMax M3"},
     {"id": "kimi-k3", "api": "kimi", "label": "Kimi K3"},
@@ -773,7 +776,7 @@ def call_model(prompt, model_config, system_msg=None):
     # response_format JSON mode — not all models support it; Kimi K3 returns 400 with it
     if model_id.lower().startswith("gpt-") or api_type in ("deepseek", "gemini", "minimax_m3", "meta"):
         payload["response_format"] = {"type": "json_object"}
-    # Meta Spark is a reasoning model with a high default effort
+    # Meta Muse (Spark, now Ember) is a reasoning model with a high default effort
     # (verified 3 Nov 2026: ~600 reasoning tokens on a hello). Low
     # effort keeps fallback calls cheap; the validator and retries
     # still catch a weak category. Meta is first in the chain
@@ -4451,7 +4454,7 @@ def main():
     else:
         print(f"  ✗ DeepSeek API (DEEPSEEK_API_KEY not set)")
     if META_API_KEY:
-        print(f"  ✓ Meta API (muse-spark-1.3)")
+        print(f"  ✓ Meta API (muse-ember-1.0)")
     else:
         print(f"  ✗ Meta API (META_API_KEY not set)")
 

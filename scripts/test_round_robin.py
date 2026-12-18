@@ -52,7 +52,7 @@ def main():
     with Stubs(lambda label, n: json.dumps(good_cat())) as st:
         cat = gen._generate_single_category(0, [], fresh_history(), "2026-11-03")
         test("Meta first: clean category accepted on the first call",
-             cat is not None and st.calls == {"Meta Spark 1.3 Contributor": 1}, str(st.calls))
+             cat is not None and st.calls == {"Muse Ember 1.0": 1}, str(st.calls))
         test("no bug file on success",
              os.listdir(st.bug_dir) == [], str(os.listdir(st.bug_dir)))
 
@@ -70,7 +70,7 @@ def main():
         test("round robin: cycle-1 wipeout still succeeds on cycle 2",
              cat is not None, "None" if cat is None else "")
         test("round robin: Meta retried on cycle 2, others once",
-             st.calls.get("Meta Spark 1.3 Contributor") == 2
+             st.calls.get("Muse Ember 1.0") == 2
              and st.calls.get("MiniMax M3") == 1
              and st.calls.get("DeepSeek V4 Pro") == 1
              and st.calls.get("Kimi K3") == 1, str(st.calls))
@@ -85,7 +85,7 @@ def main():
         test("give-up: exhausted category returns None", cat is None)
         test("give-up: each model visited 3 times (3 cycles)",
              all(st.calls.get(lbl) == 9 for lbl in
-                 ["Meta Spark 1.3 Contributor", "MiniMax M3",
+                 ["Muse Ember 1.0", "MiniMax M3",
                   "DeepSeek V4 Pro", "Kimi K3"]),
              str(st.calls))
         test("give-up: 36 attempts total (12 visits x early switch at 3)",
@@ -101,7 +101,7 @@ def main():
             test("bug file: attempts and cycles recorded",
                  rep.get("attempts") == 36 and rep.get("cycles") == 3, str(rep))
             test("bug file: chain labels in order",
-                 rep.get("chain") == ["Meta Spark 1.3 Contributor", "DeepSeek V4 Pro",
+                 rep.get("chain") == ["Muse Ember 1.0", "DeepSeek V4 Pro",
                                       "MiniMax M3", "Kimi K3"],
                  str(rep.get("chain")))
             test("bug file: last violations recorded",

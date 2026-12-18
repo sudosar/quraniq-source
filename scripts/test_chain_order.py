@@ -40,12 +40,12 @@ def main():
     test("chain order is meta, deepseek, minimax_m3, kimi",
          apis == ["meta", "deepseek", "minimax_m3", "kimi"], str(apis))
     test("chain model ids in order",
-         ids == ["muse-spark-1.3-contributor", "deepseek-v4-pro",
+         ids == ["muse-ember-1.0", "deepseek-v4-pro",
                  "MiniMax-M3", "kimi-k3"], str(ids))
     test("chain still has all four providers",
          set(apis) == {"kimi", "deepseek", "minimax_m3", "meta"})
     test("Meta contributor is first (cheapest per token)",
-         apis[0] == "meta" and ids[0] == "muse-spark-1.3-contributor")
+         apis[0] == "meta" and ids[0] == "muse-ember-1.0")
     test("DeepSeek is second (4/4 in 5-10 min, 30 Nov-2 Dec runs)",
          apis[1] == "deepseek")
     test("M3 is third (0/4 when reached, 43-111 min per exhaustion)",
