@@ -2782,7 +2782,16 @@ textarea {
     left: 0;
     width: 280px;
     height: 100%;
-    background: var(--bg-card);
+    height: 100dvh;
+    /* Scroll when the menu is taller than the screen (large text, short phones) */
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    background-color: var(--bg-card);
+    /* Subtle Islamic pattern; a background so it stays put while the menu scrolls */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c9a227' stroke-width='0.5' opacity='0.04'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z'/%3E%3Ccircle cx='30' cy='30' r='8'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 60px 60px;
     border-right: 1px solid var(--border);
     z-index: 300;
     transform: translateX(-100%);
@@ -2791,23 +2800,18 @@ textarea {
     flex-direction: column;
 }
 
-/* Subtle Islamic pattern on sidebar */
-.sidebar::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: var(--pattern-opacity);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c9a227' stroke-width='0.5'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z'/%3E%3Ccircle cx='30' cy='30' r='8'/%3E%3C/g%3E%3C/svg%3E");
-    background-size: 60px 60px;
-}
-
 .sidebar.visible {
     transform: translateX(0);
 }
 
 .sidebar.hidden {
     transform: translateX(-100%);
+}
+
+/* The menu sits inside #game-area, which stacks below the app header (z-index 100).
+   Lift it while the menu is open so the header doesn't cover the menu's close button. */
+#game-area:has(> .sidebar.visible) {
+    z-index: 101;
 }
 
 .sidebar>* {
@@ -2892,7 +2896,7 @@ textarea {
 }
 
 .sidebar-footer {
-    padding: 20px;
+    padding: 20px 20px calc(20px + env(safe-area-inset-bottom, 0px));
     border-top: 1px solid var(--border);
     font-size: 0.8rem;
     color: var(--text-secondary);
