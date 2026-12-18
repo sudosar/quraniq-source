@@ -1,0 +1,629 @@
+{
+  "deduction": {
+    "title": "The Divide behind Public Loyalty",
+    "intro": "You have entered a community where public loyalty can conceal a divided heart. A planned place of worship becomes a center of discord, and a direct challenge from the Messenger lays bare the gap between appearances and intentions. Follow the clues to identify the collective behind the smiles.",
+    "clues": [
+      "We joined the believers outwardly while remaining divided within.",
+      "We claimed loyalty with our tongues even as our deeper intention contradicted those words.",
+      "We questioned why our wealth and children were not sacrificed in the way of Allah, revealing the motive behind our professed loyalty.",
+      "We established a mosque for disrepair and division, seeking to turn worship into a source of disunity.",
+      "When the Messenger barred us from taking that mosque as a place of worship, we were told to wait.",
+      "We are the hypocrites: our mouths say what our hearts deny, while Allah knows the secrets we conceal."
+    ],
+    "categories": {
+      "identity": {
+        "label": "Who Am I?",
+        "options": [
+          "The Hypocites",
+          "The Magicians of Pharaoh",
+          "The People of the Elephant",
+          "The Companions of the Cave",
+          "The People of Thamud"
+        ],
+        "answer": "The Hypocites"
+      },
+      "trial": {
+        "label": "Trial/Event",
+        "options": [
+          "Planting division among the Muslims through a mosque of disrepair",
+          "Casting staffs and ropes before a ruler's court",
+          "Entering a cave to escape a threatened city",
+          "Marching with an army that included elephants and birds",
+          "Building a boat according to one divine instruction"
+        ],
+        "answer": "Planting division among the Muslims through a mosque of disrepair"
+      },
+      "location": {
+        "label": "Key Element",
+        "options": [
+          "The Ark of Nuh",
+          "The Mosque of Disrepair (Masjid al-Dirar)",
+          "The Throne of Bilqis",
+          "The Cave of the Seven Sleepers",
+          "The Pillar of Iram"
+        ],
+        "answer": "The Mosque of Disrepair (Masjid al-Dirar)"
+      },
+      "outcome": {
+        "label": "Outcome",
+        "options": [
+          "Allah annulled their sins as they plotted against the believers",
+          "They slept for centuries inside a cave",
+          "They were swallowed by a great fish",
+          "Their city was lifted and overturned by an angel",
+          "They were carried safely through the Great Flood"
+        ],
+        "answer": "Allah annulled their sins as they plotted against the believers"
+      }
+    },
+    "verseRef": "9:107",
+    "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+    "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+  },
+  "scramble": {
+    "verseRef": "62:10",
+    "reference": "Surah Al-Jumu'ah (62:10)",
+    "segments": [
+      "words 1-2",
+      "words 3-4",
+      "words 5-7",
+      "words 8-9",
+      "words 10-11"
+    ],
+    "translations": [
+      "Then when is concluded the prayer",
+      "then disperse in the land",
+      "and seek from (the) Bounty",
+      "(of) Allah and remember Allah",
+      "much so that you may succeed"
+    ],
+    "hint": "Believers are commanded to glorify Allah and abundantly praise Him, with success presented as the goal.",
+    "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+    "words": [
+      "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ",
+      "فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ",
+      "وَٱبْتَغُوا۟ مِن فَضْلِ",
+      "ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ",
+      "كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ"
+    ],
+    "verseEn": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allāh, and remember Allāh often that you may succeed."
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ص",
+      "ا",
+      "م",
+      "ل",
+      "ن",
+      "ح"
+    ],
+    "root": {
+      "letters": "صبح",
+      "display": "ص ب ح",
+      "translit": "ṣ-b-ḥ",
+      "meaning": "The root points to dawn and to something becoming clear, like the first light that makes the night visible. Its words grow from that: some mean morning or daybreak, some describe a lamp's light, and one means to seize someone at dawn.",
+      "occurrences": 45,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "ابل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "إِبِل",
+            "gloss": "camels",
+            "type": "noun",
+            "root": "أبل",
+            "count": 2,
+            "ref": "6:144",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ابن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
+            "alt": [
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "احب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَحَبّ",
+            "gloss": "more beloved",
+            "type": "noun",
+            "root": "حبب",
+            "count": 3,
+            "ref": "9:24",
+            "pos": 16,
+            "alt": [
+              "dearer"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بال",
+            "gloss": "case",
+            "type": "noun",
+            "root": "بول",
+            "count": 4,
+            "ref": "12:50",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "حبل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَبْل",
+            "gloss": "jugular vein",
+            "type": "noun",
+            "root": "حبل",
+            "count": 7,
+            "ref": "50:16",
+            "pos": 13,
+            "alt": [
+              "rope"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صبح",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "صُبْح",
+            "gloss": "dawn",
+            "type": "noun",
+            "root": "صبح",
+            "count": 5,
+            "ref": "100:3",
+            "pos": 2
+          },
+          {
+            "lemma": "صَبَّحَ",
+            "gloss": "seized them in the morning",
+            "type": "verb",
+            "root": "صبح",
+            "count": 1,
+            "ref": "54:38",
+            "pos": 2,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "صلب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "صُلْب",
+            "gloss": "loins",
+            "type": "noun",
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:23",
+            "pos": 41,
+            "alt": [
+              "backbone"
+            ]
+          },
+          {
+            "lemma": "صَلَبُ",
+            "gloss": "crucified",
+            "type": "verb",
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:157",
+            "pos": 13,
+            "alt": [
+              "be crucified"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "لبن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَبَن",
+            "gloss": "milk",
+            "type": "noun",
+            "root": "لبن",
+            "count": 2,
+            "ref": "16:66",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَصَب",
+            "gloss": "fatigue",
+            "type": "noun",
+            "root": "نصب",
+            "count": 4,
+            "ref": "9:120",
+            "pos": 25,
+            "alt": [
+              "any fatigue"
+            ]
+          },
+          {
+            "lemma": "نُصُب",
+            "gloss": "goal",
+            "type": "noun",
+            "root": "نصب",
+            "count": 3,
+            "ref": "70:43",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "احبب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَحْبَبْ",
+            "gloss": "love",
+            "type": "verb",
+            "root": "حبب",
+            "count": 64,
+            "ref": "2:190",
+            "pos": 12,
+            "alt": [
+              "loves",
+              "like"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَصابَ",
+            "gloss": "strikes",
+            "type": "verb",
+            "root": "صوب",
+            "count": 64,
+            "ref": "3:117",
+            "pos": 12,
+            "alt": [
+              "struck",
+              "afflict"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَصْبَحَ",
+            "gloss": "become",
+            "type": "verb",
+            "root": "صبح",
+            "count": 28,
+            "ref": "18:41",
+            "pos": 2,
+            "alt": [
+              "becomes"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حاصب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حاصِب",
+            "gloss": "storm of stones",
+            "type": "active participle",
+            "root": "حصب",
+            "count": 4,
+            "ref": "17:68",
+            "pos": 10,
+            "alt": [
+              "violent storm"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صاحب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "صاحِب",
+            "gloss": "companion",
+            "type": "noun",
+            "root": "صحب",
+            "count": 12,
+            "ref": "4:36",
+            "pos": 18,
+            "alt": [
+              "to his companion",
+              "o my two companions"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صباح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "صَباح",
+            "gloss": "morning",
+            "type": "noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "37:177",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُصْبِح",
+            "gloss": "morning",
+            "type": "active participle",
+            "root": "صبح",
+            "count": 5,
+            "ref": "15:66",
+            "pos": 9,
+            "alt": [
+              "early morning"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِصْباح",
+            "gloss": "daybreak",
+            "type": "verbal noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "6:96",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اصحاب",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَصْحاب",
+            "gloss": "keepers",
+            "type": "noun",
+            "root": "صحب",
+            "count": 78,
+            "ref": "2:39",
+            "pos": 6,
+            "alt": [
+              "companions"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الباب",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَلْباب",
+            "gloss": "understanding",
+            "type": "noun",
+            "root": "لبب",
+            "count": 16,
+            "ref": "2:179",
+            "pos": 6,
+            "alt": [
+              "men of understanding"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مِصْباح",
+            "gloss": "lamp",
+            "type": "noun",
+            "root": "صبح",
+            "count": 4,
+            "ref": "24:35",
+            "pos": 9
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 56,
+    "featuredRoot": "صبح"
+  }
+}
