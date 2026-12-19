@@ -842,26 +842,30 @@ textarea {
 
 .conn-solved-row.yellow {
     --row-bg: var(--conn-yellow);
+    --row-text: var(--conn-yellow-text);
     background: var(--row-bg);
-    color: var(--conn-yellow-text);
+    color: var(--row-text);
 }
 
 .conn-solved-row.green {
     --row-bg: var(--conn-green);
+    --row-text: var(--conn-green-text);
     background: var(--row-bg);
-    color: var(--conn-green-text);
+    color: var(--row-text);
 }
 
 .conn-solved-row.blue {
     --row-bg: var(--conn-blue);
+    --row-text: var(--conn-blue-text);
     background: var(--row-bg);
-    color: var(--conn-blue-text);
+    color: var(--row-text);
 }
 
 .conn-solved-row.purple {
     --row-bg: var(--conn-purple);
+    --row-text: var(--conn-purple-text);
     background: var(--row-bg);
-    color: var(--conn-purple-text);
+    color: var(--row-text);
 }
 
 /* Islamic corner accents on solved rows */
@@ -896,30 +900,129 @@ textarea {
     direction: rtl;
 }
 
+/* Title row, plus the word chips that dock under it.
+   Full-bleed over the row's padding so it can cover the verse when stuck */
+.conn-sticky-head {
+    --head-compact: 16px; /* how much shorter the title gets when stuck */
+    --dock-height: 44px;
+    align-self: stretch;
+    margin: -14px -12px 0;
+    position: relative;
+    z-index: 3;
+}
+
 /* Solved row header with expand icon */
 .conn-solved-header {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    /* Full-bleed over the row's padding so it can cover the verse when stuck */
-    align-self: stretch;
-    margin: -14px -12px 0;
     padding: 14px 12px 0;
     position: relative;
-    z-index: 3;
+    z-index: 0;
 }
 
-/* Expanded category: its header sticks under the app header (and the game
+/* Expanded category: its title sticks under the app header (and the game
    tabs, once those stick) until the category ends. Compacting uses
    transforms only, so the row's height never changes and the page cannot
    jump: the background slides 16px up behind the (opaque, higher z-index)
-   app header or tabs while the title shrinks. */
-.conn-solved-row.is-expanded .conn-solved-header {
+   app header or tabs while the title shrinks.
+   A sticky box's bottom margin counts when its container ends, so the margin
+   (undone on the next element) makes title and docked chips leave together. */
+.conn-solved-row.is-expanded .conn-sticky-head {
     position: sticky;
     top: calc(var(--header-height) + var(--nav-height));
     transition: top 0.25s ease; /* moves down with the game tabs sliding in */
+    margin-bottom: 14px; /* --dock-height minus --head-compact and the row's bottom padding */
+}
+
+.conn-solved-row.is-expanded .conn-solved-items {
+    margin-top: -14px;
+}
+
+.conn-solved-row.is-expanded .conn-solved-header {
     padding-bottom: 10px;
+}
+
+/* Docked chips: one compact line hanging from the compacted title */
+.verse-dock {
+    position: absolute;
+    top: calc(100% - var(--head-compact));
+    left: 0;
+    right: 0;
+    z-index: 1;
+    height: var(--dock-height);
+    display: flex;
+    justify-content: safe center;
+    direction: rtl;
+    padding: 0 6px;
+    overflow: hidden;
+    background: var(--row-bg);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.3);
+    clip-path: inset(0 0 -24px 0);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s ease, visibility 0.15s;
+}
+
+.conn-solved-row.is-expanded.is-docked .verse-dock {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Title and chips read as one block: the shadow belongs to the chips now */
+.conn-solved-row.is-expanded.is-docked .conn-solved-header::before {
+    box-shadow: none;
+}
+
+/* The button fills the dock's height for the finger; the text inside is the visible chip */
+.dock-chip {
+    flex: 0 0 auto;
+    min-width: 44px;
+    height: 100%;
+    padding: 0 3px;
+    border: none;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.dock-chip-text {
+    min-width: 38px;
+    height: 39px;
+    line-height: 41px; /* sits low: vowel marks need more room above than below */
+    padding: 0 9px;
+    border: 1.5px solid rgba(0, 0, 0, 0.35);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    font-family: var(--font-arabic);
+    font-size: calc(1.1rem * var(--dock-fit, 1));
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Whole phrases instead of words: equal shares, cut with an ellipsis */
+.verse-dock.is-tight .dock-chip {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.verse-dock.is-tight .dock-chip-text {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dock-chip.active .dock-chip-text {
+    background: var(--row-text);
+    border-color: var(--row-text);
+    color: var(--row-bg);
 }
 
 .conn-solved-row.is-expanded .conn-solved-header::before {
@@ -1055,9 +1158,11 @@ textarea {
     overflow: hidden;
 }
 
-/* Previous / Next bar: rides the bottom of the screen while its verse is
-   being read and settles under the verse at the end. */
+/* Arrow bar: rides the bottom of the screen while its verse is being read
+   and settles under the verse at the end. Right to left like the words:
+   the next word is on the left, the previous one on the right. */
 .verse-nav-bar {
+    direction: rtl;
     position: sticky;
     bottom: 0;
     z-index: 2;
@@ -1073,29 +1178,46 @@ textarea {
 
 .verse-nav {
     flex-shrink: 0;
-    min-width: 44px;
-    min-height: 48px;
+    width: 64px;
+    height: 48px;
     border-radius: 24px;
     border: 1.5px solid rgba(0, 0, 0, 0.3);
     background: rgba(255, 255, 255, 0.35);
     color: inherit;
-    font-size: 0.85rem;
-    font-weight: 700;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
     transition: background 0.2s, transform 0.1s;
-    padding: 0 12px;
+    padding: 0;
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
 }
 
-.verse-nav-chevron {
-    font-size: 1.5rem;
-    line-height: 1;
-    margin-top: -0.15em;
+.verse-nav svg {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.verse-nav-prev svg {
+    transform: scaleX(-1);
+}
+
+/* First / last word: this arrow goes round to the other end */
+.verse-nav.is-end {
+    background: none;
+    border-style: dashed;
+    border-color: currentColor;
+}
+
+.verse-nav:not(.is-end) .verse-nav-wrap,
+.verse-nav.is-end .verse-nav-arrow {
+    display: none;
 }
 
 @media (hover: hover) {
@@ -1196,7 +1318,6 @@ textarea {
 
 .verse-slide-meaning {
     font-size: 0.9rem;
-    opacity: 0.75;
     margin-bottom: 10px;
     font-style: italic;
     overflow-wrap: anywhere;
@@ -1236,8 +1357,24 @@ textarea {
     box-sizing: border-box;
 }
 
+/* The category colours are as bright in dark mode as in light, so text on
+   them stays dark instead of following the theme's near-white. */
 [data-theme="dark"] .verse-slide-en {
-    background: rgba(255, 255, 255, 0.05);
+    color: inherit;
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+[data-theme="dark"] .verse-reveal-hint,
+[data-theme="dark"] .wbw-loading {
+    opacity: 0.9;
+}
+
+/* Gold on the category colours was unreadable in both themes */
+.conn-solved-row .verse-ref-link,
+.conn-solved-row .verse-ref-link:hover {
+    color: inherit;
+    opacity: 1;
 }
 
 .verse-slide-ref-row {

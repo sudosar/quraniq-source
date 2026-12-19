@@ -375,6 +375,13 @@ function renderSolvedRows() {
             return `<button class="verse-pill${i === 0 ? ' active' : ''}" data-row="${idx}" data-word="${i}" aria-label="${ar}">${ar}</button>`;
         }).join('');
 
+        // The same words as a compact row that docks under the stuck title (see updateDocks).
+        // The full-size chips above stay the ones for keyboards and screen readers.
+        const dockHTML = items.map((item, i) => {
+            const ar = typeof item === 'object' ? item.ar : item;
+            return `<button class="dock-chip${i === 0 ? ' active' : ''}" tabindex="-1" data-word="${i}"><span class="dock-chip-text">${ar}</span></button>`;
+        }).join('');
+
         // Build carousel slides
         const slidesHTML = items.map((item, i) => {
             const ar = typeof item === 'object' ? item.ar : item;
@@ -406,9 +413,12 @@ function renderSolvedRows() {
             </div>`;
         }).join('');
 
-        row.innerHTML = `<div class="conn-solved-header" tabindex="0" role="button" aria-expanded="false" data-row="${idx}">
-            <div class="conn-solved-category">${catName}</div>
-            <span class="conn-expand-icon" aria-hidden="true">▼</span>
+        row.innerHTML = `<div class="conn-sticky-head">
+            <div class="conn-solved-header" tabindex="0" role="button" aria-expanded="false" data-row="${idx}">
+                <div class="conn-solved-category">${catName}</div>
+                <span class="conn-expand-icon" aria-hidden="true">▼</span>
+            </div>
+            <div class="verse-dock" aria-hidden="true">${dockHTML}</div>
         </div>
         <div class="conn-solved-items conn-solved-items-ar">${itemsText}</div>
         <div class="verse-carousel" id="carousel-${idx}" aria-hidden="true">
@@ -418,12 +428,12 @@ function renderSolvedRows() {
                     <div class="verse-slides">${slidesHTML}</div>
                 </div>
                 <div class="verse-nav-bar" role="group" aria-label="Move between the words in this group">
-                    <button class="verse-nav verse-nav-prev" data-row="${idx}" aria-label="Previous word"><span class="verse-nav-chevron" aria-hidden="true">‹</span>Previous</button>
-                    <div class="verse-nav-status">
+                    <button class="verse-nav verse-nav-prev" data-row="${idx}">${NAV_ARROWS}</button>
+                    <div class="verse-nav-status" dir="ltr">
                         <span class="verse-nav-word" dir="rtl" lang="ar">${getConnItemDisplay(items[0])}</span>
                         <span class="verse-nav-count">1 of ${items.length}</span>
                     </div>
-                    <button class="verse-nav verse-nav-next" data-row="${idx}" aria-label="Next word">Next<span class="verse-nav-chevron" aria-hidden="true">›</span></button>
+                    <button class="verse-nav verse-nav-next" data-row="${idx}">${NAV_ARROWS}</button>
                 </div>
             </div>
         </div>
@@ -431,6 +441,7 @@ function renderSolvedRows() {
         carouselState[idx] = 0; // fresh markup always starts on the first word
 
         container.appendChild(row);
+        updateNavEnds(row, 0);
 
         // Attach event listeners
         const header = row.querySelector('.conn-solved-header');
@@ -455,8 +466,8 @@ function renderSolvedRows() {
             navigateCarousel(idx, 1);
         });
 
-        // Pill clicks
-        row.querySelectorAll('.verse-pill').forEach(pill => {
+        // Word chips: the full-size row and its docked copy
+        row.querySelectorAll('.verse-pill, .dock-chip').forEach(pill => {
             pill.addEventListener('click', (e) => {
                 e.stopPropagation();
                 const wordIdx = parseInt(pill.dataset.word);
@@ -518,6 +529,11 @@ function renderSolvedRows() {
     }
 }
 
+// Both drawings point left; CSS flips them for the previous button. The U-turn
+// replaces the arrow where pressing it goes round to the other end.
+const NAV_ARROWS = `<svg class="verse-nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>
+    <svg class="verse-nav-wrap" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L4 10l5 5M4 10h10.5a4.5 4.5 0 0 1 0 9H10"/></svg>`;
+
 // Track current slide per row
 const carouselState = {};
 
@@ -538,6 +554,44 @@ function observeStickyHeaders(container) {
         });
     }, { rootMargin: `-${getStickyTop()}px 0px 1000000px 0px` });
     container.querySelectorAll('.conn-sticky-sentinel').forEach(el => stickyHeaderObserver.observe(el));
+    updateDocks(); // text size, screen width or game tabs may have changed
+}
+
+// Bottom edge of the docked stack: app header, game tabs, compact title, word chips
+function getDockBottom(row) {
+    const head = row.querySelector('.conn-sticky-head');
+    const compact = parseFloat(getComputedStyle(head).getPropertyValue('--head-compact'));
+    return getStickyTop() + head.offsetHeight - compact + row.querySelector('.verse-dock').offsetHeight;
+}
+
+/**
+ * Show the docked word chips once the verse reaches the bottom edge of where
+ * they sit. At that moment they cover only the full-size chips, so nothing in
+ * the verse is hidden and the layout does not change.
+ */
+function updateDocks() {
+    document.querySelectorAll('#connections-solved .conn-solved-row.is-expanded').forEach(row => {
+        const verseTop = row.querySelector('.verse-reader').getBoundingClientRect().top;
+        const docked = verseTop < getDockBottom(row);
+        if (docked && !row.classList.contains('is-docked')) fitDock(row);
+        row.classList.toggle('is-docked', docked);
+    });
+}
+window.addEventListener('scroll', updateDocks, { passive: true });
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.conn-solved-row.is-docked').forEach(fitDock);
+    updateDocks();
+});
+
+// Long words: shrink the docked text just enough for all four to fit on one line
+function fitDock(row) {
+    const dock = row.querySelector('.verse-dock');
+    dock.style.removeProperty('--dock-fit');
+    dock.classList.remove('is-tight');
+    for (let fit = 0.95; dock.scrollWidth > dock.clientWidth && fit > 0.6; fit -= 0.05) {
+        dock.style.setProperty('--dock-fit', fit.toFixed(2));
+    }
+    dock.classList.toggle('is-tight', dock.scrollWidth > dock.clientWidth);
 }
 
 // Height of everything stuck above the category title: app header, plus the game tabs once they stick
@@ -559,7 +613,20 @@ function setRowExpanded(carousel, expanded) {
     carousel.setAttribute('aria-hidden', String(!expanded));
     carousel.classList.toggle('expanded', expanded);
     row.classList.toggle('is-expanded', expanded);
+    if (!expanded) row.classList.remove('is-docked');
     header.querySelector('.conn-expand-icon').textContent = expanded ? '▲' : '▼';
+    updateDocks();
+}
+
+// The words go round: past the last comes the first. Mark the arrow that does so, and say it.
+function updateNavEnds(row, slideIdx) {
+    const last = row.querySelectorAll('.verse-slide').length - 1;
+    const prev = row.querySelector('.verse-nav-prev');
+    const next = row.querySelector('.verse-nav-next');
+    prev.classList.toggle('is-end', slideIdx === 0);
+    next.classList.toggle('is-end', slideIdx === last);
+    prev.setAttribute('aria-label', slideIdx === 0 ? 'Previous word: goes round to the last word' : 'Previous word');
+    next.setAttribute('aria-label', slideIdx === last ? 'Next word: goes back to the first word' : 'Next word');
 }
 
 /**
@@ -747,10 +814,12 @@ function goToSlide(rowIdx, slideIdx) {
         slide.classList.toggle('active', i === slideIdx);
     });
 
-    // Update pills
-    carousel.querySelectorAll('.verse-pill').forEach((pill, i) => {
-        pill.classList.toggle('active', i === slideIdx);
+    // Update pills, full-size and docked
+    const row = carousel.parentElement;
+    row.querySelectorAll('.verse-pill, .dock-chip').forEach(pill => {
+        pill.classList.toggle('active', Number(pill.dataset.word) === slideIdx);
     });
+    updateNavEnds(row, slideIdx);
 
     // Update the word and count in the navigation bar
     carousel.querySelector('.verse-nav-word').textContent =
@@ -759,8 +828,9 @@ function goToSlide(rowIdx, slideIdx) {
         `${slideIdx + 1} of ${carousel.querySelectorAll('.verse-slide').length}`;
 
     // Changed word from deep inside a long verse: start the new one at its top
-    const header = carousel.parentElement.querySelector('.conn-solved-header');
-    revealTop(carousel.querySelector('.verse-reader'), getStickyTop() + header.offsetHeight);
+    // (1px under the docked chips, so they stay)
+    revealTop(carousel.querySelector('.verse-reader'), getDockBottom(row) - 1);
+    updateDocks();
 
     // Stop any playing audio when switching slides
     stopQuranAudio();
@@ -829,13 +899,9 @@ function setupSwipe(container, rowIdx, totalSlides) {
 
         // Only register horizontal swipes (not vertical scrolling)
         if (Math.abs(diffX) > 40 && diffY < 80) {
-            if (diffX > 0) {
-                // Swipe left -> next (RTL: previous word)
-                navigateCarousel(rowIdx, 1);
-            } else {
-                // Swipe right -> prev (RTL: next word)
-                navigateCarousel(rowIdx, -1);
-            }
+            // Words run right to left, like the chips and the arrows: the next
+            // one lies to the left, so pulling the verse right brings it in.
+            navigateCarousel(rowIdx, diffX < 0 ? 1 : -1);
         }
     }, { passive: true });
 }
