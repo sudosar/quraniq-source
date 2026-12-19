@@ -78,6 +78,7 @@ function loadState() {
 
 function saveState(state) {
     localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    document.dispatchEvent(new Event('quraniq:state-saved')); // the game tabs show today's progress
 }
 
 function cleanupOldState(state) {

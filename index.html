@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261219-conn-reader">
+    <link rel="stylesheet" href="style.css?v=20261219-nav-status">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20261218-levels">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -124,31 +124,31 @@
     <nav id="mode-selector" role="tablist" aria-label="Challenge selector">
         <button class="mode-tab active" data-mode="connections" role="tab" aria-selected="true"
             aria-controls="connections-game" id="tab-connections">
-            <span class="mode-icon" aria-hidden="true">🔗</span>
+            <span class="mode-icon" aria-hidden="true">🔗<span class="mode-status"></span></span>
             <span class="mode-name">Connections</span>
             <span class="mode-name-short" aria-hidden="true">Connect</span>
         </button>
         <button class="mode-tab" data-mode="harf" role="tab" aria-selected="false" aria-controls="harf-game"
             id="tab-harf">
-            <span class="mode-icon mode-icon-letter" aria-hidden="true">ح</span>
+            <span class="mode-icon mode-icon-letter" aria-hidden="true">ح<span class="mode-status"></span></span>
             <span class="mode-name">Harf by Harf</span>
             <span class="mode-name-short" aria-hidden="true">Harf</span>
         </button>
         <button class="mode-tab" data-mode="deduction" role="tab" aria-selected="false" aria-controls="deduction-game"
             id="tab-deduction">
-            <span class="mode-icon" aria-hidden="true">🔍</span>
+            <span class="mode-icon" aria-hidden="true">🔍<span class="mode-status"></span></span>
             <span class="mode-name">Who Am I?</span>
             <span class="mode-name-short" aria-hidden="true">Who Am I?</span>
         </button>
         <button class="mode-tab" data-mode="scramble" role="tab" aria-selected="false" aria-controls="scramble-game"
             id="tab-scramble">
-            <span class="mode-icon" aria-hidden="true">🧩</span>
+            <span class="mode-icon" aria-hidden="true">🧩<span class="mode-status"></span></span>
             <span class="mode-name">Tarteeb</span>
             <span class="mode-name-short" aria-hidden="true">Tarteeb</span>
         </button>
         <button class="mode-tab" data-mode="roothive" role="tab" aria-selected="false" aria-controls="roothive-game"
             id="tab-roothive">
-            <span class="mode-icon" aria-hidden="true">🐝</span>
+            <span class="mode-icon" aria-hidden="true">🐝<span class="mode-status"></span></span>
             <span class="mode-name">Root Hive</span>
             <span class="mode-name-short" aria-hidden="true">Root Hive</span>
         </button>
@@ -660,8 +660,8 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
 
     <script src="puzzles.js?v=20260210m"></script>
-    <script src="js/utils.js?v=20261218-levels"></script>
-    <script src="js/connections.js?v=20261219-conn-reader"></script>
+    <script src="js/utils.js?v=20261219-nav-status"></script>
+    <script src="js/connections.js?v=20261219-nav-status"></script>
     <script src="js/harf.js?v=20261214-harf-ux"></script>
     <script src="js/deduction.js?v=20261202-stale-state"></script>
     <script src="js/scramble.js?v=20261202-stale-state"></script>
@@ -673,7 +673,7 @@
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=20261218-levels"></script>
     <script src="js/leaderboard-ui.js?v=20261218-levels"></script>
-    <script src="js/app.js?v=20261218-levels"></script>
+    <script src="js/app.js?v=20261219-nav-status"></script>
     <script>
         // Register Service Worker for PWA
         if ('serviceWorker' in navigator) {

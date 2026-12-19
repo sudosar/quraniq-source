@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     hideJuzOutOfSeason();
     initModeSelector();
+    initNavStatus();
     initSidebar();
     initModals();
     initResetButton();
@@ -191,7 +192,12 @@ function initTheme() {
 function initModeSelector() {
     const tabs = [...document.querySelectorAll('.mode-tab')];
     tabs.forEach((tab, idx) => {
-        tab.addEventListener('click', () => switchMode(tab.dataset.mode));
+        tab.addEventListener('click', () => {
+            const changed = tab.dataset.mode !== app.currentMode;
+            switchMode(tab.dataset.mode);
+            // Stuck tabs can be tapped from deep in a long page: open the next game at its top
+            if (changed && window.scrollY > 0) window.scrollTo(0, 0);
+        });
         // Arrow key navigation between tabs
         tab.addEventListener('keydown', (e) => {
             let newIdx = -1;
@@ -236,6 +242,77 @@ function switchMode(mode) {
     announce(`Switched to ${mode} challenge`);
     trackModeSwitch(mode);
     maybeShowFirstTimeHelp(mode);
+}
+
+// ==================== GAME TABS: TODAY'S PROGRESS ====================
+const DAILY_GAMES = {
+    connections: { name: 'Connections', key: 'conn_', done: s => s.gameOver },
+    harf: { name: 'Harf by Harf', key: 'harf_', done: s => s.gameOver },
+    deduction: { name: 'Who Am I?', key: 'ded_', done: s => s.gameOver },
+    scramble: { name: 'Tarteeb', key: 'scr_', done: s => s.gameOver },
+    // Root Hive has no game over: done once it has a result card
+    // (Root Master, every word found, or words revealed)
+    roothive: { name: 'Root Hive', key: 'roothive_', done: s => s.revealed || s.shown?.master || s.shown?.complete }
+};
+
+/** Finished (won or not) on that day, according to the saved progress. */
+function isGameDone(mode, day) {
+    const game = DAILY_GAMES[mode];
+    const saved = app.state[game.key + day];
+    return savedStateMatchesPuzzle(saved) && !!game.done(saved);
+}
+
+/**
+ * Marks each game tab as done or still to play, and makes the tabs stick
+ * under the app header once any of the day's games is finished.
+ */
+function updateNavStatus() {
+    const today = getDayNumber();
+    Object.keys(DAILY_GAMES).forEach(mode => {
+        const tab = document.getElementById(`tab-${mode}`);
+        const done = isGameDone(mode, today);
+        tab.dataset.status = done ? 'done' : 'pending';
+        tab.setAttribute('aria-label', `${DAILY_GAMES[mode].name}, ${done ? 'completed today' : 'not completed yet'}`);
+    });
+
+    // app.dayNumber, not today: results left open past midnight keep their tabs
+    const sticky = Object.keys(DAILY_GAMES).some(mode => isGameDone(mode, app.dayNumber));
+    const nav = document.getElementById('mode-selector');
+    if (sticky === nav.classList.contains('is-sticky')) return;
+    // Finished a game while the tabs were scrolled away: slide them in
+    nav.classList.toggle('slide-in', sticky && window.scrollY > 0);
+    nav.classList.toggle('is-sticky', sticky);
+    updateStickyTop();
+}
+
+/** Tells the Connections category titles where the stuck header and tabs end. */
+function updateStickyTop() {
+    const nav = document.getElementById('mode-selector');
+    const root = document.documentElement;
+    if (nav.classList.contains('is-sticky')) {
+        root.style.setProperty('--nav-height', `${nav.getBoundingClientRect().height}px`);
+    } else {
+        root.style.removeProperty('--nav-height');
+    }
+    observeStickyHeaders(document.getElementById('connections-solved'));
+}
+
+function initNavStatus() {
+    const nav = document.getElementById('mode-selector');
+    updateNavStatus();
+    document.addEventListener('quraniq:state-saved', updateNavStatus);
+
+    // Tab height follows the text size and the phone/desktop layout
+    if ('ResizeObserver' in window) new ResizeObserver(updateStickyTop).observe(nav, { box: 'border-box' });
+
+    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 0);
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // New day (UTC): everything is to play again
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') updateNavStatus();
+    });
+    setTimeout(updateNavStatus, DAY_MS - Date.now() % DAY_MS + 1000);
 }
 
 // ==================== JUZ JOURNEY SEASON ====================
@@ -905,6 +982,8 @@ function showViewResultsButton(mode) {
     // Remove any existing button first
     const existing = container.querySelector('.view-results-btn');
     if (existing) existing.remove();
+
+    updateNavStatus(); // a finished game was restored or just completed
 
     const btn = document.createElement('button');
     btn.className = 'btn btn-primary view-results-btn';

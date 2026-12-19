@@ -112,6 +112,7 @@
     /* Layout */
     --max-width: 640px;
     --header-height: 60px;
+    --nav-height: 0px; /* set by updateStickyTop() while the game tabs stick */
     --radius: 12px;
     --radius-sm: 8px;
 
@@ -427,6 +428,7 @@ textarea {
     background: var(--bg-card);
     border-bottom: 1px solid var(--border);
     overflow-x: auto;
+    overflow-y: hidden; /* the gold line below would make it scroll by 1px */
     -webkit-overflow-scrolling: touch;
     position: relative;
 }
@@ -480,6 +482,108 @@ textarea {
 
 .mode-name-short {
     display: none;
+}
+
+/* Once one of today's games is finished the tabs stay under the app header,
+   which is opaque and one layer higher, so they slide out from behind it. */
+#mode-selector.is-sticky {
+    position: sticky;
+    top: var(--header-height);
+    z-index: 99;
+    transition: box-shadow 0.25s ease;
+}
+
+#mode-selector.is-sticky.is-scrolled {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+#mode-selector.is-sticky.slide-in {
+    animation: navSlideIn 0.25s ease;
+}
+
+@keyframes navSlideIn {
+    from {
+        transform: translateY(-100%);
+    }
+}
+
+/* Today's progress on each tab, like a to-do list: a small empty ring while
+   the game is still to play, a larger filled disc with a tick once done.
+   It hangs on the icon's corner, so it takes no width from the tabs. */
+.mode-icon {
+    position: relative;
+}
+
+.mode-status {
+    position: absolute;
+    top: -0.1rem;
+    left: calc(100% - 0.2rem);
+    display: none;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--bg-card); /* keeps it clear of the icon */
+}
+
+/* Name beside the icon: make room for the mark between them, same tab width */
+@media (min-width: 481px) {
+    .mode-tab {
+        gap: 12px;
+        padding: 8px 13px;
+    }
+
+    .mode-status {
+        left: calc(100% - 0.4rem);
+    }
+}
+
+.mode-tab[data-status="pending"] .mode-status {
+    display: block;
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 2px solid var(--text-secondary);
+    background: var(--bg-card);
+}
+
+.mode-tab[data-status="done"] .mode-status {
+    display: block;
+    width: 0.95rem;
+    height: 0.95rem;
+    background: var(--accent);
+    color: var(--bg-card);
+}
+
+.mode-tab[data-status="done"] .mode-status::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    width: 0.28rem;
+    height: 0.5rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* The selected tab is itself green: use its text colour instead */
+.mode-tab.active .mode-status {
+    box-shadow: none;
+}
+
+.mode-tab.active[data-status="pending"] .mode-status {
+    background: var(--accent);
+    border-color: #fff;
+}
+
+.mode-tab.active[data-status="done"] .mode-status {
+    background: #fff;
+    color: var(--accent);
+}
+
+[data-theme="dark"] .mode-tab.active[data-status="pending"] .mode-status {
+    border-color: #000;
+}
+
+[data-theme="dark"] .mode-tab.active[data-status="done"] .mode-status {
+    background: #000;
 }
 
 /* Harf's tab icon: an Arabic letter, not the English "🔤 abc" emoji */
@@ -806,13 +910,15 @@ textarea {
     z-index: 3;
 }
 
-/* Expanded category: its header sticks under the app header until the
-   category ends. Compacting uses transforms only, so the row's height never
-   changes and the page cannot jump: the background slides 16px up behind the
-   (opaque, higher z-index) app header while the title shrinks. */
+/* Expanded category: its header sticks under the app header (and the game
+   tabs, once those stick) until the category ends. Compacting uses
+   transforms only, so the row's height never changes and the page cannot
+   jump: the background slides 16px up behind the (opaque, higher z-index)
+   app header or tabs while the title shrinks. */
 .conn-solved-row.is-expanded .conn-solved-header {
     position: sticky;
-    top: var(--header-height);
+    top: calc(var(--header-height) + var(--nav-height));
+    transition: top 0.25s ease; /* moves down with the game tabs sliding in */
     padding-bottom: 10px;
 }
 

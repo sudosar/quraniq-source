@@ -524,7 +524,7 @@ const carouselState = {};
 /**
  * Sticking itself is pure CSS (position: sticky). This only toggles `is-stuck`
  * so the header can compact: a 1px sentinel at the top of each row stops
- * intersecting once it passes under the app header. The huge bottom margin
+ * intersecting once it passes under the app header (and stuck game tabs). The huge bottom margin
  * makes "below the screen" count as intersecting, so a fast fling straight
  * past a row's top is still reported.
  */
@@ -536,12 +536,14 @@ function observeStickyHeaders(container) {
         entries.forEach(entry => {
             entry.target.parentElement.classList.toggle('is-stuck', !entry.isIntersecting);
         });
-    }, { rootMargin: `-${getAppHeaderHeight()}px 0px 1000000px 0px` });
+    }, { rootMargin: `-${getStickyTop()}px 0px 1000000px 0px` });
     container.querySelectorAll('.conn-sticky-sentinel').forEach(el => stickyHeaderObserver.observe(el));
 }
 
-function getAppHeaderHeight() {
-    return document.getElementById('header')?.offsetHeight || 0;
+// Height of everything stuck above the category title: app header, plus the game tabs once they stick
+function getStickyTop() {
+    const tabs = document.querySelector('#mode-selector.is-sticky');
+    return (document.getElementById('header')?.offsetHeight || 0) + (tabs?.offsetHeight || 0);
 }
 
 // If the top of `el` is hidden above `offset` px from the top of the screen, bring it back down to it
@@ -705,7 +707,7 @@ function toggleCarousel(idx) {
         // Collapsing — stop any playing audio but KEEP English translations visible
         stopQuranAudio();
         // Collapsed from the stuck header: keep the row on screen
-        revealTop(carousel.parentElement, getAppHeaderHeight() + 8);
+        revealTop(carousel.parentElement, getStickyTop() + 8);
         // user-requested change: do NOT clear active words when collapsing
         /*
         carousel.querySelectorAll('.wbw-word.wbw-active').forEach(w => {
@@ -758,7 +760,7 @@ function goToSlide(rowIdx, slideIdx) {
 
     // Changed word from deep inside a long verse: start the new one at its top
     const header = carousel.parentElement.querySelector('.conn-solved-header');
-    revealTop(carousel.querySelector('.verse-reader'), getAppHeaderHeight() + header.offsetHeight);
+    revealTop(carousel.querySelector('.verse-reader'), getStickyTop() + header.offsetHeight);
 
     // Stop any playing audio when switching slides
     stopQuranAudio();
