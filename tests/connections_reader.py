@@ -6,7 +6,7 @@ Playwright check: reading a long verse in an expanded Connections category.
 - the four word chips dock under the title in one line, switch word by touch,
   mark the current word and leave together with the title
 - the arrow bar runs right to left (left = next), goes round at both ends and
-  shows that it will; swiping right brings in the next word
+  shows that it will; swiping follows the arrows (left = next)
 - text on the four category colours is readable in dark and light
 - no sideways overflow, no page errors
 
@@ -330,10 +330,10 @@ def run(browser, w, h, fs, theme, touch=True):
     row.locator(".verse-pill").nth(long_idx).evaluate("e => e.click()")
     to(a0["top"] - s0["app"] + 330)
 
-    # swipe matches: pulling the verse right brings in the next word from the left
+    # swipe goes the way the arrow points: left = next, right = previous
     if touch:
-        want_next = f"{(long_idx + 1) % 4 + 1} of 4"
-        for x1, x2, want in ((0.3, 0.8, "next"), (0.8, 0.3, "back")):
+        for x1, x2, step in ((0.8, 0.3, 1), (0.3, 0.8, 0), (0.3, 0.8, -1), (0.8, 0.3, 0)):
+            want = f"{(long_idx + step) % 4 + 1} of 4"
             cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": w * x1, "y": h * 0.5}]})
             for i in range(1, 9):
                 cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": [
@@ -341,7 +341,7 @@ def run(browser, w, h, fs, theme, touch=True):
             cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
             page.wait_for_timeout(400)
             c = page.evaluate(STATE)["rows"][0]["count"]
-            check(c == (want_next if want == "next" else before["count"]), tag, f"swipe {want}: {c}")
+            check(c == want, tag, f"swipe {'left' if x2 < x1 else 'right'}: {c}, not {want}")
 
     # the compacting is animated, and a verse taller than 2000px keeps its header
     page.evaluate("document.querySelector('.verse-slide.active').style.paddingBottom = '3000px'")

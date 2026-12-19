@@ -899,9 +899,9 @@ function setupSwipe(container, rowIdx, totalSlides) {
 
         // Only register horizontal swipes (not vertical scrolling)
         if (Math.abs(diffX) > 40 && diffY < 80) {
-            // Words run right to left, like the chips and the arrows: the next
-            // one lies to the left, so pulling the verse right brings it in.
-            navigateCarousel(rowIdx, diffX < 0 ? 1 : -1);
+            // The finger goes the way the arrow points: left for the next word,
+            // right for the previous one.
+            navigateCarousel(rowIdx, diffX > 0 ? 1 : -1);
         }
     }, { passive: true });
 }
