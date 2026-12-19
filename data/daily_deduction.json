@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "puzzle": {
-    "title": "The Divide behind Public Loyalty",
-    "intro": "You have entered a community where public loyalty can conceal a divided heart. A planned place of worship becomes a center of discord, and a direct challenge from the Messenger lays bare the gap between appearances and intentions. Follow the clues to identify the collective behind the smiles.",
+    "title": "The Refusal That Sealed a Fate",
+    "intro": "You are about to meet a figure whose story begins in obedience and pride, where a single refusal changes an eternal destiny. This individual stood among the righteous in worship, yet chose defiance when commanded to humble before another creation. Follow the clues from the first command to the final curse, and uncover who this defiant soul truly is.",
     "clues": [
-      "We joined the believers outwardly while remaining divided within.",
-      "We claimed loyalty with our tongues even as our deeper intention contradicted those words.",
-      "We questioned why our wealth and children were not sacrificed in the way of Allah, revealing the motive behind our professed loyalty.",
-      "We established a mosque for disrepair and division, seeking to turn worship into a source of disunity.",
-      "When the Messenger barred us from taking that mosque as a place of worship, we were told to wait.",
-      "We are the hypocrites: our mouths say what our hearts deny, while Allah knows the secrets we conceal."
+      "I was created from smokeless fire and worshipped Allah among the angels for a long time",
+      "I was commanded to prostrate to Adam, yet I refused, claiming I was better than him",
+      "I said I would not bow to one You created from clay, and I challenged Your command with pride",
+      "I was expelled from Paradise and cursed by Allah until the Day of Judgment",
+      "I swore by Your might that I would mislead Your servants, except those who are sincere among them",
+      "I became an enemy to humanity, whispering to Adam and his wife in Paradise to lead them astray"
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The Hypocites",
-          "The Magicians of Pharaoh",
-          "The People of the Elephant",
-          "The Companions of the Cave",
-          "The People of Thamud"
+          "Abu Jahl",
+          "Haman",
+          "Bal'am ibn Ba'ura",
+          "Iblis",
+          "Al-Walid ibn al-Mughira"
         ],
-        "answer": "The Hypocites"
+        "answer": "Iblis"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Planting division among the Muslims through a mosque of disrepair",
-          "Casting staffs and ropes before a ruler's court",
-          "Entering a cave to escape a threatened city",
-          "Marching with an army that included elephants and birds",
-          "Building a boat according to one divine instruction"
+          "Building a high tower for Pharaoh",
+          "Making a golden calf for the people",
+          "Building an ark to survive a flood",
+          "Refusing to prostrate to Adam",
+          "Digging a well for a thirsty caravan"
         ],
-        "answer": "Planting division among the Muslims through a mosque of disrepair"
+        "answer": "Refusing to prostrate to Adam"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "The Ark of Nuh",
-          "The Mosque of Disrepair (Masjid al-Dirar)",
-          "The Throne of Bilqis",
-          "The Cave of the Seven Sleepers",
-          "The Pillar of Iram"
+          "The command to prostrate to Adam",
+          "An ark",
+          "A high tower",
+          "A sacred house",
+          "A golden calf"
         ],
-        "answer": "The Mosque of Disrepair (Masjid al-Dirar)"
+        "answer": "The command to prostrate to Adam"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Allah annulled their sins as they plotted against the believers",
-          "They slept for centuries inside a cave",
-          "They were swallowed by a great fish",
-          "Their city was lifted and overturned by an angel",
-          "They were carried safely through the Great Flood"
+          "Expulsion and a curse until the Day of Judgment",
+          "Being thrown into fire and saved unharmed",
+          "Being swallowed by a great fish",
+          "Being raised to a high station",
+          "Drowning with Pharaoh and his people"
         ],
-        "answer": "Allah annulled their sins as they plotted against the believers"
+        "answer": "Expulsion and a curse until the Day of Judgment"
       }
     },
-    "verseRef": "9:107",
-    "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
-    "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+    "verseRef": "17:61",
+    "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+    "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
   },
   "generated": true,
   "model": "auto (chain)"

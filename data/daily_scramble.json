@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "puzzle": {
-    "verseRef": "62:10",
-    "reference": "Surah Al-Jumu'ah (62:10)",
+    "verseRef": "67:15",
+    "reference": "Surah Al-Mulk (67:15)",
     "segments": [
-      "words 1-2",
-      "words 3-4",
-      "words 5-7",
-      "words 8-9",
-      "words 10-11"
+      "words 1-3",
+      "words 4-6",
+      "words 7-9",
+      "words 10-12",
+      "words 13-14"
     ],
     "translations": [
-      "Then when is concluded the prayer",
-      "then disperse in the land",
-      "and seek from (the) Bounty",
-      "(of) Allah and remember Allah",
-      "much so that you may succeed"
+      "He (is) the One Who made",
+      "for you the earth subservient",
+      "so walk in (the) paths thereof",
+      "and eat of His provision",
+      "and to Him (is) the Resurrection"
     ],
-    "hint": "Believers are commanded to glorify Allah and abundantly praise Him, with success presented as the goal.",
-    "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+    "hint": "Allah made the earth subservient to mankind so they may walk its paths, eat from His provision, and remember the resurrection to Him.",
+    "arabic": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًۭا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ",
     "words": [
-      "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ",
-      "فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ",
-      "وَٱبْتَغُوا۟ مِن فَضْلِ",
-      "ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ",
-      "كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ"
+      "هُوَ ٱلَّذِى جَعَلَ",
+      "لَكُمُ ٱلْأَرْضَ ذَلُولًۭا",
+      "فَٱمْشُوا۟ فِى مَنَاكِبِهَا",
+      "وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ",
+      "وَإِلَيْهِ ٱلنُّشُورُ"
     ],
-    "verseEn": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allāh, and remember Allāh often that you may succeed."
+    "verseEn": "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection."
   },
   "generated": true,
   "model": "auto (chain)"

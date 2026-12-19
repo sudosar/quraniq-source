@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "puzzle": {
-    "word": "خوف",
-    "display": "خَوْف",
-    "hint": "An emotion felt when facing danger or uncertainty",
-    "verseRef": "2:38",
-    "arabicVerse": "قُلْنَا ٱهْبِطُوا۟ مِنْهَا جَمِيعًۭا ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًۭى فَمَن تَبِعَ هُدَاىَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
-    "verse": "2:38 - We said, \"Go down from it, all of you. And when guidance comes to you from Me, whoever follows My guidance - there will be no fear concerning them, nor will they grieve."
+    "word": "أموال",
+    "display": "أَمْوَالًا",
+    "hint": "Wealth and possessions granted in abundance alongside children",
+    "verseRef": "17:6",
+    "arabicVerse": "ثُمَّ رَدَدْنَا لَكُمُ ٱلْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْنَـٰكُم بِأَمْوَٰلٍۢ وَبَنِينَ وَجَعَلْنَـٰكُمْ أَكْثَرَ نَفِيرًا",
+    "verse": "17:6 - Then We gave back to you a return victory over them. And We reinforced you with wealth and sons and made you more numerous in manpower."
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,542 +1,529 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "puzzle": {
-    "center": "ب",
+    "center": "ن",
     "outer": [
-      "ص",
+      "ء",
+      "ه",
+      "ش",
+      "ي",
       "ا",
-      "م",
-      "ل",
-      "ن",
-      "ح"
+      "م"
     ],
     "root": {
-      "letters": "صبح",
-      "display": "ص ب ح",
-      "translit": "ṣ-b-ḥ",
-      "meaning": "The root points to dawn and to something becoming clear, like the first light that makes the night visible. Its words grow from that: some mean morning or daybreak, some describe a lamp's light, and one means to seize someone at dawn.",
-      "occurrences": 45,
+      "letters": "نشا",
+      "display": "ن ش ا",
+      "translit": "n-sh-ʾ",
+      "meaning": "The core idea is bringing something into being and letting it grow or rise. Its words describe how things are created and raised and lifted upward as they emerge.",
+      "occurrences": 28,
       "lemmaCount": 7
     },
     "words": [
       {
-        "w": "ابل",
+        "w": "امن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "إِبِل",
-            "gloss": "camels",
-            "type": "noun",
-            "root": "أبل",
-            "count": 2,
-            "ref": "6:144",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "ابن",
-        "family": false,
-        "points": 1,
-        "senses": [
+            "lemma": "آمَنَ",
+            "gloss": "believe",
+            "type": "verb",
+            "root": "أمن",
+            "count": 537,
+            "ref": "2:13",
+            "pos": 6,
+            "alt": [
+              "believed",
+              "believes"
+            ],
+            "form": 4
+          },
           {
-            "lemma": "ابْن",
-            "gloss": "son",
-            "type": "noun",
-            "root": "بني",
-            "count": 63,
-            "ref": "2:87",
+            "lemma": "أَمِنَ",
+            "gloss": "entrusts",
+            "type": "verb",
+            "root": "أمن",
+            "count": 20,
+            "ref": "2:283",
             "pos": 11,
             "alt": [
-              "sons",
-              "children"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "احب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَحَبّ",
-            "gloss": "more beloved",
-            "type": "noun",
-            "root": "حبب",
-            "count": 3,
-            "ref": "9:24",
-            "pos": 16,
-            "alt": [
-              "dearer"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "باب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "باب",
-            "gloss": "gates",
-            "type": "noun",
-            "root": "بوب",
-            "count": 27,
-            "ref": "6:44",
-            "pos": 8,
-            "alt": [
-              "gate",
-              "doors"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بال",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بال",
-            "gloss": "case",
-            "type": "noun",
-            "root": "بول",
-            "count": 4,
-            "ref": "12:50",
-            "pos": 14
-          }
-        ]
-      },
-      {
-        "w": "حبل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حَبْل",
-            "gloss": "jugular vein",
-            "type": "noun",
-            "root": "حبل",
-            "count": 7,
-            "ref": "50:16",
-            "pos": 13,
-            "alt": [
-              "rope"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "صبح",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "صُبْح",
-            "gloss": "dawn",
-            "type": "noun",
-            "root": "صبح",
-            "count": 5,
-            "ref": "100:3",
-            "pos": 2
-          },
-          {
-            "lemma": "صَبَّحَ",
-            "gloss": "seized them in the morning",
-            "type": "verb",
-            "root": "صبح",
-            "count": 1,
-            "ref": "54:38",
-            "pos": 2,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "صلب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "صُلْب",
-            "gloss": "loins",
-            "type": "noun",
-            "root": "صلب",
-            "count": 2,
-            "ref": "4:23",
-            "pos": 41,
-            "alt": [
-              "backbone"
-            ]
-          },
-          {
-            "lemma": "صَلَبُ",
-            "gloss": "crucified",
-            "type": "verb",
-            "root": "صلب",
-            "count": 2,
-            "ref": "4:157",
-            "pos": 13,
-            "alt": [
-              "be crucified"
+              "feel secure"
             ],
             "form": 1
-          }
-        ]
-      },
-      {
-        "w": "لبن",
-        "family": false,
-        "points": 1,
-        "senses": [
+          },
           {
-            "lemma": "لَبَن",
-            "gloss": "milk",
-            "type": "noun",
-            "root": "لبن",
-            "count": 2,
-            "ref": "16:66",
-            "pos": 14
-          }
-        ]
-      },
-      {
-        "w": "ماب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَآب",
-            "gloss": "place of return",
-            "type": "noun",
-            "root": "أوب",
-            "count": 9,
-            "ref": "13:29",
+            "lemma": "آمِن",
+            "gloss": "secure",
+            "type": "active participle",
+            "root": "أمن",
+            "count": 16,
+            "ref": "2:126",
             "pos": 8,
             "alt": [
-              "return"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نبا",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نَبَأ",
-            "gloss": "news",
-            "type": "noun",
-            "root": "نبأ",
-            "count": 29,
-            "ref": "3:44",
-            "pos": 3,
-            "alt": [
-              "story"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نصب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نَصَب",
-            "gloss": "fatigue",
-            "type": "noun",
-            "root": "نصب",
-            "count": 4,
-            "ref": "9:120",
-            "pos": 25,
-            "alt": [
-              "any fatigue"
+              "safe",
+              "safely"
             ]
           },
           {
-            "lemma": "نُصُب",
-            "gloss": "goal",
+            "lemma": "أَمْن",
+            "gloss": "security",
             "type": "noun",
-            "root": "نصب",
-            "count": 3,
-            "ref": "70:43",
-            "pos": 8
+            "root": "أمن",
+            "count": 5,
+            "ref": "24:55",
+            "pos": 26
           }
         ]
       },
       {
-        "w": "احبب",
+        "w": "شان",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "أَحْبَبْ",
-            "gloss": "love",
-            "type": "verb",
-            "root": "حبب",
-            "count": 64,
-            "ref": "2:190",
-            "pos": 12,
-            "alt": [
-              "loves",
-              "like"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اصاب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَصابَ",
-            "gloss": "strikes",
-            "type": "verb",
-            "root": "صوب",
-            "count": 64,
-            "ref": "3:117",
-            "pos": 12,
-            "alt": [
-              "struck",
-              "afflict"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اصبح",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "أَصْبَحَ",
-            "gloss": "become",
-            "type": "verb",
-            "root": "صبح",
-            "count": 28,
-            "ref": "18:41",
-            "pos": 2,
-            "alt": [
-              "becomes"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اناب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنابَ",
-            "gloss": "turns",
-            "type": "verb",
-            "root": "نوب",
-            "count": 11,
-            "ref": "11:88",
-            "pos": 35,
-            "alt": [
-              "turn",
-              "turns back"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "انبا",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنۢبَأَ",
-            "gloss": "inform",
-            "type": "verb",
-            "root": "نبأ",
+            "lemma": "شَأْن",
+            "gloss": "matter",
+            "type": "noun",
+            "root": "شأن",
             "count": 4,
-            "ref": "2:31",
-            "pos": 10,
+            "ref": "10:61",
+            "pos": 4,
             "alt": [
-              "had informed",
-              "informed"
-            ],
-            "form": 4
+              "any situation"
+            ]
           }
         ]
       },
       {
-        "w": "بنان",
+        "w": "نهي",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "بَنان",
-            "gloss": "fingertip",
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
             "type": "noun",
-            "root": "بنن",
+            "root": "نهي",
             "count": 2,
-            "ref": "8:12",
-            "pos": 23
+            "ref": "20:54",
+            "pos": 9
           }
         ]
       },
       {
-        "w": "حاصب",
+        "w": "هين",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "حاصِب",
-            "gloss": "storm of stones",
-            "type": "active participle",
-            "root": "حصب",
-            "count": 4,
-            "ref": "17:68",
-            "pos": 10,
-            "alt": [
-              "violent storm"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "صاحب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "صاحِب",
-            "gloss": "companion",
+            "lemma": "هَيِّن",
+            "gloss": "easy for",
             "type": "noun",
-            "root": "صحب",
-            "count": 12,
-            "ref": "4:36",
-            "pos": 18,
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
             "alt": [
-              "to his companion",
-              "o my two companions"
+              "easy",
+              "insignificant"
             ]
           }
         ]
       },
       {
-        "w": "صباح",
+        "w": "امنه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمَنَة",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 2,
+            "ref": "3:154",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "امين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمِين",
+            "gloss": "trustworthy",
+            "type": "adjective",
+            "root": "أمن",
+            "count": 14,
+            "ref": "7:68",
+            "pos": 7,
+            "alt": [
+              "trusted",
+              "secure"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اناء",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آناء",
+            "gloss": "hours",
+            "type": "noun",
+            "root": "أني",
+            "count": 3,
+            "ref": "3:113",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "انشا",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "صَباح",
-            "gloss": "morning",
-            "type": "noun",
-            "root": "صبح",
-            "count": 1,
-            "ref": "37:177",
+            "lemma": "أَنشَأَ",
+            "gloss": "produced",
+            "type": "verb",
+            "root": "نشأ",
+            "count": 20,
+            "ref": "6:141",
+            "pos": 3,
+            "alt": [
+              "produce"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَهانَ",
+            "gloss": "allah humiliates",
+            "type": "verb",
+            "root": "هون",
+            "count": 2,
+            "ref": "22:18",
+            "pos": 27,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ايمن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْمَن",
+            "gloss": "right",
+            "type": "adjective",
+            "root": "يمن",
+            "count": 3,
+            "ref": "19:52",
             "pos": 5
           }
         ]
       },
       {
-        "w": "مصبح",
-        "family": true,
-        "points": 4,
+        "w": "شنان",
+        "family": false,
+        "points": 2,
         "senses": [
           {
-            "lemma": "مُصْبِح",
-            "gloss": "morning",
-            "type": "active participle",
-            "root": "صبح",
-            "count": 5,
-            "ref": "15:66",
-            "pos": 9,
+            "lemma": "شَنَآن",
+            "gloss": "hatred",
+            "type": "noun",
+            "root": "شنأ",
+            "count": 2,
+            "ref": "5:2",
+            "pos": 29
+          }
+        ]
+      },
+      {
+        "w": "منام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنام",
+            "gloss": "dream",
+            "type": "noun",
+            "root": "نوم",
+            "count": 4,
+            "ref": "8:43",
+            "pos": 5,
             "alt": [
-              "early morning"
+              "sleep"
             ]
           }
         ]
       },
       {
-        "w": "اصباح",
+        "w": "منشي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُنشِئ",
+            "gloss": "producers",
+            "type": "active participle",
+            "root": "نشأ",
+            "count": 1,
+            "ref": "56:72",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مهين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُهِين",
+            "gloss": "humiliating",
+            "type": "active participle",
+            "root": "هون",
+            "count": 14,
+            "ref": "2:90",
+            "pos": 27
+          },
+          {
+            "lemma": "مَهِين",
+            "gloss": "despised",
+            "type": "adjective",
+            "root": "مهن",
+            "count": 4,
+            "ref": "32:8",
+            "pos": 8,
+            "alt": [
+              "insignificant",
+              "worthless"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نائِم",
+            "gloss": "asleep",
+            "type": "active participle",
+            "root": "نوم",
+            "count": 2,
+            "ref": "7:97",
+            "pos": 9,
+            "alt": [
+              "were asleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نشاه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَشْأَة",
+            "gloss": "creation",
+            "type": "noun",
+            "root": "نشأ",
+            "count": 3,
+            "ref": "29:20",
+            "pos": 12,
+            "alt": [
+              "bringing forth"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "يمين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَمِين",
+            "gloss": "oaths",
+            "type": "noun",
+            "root": "يمن",
+            "count": 65,
+            "ref": "5:108",
+            "pos": 12,
+            "alt": [
+              "right"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امانه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَمانَة",
+            "gloss": "trusts",
+            "type": "noun",
+            "root": "أمن",
+            "count": 4,
+            "ref": "4:58",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "انشاء",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "إِصْباح",
-            "gloss": "daybreak",
+            "lemma": "إِنشاء",
+            "gloss": "creation",
             "type": "verbal noun",
-            "root": "صبح",
+            "root": "نشأ",
             "count": 1,
-            "ref": "6:96",
+            "ref": "56:35",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ايمان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِيمان",
+            "gloss": "faith",
+            "type": "verbal noun",
+            "root": "أمن",
+            "count": 45,
+            "ref": "3:173",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مهيمن",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُهَيْمِن",
+            "gloss": "guardian",
+            "type": "active participle",
+            "root": "همن",
+            "count": 2,
+            "ref": "5:48",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "ميمنه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَيْمَنَة",
+            "gloss": "right",
+            "type": "noun",
+            "root": "يمن",
+            "count": 3,
+            "ref": "56:8",
             "pos": 2
           }
         ]
       },
       {
-        "w": "اصحاب",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "أَصْحاب",
-            "gloss": "keepers",
-            "type": "noun",
-            "root": "صحب",
-            "count": 78,
-            "ref": "2:39",
-            "pos": 6,
-            "alt": [
-              "companions"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "الباب",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "أَلْباب",
-            "gloss": "understanding",
-            "type": "noun",
-            "root": "لبب",
-            "count": 16,
-            "ref": "2:179",
-            "pos": 6,
-            "alt": [
-              "men of understanding"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مصباح",
+        "w": "ناشيه",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "مِصْباح",
-            "gloss": "lamp",
-            "type": "noun",
-            "root": "صبح",
-            "count": 4,
-            "ref": "24:35",
-            "pos": 9
+            "lemma": "ناشِئَة",
+            "gloss": "rising",
+            "type": "active participle",
+            "root": "نشأ",
+            "count": 1,
+            "ref": "73:6",
+            "pos": 2
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 56,
-    "featuredRoot": "صبح"
+    "otherFamily": [
+      {
+        "lemma": "يُنَشَّؤُا۟",
+        "gloss": "is brought up",
+        "type": "verb",
+        "root": "نشأ",
+        "count": 1,
+        "ref": "43:18",
+        "pos": 2,
+        "form": 2
+      },
+      {
+        "lemma": "مُنشَآت",
+        "gloss": "elevated",
+        "type": "passive participle",
+        "root": "نشأ",
+        "count": 1,
+        "ref": "55:24",
+        "pos": 3
+      }
+    ],
+    "maxScore": 62,
+    "featuredRoot": "نشأ"
   },
   "generated": true,
   "model": "auto (chain)"
