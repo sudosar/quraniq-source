@@ -413,13 +413,22 @@ function renderSolvedRows() {
         <div class="conn-solved-items conn-solved-items-ar">${itemsText}</div>
         <div class="verse-carousel" id="carousel-${idx}" aria-hidden="true">
             <div class="verse-pills">${pillsHTML}</div>
-            <div class="verse-slides-container">
-                <button class="verse-nav verse-nav-prev" data-row="${idx}" aria-label="Previous word">‹</button>
-                <div class="verse-slides">${slidesHTML}</div>
-                <button class="verse-nav verse-nav-next" data-row="${idx}" aria-label="Next word">›</button>
+            <div class="verse-reader">
+                <div class="verse-slides-container">
+                    <div class="verse-slides">${slidesHTML}</div>
+                </div>
+                <div class="verse-nav-bar" role="group" aria-label="Move between the words in this group">
+                    <button class="verse-nav verse-nav-prev" data-row="${idx}" aria-label="Previous word"><span class="verse-nav-chevron" aria-hidden="true">‹</span>Previous</button>
+                    <div class="verse-nav-status">
+                        <span class="verse-nav-word" dir="rtl" lang="ar">${getConnItemDisplay(items[0])}</span>
+                        <span class="verse-nav-count">1 of ${items.length}</span>
+                    </div>
+                    <button class="verse-nav verse-nav-next" data-row="${idx}" aria-label="Next word">Next<span class="verse-nav-chevron" aria-hidden="true">›</span></button>
+                </div>
             </div>
-            <div class="verse-dots">${items.map((_, i) => `<span class="verse-dot${i === 0 ? ' active' : ''}" data-row="${idx}" data-word="${i}"></span>`).join('')}</div>
-        </div>`;
+        </div>
+        <div class="conn-sticky-sentinel" aria-hidden="true"></div>`;
+        carouselState[idx] = 0; // fresh markup always starts on the first word
 
         container.appendChild(row);
 
@@ -484,18 +493,10 @@ function renderSolvedRows() {
             loadWBW(container);
         });
 
-        // Dot clicks
-        row.querySelectorAll('.verse-dot').forEach(dot => {
-            dot.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const wordIdx = parseInt(dot.dataset.word);
-                goToSlide(idx, wordIdx);
-            });
-        });
-
         // Touch swipe support
         setupSwipe(row.querySelector('.verse-slides'), idx, items.length);
     });
+    observeStickyHeaders(container);
 
     // Update theme verses section if game is over or all solved
     const themeVersesContainer = document.getElementById('connections-theme-verses');
@@ -519,6 +520,45 @@ function renderSolvedRows() {
 
 // Track current slide per row
 const carouselState = {};
+
+/**
+ * Sticking itself is pure CSS (position: sticky). This only toggles `is-stuck`
+ * so the header can compact: a 1px sentinel at the top of each row stops
+ * intersecting once it passes under the app header. The huge bottom margin
+ * makes "below the screen" count as intersecting, so a fast fling straight
+ * past a row's top is still reported.
+ */
+let stickyHeaderObserver = null;
+function observeStickyHeaders(container) {
+    if (stickyHeaderObserver) stickyHeaderObserver.disconnect();
+    if (!('IntersectionObserver' in window)) return; // still sticks, just doesn't compact
+    stickyHeaderObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            entry.target.parentElement.classList.toggle('is-stuck', !entry.isIntersecting);
+        });
+    }, { rootMargin: `-${getAppHeaderHeight()}px 0px 1000000px 0px` });
+    container.querySelectorAll('.conn-sticky-sentinel').forEach(el => stickyHeaderObserver.observe(el));
+}
+
+function getAppHeaderHeight() {
+    return document.getElementById('header')?.offsetHeight || 0;
+}
+
+// If the top of `el` is hidden above `offset` px from the top of the screen, bring it back down to it
+function revealTop(el, offset) {
+    const hidden = el.getBoundingClientRect().top - offset;
+    if (hidden < 0) window.scrollBy(0, hidden);
+}
+
+function setRowExpanded(carousel, expanded) {
+    const row = carousel.parentElement;
+    const header = row.querySelector('.conn-solved-header');
+    header.setAttribute('aria-expanded', String(expanded));
+    carousel.setAttribute('aria-hidden', String(!expanded));
+    carousel.classList.toggle('expanded', expanded);
+    row.classList.toggle('is-expanded', expanded);
+    header.querySelector('.conn-expand-icon').textContent = expanded ? '▲' : '▼';
+}
 
 /**
  * Load word-by-word data for a verse container.
@@ -659,14 +699,13 @@ function toggleCarousel(idx) {
     if (!carousel) return;
     const header = carousel.parentElement.querySelector('.conn-solved-header');
     const isExpanded = header.getAttribute('aria-expanded') === 'true';
-    header.setAttribute('aria-expanded', String(!isExpanded));
-    carousel.setAttribute('aria-hidden', String(isExpanded));
-    carousel.classList.toggle('expanded');
-    header.querySelector('.conn-expand-icon').textContent = isExpanded ? '▼' : '▲';
+    setRowExpanded(carousel, !isExpanded);
 
     if (isExpanded) {
         // Collapsing — stop any playing audio but KEEP English translations visible
         stopQuranAudio();
+        // Collapsed from the stuck header: keep the row on screen
+        revealTop(carousel.parentElement, getAppHeaderHeight() + 8);
         // user-requested change: do NOT clear active words when collapsing
         /*
         carousel.querySelectorAll('.wbw-word.wbw-active').forEach(w => {
@@ -711,10 +750,15 @@ function goToSlide(rowIdx, slideIdx) {
         pill.classList.toggle('active', i === slideIdx);
     });
 
-    // Update dots
-    carousel.querySelectorAll('.verse-dot').forEach((dot, i) => {
-        dot.classList.toggle('active', i === slideIdx);
-    });
+    // Update the word and count in the navigation bar
+    carousel.querySelector('.verse-nav-word').textContent =
+        carousel.querySelectorAll('.verse-pill')[slideIdx].textContent;
+    carousel.querySelector('.verse-nav-count').textContent =
+        `${slideIdx + 1} of ${carousel.querySelectorAll('.verse-slide').length}`;
+
+    // Changed word from deep inside a long verse: start the new one at its top
+    const header = carousel.parentElement.querySelector('.conn-solved-header');
+    revealTop(carousel.querySelector('.verse-reader'), getAppHeaderHeight() + header.offsetHeight);
 
     // Stop any playing audio when switching slides
     stopQuranAudio();
@@ -1030,11 +1074,7 @@ function expandAllConnRows() {
         const carousel = document.getElementById(`carousel-${idx}`);
         if (carousel && !carousel.classList.contains('expanded')) {
             // Expand all rows without autoplay
-            const header = carousel.parentElement.querySelector('.conn-solved-header');
-            header.setAttribute('aria-expanded', 'true');
-            carousel.setAttribute('aria-hidden', 'false');
-            carousel.classList.add('expanded');
-            header.querySelector('.conn-expand-icon').textContent = '\u25B2';
+            setRowExpanded(carousel, true);
         }
     });
 }

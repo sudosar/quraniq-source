@@ -737,22 +737,26 @@ textarea {
 }
 
 .conn-solved-row.yellow {
-    background: var(--conn-yellow);
+    --row-bg: var(--conn-yellow);
+    background: var(--row-bg);
     color: var(--conn-yellow-text);
 }
 
 .conn-solved-row.green {
-    background: var(--conn-green);
+    --row-bg: var(--conn-green);
+    background: var(--row-bg);
     color: var(--conn-green-text);
 }
 
 .conn-solved-row.blue {
-    background: var(--conn-blue);
+    --row-bg: var(--conn-blue);
+    background: var(--row-bg);
     color: var(--conn-blue-text);
 }
 
 .conn-solved-row.purple {
-    background: var(--conn-purple);
+    --row-bg: var(--conn-purple);
+    background: var(--row-bg);
     color: var(--conn-purple-text);
 }
 
@@ -774,6 +778,7 @@ textarea {
     margin-bottom: 4px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+    transition: transform 0.25s ease;
 }
 
 .conn-solved-items {
@@ -793,7 +798,61 @@ textarea {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    width: 100%;
+    /* Full-bleed over the row's padding so it can cover the verse when stuck */
+    align-self: stretch;
+    margin: -14px -12px 0;
+    padding: 14px 12px 0;
+    position: relative;
+    z-index: 3;
+}
+
+/* Expanded category: its header sticks under the app header until the
+   category ends. Compacting uses transforms only, so the row's height never
+   changes and the page cannot jump: the background slides 16px up behind the
+   (opaque, higher z-index) app header while the title shrinks. */
+.conn-solved-row.is-expanded .conn-solved-header {
+    position: sticky;
+    top: var(--header-height);
+    padding-bottom: 10px;
+}
+
+.conn-solved-row.is-expanded .conn-solved-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--row-bg);
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    clip-path: inset(0 0 -24px 0); /* shadow falls on the verse, not beside the card */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.conn-solved-row.is-expanded.is-stuck .conn-solved-header {
+    pointer-events: none; /* the strip vacated by compacting belongs to the verse */
+}
+
+.conn-solved-row.is-expanded.is-stuck .conn-solved-header::before {
+    pointer-events: auto;
+    transform: translateY(-16px);
+    border-radius: 0;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.conn-solved-row.is-expanded.is-stuck .conn-solved-category {
+    transform: translateY(-8px) scale(0.84);
+}
+
+.conn-solved-row.is-expanded.is-stuck .conn-expand-icon {
+    transform: translateY(-8px);
+}
+
+.conn-sticky-sentinel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
 }
 
 .conn-expand-icon {
@@ -808,7 +867,8 @@ textarea {
     overflow: visible;
 }
 
-.conn-solved-row:hover {
+/* Not while expanded: scaling a row thousands of px tall shifts its sticky header */
+.conn-solved-row:not(.is-expanded):hover {
     transform: scale(1.01);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
@@ -824,13 +884,26 @@ textarea {
 }
 
 .verse-carousel.expanded {
-    max-height: 2000px;
+    /* No cap once open: a verse taller than the cap would spill out of its
+       row and the sticky header would let go too early. */
+    max-height: none;
+    animation: verseCarouselOpen 0.4s ease;
     opacity: 1;
     margin-top: 12px;
     padding-top: 12px;
     padding-bottom: 8px;
     border-top: 1px solid rgba(0, 0, 0, 0.15);
     overflow: visible;
+}
+
+@keyframes verseCarouselOpen {
+    from {
+        max-height: 0;
+    }
+
+    to {
+        max-height: 2000px;
+    }
 }
 
 /* Word pills - tappable word selector */
@@ -868,50 +941,110 @@ textarea {
     transform: scale(1.05);
 }
 
-/* Slides container with nav arrows */
+/* Slides container: the verse gets the full width */
 .verse-slides-container {
-    display: flex;
-    align-items: center;
-    gap: 4px;
     position: relative;
     max-width: 100%;
     min-width: 0;
     overflow: hidden;
 }
 
+/* Previous / Next bar: rides the bottom of the screen while its verse is
+   being read and settles under the verse at the end. */
+.verse-nav-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin: 8px -12px 0;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+    background: var(--row-bg);
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
 .verse-nav {
     flex-shrink: 0;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: none;
-    background: rgba(0, 0, 0, 0.1);
+    min-width: 44px;
+    min-height: 48px;
+    border-radius: 24px;
+    border: 1.5px solid rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.35);
     color: inherit;
-    font-size: 1.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background 0.2s;
-    padding: 0;
-    line-height: 1;
+    gap: 6px;
+    transition: background 0.2s, transform 0.1s;
+    padding: 0 12px;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.verse-nav:hover {
-    background: rgba(0, 0, 0, 0.2);
+.verse-nav-chevron {
+    font-size: 1.5rem;
+    line-height: 1;
+    margin-top: -0.15em;
+}
+
+@media (hover: hover) {
+    .verse-nav:hover {
+        background: rgba(255, 255, 255, 0.6);
+    }
+}
+
+.verse-nav:active {
+    background: rgba(0, 0, 0, 0.25);
+    transform: scale(0.95);
+}
+
+.verse-nav-status {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.verse-nav-word {
+    font-family: var(--font-arabic);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.9; /* room for vowel marks inside overflow: hidden */
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.verse-nav-count {
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.2;
 }
 
 /* Slides area */
 .verse-slides {
-    flex: 1;
     /* No min-height: let the active slide dictate its own height so
        longer translations are not clipped at the bottom. The fade-in
        animation runs on the active slide only. Fix for #193. */
     position: relative;
     overflow: visible;
-    touch-action: pan-y;
+    touch-action: pan-y pinch-zoom;
     min-width: 0;
     max-width: 100%;
+}
+
+/* These are scroll containers (overflow-x: hidden), which do not inherit the
+   limit above: without this a right swipe also triggers the browser's Back. */
+.verse-slides .verse-card,
+.verse-slides .wbw-container {
+    touch-action: pan-y pinch-zoom;
 }
 
 .verse-slide {
@@ -1405,28 +1538,6 @@ textarea {
     color: var(--conn-purple-text);
 }
 
-/* Dots indicator */
-.verse-dots {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-top: 12px;
-}
-
-.verse-dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: rgba(0, 0, 0, 0.2);
-    cursor: pointer;
-    transition: all 0.2s;
-}
-
-.verse-dot.active {
-    background: rgba(0, 0, 0, 0.5);
-    transform: scale(1.3);
-}
-
 /* Dark mode adjustments */
 [data-theme="dark"] .verse-pill {
     border-color: rgba(255, 255, 255, 0.25);
@@ -1438,24 +1549,8 @@ textarea {
     border-color: rgba(255, 255, 255, 0.5);
 }
 
-[data-theme="dark"] .verse-nav {
-    background: rgba(255, 255, 255, 0.1);
-}
-
-[data-theme="dark"] .verse-nav:hover {
-    background: rgba(255, 255, 255, 0.2);
-}
-
 [data-theme="dark"] .verse-slide-ayah {
     background: rgba(255, 255, 255, 0.08);
-}
-
-[data-theme="dark"] .verse-dot {
-    background: rgba(255, 255, 255, 0.2);
-}
-
-[data-theme="dark"] .verse-dot.active {
-    background: rgba(255, 255, 255, 0.6);
 }
 
 /* Arabic connection tiles */
@@ -4157,6 +4252,13 @@ textarea {
 /* Hidden in Harf, where it covered keyboard keys; "Report a Bug" is in the ☰ menu */
 body[data-mode="harf"] .bug-nub {
     display: none !important;
+}
+
+/* Likewise while reading a verse in Connections on a phone: it sat on the text */
+@media (max-width: 600px) {
+    body[data-mode="connections"]:has(.verse-carousel.expanded) .bug-nub {
+        display: none !important;
+    }
 }
 
 .bug-nub {
