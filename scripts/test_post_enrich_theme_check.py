@@ -3,21 +3,19 @@
 Tests for the post-enrich theme check (Nov 2026, issue #260).
 
 Background: on 1 Nov 2026 the published yellow category "Body parts
-mentioned in the Qur'an" carried the item AYDINA glossed "(is) before
-us" (19:64). The Arabic word is "our hands" and genuinely belongs in
-the category, but the Quran API word-by-word rendering is the
-contextual phrase translation, which does not read as a body part.
-Nothing caught it because the pre-enrich gates judged the model's
-gloss, enrich then overwrote the gloss, and no gate re-checked the
-FINAL glosses against the theme. Worse, the yellow theme names no
-recognisable keyword field at all, so the pre-enrich self-grade gate
-skipped entirely ("theme names no recognisable field").
+mentioned in the Qur'an" carried the item AYDINA from 19:64, "ma bayna
+aydina". That is an idiom for "what is before us", so the API gloss
+"(is) before us" was correct and the item did not belong in the
+category. Nothing caught it because the pre-enrich gates judged the
+model's gloss, enrich then overwrote the gloss, and no gate re-checked
+the FINAL items against the theme.
 
 The fix: post_enrich_theme_check(), run after enrich and before
-acceptance. Keyword 4/4 on the final glosses passes outright; anything
-else goes to the grader on the final glosses; a grader skip fails
+acceptance. The grader always judges the final gloss with its verse
+(keyword matches are no shortcut, issue #299); a grader skip fails
 CLOSED (nothing stands behind this check, so an unverifiable category
-must fail rather than publish).
+must fail rather than publish). The idiom guard and the grader prompt
+are covered in test_generator_content_checks.py.
 
 Offline: no API keys, no network. The grader is stubbed via
 monkeypatching generate_daily_puzzle.self_grade_category.
@@ -72,8 +70,7 @@ def paradise(mismatch=False):
 def run(cat, stub):
     """Run post_enrich_theme_check with a stubbed grader.
 
-    stub: (verdict, bad, reason) the fake grader returns, or None to
-    assert the grader is never called. Returns ("ok", value) or
+    stub: (verdict, bad, reason) the fake grader returns. Returns ("ok", value) or
     ("err", message). The real grader is always restored.
     """
     real = gen.self_grade_category
@@ -81,8 +78,6 @@ def run(cat, stub):
 
     def fake(c, m):
         calls.append(1)
-        if stub is None:
-            raise AssertionError("grader should not have been called")
         verdict, bad, reason = stub
         return verdict, bad, reason, "stub-raw"
 
@@ -97,10 +92,10 @@ def run(cat, stub):
 
 
 def main():
-    # 1. Fast path: keyword 4/4 on final glosses passes, grader untouched.
-    status, res = run(paradise(), None)
-    test("fast path: keyword 4/4 passes without grader",
-         status == "ok" and res[0] == (True, []) and res[1] == 0, str(res))
+    # 1. Keyword 4/4 is no shortcut: the grader still judges the verses.
+    status, res = run(paradise(), ("pass", [], ""))
+    test("keyword 4/4 still goes to the grader",
+         status == "ok" and res[0] == (True, []) and res[1] == 1, str(res))
 
     # 2. The aidina shape: no-field theme, grader says item 4 off-theme.
     status, res = run(yellow_aidina(), ("fail", [4], "before us is not a body part"))
