@@ -578,20 +578,30 @@ function updateDocks() {
     });
 }
 window.addEventListener('scroll', updateDocks, { passive: true });
-window.addEventListener('resize', () => {
+
+// The fit is measured when the chips dock. Anything that changes their width
+// later (a resize, the Arabic font arriving, a new text size) needs a new fit,
+// or the last chip ends up past the dock's edge (#280).
+function refitDocks() {
     document.querySelectorAll('.conn-solved-row.is-docked').forEach(fitDock);
     updateDocks();
-});
+}
+window.addEventListener('resize', refitDocks);
+if (document.fonts && document.fonts.addEventListener) {
+    document.fonts.addEventListener('loadingdone', refitDocks);
+}
 
 // Long words: shrink the docked text just enough for all four to fit on one line
 function fitDock(row) {
     const dock = row.querySelector('.verse-dock');
     dock.style.removeProperty('--dock-fit');
     dock.classList.remove('is-tight');
+    dock.classList.add('is-measuring'); // chips at full width, so overflow shows
     for (let fit = 0.95; dock.scrollWidth > dock.clientWidth && fit > 0.6; fit -= 0.05) {
         dock.style.setProperty('--dock-fit', fit.toFixed(2));
     }
     dock.classList.toggle('is-tight', dock.scrollWidth > dock.clientWidth);
+    dock.classList.remove('is-measuring');
 }
 
 // Height of everything stuck above the category title: app header, plus the game tabs once they stick

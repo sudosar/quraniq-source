@@ -729,7 +729,8 @@ textarea {
 /* ============ CONNECTIONS GAME ============ */
 .connections-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    /* minmax(0, …): a long word wraps inside its tile instead of widening its column (#280) */
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 8px;
     margin-bottom: 16px;
 }
@@ -754,7 +755,8 @@ textarea {
     user-select: none;
     line-height: 1.2;
     word-break: break-word;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+    min-width: 0;
     overflow: hidden;
 }
 
@@ -875,6 +877,10 @@ textarea {
 }
 
 .conn-solved-category {
+    /* A flex item: without these a long unbroken word in the name pushed
+       the title out of both sides of the coloured box (#280) */
+    min-width: 0;
+    overflow-wrap: anywhere;
     font-weight: 700;
     font-size: 1rem;
     margin-bottom: 4px;
@@ -886,6 +892,8 @@ textarea {
 .conn-solved-items {
     font-size: 0.9rem;
     font-weight: 500;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }
 
 .conn-solved-items-ar {
@@ -969,9 +977,11 @@ textarea {
     box-shadow: none;
 }
 
-/* The button fills the dock's height for the finger; the text inside is the visible chip */
+/* The button fills the dock's height for the finger; the text inside is the visible chip.
+   May shrink (down to the 44px target) so a stale fit can never push the last
+   chip past the dock's edge; fitDock normally leaves nothing to shrink (#280). */
 .dock-chip {
-    flex: 0 0 auto;
+    flex: 0 1 auto;
     min-width: 44px;
     height: 100%;
     padding: 0 3px;
@@ -998,6 +1008,16 @@ textarea {
     font-size: calc(1.1rem * var(--dock-fit, 1));
     font-weight: 700;
     white-space: nowrap;
+    max-width: 100%;
+    /* Cut sideways only, so vowel marks above and below are never clipped */
+    overflow-x: clip;
+    overflow-y: visible;
+    text-overflow: ellipsis;
+}
+
+/* fitDock measures the chips at their full width */
+.verse-dock.is-measuring .dock-chip {
+    flex-shrink: 0;
 }
 
 /* Whole phrases instead of words: equal shares, cut with an ellipsis */
@@ -1009,8 +1029,6 @@ textarea {
 .verse-dock.is-tight .dock-chip-text {
     flex: 1;
     min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 
 .dock-chip.active .dock-chip-text {
@@ -1059,6 +1077,7 @@ textarea {
 }
 
 .conn-expand-icon {
+    flex-shrink: 0;
     font-size: 0.65rem;
     opacity: 0.7;
     transition: transform 0.3s ease;
@@ -1131,6 +1150,8 @@ textarea {
     transition: all 0.2s ease;
     font-weight: 500;
     color: inherit;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }
 
 .verse-pill:hover {

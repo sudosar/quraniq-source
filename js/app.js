@@ -170,6 +170,8 @@ function applyFontSize(sizeIndex) {
     });
     // Harf boxes and keys scale with text size; re-fit them to the screen
     if (typeof scheduleHarfFit === 'function') scheduleHarfFit();
+    // Connections' docked word chips are fitted to the text size too
+    if (typeof refitDocks === 'function') refitDocks();
 }
 
 // ==================== THEME ====================
