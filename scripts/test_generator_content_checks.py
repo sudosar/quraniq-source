@@ -131,13 +131,20 @@ test("prompt states the no-name rule", "NO clue may name the character" in promp
 test("prompt states the Quran-only rule", "Use ONLY facts stated in the Quran itself" in prompts[0])
 
 print("\n#234: false surah claims")
+# The archive no longer holds the Uzair puzzle, so rebuild what matters here.
+UZAIR_GOOD = ("I am named only once in the Qur'an, in Surah At-Tawbah 9:30, where Allah "
+              "rejects the claim of those who called me His son.")
 uzair = archived("2026-10-25", "deduction")
-test("corrected archive clue passes both checks", violations(uzair) == [], str(violations(uzair)))
+test("replacement archive puzzle passes both checks", violations(uzair) == [], str(violations(uzair)))
+uzair["categories"]["identity"].update(
+    options=["Uzair", "Prophet Idris", "Luqman", "Talut", "Haman"], answer="Uzair")
+uzair["clues"][5] = UZAIR_GOOD
+test("corrected Uzair clue passes both checks", violations(uzair) == [], str(violations(uzair)))
 uzair["clues"][5] = UZAIR_BAD
 found = violations(uzair)
 test("original Uzair clue rejected for the surah claim",
      any("false Quran claim" in v and "(43)" in v for v in found), str(found))
-uzair["clues"][5] = archived("2026-10-25", "deduction")["clues"][5]
+uzair["clues"][5] = UZAIR_GOOD
 uzair["intro"] = "One voice, mentioned in Surah Az-Zukhruf, rises from a troubled people."
 test("the same false claim in the intro rejected",
      any(v.startswith("Intro makes a false Quran claim") for v in violations(uzair)))
