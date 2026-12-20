@@ -152,65 +152,65 @@
     "verse": "115:1"
   },
   "deduction": {
-    "title": "The Complaint Heard Above the Noise",
-    "intro": "You hear a voice rising from a society where oppression has become routine. No display of power answers the grievance; instead, a direct appeal reaches Allah, and the response strikes at the heart of worship itself. Who made that complaint, what question followed, and what truth was affirmed?",
+    "title": "Favored, Freed and Tested",
+    "intro": "You meet a multitude leaving oppression behind. Favor follows favor along the way, with shade, food and water all provided. Then comes a command that calls for courage, and the reply changes the journey ahead. Who are these travelers, what was asked of them, and what came of their answer?",
     "clues": [
-      "I became troubled by the oppression of the people around me.",
-      "I voiced that grievance directly to Allah in a personal complaint.",
-      "Allah heard the complaint and answered with a challenge about my own belief.",
-      "The answer asked how I could fail to believe in Allah, who is One and Supreme.",
-      "I then asked why Allah should favor a people who were disbelieving.",
-      "I am named only once in the Qur'an, in Surah At-Tawbah 9:30, where Allah rejects the claim of those who called me His son."
+      "We were oppressed in the land, and Allah willed to show us favor.",
+      "Our sons were slaughtered and our women were kept alive, a great trial from our Lord.",
+      "Allah took a covenant from us and raised twelve leaders from among us.",
+      "Clouds were made to shade us, and manna and quails were sent down to us.",
+      "When we asked for water, our prophet struck a rock with his staff, and twelve springs gushed out so that each tribe knew its drinking place.",
+      "The sea was parted for us and Pharaoh's people drowned as we looked on, yet when Musa told us to enter the Holy Land we told him to go and fight with his Lord while we sat where we were."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Uzair",
-          "The companion who sailed on the great flood",
-          "The servant who walked upon water",
-          "The sleeper protected within a cave",
-          "The servant who brought stones to a river"
+          "The People of 'Ad",
+          "The People of Madyan",
+          "The People of Saba",
+          "The Children of Israel",
+          "The People of Thamud"
         ],
-        "answer": "Uzair"
+        "answer": "The Children of Israel"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Complaining to Allah about the oppression of the people",
-          "Walking upon water during a storm",
-          "Carrying stones to a river that lacked water",
-          "Sailing through a great flood aboard the Ark",
-          "Receiving the key to an immense treasure"
+          "Refusing to enter the Holy Land because of the mighty people in it",
+          "Facing a furious wind for seven nights and eight days",
+          "Hamstringing the she-camel sent as a sign",
+          "Turning away from gratitude until the flood of the dam was sent",
+          "Giving short measure and weight in trade"
         ],
-        "answer": "Complaining to Allah about the oppression of the people"
+        "answer": "Refusing to enter the Holy Land because of the mighty people in it"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A direct complaint addressed to Allah",
-          "A staff that became a serpent",
-          "A furnace made cool and peaceful",
-          "An ark floating over floodwaters",
-          "A fish swallowing a servant"
+          "Two gardens, one on the right and one on the left",
+          "An ark built under Allah's watch",
+          "Lofty pillars unlike any created in the land",
+          "Manna and quails sent down as food",
+          "Homes carved out of the mountains"
         ],
-        "answer": "A direct complaint addressed to Allah"
+        "answer": "Manna and quails sent down as food"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Allah heard the complaint and affirmed divine Oneness and Supreme Lordship",
-          "Walking safely on water during a storm",
-          "Crossing a great flood safely aboard the Ark",
-          "Regaining sight within a palace of arrogance",
-          "Receiving dominion stretching from the East to the West"
+          "Being left like the hollow trunks of fallen palm trees",
+          "Wandering the earth for forty years",
+          "Receiving gardens of bitter fruit in place of their own",
+          "Drowning in a great flood after rejecting Nuh",
+          "Remaining in a cave for three hundred years and nine more"
         ],
-        "answer": "Allah heard the complaint and affirmed divine Oneness and Supreme Lordship"
+        "answer": "Wandering the earth for forty years"
       }
     },
-    "verseRef": "43:7",
-    "arabic": "وَمَا يَأْتِيهِم مِّن نَّبِىٍّ إِلَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
-    "verse": "But there would not come to them a prophet except that they used to ridicule him. (43:7)"
+    "verseRef": "5:26",
+    "arabic": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةًۭ ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَـٰسِقِينَ",
+    "verse": "[Allāh] said, \"Then indeed, it is forbidden to them for forty years [in which] they will wander throughout the land. So do not grieve over the defiantly disobedient people.\" (5:26)"
   },
   "scramble": {
     "verseRef": "54:55",
