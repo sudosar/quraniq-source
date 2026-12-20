@@ -40,6 +40,8 @@ function showToast(msg, duration = 1800) {
     const t = document.createElement('div');
     t.className = 'toast';
     t.textContent = msg;
+    // Fade in, then fade out just before removal (longer messages used to fade early)
+    t.style.animationDelay = `0s, ${Math.max(0, duration - 300)}ms`;
     document.body.appendChild(t);
     setTimeout(() => t.remove(), duration);
 }
@@ -186,7 +188,8 @@ function closeModal(modalId) {
 function trapFocus(e) {
     if (e.key !== 'Tab') return;
     const modal = e.currentTarget;
-    const focusable = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+    const focusable = [...modal.querySelectorAll('button:not([tabindex="-1"]), [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+        .filter(el => el.getClientRects().length > 0); // skip buttons hidden in this state
     if (focusable.length === 0) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];

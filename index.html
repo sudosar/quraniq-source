@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261219-conn-dock">
+    <link rel="stylesheet" href="style.css?v=20261220-results">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20261218-levels">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -340,34 +340,52 @@
 
         <!-- ==================== RESULT MODAL ==================== -->
         <div id="result-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="result-title">
-            <div class="modal-content">
-                <button class="modal-close" id="result-close" aria-label="Close">&times;</button>
-                <div id="result-icon" class="result-icon" aria-hidden="true"></div>
-                <h2 id="result-title"></h2>
-                <div id="result-verse" class="result-verse"></div>
-                <div id="result-audio" class="result-audio-row" style="display:none;">
-                    <button id="result-autoplay-btn" class="result-autoplay-btn"
-                        aria-label="Toggle auto-play recitation"></button>
-                </div>
-                <div id="result-grid" class="result-grid"></div>
-                <div id="result-stars" class="result-stars"></div>
-                <div id="result-stats" class="result-stats"></div>
-                <div class="result-actions">
-                    <button id="share-btn" class="btn btn-primary btn-share">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" aria-hidden="true">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
-                            <polyline points="16 6 12 2 8 6" />
-                            <line x1="12" y1="2" x2="12" y2="15" />
+            <div class="modal-content result-sheet" id="result-sheet">
+                <div class="result-hero">
+                    <div class="result-grabber" id="result-grabber" aria-hidden="true"></div>
+                    <button class="modal-close" id="result-close" aria-label="Close results">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.75" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6L18 18M18 6L6 18" />
                         </svg>
-                        Share Result
                     </button>
-                    <button id="copy-btn" class="btn btn-secondary">Copy to Clipboard</button>
+                    <div id="result-icon" class="result-icon" aria-hidden="true"></div>
+                    <h2 id="result-title"></h2>
+                    <div id="result-stars" class="result-stars"></div>
                 </div>
-                <div id="share-toast" class="share-toast hidden" role="status">Copied to clipboard!</div>
-                <div class="next-puzzle">
-                    <span>Next challenge in</span>
-                    <span id="countdown-timer" class="countdown" aria-label="Countdown to next challenge"></span>
+                <div class="result-body">
+                    <div class="result-scroll" id="result-scroll">
+                        <div id="result-verse" class="result-verse"></div>
+                        <div id="result-audio" class="result-audio-row" style="display:none;">
+                            <button id="result-autoplay-btn" class="result-autoplay-btn"
+                                aria-label="Toggle auto-play recitation"></button>
+                        </div>
+                        <div class="result-score">
+                            <div id="result-grid" class="result-grid"></div>
+                            <div id="result-stats" class="result-stats"></div>
+                        </div>
+                        <div class="next-puzzle">
+                            <span>Next challenge in</span>
+                            <span id="countdown-timer" class="countdown" aria-label="Countdown to next challenge"></span>
+                        </div>
+                    </div>
+                    <button class="result-more" id="result-more" tabindex="-1" aria-hidden="true">More ↓</button>
+                </div>
+                <div class="result-footer">
+                    <div id="share-toast" class="share-toast hidden" role="status">Copied to clipboard!</div>
+                    <button id="result-next-btn" class="btn btn-primary result-next-btn"></button>
+                    <div class="result-actions">
+                        <button id="share-btn" class="btn btn-secondary btn-share">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" aria-hidden="true">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+                                <polyline points="16 6 12 2 8 6" />
+                                <line x1="12" y1="2" x2="12" y2="15" />
+                            </svg>
+                            Share Result
+                        </button>
+                        <button id="copy-btn" class="btn btn-secondary">Copy to Clipboard</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -660,8 +678,8 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
 
     <script src="puzzles.js?v=20260210m"></script>
-    <script src="js/utils.js?v=20261219-nav-status"></script>
-    <script src="js/connections.js?v=20261219-conn-swipe"></script>
+    <script src="js/utils.js?v=20261220-results"></script>
+    <script src="js/connections.js?v=20261220-results"></script>
     <script src="js/harf.js?v=20261214-harf-ux"></script>
     <script src="js/deduction.js?v=20261202-stale-state"></script>
     <script src="js/scramble.js?v=20261202-stale-state"></script>
@@ -673,7 +691,7 @@
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=20261218-levels"></script>
     <script src="js/leaderboard-ui.js?v=20261218-levels"></script>
-    <script src="js/app.js?v=20261219-nav-status"></script>
+    <script src="js/app.js?v=20261220-results"></script>
     <script>
         // Register Service Worker for PWA
         if ('serviceWorker' in navigator) {

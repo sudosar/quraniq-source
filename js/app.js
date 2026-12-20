@@ -490,30 +490,24 @@ function initModals() {
     document.getElementById('help-close').addEventListener('click', () => closeModal('help-modal'));
     document.getElementById('leaderboard-btn')?.addEventListener('click', () => { if (typeof openLeaderboard === 'function') openLeaderboard(); });
     document.getElementById('lb-close')?.addEventListener('click', () => closeModal('leaderboard-modal'));
-    document.getElementById('result-close').addEventListener('click', () => {
-        closeModal('result-modal');
-        // Expand all solved rows when closing connections result
-        if (app.currentMode === 'connections' && typeof expandAllConnRows === 'function') {
-            setTimeout(() => expandAllConnRows(), 300);
-        }
-    });
+    initResultSheet();
 
     // Close modals on overlay click
     document.querySelectorAll('.modal').forEach(m => {
         m.addEventListener('click', e => {
-            if (e.target === m) {
-                closeModal(m.id);
-                if (m.id === 'result-modal' && app.currentMode === 'connections' && typeof expandAllConnRows === 'function') {
-                    setTimeout(() => expandAllConnRows(), 300);
-                }
-            }
+            if (e.target !== m) return;
+            if (m.id === 'result-modal') dismissResultSheet();
+            else closeModal(m.id);
         });
     });
 
     // Close modals on Escape
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
-            document.querySelectorAll('.modal:not(.hidden)').forEach(m => closeModal(m.id));
+            document.querySelectorAll('.modal:not(.hidden)').forEach(m => {
+                if (m.id === 'result-modal') dismissResultSheet();
+                else closeModal(m.id);
+            });
         }
     });
 
@@ -805,12 +799,12 @@ function showResultModal({ icon, title, verse, arabic, translation, emojiGrid, s
             : null;
         // Build the verse card as a clickable link
         const titleHtml = surahTitle
-            ? `<div class="result-verse-title">${surahTitle}</div>`
+            ? `<div class="result-verse-title">${quranUrl ? '<span aria-hidden="true">📖</span> ' : ''}${surahTitle}</div>`
             : '';
         const arabicHtml = arabic ? `<span class="result-verse-arabic">${arabic}</span>` : '';
         const transHtml = translationHtml ? `<span class="translation">— ${translationHtml}</span>` : '';
         if (quranUrl) {
-            verseEl.innerHTML = `<a href="${quranUrl}" target="_blank" rel="noopener noreferrer" class="result-verse-link" title="Read on Sabaq.net"><span class="context-icon">📖</span> ${titleHtml}${arabicHtml}${transHtml}</a>`;
+            verseEl.innerHTML = `<a href="${quranUrl}" target="_blank" rel="noopener noreferrer" class="result-verse-link" title="Read on Sabaq.net">${titleHtml}${arabicHtml}${transHtml}</a>`;
         } else {
             verseEl.innerHTML = `${titleHtml}${arabicHtml}${transHtml}`;
         }
@@ -964,13 +958,167 @@ function showResultModal({ icon, title, verse, arabic, translation, emojiGrid, s
 
         // Autoplay if not muted
         if (!isMuted) {
-            setTimeout(() => playQuranAudio(audioRef), 600);
+            setTimeout(() => {
+                // Closed already: don't start reciting over the next game
+                if (isResultSheetOpen()) playQuranAudio(audioRef);
+            }, 600);
         }
     } else {
         audioContainer.style.display = 'none';
     }
 
+    openResultSheet(app.currentMode);
+}
+
+// ==================== RESULT SHEET ====================
+// Shared by every game: opening, the "Next game" button and the ways to close it.
+const resultSheet = { mode: null, closeTimer: 0 };
+const RESULT_CLOSE_MS = 220; // matches the .closing transition in style.css
+
+function isResultSheetOpen() {
+    const modal = document.getElementById('result-modal');
+    return !modal.classList.contains('hidden') && !modal.classList.contains('closing');
+}
+
+/** The first of today's games still to play, counting on from this one. */
+function nextUnplayedGame(mode) {
+    const games = Object.keys(DAILY_GAMES);
+    const from = games.indexOf(mode) + 1; // Juz is not a daily game: start at the first
+    return [...games.slice(from), ...games.slice(0, from)]
+        .find(g => g !== mode && !isGameDone(g, app.dayNumber)) || null;
+}
+
+function openResultSheet(mode) {
+    clearTimeout(resultSheet.closeTimer);
+    resultSheet.mode = mode;
+    const modal = document.getElementById('result-modal');
+    modal.classList.remove('closing', 'dragging');
+    resetResultDrag();
+
+    const next = nextUnplayedGame(mode);
+    const nextBtn = document.getElementById('result-next-btn');
+    nextBtn.dataset.next = next || '';
+    nextBtn.textContent = next ? `Next game: ${DAILY_GAMES[next].name} →` : 'Done ✓';
+
     openModal('result-modal');
+    document.getElementById('result-scroll').scrollTop = 0;
+    updateResultMore();
+}
+
+/** Close the sheet and stay on the game. The result stays behind "View Results & Share". */
+function dismissResultSheet() {
+    if (!isResultSheetOpen()) return;
+    const modal = document.getElementById('result-modal');
+    const mode = resultSheet.mode;
+    modal.classList.remove('dragging');
+    modal.classList.add('closing');
+    if (typeof stopQuranAudio === 'function') stopQuranAudio();
+
+    resultSheet.closeTimer = setTimeout(() => {
+        modal.classList.remove('closing');
+        resetResultDrag();
+        // Another dialog may have replaced the sheet meanwhile
+        if (modal.classList.contains('hidden')) return;
+        closeModal('result-modal');
+        // Closing a Connections result opens its verses for review
+        if (mode === 'connections' && app.currentMode === 'connections') expandAllConnRows();
+        showToast('Result saved. Tap “View Results” to see it again', 2600);
+    }, RESULT_CLOSE_MS);
+}
+
+function goToNextGame() {
+    const next = document.getElementById('result-next-btn').dataset.next;
+    if (!next) {
+        dismissResultSheet();
+        return;
+    }
+    if (!isResultSheetOpen()) return;
+    closeModal('result-modal');
+    document.getElementById(`tab-${next}`).focus({ preventScroll: true });
+    switchMode(next);
+    window.scrollTo(0, 0);
+}
+
+/** Fade and "More" button while part of the result is below the fold. */
+function updateResultMore() {
+    const scroller = document.getElementById('result-scroll');
+    const left = scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop;
+    scroller.parentNode.classList.toggle('has-more', left > 12);
+}
+
+function resetResultDrag() {
+    document.getElementById('result-modal').style.removeProperty('--drag');
+}
+
+function initResultSheet() {
+    const modal = document.getElementById('result-modal');
+    const sheet = document.getElementById('result-sheet');
+    const scroller = document.getElementById('result-scroll');
+
+    document.getElementById('result-close').addEventListener('click', dismissResultSheet);
+    document.getElementById('result-grabber').addEventListener('click', dismissResultSheet);
+    document.getElementById('result-next-btn').addEventListener('click', goToNextGame);
+
+    document.getElementById('result-more').addEventListener('click', () => {
+        scroller.scrollBy({ top: scroller.clientHeight * 0.8, behavior: 'smooth' });
+    });
+    scroller.addEventListener('scroll', updateResultMore, { passive: true });
+    if ('ResizeObserver' in window) {
+        const watcher = new ResizeObserver(updateResultMore);
+        [scroller, ...scroller.children].forEach(el => watcher.observe(el));
+    }
+
+    // Swipe down to close. Inside the scrolling part this only starts from its
+    // top, so scrolling back up through a long result never closes it.
+    let start = null;
+    let last = null;
+    let velocity = 0; // px per ms, downwards
+
+    sheet.addEventListener('touchstart', e => {
+        start = null;
+        if (e.touches.length !== 1 || !isResultSheetOpen()) return;
+        const t = e.touches[0];
+        const inScroller = scroller.contains(e.target);
+        start = { x: t.clientX, y: t.clientY, inScroller, atTop: scroller.scrollTop <= 0, dragging: false };
+        last = { y: t.clientY, time: e.timeStamp };
+        velocity = 0;
+    }, { passive: true });
+
+    sheet.addEventListener('touchmove', e => {
+        if (!start) return;
+        const t = e.touches[0];
+        const dy = t.clientY - start.y;
+        const dx = t.clientX - start.x;
+        if (!start.dragging) {
+            if (dy === 0 && dx === 0) return;
+            const swipingDown = dy > 0 && dy > Math.abs(dx);
+            if (e.touches.length !== 1 || !swipingDown || !e.cancelable || (start.inScroller && !start.atTop)) {
+                start = null; // a scroll, pinch or sideways move
+                return;
+            }
+            start.dragging = true;
+            modal.classList.add('dragging');
+        }
+        e.preventDefault();
+        const dt = e.timeStamp - last.time;
+        if (dt > 0) velocity = (t.clientY - last.y) / dt;
+        last = { y: t.clientY, time: e.timeStamp };
+        modal.style.setProperty('--drag', `${Math.max(0, dy)}px`);
+    }, { passive: false });
+
+    const endDrag = e => {
+        if (!start) return;
+        const { dragging, y } = start;
+        start = null;
+        if (!dragging) return;
+        modal.classList.remove('dragging');
+        const dy = last.y - y;
+        const flick = velocity > 0.5 && dy > 40 && e.timeStamp - last.time < 100;
+        if (e.type === 'touchend' && (dy > 110 || flick)) dismissResultSheet();
+        else resetResultDrag(); // not far enough: spring back
+    };
+    sheet.addEventListener('touchend', endDrag);
+    sheet.addEventListener('touchcancel', endDrag);
 }
 
 // ==================== VIEW RESULTS BUTTON ====================
