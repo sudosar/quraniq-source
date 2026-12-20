@@ -36,6 +36,8 @@ import requests
 from datetime import datetime, timedelta
 from tashaphyne.stemming import ArabicLightStemmer
 
+from deduction_checks import answer_leaks, surah_claim_issues
+
 _stemmer = ArabicLightStemmer()
 
 # ── Arabic text helpers ────────────────────────────────────────────
@@ -1253,6 +1255,9 @@ RULES:
    and categories named that way will be rejected.
    FORBIDDEN themes (used recently - do NOT reuse): {avoided_themes}
 3. CRITICAL: Every word must actually appear in its cited verse. No guessing.
+   The verse must also use the word in the sense your theme needs. The player
+   is shown the word's meaning IN THAT VERSE: بَيْنَ أَيْدِينَا means "before us",
+   so it does not fit a body-parts theme.
 4. CHOOSE YOUR 4 REFS FROM THESE AVAILABLE PASSAGES (already filtered to exclude
    everything on cooldown — verses outside this list will be rejected):
    {allowed_ranges}
@@ -2171,7 +2176,12 @@ def _build_grade_prompt(cat):
     English gloss is the primary signal for semantic fit; the Arabic word
     and verse ref are dropped because the grader judges theme coherence,
     not verse alignment (which enrich_single_category already verifies).
+
+    Once the verses have been fetched, the final check needs more than
+    that: see _build_final_grade_prompt.
     """
+    if any((it.get("verseEn") or "").strip() for it in cat.get("items", [])):
+        return _build_final_grade_prompt(cat)
     theme = cat.get("nameEn", "")
     glosses = []
     for it in cat.get("items", []):
@@ -2183,6 +2193,40 @@ def _build_grade_prompt(cat):
     return (
         f'Theme: "{theme}"\n'
         f"Items:\n{body}\n\n"
+        "Does EVERY item fit the theme? Reply JSON only:\n"
+        '{"bad":[<1-based indices of items that do NOT fit>],"why":"<6 words max>"}'
+    )
+
+
+def _build_final_grade_prompt(cat):
+    """Grader prompt for enriched items: gloss AND verse translation.
+
+    Issues #299 and #260: a word can fit the theme in the dictionary while
+    the meaning shown to the player, or its use in the cited verse, does
+    not. The leniency lines matter as much as the strict ones: API glosses
+    carry particles and pronouns that must not count against an item.
+    """
+    lines = []
+    for i, it in enumerate(cat.get("items", []), 1):
+        en = (it.get("en") or "").strip()
+        ar = (it.get("ar") or "").strip()
+        verse = " ".join((it.get("verseEn") or "").split())
+        lines.append(f"{i}. Meaning shown: {en} ({ar})\n   Verse: {verse or '(unavailable)'}")
+    body = "\n".join(lines)
+    return (
+        f'Theme: "{cat.get("nameEn", "")}"\n'
+        f"Items:\n{body}\n\n"
+        "The player sees the meaning shown and the verse. Judge each item by those, "
+        "not by what the Arabic word can mean elsewhere.\n"
+        "An item does NOT fit if:\n"
+        "- the meaning shown is not itself an example of the theme "
+        '(a word shown as "smoke" is not a metal, even if it can also mean copper); or\n'
+        "- the theme is literal but the verse uses the word as an idiom or metaphor "
+        '("between our hands" meaning "before us" is not a body part).\n'
+        "An item DOES fit if the meaning shown is a fair example of the theme. Ignore "
+        'extra words such as "and", "(of)", "the" or "their", and do not reject for '
+        "singular/plural, word form, or because a better example exists. If the theme "
+        "is itself about idioms, descriptions or figurative names, figurative use fits.\n\n"
         "Does EVERY item fit the theme? Reply JSON only:\n"
         '{"bad":[<1-based indices of items that do NOT fit>],"why":"<6 words max>"}'
     )
@@ -2681,11 +2725,16 @@ def build_deduction_prompt(history, today, previous_violations=None):
 
     violation_block = ""
     if previous_violations:
+        # Wording problems are fixed by rewriting, not by a new character.
+        if all(v.startswith(("Clue ", "Intro ")) for v in previous_violations):
+            advice = "You may keep the same character, but rewrite the text so that none of these problems remain."
+        else:
+            advice = "Choose a completely different story/character."
         violation_block = f"""
 
 CRITICAL - PREVIOUS ATTEMPT FAILED:
 {chr(10).join('  ✗ ' + v for v in previous_violations)}
-Choose a completely different story/character."""
+{advice}"""
 
     return f"""You are an expert Islamic scholar creating a daily "Who Am I?" puzzle for QuranIQ.
 
@@ -2705,10 +2754,18 @@ RULES:
    - Example: "I was thrown into a fire, but Allah made it cool and peaceful for me" (not "He was thrown...")
    - For groups, use "We" instead of "I"
    - Clues MAY reveal gender gradually (since the player is actively solving), but the intro and title MUST NOT
+   - NO clue may name the character or group, in any spelling or language, or say "I am <name>" / "We are <name>"
+   - Clue 6 must be the MOST SPECIFIC clue WITHOUT naming the answer: give the one Quranic detail that fits nobody else
+   - BAD clue 6: "I am Haman, the one commanded to build a tower so Pharaoh could climb to the heavens."
+   - GOOD clue 6: "Pharaoh commanded me to bake clay and build a tower so that he might look at the God of Musa."
 4. Create exactly 4 categories for the player to guess, each with exactly 5 options and 1 correct answer
 5. The 4 categories should cover: the identity (who am I?), the trial/event, a key element (place/object), and the outcome
 6. Include a relevant Quranic verse reference in surah:ayah format
-7. All clues and answers must be Quranically accurate
+7. Use ONLY facts stated in the Quran itself, in the intro, the clues and the correct options
+   - Do NOT use biblical, apocryphal, historical or traditional (tafsir/hadith) material as if the Quran said it
+   - If a figure has too little Quranic material for 6 such clues, choose a different figure
+   - Say "named in Surah X" or "mentioned in Surah X" ONLY if the name really occurs in that surah's text. This is checked against the Quran text
+   - A name known only from tradition (e.g. Bilqis) may appear as an identity option, but no clue may say the Quran gives that name
 8. Vary the character types - don't always use prophets. Include rulers, righteous people, groups, and other Quranic figures
 9. **CRITICAL** All 4 INCORRECT options (distractors) in each category MUST be DEFINITELY FALSE for the chosen character/figure.
    - Do NOT use facts that are actually true about the character as distractors.
@@ -2727,7 +2784,7 @@ OUTPUT FORMAT: Return a valid JSON object:
 {{
   "title": "The Mystery Title",
   "intro": "An engaging intro paragraph (in second person, setting the scene)...",
-  "clues": ["I ... (vaguest, first person)", "I ...", "I ...", "I ...", "I ...", "I ... (most specific, first person)"],
+  "clues": ["I ... (vaguest, first person)", "I ...", "I ...", "I ...", "I ...", "I ... (most specific, first person, WITHOUT the name)"],
   "categories": {{
     "identity": {{ "label": "Who Am I?", "options": ["opt1", "opt2", "opt3", "opt4", "opt5"], "answer": "correct" }},
     "trial": {{ "label": "Trial/Event", "options": ["opt1", "opt2", "opt3", "opt4", "opt5"], "answer": "correct" }},
@@ -2745,7 +2802,8 @@ IMPORTANT:
 - Clues must go from vague to specific (early clues should be solvable by scholars, later clues by beginners)
 - Each category must have exactly 5 plausible options
 - The correct answer must be among the 5 options
-- All facts must be Quranically accurate"""
+- No clue may contain the answer's name
+- All facts must be stated in the Quran"""
 
 
 def validate_deduction(puzzle, history):
@@ -2827,6 +2885,21 @@ def validate_deduction(puzzle, history):
     characters_history = history["deduction"].get("characters", set())
     if character_answer in characters_history:
         cooldown_violations.append(f"Character '{character_answer}' reused (cooldown)")
+
+    # Text checks. These go in cooldown_violations, not errors, because
+    # only that list is fed back into the retry prompt.
+    for number, name in answer_leaks(clues, character_answer):
+        cooldown_violations.append(
+            f"Clue {number} names the answer ('{name}'). Describe the character without the name.")
+    _, verses = _load_verse_corpus()
+    texts = [("Intro", puzzle.get("intro", ""))]
+    texts += [(f"Clue {i}", clue) for i, clue in enumerate(clues, 1)]
+    for where, text in texts:
+        problems, unverified = surah_claim_issues(text, character_answer, verses, _SURAH_NAMES)
+        for problem in problems:
+            cooldown_violations.append(f"{where} makes a false Quran claim: {problem}.")
+        for claim in unverified:
+            warnings.append(f"{where}: mention in {claim} could not be checked by name")
 
     # Check verse ref against game-specific AND global cooldown
     if verse_ref:
@@ -3917,19 +3990,22 @@ def repair_category_refs(cat, history, accumulated_cats):
 
 
 # ── Post-enrich theme check (Nov 2026, issue #260) ──────────────────
-# The 1 Nov 2026 yellow category shipped AYDINA glossed "(is) before
-# us" (19:64): the Arabic word is "our hands" and belongs in a
-# body-parts category, but the Quran API word-by-word rendering is the
-# contextual phrase translation, which does not read as a body part.
-# Nothing caught it: the pre-enrich gates judged the model's gloss,
-# enrich then overwrote it, and no gate re-checked the FINAL glosses
-# against the theme. (For yellow the pre-enrich self-grade gate had
-# skipped entirely: the theme names no recognisable keyword field.)
+# The 1 Nov 2026 yellow category ("Body parts mentioned in the Qur'an")
+# used AYDINA from 19:64, "ma bayna aydina". Literally "what is between
+# our hands", it is an idiom for "what is before us". The API gloss
+# "(is) before us" was therefore CORRECT; the fault was placing the item
+# in a body-parts category. Making the gloss read "(our hands)" hides the
+# problem instead of fixing it. Issue #299 is the same fault: 55:35
+# "nuhas" shown as "smoke" in a metals category.
 #
-# This check is the last gate before acceptance, judging the FINAL
-# glosses only:
-#   - keyword 4/4 on a recognised field -> pass, no model call;
-#   - otherwise the grader arbitrates on the final glosses;
+# Nothing caught it: the pre-enrich gates judged the model's gloss,
+# enrich then overwrote it, and no gate re-checked the FINAL item.
+#
+# This check is the last gate before acceptance. It judges the final
+# gloss together with the verse translation:
+#   - a known idiom in a body-parts category -> reject, no model call;
+#   - otherwise the grader arbitrates. Matching keywords are no shortcut:
+#     they cannot see how the verse uses the word;
 #   - grader fail with indices -> reject, with violations in the same
 #     feedback shape as the pre-enrich grade (so the retry prompt can
 #     steer the next attempt away from the off-theme wording);
@@ -3940,17 +4016,67 @@ def repair_category_refs(cat, history, accumulated_cats):
 # previous_violations and retries, exactly like other violations.
 
 
+_BODY_THEME = re.compile(
+    r"\bbody[- ]parts?\b|\bparts? of (?:the |a )?(?:human )?body\b|\bhuman body\b"
+    r"|\bbodily\b|\blimbs?\b|\borgans?\b|\banatom|\bhands\b", re.I)
+_FIGURATIVE_THEME = re.compile(r"idiom|expression|phrase|metaphor|figurative|symbol", re.I)
+
+
+def _is_body_idiom(word, verse):
+    """True if every use of a hand word in the verse is a set idiom.
+
+    Covers "bayna yaday/aydi X" (before X), "ma malakat aymanukum" (those
+    you possess) and "suqita fi aydihim" (they felt regret).
+    """
+    def fold(text):
+        return normalize_arabic(text).replace("\u0649", "\u064a")
+
+    def bare(token):
+        return re.sub(r"^[وفبل](?=ا?يد|ايم)", "", token)
+
+    target = bare(fold(word))
+    if not re.match(r"ايدي|يد|ايمان", target):
+        return False
+    tokens = fold(verse).split(" ")
+    uses = [i for i, token in enumerate(tokens) if bare(token) == target]
+
+    def idiomatic(i):
+        before = tokens[i - 1] if i else ""
+        if target.startswith("ايمان"):
+            return re.match(r"[وف]?ملكت", before) is not None
+        if before.endswith("بين"):
+            # 60:12 "between their hands and feet" keeps the body sense.
+            return not (i + 1 < len(tokens) and tokens[i + 1].startswith("وارجل"))
+        return i >= 2 and before == "في" and "سقط" in tokens[i - 2]
+
+    return bool(uses) and all(idiomatic(i) for i in uses)
+
+
+def body_idiom_violations(cat):
+    """Idiomatic hand words placed in a literal body-parts category (#260)."""
+    theme = cat.get("nameEn") or ""
+    if not _BODY_THEME.search(theme) or _FIGURATIVE_THEME.search(theme):
+        return []
+    return [
+        f"Semantic coherence: {theme}. Item {i} ('{it.get('ar')}', {it.get('ref')}) is part "
+        f"of an idiom in that verse, not a literal body part. Use a verse where the word "
+        f"has its literal meaning, or a different word."
+        for i, it in enumerate(cat.get("items") or [], 1)
+        if _is_body_idiom(it.get("ar") or "", it.get("verse") or "")
+    ]
+
+
 def post_enrich_theme_check(cat, model_config):
-    """Return (ok, violations) for the FINAL glosses of one category.
+    """Return (ok, violations) for the FINAL items of one category.
 
     ok=True means the category may be accepted. ok=False carries
     violations worded for the next attempt's prompt.
     """
     theme = cat.get("nameEn") or ""
     items = cat.get("items") or []
-    field_name, named, _other, _other_n = _resolve_theme_field(cat)
-    if field_name and named == 4:
-        return True, []
+    idioms = body_idiom_violations(cat)
+    if idioms:
+        return False, idioms
     verdict, bad, reason, _raw = self_grade_category(cat, model_config)
     if verdict == "pass":
         return True, []
