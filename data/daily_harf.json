@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "puzzle": {
-    "word": "أموال",
-    "display": "أَمْوَالًا",
-    "hint": "Wealth and possessions granted in abundance alongside children",
-    "verseRef": "17:6",
-    "arabicVerse": "ثُمَّ رَدَدْنَا لَكُمُ ٱلْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْنَـٰكُم بِأَمْوَٰلٍۢ وَبَنِينَ وَجَعَلْنَـٰكُمْ أَكْثَرَ نَفِيرًا",
-    "verse": "17:6 - Then We gave back to you a return victory over them. And We reinforced you with wealth and sons and made you more numerous in manpower."
+    "word": "وهاب",
+    "display": "وَهَّاب",
+    "hint": "A divine name describing the One who grants abundantly without measure",
+    "verseRef": "3:8",
+    "arabicVerse": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+    "verse": "3:8 - [Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."
   },
   "generated": true,
   "model": "auto (chain)"

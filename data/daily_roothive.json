@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "puzzle": {
     "center": "ن",
     "outer": [
-      "ء",
-      "ه",
-      "ش",
-      "ي",
+      "ع",
       "ا",
-      "م"
+      "ء",
+      "ي",
+      "م",
+      "ه"
     ],
     "root": {
-      "letters": "نشا",
-      "display": "ن ش ا",
-      "translit": "n-sh-ʾ",
-      "meaning": "The core idea is bringing something into being and letting it grow or rise. Its words describe how things are created and raised and lifted upward as they emerge.",
-      "occurrences": 28,
-      "lemmaCount": 7
+      "letters": "نعم",
+      "display": "ن ع م",
+      "translit": "n-ʿ-m",
+      "meaning": "The root points to goodness that is given and enjoyed, a blessing that brings comfort and ease. From this idea come words for favors, pleasant living, fine cattle, and praise for what is excellent.",
+      "occurrences": 140,
+      "lemmaCount": 9
     },
     "words": [
       {
@@ -76,21 +76,88 @@
         ]
       },
       {
-        "w": "شان",
+        "w": "عهن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "شَأْن",
-            "gloss": "matter",
+            "lemma": "عِهْن",
+            "gloss": "like wool",
             "type": "noun",
-            "root": "شأن",
+            "root": "عهن",
+            "count": 2,
+            "ref": "70:9",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "عين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَيْن",
+            "gloss": "eyes",
+            "type": "noun",
+            "root": "عين",
+            "count": 57,
+            "ref": "2:60",
+            "pos": 13,
+            "alt": [
+              "spring",
+              "springs"
+            ]
+          },
+          {
+            "lemma": "عِين",
+            "gloss": "large eyes",
+            "type": "noun",
+            "root": "عين",
             "count": 4,
-            "ref": "10:61",
+            "ref": "37:48",
             "pos": 4,
             "alt": [
-              "any situation"
+              "beautiful eyes",
+              "companions with beautiful eyes"
             ]
+          }
+        ]
+      },
+      {
+        "w": "منع",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَنَعَ",
+            "gloss": "prevents",
+            "type": "verb",
+            "root": "منع",
+            "count": 12,
+            "ref": "2:114",
+            "pos": 4,
+            "alt": [
+              "has been denied",
+              "prevented"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نعم",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نَعَم",
+            "gloss": "cattle",
+            "type": "noun",
+            "root": "نعم",
+            "count": 33,
+            "ref": "6:138",
+            "pos": 3
           }
         ]
       },
@@ -117,16 +184,36 @@
         "senses": [
           {
             "lemma": "هَيِّن",
-            "gloss": "easy for",
+            "gloss": "easy",
             "type": "noun",
             "root": "هون",
             "count": 3,
             "ref": "19:9",
             "pos": 7,
             "alt": [
-              "easy",
+              "easy for",
               "insignificant"
             ]
+          }
+        ]
+      },
+      {
+        "w": "اعان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَعانَ",
+            "gloss": "assist",
+            "type": "verb",
+            "root": "عون",
+            "count": 2,
+            "ref": "18:95",
+            "pos": 7,
+            "alt": [
+              "helped"
+            ],
+            "form": 4
           }
         ]
       },
@@ -183,20 +270,21 @@
         ]
       },
       {
-        "w": "انشا",
+        "w": "انعم",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "أَنشَأَ",
-            "gloss": "produced",
+            "lemma": "أَنْعَمَ",
+            "gloss": "favored",
             "type": "verb",
-            "root": "نشأ",
-            "count": 20,
-            "ref": "6:141",
-            "pos": 3,
+            "root": "نعم",
+            "count": 17,
+            "ref": "4:69",
+            "pos": 8,
             "alt": [
-              "produce"
+              "allah bestowed favor",
+              "has bestowed favor"
             ],
             "form": 4
           }
@@ -252,18 +340,41 @@
         ]
       },
       {
-        "w": "شنان",
+        "w": "معين",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "شَنَآن",
-            "gloss": "hatred",
+            "lemma": "مَعِين",
+            "gloss": "flowing spring",
             "type": "noun",
-            "root": "شنأ",
+            "root": "عين",
+            "count": 4,
+            "ref": "37:45",
+            "pos": 5,
+            "alt": [
+              "flowing stream",
+              "flowing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مناع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنّاع",
+            "gloss": "forbidder",
+            "type": "adjective",
+            "root": "منع",
             "count": 2,
-            "ref": "5:2",
-            "pos": 29
+            "ref": "50:25",
+            "pos": 1,
+            "alt": [
+              "preventer"
+            ]
           }
         ]
       },
@@ -283,22 +394,6 @@
             "alt": [
               "sleep"
             ]
-          }
-        ]
-      },
-      {
-        "w": "منشي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مُنشِئ",
-            "gloss": "producers",
-            "type": "active participle",
-            "root": "نشأ",
-            "count": 1,
-            "ref": "56:72",
-            "pos": 6
           }
         ]
       },
@@ -351,20 +446,53 @@
         ]
       },
       {
-        "w": "نشاه",
+        "w": "نعمه",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "نَشْأَة",
-            "gloss": "creation",
+            "lemma": "نِعْمَة",
+            "gloss": "favor",
             "type": "noun",
-            "root": "نشأ",
-            "count": 3,
-            "ref": "29:20",
-            "pos": 12,
+            "root": "نعم",
+            "count": 50,
+            "ref": "2:211",
+            "pos": 11,
             "alt": [
-              "bringing forth"
+              "favor of allah",
+              "favors"
+            ]
+          },
+          {
+            "lemma": "نَعْمَة",
+            "gloss": "pleasant things",
+            "type": "noun",
+            "root": "نعم",
+            "count": 2,
+            "ref": "44:27",
+            "pos": 1,
+            "alt": [
+              "ease"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نعيم",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَعِيم",
+            "gloss": "bliss",
+            "type": "noun",
+            "root": "نعم",
+            "count": 17,
+            "ref": "9:21",
+            "pos": 9,
+            "alt": [
+              "pleasure",
+              "delight"
             ]
           }
         ]
@@ -421,22 +549,6 @@
         ]
       },
       {
-        "w": "انشاء",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "إِنشاء",
-            "gloss": "creation",
-            "type": "verbal noun",
-            "root": "نشأ",
-            "count": 1,
-            "ref": "56:35",
-            "pos": 3
-          }
-        ]
-      },
-      {
         "w": "ايمان",
         "family": false,
         "points": 3,
@@ -485,45 +597,41 @@
         ]
       },
       {
-        "w": "ناشيه",
+        "w": "ناعمه",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "ناشِئَة",
-            "gloss": "rising",
+            "lemma": "ناعِمَة",
+            "gloss": "joyful",
             "type": "active participle",
-            "root": "نشأ",
+            "root": "نعم",
             "count": 1,
-            "ref": "73:6",
-            "pos": 2
+            "ref": "88:8",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "نعماء",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "نَعْماء",
+            "gloss": "favor",
+            "type": "noun",
+            "root": "نعم",
+            "count": 1,
+            "ref": "11:10",
+            "pos": 3
           }
         ]
       }
     ],
-    "otherFamily": [
-      {
-        "lemma": "يُنَشَّؤُا۟",
-        "gloss": "is brought up",
-        "type": "verb",
-        "root": "نشأ",
-        "count": 1,
-        "ref": "43:18",
-        "pos": 2,
-        "form": 2
-      },
-      {
-        "lemma": "مُنشَآت",
-        "gloss": "elevated",
-        "type": "passive participle",
-        "root": "نشأ",
-        "count": 1,
-        "ref": "55:24",
-        "pos": 3
-      }
-    ],
-    "maxScore": 62,
-    "featuredRoot": "نشأ"
+    "otherFamily": [],
+    "maxScore": 71,
+    "featuredRoot": "نعم"
   },
   "generated": true,
   "model": "auto (chain)"
