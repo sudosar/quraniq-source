@@ -25,6 +25,7 @@ Coverage strategy
 - Deduction: 1 verse ref/day, 60-day cooldown (limited character pool)
 - Combined: ~19 unique verses/day → full Quran coverage in ~1 year
 """
+import copy
 import json
 import os
 import sys
@@ -381,6 +382,12 @@ RAMADAN_START = datetime(2026, 2, 17)
 RAMADAN_END = datetime(2026, 3, 19)  # 30 days
 
 
+from verse_freshness import (  # noqa: E402  (scripts/ is on sys.path when run)
+    featured_refs_in_day, note_featured, is_fresh, freshness_key,
+    load_archive as load_featured_archive, archive_day as archive_featured_day,
+)
+
+
 # ── Utility: extract surah:ayah ref from various formats ──────────
 def extract_ref(text):
     """Extract a 'surah:ayah' ref from text like 'Surah Al-Baqarah (2:152)' or '2:152'."""
@@ -414,9 +421,14 @@ def load_history(exclude_date=None):
         "juz": {"juz_numbers": set(), "verses": set()},
         "roothive": {"roots": set()},
         "all_verses": set(),  # Global cross-game verse deduplication
+        # Freshness, NOT cooldown: {ref: last date any puzzle featured it},
+        # over all history regardless of cooldown windows. Used only to
+        # PREFER never-featured verses; see verse_freshness.py.
+        "featured": {},
     }
 
     os.makedirs(HISTORY_DIR, exist_ok=True)
+    history["featured"] = load_featured_archive(HISTORY_DIR)
     for fpath in glob.glob(os.path.join(HISTORY_DIR, "*.json")):
         fname = os.path.basename(fpath)
         try:
@@ -427,8 +439,23 @@ def load_history(exclude_date=None):
         except ValueError:
             continue
 
-        # Only clean up files older than the longest cooldown
+        # Only clean up files older than the longest cooldown. Keep what
+        # the day featured first: coverage is "ever featured", not
+        # "featured in the last year".
         if fdate < cutoff_default:
+            try:
+                with open(fpath) as f:
+                    old_data = json.load(f)
+            except (OSError, json.JSONDecodeError):
+                old_data = None  # unreadable: nothing to keep
+            if old_data is not None:
+                try:
+                    archive_featured_day(HISTORY_DIR, date_str, old_data)
+                except OSError as e:
+                    # Keep the file so the next run can archive it.
+                    print(f"  ⚠ Could not archive featured verses of {fname}: {e}")
+                    continue
+                note_featured(history["featured"], featured_refs_in_day(old_data), date_str)
             os.remove(fpath)
             print(f"  Cleaned up old history: {fname}")
             continue
@@ -438,6 +465,8 @@ def load_history(exclude_date=None):
                 data = json.load(f)
         except (json.JSONDecodeError, KeyError):
             continue
+
+        note_featured(history["featured"], featured_refs_in_day(data), date_str)
 
         # Connections history (120-day cooldown)
         conn = data.get("connections")
@@ -1128,13 +1157,22 @@ def build_single_category_prompt(history, today, cat_index, accumulated_cats, pr
     # offered_ranges is the SINGLE source of truth: the prompt renders these
     # ranges and the validator accepts refs from exactly these ranges, so the
     # model is never offered a neighbourhood it is then punished for using.
-    offered = offered_ranges(blocked_refs)
+    featured = history.get("featured") or {}
+    offered = offered_ranges(blocked_refs, featured=featured)
+    keep_order = bool(featured)
     if narrow_pass:
         allowed_ranges = format_allowed_ranges(
-            _narrow_offered_ranges(offered, _NARROW_PASS_SURAHS)
+            _narrow_offered_ranges(offered, _NARROW_PASS_SURAHS), keep_order=keep_order
         )
     else:
-        allowed_ranges = format_allowed_ranges(offered)
+        allowed_ranges = format_allowed_ranges(offered, keep_order=keep_order)
+    fresh_note = ""
+    if featured:
+        fresh_note = (
+            "\n   These passages are listed in order of how many of their verses have\n"
+            "   NEVER appeared in a QuranIQ puzzle; prefer the earlier ones. A verse\n"
+            "   that has never been featured is accepted even outside this list."
+        )
     # NOTE: the previous implementation built a comma-joined list of every
     # blocked ref (~22k chars / ~5.6k tokens) and interpolated it into
     # RULES below. That single line was 98% of the prompt and the model
@@ -1260,7 +1298,7 @@ RULES:
    so it does not fit a body-parts theme.
 4. CHOOSE YOUR 4 REFS FROM THESE AVAILABLE PASSAGES (already filtered to exclude
    everything on cooldown — verses outside this list will be rejected):
-   {allowed_ranges}
+   {allowed_ranges}{fresh_note}
    Spread the 4 refs across DIFFERENT passages that exhibit your pattern.
    A category whose 4 words all come from one short passage (same surah,
    within 20 ayahs) will be rejected: its only link is the passage.
@@ -2441,32 +2479,14 @@ def validate_single_category(cat, cat_index, history, accumulated_cats):
     # filtered out for being too short — advertising surah 26 [19-27] and
     # then refusing 26:20 would be worse than not checking at all.
     if items:
-        from surah_ranges import offered_ranges, format_allowed_ranges
-        _blocked = set(history["connections"]["verses"]) | set(history["all_verses"])
-        for _pc in accumulated_cats:
-            _cr = _pc.get("verse", {}).get("ref")
-            if _cr:
-                _blocked.add(_cr)
-            for _it in _pc.get("items", []):
-                if _it.get("ref"):
-                    _blocked.add(_it["ref"])
-        _ranges = offered_ranges(_blocked)
+        from surah_ranges import format_allowed_ranges, allowlist_accepts
+        _, _ranges, _featured, _legacy = _connections_ref_pool(history, accumulated_cats)
 
-        def _in_allowlist(ref):
-            if ":" not in str(ref):
-                return False
-            try:
-                s, a = str(ref).split(":")
-                s, a = int(s), int(a)
-            except ValueError:
-                return False
-            return any(lo <= a <= hi for lo, hi in _ranges.get(s, ()))
-
-        stray = sorted(r for r in seen if not _in_allowlist(r))
+        stray = sorted(r for r in seen if not allowlist_accepts(r, _ranges, _featured, _legacy))
         if stray and _ranges:
             violations.append(
                 f"Refs {', '.join(stray)} are outside the available passages offered. "
-                f"Pick from: {format_allowed_ranges(_ranges)}"
+                f"Pick from: {format_allowed_ranges(_ranges, keep_order=bool(_featured))}"
             )
 
         # Items
@@ -2712,6 +2732,92 @@ def validate_harf(puzzle, history):
     return errors, cooldown_violations, warnings
 
 
+def freshen_harf_ref(puzzle, history):
+    """Point an accepted Harf puzzle at a never-featured verse holding its word.
+
+    Harf's puzzle is the word; the verse is only shown with the answer, so
+    any verse with the same word form serves. Candidates must clear every
+    Harf cooldown the validator applies (verse, cross-game, 30-day surah).
+    Returns the original ref if it moved (so the caller can restore it if
+    enrichment rejects the new verse), else None.
+    """
+    featured = history.get("featured") or {}
+    ref = puzzle.get("verseRef", "")
+    if not featured or not ref or is_fresh(ref, featured):
+        return None
+    blocked = set(history["harf"]["verseRefs"]) | set(history["all_verses"])
+    cooled_surahs = set(history["harf"]["surahs"])
+    cands = set()
+    for form in (puzzle.get("word", ""), puzzle.get("display", "")):
+        cands.update(_same_form_verses(form))
+    cands = sorted(
+        (r for r in cands
+         if is_fresh(r, featured) and r not in blocked and r.split(":")[0] not in cooled_surahs),
+        key=_ref_sort_key,
+    )
+    if not cands:
+        return None
+    puzzle["verseRef"] = cands[0]
+    print(f"  ✦ Fresh verse for Harf word '{puzzle.get('word', '')}': {ref} → {cands[0]} (never featured)")
+    return ref
+
+
+# Scramble: the verse IS the puzzle, so code cannot swap it. The prompt
+# offers a short list of never-featured verses, and the first attempts
+# must use a never-featured verse; later attempts accept any verse, so a
+# model that cannot comply still produces a puzzle.
+SCRAMBLE_FRESH_CANDIDATES = 24
+SCRAMBLE_FRESH_STRICT_ATTEMPTS = 2
+
+
+def scramble_fresh_candidates(history, today, limit=SCRAMBLE_FRESH_CANDIDATES):
+    """Never-featured verses that fit Scramble's rules, varied by date.
+
+    5-15 words (Scramble rule 1), not on cooldown, surah not on the 30-day
+    Scramble surah cooldown. At most 2 per surah so the list spreads
+    across the Qur'an; the date seeds the choice so the list changes daily.
+    """
+    featured = history.get("featured") or {}
+    if not featured:
+        return []
+    _, texts = _load_verse_corpus()
+    blocked = set(history["all_verses"])
+    for r in history["scramble"]["references"]:
+        er = extract_ref(r)
+        if er:
+            blocked.add(er)
+    cooled = set(history["scramble"]["surahs"])
+    pool = [
+        r for r, text in texts.items()
+        if is_fresh(r, featured) and r not in blocked and r.split(":")[0] not in cooled
+        and 5 <= len(text.split()) <= 15
+    ]
+    rng = random.Random(f"scramble-fresh-{today}")
+    rng.shuffle(pool)
+    per_surah, picked = {}, []
+    for r in pool:
+        s = r.split(":")[0]
+        if per_surah.get(s, 0) >= 2:
+            continue
+        per_surah[s] = per_surah.get(s, 0) + 1
+        picked.append(r)
+        if len(picked) >= limit:
+            break
+    return sorted(picked, key=_ref_sort_key)
+
+
+def scramble_freshness_violation(puzzle, history, attempt, candidates):
+    """Violation text if this attempt must use a never-featured verse, else None."""
+    if attempt > SCRAMBLE_FRESH_STRICT_ATTEMPTS or not candidates:
+        return None
+    featured = history.get("featured") or {}
+    ref = puzzle.get("verseRef") or extract_ref(puzzle.get("reference", ""))
+    if not ref or is_fresh(ref, featured):
+        return None
+    return (f"Verse {ref} has already been featured in QuranIQ. Choose one of the "
+            f"NEVER-FEATURED verses listed in the prompt instead.")
+
+
 # ═══════════════════════════════════════════════════════════════════
 # DEDUCTION GENERATOR (Who Am I?)
 # ═══════════════════════════════════════════════════════════════════
@@ -2760,7 +2866,8 @@ RULES:
    - GOOD clue 6: "Pharaoh commanded me to bake clay and build a tower so that he might look at the God of Musa."
 4. Create exactly 4 categories for the player to guess, each with exactly 5 options and 1 correct answer
 5. The 4 categories should cover: the identity (who am I?), the trial/event, a key element (place/object), and the outcome
-6. Include a relevant Quranic verse reference in surah:ayah format
+6. Include a relevant Quranic verse reference in surah:ayah format. When several verses
+   fit, prefer a less commonly quoted one over the most famous verse about the figure
 7. Use ONLY facts stated in the Quran itself, in the intro, the clues and the correct options
    - Do NOT use biblical, apocryphal, historical or traditional (tafsir/hadith) material as if the Quran said it
    - If a figure has too little Quranic material for 6 such clues, choose a different figure
@@ -2930,6 +3037,16 @@ def build_scramble_prompt(history, today, previous_violations=None):
     avoided_refs = ", ".join(sorted(all_avoided)) or "(none)"
     avoided_surahs = ", ".join(sorted(history["scramble"]["surahs"], key=lambda x: int(x))) or "(none)"
 
+    fresh = scramble_fresh_candidates(history, today)
+    fresh_block = ""
+    if fresh:
+        fresh_block = f"""
+
+NEVER-FEATURED VERSES (strongly preferred): no QuranIQ puzzle has used these yet,
+and players are credited for every new verse they meet. Pick the one from this list
+that is most meaningful on its own:
+{', '.join(fresh)}"""
+
     violation_block = ""
     if previous_violations:
         violation_block = f"""
@@ -2966,7 +3083,7 @@ RULES:
 
 FORBIDDEN verse refs (used recently - includes ALL games): {avoided_refs}
 
-FORBIDDEN surahs (used in last 30 days - pick a DIFFERENT surah): {avoided_surahs}
+FORBIDDEN surahs (used in last 30 days - pick a DIFFERENT surah): {avoided_surahs}{fresh_block}
 {violation_block}
 
 OUTPUT FORMAT: Return a valid JSON object:
@@ -3806,6 +3923,12 @@ def generate_game(game_type, history, today):
                 print(f"  ✗ Structural errors: {errors}")
                 continue  # Retry same model
 
+            if game_type == "scramble" and not cooldown_violations:
+                fresh_v = scramble_freshness_violation(
+                    puzzle, history, total_attempt, scramble_fresh_candidates(history, today))
+                if fresh_v:
+                    cooldown_violations = [fresh_v]
+
             if cooldown_violations:
                 print(f"  ✗ COOLDOWN VIOLATIONS (rejecting):")
                 for v in cooldown_violations:
@@ -3825,7 +3948,12 @@ def generate_game(game_type, history, today):
                     continue
                 puzzle = enriched
             elif game_type == "harf":
-                enriched = enrich_harf_with_verses(puzzle)
+                original_ref = freshen_harf_ref(puzzle, history)
+                enriched = enrich_harf_with_verses(dict(puzzle))
+                if enriched is None and original_ref:
+                    print(f"  ↺ Fresh verse rejected; falling back to the model's verse {original_ref}")
+                    puzzle["verseRef"] = original_ref
+                    enriched = enrich_harf_with_verses(puzzle)
                 if enriched is None:
                     # Faulty word/verse combination - trigger retry
                     previous_violations = (previous_violations or []) + ["Word NOT found in cited verse (LLM hallucinated the reference)"]
@@ -3944,22 +4072,11 @@ def repair_category_refs(cat, history, accumulated_cats):
     items = cat.get("items", [])
     if len(items) != 4:
         return 0, []
-    conn = history.get("connections", {}) if isinstance(history, dict) else {}
-    blocked = set(conn.get("verses", set())) | set(history.get("all_verses", set()))
-    for prev_cat in accumulated_cats or []:
-        for item in prev_cat.get("items", []):
-            if item.get("ref"):
-                blocked.add(item["ref"])
-    from surah_ranges import offered_ranges
-    ranges = offered_ranges(blocked)
+    blocked, ranges, featured, legacy = _connections_ref_pool(history, accumulated_cats)
+    from surah_ranges import allowlist_accepts
 
     def in_allowlist(ref):
-        try:
-            s, a = str(ref).split(":")
-            s, a = int(s), int(a)
-        except ValueError:
-            return False
-        return any(lo <= a <= hi for lo, hi in ranges.get(s, ()))
+        return allowlist_accepts(ref, ranges, featured, legacy)
 
     used = set()
     used_surahs = set()
@@ -3979,7 +4096,10 @@ def repair_category_refs(cat, history, accumulated_cats):
         if not cands:
             unplaceable.append(word)
             continue
-        cands.sort(key=lambda r: (int(r.split(":")[0]) in used_surahs, *_ref_sort_key(r)))
+        # Fresh first (never featured, then longest unseen), then a surah
+        # not yet used in this category, then ref order.
+        cands.sort(key=lambda r: (freshness_key(r, featured),
+                                  int(r.split(":")[0]) in used_surahs, *_ref_sort_key(r)))
         chosen = cands[0]
         print(f"    ↻ Repaired ref for '{word}': {ref or '(none)'} → {chosen}")
         item["ref"] = chosen
@@ -3987,6 +4107,109 @@ def repair_category_refs(cat, history, accumulated_cats):
         used_surahs.add(int(chosen.split(":")[0]))
         repaired += 1
     return repaired, unplaceable
+
+
+def _connections_ref_pool(history, accumulated_cats):
+    """(blocked, offered ranges, featured, legacy ranges) for one category.
+
+    Same inputs the prompt and validate_single_category use, so repair,
+    freshening and validation agree on what is acceptable. `legacy` is
+    the pre-freshness allowlist (None when no featured map), still
+    accepted so re-ranking never rejects a ref that used to pass.
+    """
+    conn = history.get("connections", {}) if isinstance(history, dict) else {}
+    blocked = set(conn.get("verses", set())) | set(history.get("all_verses", set()))
+    for prev_cat in accumulated_cats or []:
+        cr = (prev_cat.get("verse") or {}).get("ref") if isinstance(prev_cat.get("verse"), dict) else None
+        if cr:
+            blocked.add(cr)
+        for item in prev_cat.get("items", []):
+            if item.get("ref"):
+                blocked.add(item["ref"])
+    featured = history.get("featured") or {}
+    from surah_ranges import offered_ranges
+    ranges = offered_ranges(blocked, featured=featured)
+    legacy = offered_ranges(blocked) if featured else None
+    return blocked, ranges, featured, legacy
+
+
+def _same_form_verses(word):
+    """Corpus verses holding exactly this word form (definite or not).
+
+    Stricter than _verses_for_word, which also substring-scans: moving a
+    word that is already correctly cited should not land it in a verse
+    where only a longer, possibly different, word contains its letters.
+    """
+    norm = normalize_arabic(word)
+    if not norm:
+        return []
+    index, _ = _load_verse_corpus()
+    keys = {norm, "\u0627\u0644" + norm}
+    if norm.startswith("\u0627\u0644") and len(norm) > 3:
+        keys.add(norm[2:])
+    found = set()
+    for key in keys:
+        found.update(index.get(key, ()))
+    return sorted(found, key=_ref_sort_key)
+
+
+def _one_passage(refs):
+    """True if 4 refs sit in one surah within the passage-anchor span."""
+    parsed = [tuple(map(int, r.split(":"))) for r in refs if r and ":" in r]
+    if len(parsed) != 4 or len({s for s, _ in parsed}) != 1:
+        return False
+    ayahs = [a for _, a in parsed]
+    return max(ayahs) - min(ayahs) + 1 <= _PASSAGE_ANCHOR_MAX_SPAN
+
+
+def freshen_category_refs(cat, history, accumulated_cats):
+    """Move correctly-cited words onto verses no puzzle has featured yet.
+
+    Runs after repair_category_refs. For an item whose ref is acceptable
+    but already featured, look for another verse with the SAME word form
+    that has never been featured, is not on cooldown, is accepted by the
+    allowlist and does not turn the category into a one-passage set. The
+    first such verse wins, preferring a surah the other items do not use.
+
+    Returns {item_index: original_ref} for every moved item so the caller
+    can put the model's refs back if the moved verses fail enrichment or
+    the post-enrich theme check (graceful fallback: a featured verse is
+    better than a lost category). No-op without a featured map.
+    """
+    items = cat.get("items", [])
+    blocked, ranges, featured, legacy = _connections_ref_pool(history, accumulated_cats)
+    if len(items) != 4 or not featured:
+        return {}
+    from surah_ranges import allowlist_accepts
+    moved = {}
+    for i, item in enumerate(items):
+        ref = item.get("ref", "")
+        if not ref or is_fresh(ref, featured):
+            continue
+        others = [it.get("ref", "") for j, it in enumerate(items) if j != i]
+        other_surahs = {r.split(":")[0] for r in others if ":" in r}
+        cands = [
+            r for r in _same_form_verses(item.get("ar", ""))
+            if is_fresh(r, featured) and r not in blocked and r not in others
+            and allowlist_accepts(r, ranges, featured, legacy)
+            and not _one_passage(others + [r])
+        ]
+        if not cands:
+            continue
+        cands.sort(key=lambda r: (r.split(":")[0] in other_surahs, *_ref_sort_key(r)))
+        chosen = cands[0]
+        print(f"    ✦ Fresh verse for '{item.get('ar', '')}': {ref} → {chosen} (never featured)")
+        moved[i] = ref
+        item["ref"] = chosen
+    return moved
+
+
+def _restore_category_refs(snapshot, moved):
+    """Undo freshen_category_refs: the pre-enrich snapshot with model refs back."""
+    restored = copy.deepcopy(snapshot)
+    for i, ref in moved.items():
+        restored["items"][i]["ref"] = ref
+    return restored
 
 
 # ── Post-enrich theme check (Nov 2026, issue #260) ──────────────────
@@ -4298,9 +4521,23 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
                 if unplaceable:
                     print(f"    ⚠ No available verse for words: {unplaceable} (validation will flag these)")
 
+                # Freshness (Dec 2026 drought): move words whose verse has
+                # already been featured onto a never-featured verse with
+                # the same word form. `moved` lets every later gate fall
+                # back to the model's own refs instead of failing.
+                moved = freshen_category_refs(cat, history, accumulated_cats)
+                fresh_snapshot = copy.deepcopy(cat) if moved else None
+
                 errors, violations, warnings = validate_single_category(
                     cat, cat_index, history, accumulated_cats
                 )
+                if moved and (errors or violations):
+                    print("    ↺ Fresh verses failed validation; using the model's verses")
+                    cat = _restore_category_refs(fresh_snapshot, moved)
+                    moved, fresh_snapshot = {}, None
+                    errors, violations, warnings = validate_single_category(
+                        cat, cat_index, history, accumulated_cats
+                    )
 
                 if errors:
                     print(f"    ✗ Structural errors: {errors}")
@@ -4358,6 +4595,26 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
                 # Verify words appear in their cited verses (only 5 refs - fast feedback)
                 print(f"    📖 Verifying {len(cat.get('items', []))+1} verse refs...")
                 cat, mismatches = enrich_single_category(cat)
+                post_ok, post_violations = (None, None)
+                if not mismatches:
+                    post_ok, post_violations = post_enrich_theme_check(cat, model_config)
+
+                if moved and (mismatches or not post_ok):
+                    # A fresh verse can carry the word in another sense
+                    # (enrich re-glosses from that verse). Fall back to the
+                    # model's verses before spending a new generation.
+                    why = "word-in-verse" if mismatches else "post-enrich theme check"
+                    print(f"    ↺ Fresh verses failed the {why}; retrying with the model's verses")
+                    alt = _restore_category_refs(fresh_snapshot, moved)
+                    moved, fresh_snapshot = {}, None
+                    alt_errors, alt_violations, _ = validate_single_category(
+                        alt, cat_index, history, accumulated_cats
+                    )
+                    if not alt_errors and not alt_violations:
+                        cat, mismatches = enrich_single_category(alt)
+                        post_ok, post_violations = (None, None)
+                        if not mismatches:
+                            post_ok, post_violations = post_enrich_theme_check(cat, model_config)
 
                 if mismatches:
                     print(f"    ✗ Word-in-verse failed ({len(mismatches)} issue(s)):")
@@ -4372,8 +4629,8 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
                 # Post-enrich theme check (Nov 2026, issue #260): the
                 # gates above judged the model's gloss, and enrich just
                 # overwrote it with the API's contextual rendering.
-                # Judge the FINAL glosses before acceptance.
-                post_ok, post_violations = post_enrich_theme_check(cat, model_config)
+                # Judge the FINAL glosses before acceptance (run above, so
+                # a failure on fresh verses could fall back first).
                 if not post_ok:
                     print("    ✗ Post-enrich theme check failed:")
                     for v in post_violations:
@@ -4662,6 +4919,9 @@ def main():
 
     # Load history for cooldown enforcement (exclude today to allow replacing buggy attempts)
     history = load_history(exclude_date=today)
+    # On a partial re-run, games already saved for today keep their verses:
+    # no other game (or freshening pass) may reuse them.
+    history["all_verses"] |= featured_refs_in_day(existing_puzzles)
     print(f"\nHistory loaded:")
     print(f"  Connections: {len(history['connections']['themes'])} themes, "
           f"{len(history['connections']['verses'])} verses")
@@ -4677,6 +4937,8 @@ def main():
     print(f"  Juz Journey: {len(history['juz']['juz_numbers'])} juz, "
           f"{len(history['juz']['verses'])} verses")
     print(f"  Global: {len(history['all_verses'])} unique verse refs across ALL games")
+    print(f"  Featured ever: {len(history['featured'])} of 6236 verses "
+          f"({6236 - len(history['featured'])} never featured, preferred)")
 
     # Determine which games to generate
     # Juz Journey only generates during Ramadan (Feb 18 - Mar 20, 2026)

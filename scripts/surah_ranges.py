@@ -116,7 +116,11 @@ OFFERED_SPAN_FALLBACKS = (8, 5, 3)
 _offered_fallback_logged = False
 
 
-def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
+def _never_featured_in(s, lo, hi, featured):
+    return sum(1 for a in range(lo, hi + 1) if f"{s}:{a}" not in featured)
+
+
+def offered_ranges(blocked_refs, min_span=None, max_surahs=20, featured=None):
     """The ranges the prompt actually advertises, as {surah: [(lo, hi)]}.
 
     Must be the single source of truth for BOTH the prompt text and the
@@ -127,6 +131,16 @@ def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
     then 3) and the first span with a non-empty pool wins; an explicit
     min_span is used exactly as given. A fallback is logged once per
     process.
+
+    featured ({ref: last_featured_date}, see verse_freshness) changes
+    only WHICH free runs are offered, never what counts as free: each
+    surah keeps the 3 runs holding the most never-featured verses
+    (instead of its first 3), and surahs are ranked by never-featured
+    verses before free space. Without it, the 20 largest surahs' opening
+    runs were offered every day, and after #294 those were almost all
+    verses players had already been shown (Dec 2026 drought). Surahs
+    with no fresh verse still fill the remaining slots, so the pool never
+    shrinks because of this ranking.
     """
     global _offered_fallback_logged
     ranges = free_ayah_ranges(blocked_refs)
@@ -134,12 +148,21 @@ def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
     spans = OFFERED_SPAN_FALLBACKS if min_span is None else (min_span,)
     for span in spans:
         offered = {}
+        fresh_count = {}
         for s, runs in ranges.items():
-            kept = [(lo, hi) for lo, hi in runs if (hi - lo + 1) >= span][:3]
+            fitting = [(lo, hi) for lo, hi in runs if (hi - lo + 1) >= span]
+            if featured:
+                # Stable sort: ties keep ayah order, as before.
+                fitting.sort(key=lambda r: -_never_featured_in(s, r[0], r[1], featured))
+            kept = fitting[:3]
             if kept:
-                offered[s] = kept
-        # Rank by free space, then cap — same ordering the prompt uses.
-        ranked = sorted(offered.items(), key=lambda kv: -sum(b - a + 1 for a, b in kv[1]))
+                offered[s] = sorted(kept) if featured else kept
+                if featured:
+                    fresh_count[s] = sum(_never_featured_in(s, lo, hi, featured) for lo, hi in kept)
+        # Rank by never-featured verses (when known), then free space,
+        # then cap — same ordering the prompt uses.
+        ranked = sorted(offered.items(), key=lambda kv: (
+            -fresh_count.get(kv[0], 0), -sum(b - a + 1 for a, b in kv[1])))
         result = dict(ranked[:max_surahs])
         if result:
             if span != preferred and not _offered_fallback_logged:
@@ -149,7 +172,46 @@ def offered_ranges(blocked_refs, min_span=None, max_surahs=20):
     return {}
 
 
-def format_allowed_ranges(ranges, max_surahs=20, min_span=3):
+def ref_in_ranges(ref, ranges):
+    """True if 'surah:ayah' falls inside one of ranges' runs."""
+    try:
+        s, a = str(ref).split(":")
+        s, a = int(s), int(a)
+    except ValueError:
+        return False
+    return any(lo <= a <= hi for lo, hi in ranges.get(s, ()))
+
+
+def is_real_ref(ref):
+    try:
+        s, a = str(ref).split(":")
+        s, a = int(s), int(a)
+    except ValueError:
+        return False
+    return 1 <= s <= 114 and 1 <= a <= VERSES_PER_SURAH[s - 1]
+
+
+def allowlist_accepts(ref, ranges, featured=None, legacy_ranges=None):
+    """The Connections allowlist decision, shared by validator and repair.
+
+    Accepted: a ref inside the offered ranges; or inside legacy_ranges
+    (offered_ranges WITHOUT the freshness ranking — what was accepted
+    before, so re-ranking can never reject a ref that used to pass); or,
+    when the featured map is known, any ref never featured. The allowlist
+    exists to stop the model re-citing famous verses from memory; a
+    never-featured verse is by definition not one of those, and the
+    offered runs (20 surahs x 3 runs) reach only a small part of the
+    ~2,000 never-featured verses, which sit in 1-2 ayah gaps across 92
+    surahs. Cooldown is checked separately by the callers.
+    """
+    if ref_in_ranges(ref, ranges):
+        return True
+    if legacy_ranges and ref_in_ranges(ref, legacy_ranges):
+        return True
+    return bool(featured) and is_real_ref(ref) and str(ref) not in featured
+
+
+def format_allowed_ranges(ranges, max_surahs=20, min_span=3, keep_order=False):
     """Compact human-readable allowlist for the prompt.
 
     Prefer passing the output of `offered_ranges` directly. The renderer
@@ -163,9 +225,13 @@ def format_allowed_ranges(ranges, max_surahs=20, min_span=3):
     """
     if not ranges:
         return "(none)"
-    ranked = sorted(ranges.items(), key=lambda kv: -sum(
-        b - a + 1 for a, b in kv[1]
-    ))[:max_surahs]
+    if keep_order:
+        # offered_ranges(featured=...) already ranked freshest-first.
+        ranked = list(ranges.items())[:max_surahs]
+    else:
+        ranked = sorted(ranges.items(), key=lambda kv: -sum(
+            b - a + 1 for a, b in kv[1]
+        ))[:max_surahs]
     parts = []
     for s, runs in ranked:
         kept = [r for r in runs if (r[1] - r[0] + 1) >= min_span][:3]
