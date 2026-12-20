@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261220-results">
+    <link rel="stylesheet" href="style.css?v=20261220-tarteeb-ux">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20261218-levels">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -221,23 +221,27 @@
         <section id="scramble-game" class="game-mode" role="tabpanel" aria-labelledby="tab-scramble">
             <div class="game-header">
                 <h2>Tarteeb</h2>
-                <p class="game-desc">Arrange the Arabic words to complete the verse. Use hints to reveal English
-                    translations.</p>
+                <p class="game-desc">Put the parts of the verse in the right order.</p>
             </div>
             <div id="scramble-reference" class="scramble-reference"></div>
-            <div id="scr-crescent-meter" class="ded-crescent-meter" aria-live="polite"></div>
-            <div id="scramble-dropzone" class="scramble-dropzone" role="list" aria-label="Arranged words"></div>
-            <div id="scramble-words" class="scramble-words" role="list" aria-label="Available words"></div>
-            <div class="scramble-controls">
-                <div id="scramble-moves" class="moves-display" aria-live="polite">Moves: <span>0</span> /
-                    <span>15</span>
-                </div>
-                <div class="btn-row">
-                    <button id="scramble-hint" class="btn btn-secondary">Hint</button>
-                    <button id="scramble-reset" class="btn btn-secondary">Reset</button>
-                    <button id="scramble-check" class="btn btn-primary">Submit</button>
-                </div>
+            <div id="scramble-guide" class="scramble-guide">
+                <span id="scramble-guide-text" aria-live="polite"></span>
+                <span id="scramble-progress" class="scramble-progress"></span>
             </div>
+            <div id="scramble-dropzone" class="scramble-dropzone" dir="rtl" role="group" aria-label="Numbered spaces"></div>
+            <div id="scramble-words" class="scramble-words" dir="rtl" role="group" aria-label="Parts to place"></div>
+            <div class="scramble-controls">
+                <button id="scramble-check" class="btn btn-primary">Check my order</button>
+                <div class="scramble-tools">
+                    <button id="scramble-undo" class="btn btn-secondary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3" /></svg>Undo</button>
+                    <button id="scramble-reset" class="btn btn-secondary">Start over</button>
+                    <button id="scramble-hint" class="btn btn-secondary">Hint</button>
+                </div>
+                <div id="scramble-moves" class="moves-display" aria-live="polite"></div>
+            </div>
+            <div id="scr-crescent-meter" class="ded-crescent-meter" aria-live="polite"></div>
         </section>
 
         <!-- ==================== ROOT HIVE MODE ==================== -->
@@ -682,7 +686,7 @@
     <script src="js/connections.js?v=20261220-results"></script>
     <script src="js/harf.js?v=20261214-harf-ux"></script>
     <script src="js/deduction.js?v=20261202-stale-state"></script>
-    <script src="js/scramble.js?v=20261202-stale-state"></script>
+    <script src="js/scramble.js?v=20261220-tarteeb-ux"></script>
     <script src="js/onboarding.js?v=20261214-harf-ux"></script>
     <script src="js/bugreport.js?v=46"></script>
     <script src="js/analytics.js?v=20260210m"></script>
@@ -691,7 +695,7 @@
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=20261218-levels"></script>
     <script src="js/leaderboard-ui.js?v=20261218-levels"></script>
-    <script src="js/app.js?v=20261220-results"></script>
+    <script src="js/app.js?v=20261220-tarteeb-ux"></script>
     <script>
         // Register Service Worker for PWA
         if ('serviceWorker' in navigator) {

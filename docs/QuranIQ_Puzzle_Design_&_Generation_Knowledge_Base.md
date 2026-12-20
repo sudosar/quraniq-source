@@ -84,6 +84,7 @@ A verse-reconstruction puzzle.
 | :--- | :--- |
 | **Verse Selection** | Verses should be significant and well-known, between 5 and 15 words long. |
 | **Segmentation** | The verse is broken into 4-7 consecutive segments for the player to rearrange. |
+| **Interaction** | One numbered space per segment. Tap a part, then tap a space (a filled space swaps), or drag it by touch or mouse. After a wrong check each part is marked ✓ or ✗ until it is moved. Undo, Start over and the hints stay below the board. |
 | **Cooldown** | Enforces a 30-day cooldown on the Surah of the chosen verse. |
 
 ### 2.5. Ayah Sequencer

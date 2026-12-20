@@ -707,14 +707,20 @@ function showHelpModal() {
         `,
         scramble: `
             <h3>Tarteeb</h3>
-            <p>The segments of a Quranic verse have been scrambled. Tap segments to place them in the answer zone, or <strong>drag</strong> them to reorder. Rebuild the verse in the correct order!</p>
-            <p>A free <strong>theme hint</strong> is always shown at the top to give you context about the verse.</p>
-            <p><strong>Hints</strong> (each costs 1🌙):</p>
-            <ul style="text-align:left;margin:8px auto;max-width:280px">
-                <li>Hint 1: Reveals English translations for <em>all</em> segments</li>
-                <li>Hints 2–3: Locks a segment in its correct position</li>
+            <p>A verse has been split into parts. Put them back in order in the numbered spaces. <strong>Space 1</strong> is the start of the verse.</p>
+            <ol style="text-align:left;margin:8px auto;max-width:320px">
+                <li><strong>Tap a part</strong> to pick it up.</li>
+                <li><strong>Tap a numbered space</strong> to put it there.</li>
+                <li>When all are placed, tap <strong>Check my order</strong>.</li>
+            </ol>
+            <p><strong>To change the order:</strong> tap a placed part, then tap another space. If that space is full, the two trade places. <strong>Undo</strong> takes back your last move.</p>
+            <p>You can also <strong>drag</strong>: slide a part by its dots, or press on it for a moment and then move it.</p>
+            <p>After a check, <strong>✓</strong> is in the right place and <strong>✗</strong> needs to move. You have as many tries as there are parts (at least 3). Each wrong check costs 1🌙.</p>
+            <p><strong>Hints</strong> also cost 1🌙 each:</p>
+            <ul style="text-align:left;margin:8px auto;max-width:320px">
+                <li>Hint 1 shows the English under every part</li>
+                <li>Hints 2 and 3 put one part in its right place and lock it 🔒</li>
             </ul>
-            <p>You have <strong>5 attempts</strong> to arrange the verse correctly. Tap a placed segment to remove it, or drag to swap positions.</p>
         `,
         roothive: `
             <h3>Root Hive</h3>

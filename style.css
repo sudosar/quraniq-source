@@ -296,12 +296,6 @@ textarea {
     color: #ffffff;
 }
 
-[data-theme="dark"] .scramble-word {
-    background: #2d2d32;
-    border-color: #55555c;
-    color: #ffffff;
-}
-
 [data-theme="dark"] .deduction-opt {
     background: #2d2d32;
     border-color: #55555c;
@@ -2557,143 +2551,16 @@ textarea {
 }
 
 /* ============ SCRAMBLE GAME ============ */
+#scramble-game .game-header {
+    margin-bottom: 8px;
+}
+
 .scramble-reference {
     text-align: center;
     font-size: 0.85rem;
     color: var(--text-secondary);
-    margin-bottom: 16px;
+    margin-bottom: 8px;
     font-weight: 600;
-}
-
-.scramble-dropzone {
-    min-height: 80px;
-    border: 2px dashed var(--border);
-    border-radius: var(--radius);
-    padding: 12px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 8px;
-    justify-content: center;
-    align-items: flex-start;
-    margin-bottom: 16px;
-    transition: border-color 0.2s;
-    position: relative;
-}
-
-/* Subtle corner ornaments on dropzone */
-.scramble-dropzone::before,
-.scramble-dropzone::after {
-    content: '\2726';
-    position: absolute;
-    color: var(--islamic-gold);
-    font-size: 0.7rem;
-    opacity: 0.3;
-}
-
-.scramble-dropzone::before {
-    top: 4px;
-    left: 8px;
-}
-
-.scramble-dropzone::after {
-    bottom: 4px;
-    right: 8px;
-}
-
-.scramble-dropzone.active {
-    border-color: var(--accent);
-    background: var(--accent-light);
-}
-
-.scramble-dropzone.correct {
-    border-color: var(--correct);
-    background: rgba(83, 141, 78, 0.1);
-}
-
-.scramble-words {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 8px;
-    justify-content: center;
-    align-items: flex-start;
-    margin-bottom: 20px;
-}
-
-.scramble-word {
-    padding: 10px 18px;
-    background: var(--bg-card);
-    border: 2px solid var(--border);
-    border-radius: var(--radius-sm);
-    font-family: var(--font-arabic);
-    font-size: 1.2rem;
-    font-weight: 600;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.15s;
-    direction: rtl;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-    position: relative;
-}
-
-.scramble-word:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
-}
-
-.scramble-word.in-zone {
-    background: var(--accent-light);
-    border-color: var(--accent);
-}
-
-.scramble-word.correct-pos {
-    background: var(--correct);
-    color: white;
-    border-color: var(--correct);
-}
-
-.scramble-word.wrong-pos {
-    background: var(--present);
-    color: white;
-    border-color: var(--present);
-}
-
-.scramble-word-text {
-    font-family: var(--font-arabic);
-    font-size: 1.2rem;
-}
-
-.scramble-word-hint {
-    font-family: sans-serif;
-    font-size: 0.6rem;
-    font-weight: 500;
-    color: #000;
-    background: var(--accent);
-    padding: 2px 8px;
-    border-radius: 8px;
-    white-space: normal;
-    max-width: 180px;
-    text-align: center;
-    line-height: 1.3;
-    word-break: break-word;
-}
-
-.scramble-word.has-hint {
-    border-color: var(--accent);
-}
-
-.moves-display {
-    text-align: center;
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-    margin-bottom: 12px;
-    font-weight: 500;
-}
-
-.scramble-controls {
-    margin-top: 12px;
 }
 
 /* Free theme hint — always visible */
@@ -2701,7 +2568,7 @@ textarea {
     text-align: center;
     font-size: 0.82rem;
     color: var(--text-secondary);
-    margin-bottom: 14px;
+    margin-bottom: 10px;
     padding: 8px 14px;
     background: var(--accent-light);
     border-radius: var(--radius-sm);
@@ -2713,57 +2580,356 @@ textarea {
     margin-right: 4px;
 }
 
-/* Locked segment styling */
-.scramble-word.locked {
-    background: var(--correct);
-    color: white;
-    border-color: var(--correct);
-    cursor: default !important;
-    opacity: 0.9;
-    position: relative;
+/* The next step, always in view under the header */
+.scramble-guide {
+    position: sticky;
+    top: calc(var(--header-height) + var(--nav-height));
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: calc(2.6rem + 20px); /* two lines, so the board stays put */
+    margin: 0 -4px 8px;
+    padding: 8px 4px;
+    background: var(--bg);
+    border-bottom: 2px solid var(--accent);
+    font-size: 1rem;
+    line-height: 1.3;
 }
 
-.scramble-word.locked:hover {
-    transform: none;
+.scramble-guide b {
+    color: var(--accent);
 }
 
-.scramble-lock-icon {
-    position: absolute;
-    top: -6px;
-    right: -6px;
-    font-size: 0.6rem;
-    line-height: 1;
-}
-
-/* Drag-and-drop states */
-.scramble-word.dragging {
-    opacity: 0.3;
-}
-
-.scramble-word.drag-over {
-    border-color: var(--accent);
-    background: var(--accent-light);
-    transform: scale(1.05);
-}
-
-.scramble-word.touch-dragging {
-    opacity: 0.3;
-}
-
-.dragging-clone {
-    padding: 10px 18px;
-    background: var(--bg-card);
-    border: 2px solid var(--accent);
-    border-radius: var(--radius-sm);
-    font-family: var(--font-arabic);
-    font-size: 1.2rem;
+.scramble-progress {
+    flex: none;
+    width: min-content;
+    text-align: center;
+    font-size: 0.8rem;
     font-weight: 600;
-    direction: rtl;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    color: var(--text-secondary);
+}
+
+/* Numbered spaces */
+.scramble-dropzone,
+.scramble-words {
     display: flex;
     flex-direction: column;
+    gap: 8px;
+}
+
+.scramble-words {
+    margin-top: 18px;
+}
+
+.scramble-slot,
+.scramble-word {
+    --grip: 48px;
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    min-height: 56px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--bg-card);
+    color: var(--text);
+    direction: rtl;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.scramble-slot:not(.filled) {
+    min-height: 50px;
+}
+
+.scramble-slot {
+    border-style: dashed;
+    border-color: var(--text-secondary);
+    background: transparent;
+}
+
+.scramble-slot.filled {
+    border-style: solid;
+    border-color: var(--accent);
+    background: var(--accent-light);
+}
+
+.scramble-slot-num {
+    flex: none;
+    width: 40px;
+    display: flex;
     align-items: center;
-    gap: 4px;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    border-inline-end: 1px solid var(--border);
+}
+
+.scramble-slot.filled .scramble-slot-num {
+    color: var(--accent);
+}
+
+.scramble-slot-empty {
+    flex: 1;
+    align-self: center;
+    text-align: center;
+    padding: 0 8px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    direction: ltr;
+}
+
+.scramble-part-body {
+    flex: 1;
+    min-width: 0;
+    align-self: center;
+    padding: 11px 12px 5px; /* vowel marks rise above the line */
+}
+
+.scramble-word-text {
+    display: block;
+    font-family: var(--font-arabic);
+    font-size: calc(1.2rem * var(--arabic-font-scale, 1));
+    font-weight: 600;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+}
+
+.scramble-word-hint {
+    display: block;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    color: var(--text-secondary);
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+/* Grip: dragging here never scrolls the page */
+.scramble-grip {
+    flex: none;
+    width: var(--grip);
+    touch-action: none;
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scramble-grip::before {
+    content: '';
+    width: 18px;
+    height: 27px;
+    background: radial-gradient(circle, currentColor 2.2px, transparent 2.7px) 0 0 / 9px 9px;
+    opacity: 0.55;
+}
+
+/* Right / not yet, after a check */
+.scramble-slot-tag {
+    flex: none;
+    align-self: center;
+    min-width: 26px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.scramble-slot.correct-pos {
+    border-color: var(--correct);
+}
+
+.scramble-slot.correct-pos .scramble-slot-num {
+    background: var(--correct);
+    color: #fff;
+}
+
+.scramble-slot.wrong-pos {
+    border-color: var(--present);
+    background: var(--gold-light);
+}
+
+.scramble-slot.wrong-pos .scramble-slot-num {
+    background: var(--present);
+    color: #1a1a2e;
+}
+
+.scramble-slot.locked {
+    cursor: default;
+}
+
+/* Where the part being moved can go */
+.scramble-slot.target {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 1px var(--gold);
+}
+
+.scramble-slot.target:not(.filled) {
+    background: var(--gold-light);
+}
+
+.scramble-slot.target .scramble-slot-empty {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.scramble-slot.target .scramble-slot-num {
+    background: var(--gold);
+    color: #1a1a2e;
+}
+
+/* The part being moved */
+.scramble-word.held,
+.scramble-slot.held {
+    border: 2px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .scramble-word.held,
+[data-theme="dark"] .scramble-slot.held {
+    color: #0d0e12;
+}
+
+.held .scramble-word-hint,
+.scramble-slot.held .scramble-slot-num {
+    background: transparent;
+    color: inherit;
+}
+
+.scramble-word.lifted,
+.scramble-slot.lifted {
+    opacity: 0.35;
+}
+
+.scramble-slot.drag-over,
+.scramble-return.drag-over {
+    border: 2px solid var(--accent);
+    background: var(--accent-light);
+    box-shadow: 0 0 0 4px var(--accent);
+}
+
+.scramble-slot.drag-over .scramble-slot-num {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+.scramble-clone .scramble-slot-num,
+.scramble-clone .scramble-slot-tag {
+    display: none;
+}
+
+.scramble-clone {
+    position: fixed;
+    z-index: 9999;
+    margin: 0;
+    pointer-events: none;
+    border: 2px solid var(--accent);
+    background: var(--bg-card);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+    transition: none;
+}
+
+#scramble-game.is-dragging {
+    cursor: grabbing;
+}
+
+.scramble-return {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    border: 2px dashed var(--gold);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    direction: ltr;
+    cursor: pointer;
+}
+
+.is-returnable .scramble-return {
+    display: flex;
+}
+
+@media (hover: hover) {
+    .scramble-word:not(.held):hover,
+    .scramble-slot.target:hover {
+        border-color: var(--accent);
+    }
+}
+
+.scramble-slot.just-placed {
+    animation: scramblePlaced 0.35s ease;
+}
+
+@keyframes scramblePlaced {
+    from {
+        box-shadow: 0 0 0 8px var(--accent);
+    }
+
+    to {
+        box-shadow: 0 0 0 0 transparent;
+    }
+}
+
+.scramble-controls {
+    margin: 18px 0 14px;
+}
+
+.scramble-controls .btn {
+    justify-content: center;
+    min-height: 48px;
+    padding: 8px 14px;
+}
+
+#scramble-check {
+    width: 100%;
+    min-height: 54px;
+    font-size: 1.05rem;
+}
+
+[data-theme="dark"] #scramble-check {
+    color: #0d0e12;
+}
+
+#scramble-check:disabled {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    border: 2px dashed var(--border);
+    opacity: 1;
+}
+
+#scramble-check.ready {
+    box-shadow: 0 0 0 4px var(--accent-light), 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.scramble-tools {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.scramble-tools .btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+#scramble-hint {
+    grid-column: 1 / -1;
+}
+
+.moves-display {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 500;
 }
 
 /* ============ MODALS ============ */
@@ -4848,7 +5014,8 @@ body[data-mode="harf"] .bug-nub {
 
 /* Likewise while reading a verse in Connections on a phone: it sat on the text */
 @media (max-width: 600px) {
-    body[data-mode="connections"]:has(.verse-carousel.expanded) .bug-nub {
+    body[data-mode="connections"]:has(.verse-carousel.expanded) .bug-nub,
+    body[data-mode="scramble"] .bug-nub { /* sat on the numbers of the spaces */
         display: none !important;
     }
 }

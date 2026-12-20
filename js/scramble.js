@@ -10,12 +10,17 @@
      - Hint 2 (1 moon): Lock one segment into correct position
      - Hint 3 (1 moon): Lock another segment into correct position
 
-   Interaction: tap to place/remove + drag-and-drop reorder
+   Interaction (#300): one numbered space per part of the verse.
+     - Tap a part to pick it up, tap a space to put it there
+     - A filled space swaps with the part being moved
+     - Or drag with a finger / mouse: at once by the grip, after a
+       short press anywhere else on the part (a quick swipe scrolls)
+     - Undo steps back through moves, including Start over
    ============================================ */
 
 const scr = {
     puzzle: null,
-    placed: [],
+    placed: [],          // one entry per space; null = empty
     available: [],
     moves: 0,           // wrong guesses only
     maxMoves: 15,
@@ -26,7 +31,11 @@ const scr = {
     gameOver: false,
     won: false,
     lastChecked: null,   // prevent duplicate deductions
-    dragSrcIndex: null   // drag-and-drop source index
+    marks: {},           // space -> right/wrong at the last check, until that space changes
+    held: null,          // part picked up: { zone: 'slot' | 'pool', i }
+    note: '',            // one-off guide message, cleared by the next action
+    history: [],         // arrangements to undo to (this visit only)
+    bound: false
 };
 
 function initScramble() {
@@ -75,57 +84,63 @@ function setupScrambleGame() {
         scr.gameOver = saved.gameOver || false;
         scr.won = saved.won || false;
         scr.lastChecked = saved.lastChecked || null;
+        scr.marks = saved.marks || {};
     } else {
         scr.available = shuffle([...scr.puzzle.words]);
         scr.placed = [];
         scr.translationsRevealed = false;
         scr.lockedPositions = {};
         scr.lastChecked = null;
+        scr.marks = {};
     }
+    // Progress saved before there were numbered spaces is a shorter list
+    while (scr.placed.length < scr.puzzle.words.length) scr.placed.push(null);
+    scr.held = null;
+    scr.note = '';
+    scr.history = [];
 
+    bindScramble();
     renderScramble();
 
-    // Remove old listeners and re-attach
-    const hintBtn = document.getElementById('scramble-hint');
-    const resetBtn = document.getElementById('scramble-reset');
-    const checkBtn = document.getElementById('scramble-check');
-    hintBtn.replaceWith(hintBtn.cloneNode(true));
-    resetBtn.replaceWith(resetBtn.cloneNode(true));
-    checkBtn.replaceWith(checkBtn.cloneNode(true));
-    document.getElementById('scramble-hint').addEventListener('click', useScrambleHint);
-    document.getElementById('scramble-reset').addEventListener('click', resetScramble);
-    document.getElementById('scramble-check').addEventListener('click', checkScramble);
-
-    // Container drop support for dragging into gaps/empty space
-    const dropzone = document.getElementById('scramble-dropzone');
-    const newDropzone = dropzone.cloneNode(false);
-    dropzone.replaceWith(newDropzone);
-
-    newDropzone.addEventListener('dragover', (e) => {
-        e.preventDefault();
-        e.dataTransfer.dropEffect = 'move';
-    });
-    newDropzone.addEventListener('drop', (e) => {
-        e.preventDefault();
-        const fromIdx = parseInt(e.dataTransfer.getData('text/plain'), 10);
-        if (!isNaN(fromIdx)) {
-            const newIndex = getDropIndex(e.clientX, e.clientY);
-
-            // Adjust index to account for removal shifting positions
-            let actualTarget = newIndex;
-            if (actualTarget > fromIdx) actualTarget--;
-
-            if (actualTarget !== fromIdx && actualTarget >= 0 && actualTarget <= scr.placed.length) {
-                reorderPlaced(fromIdx, actualTarget);
-            }
-        }
-    });
-
     // Restore View Results button for completed games
-    if (scr.gameOver && scr.placed.length > 0) {
+    if (scr.gameOver && scr.placed.some(Boolean)) {
         showScrResult(true);
     }
 }
+
+/** Listeners sit on containers that are never replaced, so rendering can't lose them. */
+function bindScramble() {
+    if (scr.bound) return;
+    scr.bound = true;
+    document.getElementById('scramble-hint').addEventListener('click', useScrambleHint);
+    document.getElementById('scramble-undo').addEventListener('click', undoScramble);
+    document.getElementById('scramble-reset').addEventListener('click', resetScramble);
+    document.getElementById('scramble-check').addEventListener('click', checkScramble);
+
+    ['scramble-dropzone', 'scramble-words'].forEach(id => {
+        const zone = document.getElementById(id);
+        zone.addEventListener('click', (e) => {
+            if (!scrSuppressClick) scrTap(scrPartAt(e.target));
+        });
+        zone.addEventListener('keydown', (e) => {
+            if ((e.key === 'Enter' || e.key === ' ') && scrPartAt(e.target)) {
+                e.preventDefault();
+                scrTap(scrPartAt(e.target));
+            } else if (e.key === 'Escape' && scr.held) {
+                scr.held = null;
+                renderScramble();
+            }
+        });
+        zone.addEventListener('pointerdown', scrPointerDown);
+        // A long press must not open the browser menu over the part
+        zone.addEventListener('contextmenu', (e) => { if (scrDrag) e.preventDefault(); });
+    });
+    document.addEventListener('visibilitychange', () => scrDragEnd(false));
+}
+
+const scrPlacedCount = () => scr.placed.filter(Boolean).length;
+const scrSameSpot = (a, b) => !!a && !!b && a.zone === b.zone && a.i === b.i;
+const scrWordAt = (spot) => (spot.zone === 'slot' ? scr.placed : scr.available)[spot.i];
 
 function renderScramble() {
     // Reference
@@ -156,381 +171,445 @@ function renderScramble() {
         const crescents = Array.from({ length: 5 }, (_, i) =>
             `<span class="ded-moon ${i < currentMoons ? 'active' : 'spent'}">${i < currentMoons ? '\u{1F319}' : '\u{1F311}'}</span>`
         ).join('');
-
-        if (scr.gameOver) {
-            scrMeterEl.innerHTML = `<div class="ded-meter-row">${crescents}</div>`;
-        } else if (scr.hintsUsed < scr.maxHints) {
-            scrMeterEl.innerHTML = `<div class="ded-meter-row">${crescents}</div>
-                <div class="ded-meter-hint">Each hint costs a \u{1F319}</div>`;
-        } else {
-            scrMeterEl.innerHTML = `<div class="ded-meter-row">${crescents}</div>
-                <div class="ded-meter-hint">All hints used</div>`;
-        }
+        const caption = scr.gameOver ? '' : '<div class="ded-meter-hint">Each hint or wrong check costs a \u{1F319}</div>';
+        scrMeterEl.innerHTML = `<div class="ded-meter-row">${crescents}</div>${caption}`;
     }
 
-    // Attempts & hints counter
-    const movesEl = document.getElementById('scramble-moves');
-    movesEl.innerHTML = `Attempts: <span>${scr.moves}</span> / <span>${scr.maxMoves}</span> &nbsp;|&nbsp; Hints: <span>${scr.hintsUsed}</span> / <span>${scr.maxHints}</span>`;
+    // Tries & hints left
+    document.getElementById('scramble-moves').innerHTML =
+        `Tries left: <span>${scr.maxMoves - scr.moves}</span> &nbsp;|&nbsp; Hints left: <span>${scr.maxHints - scr.hintsUsed}</span>`;
 
-    // Drop zone (placed words)
     const dropzone = document.getElementById('scramble-dropzone');
-    dropzone.innerHTML = '';
-    dropzone.setAttribute('dir', 'rtl');
-    if (scr.placed.length === 0) {
-        dropzone.innerHTML = '<span style="color:var(--text-secondary);font-size:0.85rem">Tap words below to arrange the verse in order</span>';
-    }
-    scr.placed.forEach((word, i) => {
-        const el = createWordElement(word, i, true);
-        dropzone.appendChild(el);
-    });
-
-    // Available words (scrambled)
     const wordsEl = document.getElementById('scramble-words');
-    wordsEl.innerHTML = '';
-    wordsEl.setAttribute('dir', 'rtl');
-    scr.available.forEach((word, i) => {
-        const el = createWordElement(word, i, false);
-        wordsEl.appendChild(el);
-    });
+    const focusKey = dropzone.contains(document.activeElement) || wordsEl.contains(document.activeElement)
+        ? document.activeElement.dataset.key : null;
 
-    // Update button states
-    document.getElementById('scramble-check').textContent = 'Submit';
-    document.getElementById('scramble-check').disabled = scr.available.length > 0 || scr.gameOver;
-    document.getElementById('scramble-hint').disabled = scr.gameOver || scr.hintsUsed >= scr.maxHints;
-    document.getElementById('scramble-reset').disabled = scr.gameOver;
+    // Numbered spaces
+    dropzone.replaceChildren(...scr.placed.map((word, i) => createSlotElement(word, i)));
+    dropzone.classList.toggle('correct', scr.won);
 
-    // Update hint button text with description of next hint
+    // Parts still to place, then the spot that takes a placed part back
+    const back = document.createElement('div');
+    back.className = 'scramble-return';
+    back.dataset.zone = 'return';
+    back.dataset.key = 'return';
+    back.setAttribute('role', 'button');
+    back.tabIndex = 0;
+    back.textContent = 'Put it back here';
+    wordsEl.replaceChildren(...scr.available.map((word, i) => createPoolElement(word, i)), back);
+
+    // Buttons
+    const total = scr.placed.length;
+    const full = scrPlacedCount() === total;
+    const checkBtn = document.getElementById('scramble-check');
+    checkBtn.textContent = full ? 'Check my order' : `Place all ${total} parts to check`;
+    checkBtn.disabled = !full || scr.gameOver;
+    document.getElementById('scramble-undo').disabled = scr.gameOver || scr.history.length === 0;
+    document.getElementById('scramble-reset').disabled = scr.gameOver
+        || scr.placed.every((w, i) => !w || isLockedAt(i));
+
     const hintBtn = document.getElementById('scramble-hint');
+    hintBtn.disabled = scr.gameOver || scr.hintsUsed >= scr.maxHints;
     if (scr.hintsUsed >= scr.maxHints) {
-        hintBtn.textContent = 'No Hints Left';
+        hintBtn.textContent = 'No hints left';
     } else if (scr.hintsUsed === 0) {
-        hintBtn.textContent = 'Hint: Show Translations';
+        hintBtn.textContent = '💡 Hint: show the English';
     } else {
-        hintBtn.textContent = `Hint: Lock a Segment (${scr.maxHints - scr.hintsUsed} left)`;
+        hintBtn.textContent = '💡 Hint: put one part in place';
     }
+
+    paintScrTargets();
+    if (focusKey) document.querySelector(`#scramble-game [data-key="${focusKey}"]`)?.focus({ preventScroll: true });
 }
 
-function createWordElement(word, index, isPlaced) {
+function createPartBody(word) {
+    const body = document.createElement('span');
+    body.className = 'scramble-part-body';
+    const text = document.createElement('span');
+    text.className = 'scramble-word-text';
+    text.lang = 'ar';
+    text.textContent = word;
+    body.appendChild(text);
+
+    // English under the Arabic once hint 1 is used
+    const translation = scr.translationsRevealed && (scr.puzzle.translations || [])[scr.puzzle.words.indexOf(word)];
+    if (translation) {
+        const hint = document.createElement('span');
+        hint.className = 'scramble-word-hint';
+        hint.dir = 'ltr';
+        hint.textContent = translation;
+        body.appendChild(hint);
+    }
+    return body;
+}
+
+function createGrip() {
+    const grip = document.createElement('span');
+    grip.className = 'scramble-grip';
+    grip.setAttribute('aria-hidden', 'true');
+    return grip;
+}
+
+/* A touch that is dragging a part must not scroll the page. The listener has to be
+   on the part before the touch starts, or the browser won't wait for it. */
+function blockScrollWhileDragging(el) {
+    el.addEventListener('touchmove', (e) => {
+        if (scrDrag && scrDrag.lifted && e.cancelable) e.preventDefault();
+    }, { passive: false });
+}
+
+function createPoolElement(word, i) {
     const el = document.createElement('div');
-    const isLocked = isPlaced && isLockedAt(index);
-    el.className = 'scramble-word' + (isPlaced ? ' in-zone' : '') + (isLocked ? ' locked' : '');
-    el.setAttribute('role', 'listitem');
-    el.setAttribute('dir', 'rtl');
-
-    // Lock icon for locked segments
-    if (isLocked) {
-        const lockIcon = document.createElement('span');
-        lockIcon.className = 'scramble-lock-icon';
-        lockIcon.textContent = '🔒';
-        el.appendChild(lockIcon);
-    }
-
-    // Arabic text
-    const textSpan = document.createElement('span');
-    textSpan.className = 'scramble-word-text';
-    textSpan.textContent = word;
-    el.appendChild(textSpan);
-
-    // Show English translation tooltip if translations are revealed (hint 1)
-    if (scr.translationsRevealed && scr.puzzle.translations) {
-        const wordIdx = scr.puzzle.words.indexOf(word);
-        if (wordIdx !== -1 && scr.puzzle.translations[wordIdx]) {
-            const hintSpan = document.createElement('span');
-            hintSpan.className = 'scramble-word-hint';
-            hintSpan.textContent = scr.puzzle.translations[wordIdx];
-            el.appendChild(hintSpan);
-            el.classList.add('has-hint');
-        }
-    }
-
-    if (!scr.gameOver) {
-        if (isLocked) {
-            // Locked segments can't be moved
-            el.style.cursor = 'default';
-            el.setAttribute('aria-label', `"${word}" is locked in position ${index + 1}`);
-        } else {
-            el.setAttribute('tabindex', '0');
-
-            if (isPlaced) {
-                el.setAttribute('aria-label', `Remove "${word}" from position ${index + 1}`);
-
-                // Drag-and-drop for reordering within dropzone
-                el.draggable = true;
-                el.addEventListener('dragstart', (e) => {
-                    scr.dragSrcIndex = index;
-                    el.classList.add('dragging');
-                    e.dataTransfer.effectAllowed = 'move';
-                    e.dataTransfer.setData('text/plain', index.toString());
-                });
-                el.addEventListener('dragend', () => {
-                    el.classList.remove('dragging');
-                    scr.dragSrcIndex = null;
-                    document.querySelectorAll('.scramble-word.drag-over').forEach(
-                        el => el.classList.remove('drag-over')
-                    );
-                });
-                el.addEventListener('dragover', (e) => {
-                    e.preventDefault();
-                    e.dataTransfer.dropEffect = 'move';
-                    el.classList.add('drag-over');
-                });
-                el.addEventListener('dragleave', () => {
-                    el.classList.remove('drag-over');
-                });
-                el.addEventListener('drop', (e) => {
-                    e.preventDefault();
-                    e.stopPropagation(); // Handle drop here, don't bubble to container
-                    el.classList.remove('drag-over');
-                    const fromIdx = parseInt(e.dataTransfer.getData('text/plain'), 10);
-                    if (!isNaN(fromIdx) && fromIdx !== index) {
-                        reorderPlaced(fromIdx, index);
-                    }
-                });
-
-                // Touch drag support
-                setupTouchDrag(el, index);
-
-                // Tap to remove
-                el.addEventListener('click', (e) => {
-                    if (el.classList.contains('touch-dragging')) return; // don't remove during drag
-                    scr.placed.splice(index, 1);
-                    scr.available.push(word);
-                    saveScrState();
-                    renderScramble();
-                    announce(`Removed word. ${scr.placed.length} words placed.`);
-                });
-            } else {
-                el.setAttribute('aria-label', `Place "${word}"`);
-                el.addEventListener('click', () => {
-                    scr.available.splice(index, 1);
-                    // Find the next available (non-locked) position to insert
-                    const insertIdx = findNextUnlockedPosition();
-                    scr.placed.splice(insertIdx, 0, word);
-                    saveScrState();
-                    renderScramble();
-                    announce(`Placed word. ${scr.available.length} words remaining.`);
-                });
-            }
-            el.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
-            });
-        }
-    }
-
+    el.className = 'scramble-word';
+    el.dataset.zone = 'pool';
+    el.dataset.i = i;
+    el.dataset.key = `pool${i}`;
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', `Pick up: ${word}`);
+    el.tabIndex = 0;
+    el.append(createPartBody(word), createGrip());
+    blockScrollWhileDragging(el);
     return el;
 }
 
-/* ---- Global cleanup for stuck drag clones ---- */
-function cleanupDragClones() {
-    document.querySelectorAll('.dragging-clone').forEach(c => c.remove());
-    document.querySelectorAll('.scramble-word.touch-dragging').forEach(el => {
-        el.classList.remove('touch-dragging');
-        el.style.opacity = '';
-    });
-    document.querySelectorAll('.scramble-word.dragging').forEach(el => {
-        el.classList.remove('dragging');
-        el.style.opacity = '';
-    });
-    document.querySelectorAll('.scramble-word.drag-over').forEach(el => {
-        el.classList.remove('drag-over');
-    });
-}
+function createSlotElement(word, i) {
+    const el = document.createElement('div');
+    const locked = isLockedAt(i);
+    const mark = scr.gameOver ? (word === scr.puzzle.words[i] || scr.won) : scr.marks[i];
+    el.className = 'scramble-slot' + (word ? ' filled' : '') + (locked ? ' locked' : '');
+    el.dataset.zone = 'slot';
+    el.dataset.i = i;
+    el.dataset.key = `slot${i}`;
 
-// Clean up on visibility change (tab switch, app switch)
-document.addEventListener('visibilitychange', cleanupDragClones);
-// Clean up when any overlay/modal opens (leaderboard, stats, etc.)
-document.addEventListener('click', (e) => {
-    if (e.target.closest('.modal, .overlay, [data-modal], .leaderboard-toggle, .stats-btn, .nav-icon')) {
-        cleanupDragClones();
+    const num = document.createElement('span');
+    num.className = 'scramble-slot-num';
+    num.textContent = i + 1;
+    el.appendChild(num);
+
+    let status = word ? '' : ', empty';
+    if (word) {
+        el.appendChild(createPartBody(word));
+        if (locked) status = ', locked in its right place';
+        else if (mark === true) status = ', in the right place';
+        else if (mark === false) status = ', not here';
+        if (status) {
+            const tag = document.createElement('span');
+            tag.className = 'scramble-slot-tag';
+            tag.textContent = locked ? '🔒' : mark ? '✓' : '✗';
+            el.appendChild(tag);
+            el.classList.add(locked || mark ? 'correct-pos' : 'wrong-pos');
+        }
+        if (!locked && !scr.gameOver) {
+            el.appendChild(createGrip());
+            blockScrollWhileDragging(el);
+        }
+    } else {
+        const empty = document.createElement('span');
+        empty.className = 'scramble-slot-empty';
+        el.appendChild(empty);
     }
-});
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', `Space ${i + 1}${word ? `: ${word}` : ''}${status}`);
+    if (scr.gameOver || locked) el.setAttribute('aria-disabled', 'true');
+    else el.tabIndex = 0;
+    return el;
+}
 
-/* ---- Helper: Get insertion index based on coordinates ---- */
-function getDropIndex(x, y) {
-    const dropzone = document.getElementById('scramble-dropzone');
-    const kids = Array.from(dropzone.children);
+/** Highlights the part being moved and where it can go, and says the next step. */
+function paintScrTargets() {
+    const dragging = !!(scrDrag && scrDrag.lifted);
+    const moving = dragging ? scrDrag.from : scr.held;
+    const over = dragging ? scrDrag.target : null;
+    const game = document.getElementById('scramble-game');
+    game.classList.toggle('is-moving', !!moving);
+    game.classList.toggle('is-dragging', dragging);
+    game.classList.toggle('is-returnable', !!moving && moving.zone === 'slot');
 
-    // If empty, return 0
-    if (kids.length === 0) return 0;
-
-    // Find the item we are hovering over or closest to
-    let closestIndex = -1;
-    let minDist = Infinity;
-
-    kids.forEach((child, i) => {
-        const rect = child.getBoundingClientRect();
-        // Calculate distance from point to horizontal center of child
-        const center = rect.left + rect.width / 2;
-        const dist = Math.abs(x - center);
-
-        // Simple 1D check for now (assuming single line or standard Reflow)
-        // For wrapping flex rows, we might need Y check too, but let's stick to X for primary sort
-        // However, if multiple rows, Y matters.
-        // Let's check if Y is within the row's vertical range
-        const vDist = Math.abs(y - (rect.top + rect.height / 2));
-
-        // Weighted distance
-        const totalDist = dist + (vDist * 2); // Penalize vertical distance to prefer items in same row
-
-        if (totalDist < minDist) {
-            minDist = totalDist;
-            closestIndex = i;
+    game.querySelectorAll('[data-zone]').forEach(el => {
+        const spot = { zone: el.dataset.zone, i: Number(el.dataset.i) };
+        const mine = scrSameSpot(spot, moving);
+        el.classList.toggle('held', mine && !dragging);
+        el.classList.toggle('lifted', mine && dragging);
+        if (spot.zone === 'return') {
+            el.classList.toggle('drag-over', !!over && over.zone === 'return');
+            return;
         }
+        if (spot.zone === 'pool') {
+            el.setAttribute('aria-pressed', String(mine));
+            return;
+        }
+        el.classList.toggle('target', !!moving && !mine && !isLockedAt(spot.i));
+        el.classList.toggle('drag-over', scrSameSpot(spot, over));
+        const empty = el.querySelector('.scramble-slot-empty');
+        if (empty) empty.textContent = moving ? (dragging ? 'Drop it here' : 'Tap to put it here') : `Part ${spot.i + 1} goes here`;
     });
 
-    // Refine: Decide if before or after the closest item
-    // RTL: if x > center, we are to the right (before, index i)
-    // LTR: if x < center, we are to the left (before, index i)
-    // Dropzone is RTL.
-    if (closestIndex !== -1) {
-        const child = kids[closestIndex];
-        const rect = child.getBoundingClientRect();
-        const center = rect.left + rect.width / 2;
+    const guide = scrGuideText(moving, over, dragging);
+    const guideEl = document.getElementById('scramble-guide-text');
+    if (guideEl.innerHTML !== guide) guideEl.innerHTML = guide;
+    document.getElementById('scramble-progress').textContent = `${scrPlacedCount()}\u00a0of\u00a0${scr.placed.length} placed`;
+    document.getElementById('scramble-check').classList.toggle('ready',
+        scrPlacedCount() === scr.placed.length && !moving && scr.lastChecked !== scr.placed.join('|'));
+}
 
-        // Check direction
-        const isRTL = dropzone.getAttribute('dir') === 'rtl';
-        if (isRTL) {
-            // In RTL, right is "before"
-            return x > center ? closestIndex : closestIndex + 1;
-        } else {
-            return x < center ? closestIndex : closestIndex + 1;
-        }
+function scrGuideText(moving, over, dragging) {
+    if (scr.gameOver) return scr.won ? '✨ <b>The verse is complete!</b>' : 'No tries left. See the full verse in the results.';
+    if (over) return over.zone === 'return' ? 'Let go to <b>put it back</b>' : `Let go to put it in <b>space\u00a0${over.i + 1}</b>`;
+    if (dragging) return 'Drag it to a <b>numbered space</b>';
+    if (scr.note) return scr.note;
+    if (moving) {
+        return moving.zone === 'pool'
+            ? 'Now tap the <b>numbered space</b> where it goes'
+            : 'Tap another <b>numbered space</b> to move it there';
     }
-
-    return kids.length;
+    const wrong = Object.values(scr.marks).filter(m => m === false).length;
+    if (scrPlacedCount() === scr.placed.length) {
+        return wrong ? 'Tap a part marked <b>✗</b> to move it' : 'All placed! Tap <b>Check my order</b>';
+    }
+    return scrPlacedCount() === 0 ? '<b>Tap a part</b> of the verse below\u00a0↓' : 'Good. Now <b>tap the next part</b> below\u00a0↓';
 }
 
-/* ---- Touch drag support for mobile ---- */
-function setupTouchDrag(el, index) {
-    let touchStartY = 0;
-    let touchStartX = 0;
-    let isDragging = false;
-    let clone = null;
-
-    el.addEventListener('touchstart', (e) => {
-        touchStartX = e.touches[0].clientX;
-        touchStartY = e.touches[0].clientY;
-        isDragging = false;
-    }, { passive: true });
-
-    el.addEventListener('touchmove', (e) => {
-        const dx = Math.abs(e.touches[0].clientX - touchStartX);
-        const dy = Math.abs(e.touches[0].clientY - touchStartY);
-
-        if (!isDragging && (dx > 10 || dy > 10)) {
-            isDragging = true;
-            el.classList.add('touch-dragging');
-            // Create floating clone
-            clone = el.cloneNode(true);
-            clone.className = 'scramble-word dragging-clone';
-            clone.style.position = 'fixed';
-            clone.style.zIndex = '9999';
-            clone.style.pointerEvents = 'none';
-            clone.style.width = el.offsetWidth + 'px';
-            clone.style.opacity = '0.85';
-            document.body.appendChild(clone);
-            el.style.opacity = '0.3';
-        }
-
-        if (isDragging && clone) {
-            e.preventDefault();
-            clone.style.left = (e.touches[0].clientX - clone.offsetWidth / 2) + 'px';
-            clone.style.top = (e.touches[0].clientY - clone.offsetHeight / 2) + 'px';
-
-            // Visual feedback
-            const dropzone = document.getElementById('scramble-dropzone');
-            const target = document.elementFromPoint(e.touches[0].clientX, e.touches[0].clientY);
-
-            // Clear previous highlights
-            document.querySelectorAll('.scramble-word.drag-over').forEach(w => w.classList.remove('drag-over'));
-
-            if (target && (target === dropzone || target.closest('#scramble-dropzone'))) {
-                // We are over the zone
-                // Maybe highlight the insertion point? 
-                // For now, let's just highlight the dropzone border or something?
-                // Or highlight the potential neighbor
-                const hoverIdx = getDropIndex(e.touches[0].clientX, e.touches[0].clientY);
-                // Highlight nearest word if appropriate
-            }
-        }
-    }, { passive: false });
-
-    el.addEventListener('touchcancel', () => {
-        if (clone) { clone.remove(); clone = null; }
-        el.style.opacity = '';
-        el.classList.remove('touch-dragging');
-        isDragging = false;
-    });
-
-    el.addEventListener('touchend', (e) => {
-        if (isDragging && clone) {
-            const touch = e.changedTouches[0];
-            const dropzone = document.getElementById('scramble-dropzone');
-            const target = document.elementFromPoint(touch.clientX, touch.clientY);
-
-            if (target && (target === dropzone || target.closest('#scramble-dropzone'))) {
-                const newIndex = getDropIndex(touch.clientX, touch.clientY);
-                // Adjust index if we are moving forward/backward to account for splice
-                // Logic: 
-                // We remove from 'index'. 
-                // If newIndex > index, it means we insert at newIndex (which shifts down by 1 after removal).
-                // Actually splice logic:
-                // If I have [A, B, C] (0, 1, 2)
-                // Move A (0) to after B (index 2 in original array? or insert at 2?)
-                // If getDropIndex returns 2 (after B):
-                // Splice 0 out -> [B, C]. Insert at 2-1 = 1? -> [B, A, C]
-                // It's clearer to just call reorderPlaced and let it handle? 
-                // reorderPlaced does: remove, then insert.
-                // If I remove 0, everything shifts. 
-                // If target index was calculated based on CURRENT positions:
-                // If target > index, we need to decrement target because removal shifts subsequent items up.
-
-                let actualTarget = newIndex;
-                if (actualTarget > index) actualTarget--;
-
-                if (actualTarget !== index && actualTarget >= 0 && actualTarget <= scr.placed.length) {
-                    reorderPlaced(index, actualTarget);
-                }
-            }
-
-            clone.remove();
-            clone = null;
-            el.style.opacity = '';
-        }
-        setTimeout(() => {
-            el.classList.remove('touch-dragging');
-            isDragging = false;
-        }, 50);
-    });
+/* ---- Moving parts ---- */
+function scrPartAt(node) {
+    const el = node.closest && node.closest('#scramble-game [data-zone]');
+    return el ? { zone: el.dataset.zone, i: Number(el.dataset.i), el } : null;
 }
 
-/* ---- Reorder placed segments (drag-and-drop) ---- */
-function reorderPlaced(fromIdx, toIdx) {
-    // Don't move to/from locked positions
-    if (isLockedAt(fromIdx) || isLockedAt(toIdx)) {
-        showToast('Cannot move locked segments');
+function scrTap(spot) {
+    if (!spot || scr.gameOver) return;
+    const held = scr.held;
+    scr.note = '';
+    if (spot.zone === 'return') {
+        if (held) scrReturn(held.i);
         return;
     }
-    const item = scr.placed.splice(fromIdx, 1)[0];
-    if (item === undefined) {
+    if (scrSameSpot(held, spot)) {
+        scr.held = null;                       // tapped again: put it down
+    } else if (spot.zone === 'pool') {
+        scr.held = { zone: 'pool', i: spot.i };
+    } else if (isLockedAt(spot.i)) {
+        scr.note = `🔒 Space ${spot.i + 1} is already right. Choose another.`;
+    } else if (held) {
+        scrPlace(held, spot.i);
+        return;
+    } else if (scr.placed[spot.i]) {
+        scr.held = { zone: 'slot', i: spot.i };
+    } else {
+        scr.note = 'First <b>tap a part</b> of the verse below\u00a0↓';
         renderScramble();
+        scrShowNext();
         return;
     }
-    scr.placed.splice(toIdx, 0, item);
+    renderScramble();
+    if (scr.held) scrShowSpaces();
+}
+
+/** Puts a part in a space. Whatever was there trades places with it. */
+function scrPlace(from, to) {
+    scrRemember();
+    const word = scrWordAt(from);
+    const other = scr.placed[to];
+    scr.placed[to] = word;
+    if (from.zone === 'slot') {
+        scr.placed[from.i] = other;
+        delete scr.marks[from.i];
+    } else {
+        scr.available.splice(from.i, 1, ...(other ? [other] : []));
+    }
+    delete scr.marks[to];
+    scrMoved();
+    const landed = document.querySelectorAll('#scramble-dropzone .scramble-slot');
+    landed[to].classList.add('just-placed');
+    if (from.zone === 'slot' && other) landed[from.i].classList.add('just-placed');
+    scrShowNext();
+}
+
+function scrReturn(i) {
+    scrRemember();
+    scr.available.push(scr.placed[i]);
+    scr.placed[i] = null;
+    delete scr.marks[i];
+    scrMoved();
+}
+
+function scrMoved() {
+    scr.held = null;
+    scr.note = '';
     saveScrState();
     renderScramble();
-    announce(`Moved segment to position ${toIdx + 1}`);
+}
+
+function scrRemember() {
+    scr.history.push({ placed: [...scr.placed], available: [...scr.available], marks: { ...scr.marks } });
+}
+
+function undoScramble() {
+    if (scr.gameOver || scr.history.length === 0) return;
+    Object.assign(scr, scr.history.pop());
+    scrMoved();
+}
+
+/* ---- Keep the next step on screen ---- */
+function scrReveal(el, block) {
+    if (!el) return;
+    const top = document.getElementById('scramble-guide').getBoundingClientRect().bottom;
+    const r = el.getBoundingClientRect();
+    if (r.top >= top && r.bottom <= window.innerHeight) return;
+    const room = window.innerHeight - top;
+    const y = block === 'start' ? top + 10 : top + Math.max(10, (room - r.height) / 2);
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollBy({ top: r.top - y, behavior: calm ? 'auto' : 'smooth' });
+}
+
+/** After picking a part up: make sure a space it can go to is in view. */
+function scrShowSpaces() {
+    const spaces = [...document.querySelectorAll('#scramble-dropzone .target')];
+    scrReveal(spaces.find(el => !el.classList.contains('filled')) || spaces[0], 'start');
+}
+
+/** After placing: the next part to place, or the Check button. */
+function scrShowNext() {
+    if (scr.available.length === 0) {
+        scrReveal(document.getElementById('scramble-check'));
+        return;
+    }
+    const parts = [...document.querySelectorAll('#scramble-words .scramble-word')];
+    if (!parts.some(el => el.getBoundingClientRect().bottom <= window.innerHeight)) scrReveal(parts[0]);
+}
+
+/* ---- Drag: finger, pen or mouse ---- */
+const SCR_PRESS_MS = 180;   // press on the text before it lifts; a quicker swipe scrolls
+const SCR_SLOP = 8;         // movement that still counts as a tap
+let scrDrag = null;
+let scrSuppressClick = false;
+
+function scrPointerDown(e) {
+    const spot = scrPartAt(e.target);
+    if (scrDrag || scr.gameOver || !e.isPrimary || e.button !== 0) return;
+    if (!spot || spot.zone === 'return' || !scrWordAt(spot) || (spot.zone === 'slot' && isLockedAt(spot.i))) return;
+    const atOnce = e.pointerType === 'mouse' || !!e.target.closest('.scramble-grip');
+    scrDrag = {
+        id: e.pointerId, from: { zone: spot.zone, i: spot.i }, el: spot.el, atOnce,
+        x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY,
+        far: 0, lifted: false, clone: null, target: null, raf: 0,
+        timer: atOnce ? 0 : setTimeout(scrLift, SCR_PRESS_MS)
+    };
+    document.addEventListener('pointermove', scrPointerMove);
+    document.addEventListener('pointerup', scrPointerUp);
+    document.addEventListener('pointercancel', scrPointerCancel);
+}
+
+function scrLift() {
+    const d = scrDrag;
+    const r = d.el.getBoundingClientRect();
+    d.lifted = true;
+    d.gy = d.y0 - r.top;
+    d.clone = d.el.cloneNode(true);
+    d.clone.removeAttribute('data-zone');
+    d.clone.removeAttribute('data-key');
+    d.clone.setAttribute('aria-hidden', 'true');
+    d.clone.classList.add('scramble-clone');
+    d.clone.classList.remove('held');
+    // Stays in its column, leaving the numbers on the right uncovered
+    d.clone.style.left = `${r.left}px`;
+    d.clone.style.width = `${r.width - 44}px`;
+    document.body.appendChild(d.clone);
+    if (!d.atOnce && navigator.vibrate) navigator.vibrate(15);
+    scr.note = '';
+    scrDragFrame();
+}
+
+/** Runs each frame while dragging: follow the finger, scroll near the edges, aim. */
+function scrDragFrame() {
+    const d = scrDrag;
+    if (!d || !d.lifted) return;
+    d.clone.style.top = `${d.y - d.gy}px`;
+
+    if (d.far > SCR_SLOP) {
+        const top = document.getElementById('scramble-guide').getBoundingClientRect().bottom + 40;
+        const bottom = window.innerHeight - 70;
+        const push = d.y < top ? d.y - top : d.y > bottom ? d.y - bottom : 0;
+        if (push) window.scrollBy(0, Math.max(-12, Math.min(12, push / 4)));
+    }
+    const target = d.far > SCR_SLOP ? scrDropTarget(d) : null;
+    if (!d.painted || JSON.stringify(target) !== JSON.stringify(d.target)) {
+        d.painted = true;
+        d.target = target;
+        paintScrTargets();
+    }
+    d.raf = requestAnimationFrame(scrDragFrame);
+}
+
+/** The space level with the finger; being a little outside the board still counts. */
+function scrDropTarget({ x, y, from }) {
+    const board = document.getElementById('scramble-dropzone').getBoundingClientRect();
+    if (x < board.left - 40 || x > board.right + 40 || y < board.top - 40) return null;
+    if (y > board.bottom + 12) return from.zone === 'slot' ? { zone: 'return', i: 0 } : null;
+    let best = null, near = Infinity;
+    document.querySelectorAll('#scramble-dropzone .scramble-slot').forEach((el, i) => {
+        const r = el.getBoundingClientRect();
+        const gap = Math.max(r.top - y, y - r.bottom, 0);
+        if (gap < near) { near = gap; best = i; }
+    });
+    const spot = { zone: 'slot', i: best };
+    return isLockedAt(best) || scrSameSpot(spot, from) ? null : spot;
+}
+
+function scrPointerMove(e) {
+    const d = scrDrag;
+    if (!d || e.pointerId !== d.id) return;
+    d.x = e.clientX;
+    d.y = e.clientY;
+    d.far = Math.max(d.far, Math.hypot(d.x - d.x0, d.y - d.y0));
+    if (d.lifted || d.far <= SCR_SLOP) return;
+    if (d.atOnce) scrLift();
+    else clearTimeout(d.timer);             // moved before the press: the page scrolls
+}
+
+function scrPointerUp(e) {
+    if (!scrDrag || e.pointerId !== scrDrag.id) return;
+    scrDrag.x = e.clientX;
+    scrDrag.y = e.clientY;
+    scrDragEnd(true);
+}
+
+function scrPointerCancel(e) {
+    if (scrDrag && e.pointerId === scrDrag.id) scrDragEnd(false);
+}
+
+function scrDragEnd(drop) {
+    const d = scrDrag;
+    if (!d) return;
+    clearTimeout(d.timer);
+    cancelAnimationFrame(d.raf);
+    document.removeEventListener('pointermove', scrPointerMove);
+    document.removeEventListener('pointerup', scrPointerUp);
+    document.removeEventListener('pointercancel', scrPointerCancel);
+    const target = drop && d.lifted && d.far > SCR_SLOP ? scrDropTarget(d) : null;
+    scrDrag = null;
+    if (!d.lifted) return;                  // an ordinary tap: the click handles it
+
+    d.clone.remove();
+    scrSuppressClick = true;
+    setTimeout(() => { scrSuppressClick = false; }, 50);
+    if (!drop) {
+        renderScramble();
+    } else if (d.far <= SCR_SLOP) {
+        scrTap({ ...d.from });              // a slow tap is still a tap
+    } else if (target && target.zone === 'slot') {
+        scrPlace(d.from, target.i);
+    } else if (target) {
+        scrReturn(d.from.i);
+    } else {
+        // Let go somewhere else: keep it picked up, so one tap finishes the move
+        scr.held = d.from;
+        renderScramble();
+    }
 }
 
 /* ---- Helper: check if position is locked ---- */
 function isLockedAt(index) {
     return scr.lockedPositions.hasOwnProperty(index.toString());
-}
-
-/* ---- Helper: find next available position for placing a word ---- */
-function findNextUnlockedPosition() {
-    // Place at end by default
-    return scr.placed.length;
 }
 
 /* ---- NEW HINT SYSTEM ---- */
@@ -557,129 +636,55 @@ function useHintTranslations() {
     scr.hintsUsed++;
     scr.translationsRevealed = true;
 
-    showToast('English translations revealed for all segments!');
-    announce('Hint: English translations now shown on all segments');
-
+    scr.held = null;
+    scr.note = 'The <b>English</b> is now under each part';
     saveScrState();
     renderScramble();
 }
 
 function useHintLockPosition() {
     scr.hintsUsed++;
+    scr.held = null;
 
-    const correctWords = scr.puzzle.words;
-    let lockedIdx = -1;
-
-    // Find a segment that is NOT already locked and NOT in correct position
-    // First: try to lock one that's in the placed array but wrong position
-    for (let i = 0; i < correctWords.length; i++) {
-        if (isLockedAt(i)) continue;
-        // This position needs the correct word placed here
-        const correctWord = correctWords[i];
-
-        // Find where this word currently is
-        const inPlacedIdx = scr.placed.indexOf(correctWord);
-        const inAvailIdx = scr.available.indexOf(correctWord);
-
-        if (inAvailIdx >= 0) {
-            // Word is in available pool — move it to correct position
-            scr.available.splice(inAvailIdx, 1);
-            // Make room at position i: shift existing word out if needed
-            if (i < scr.placed.length && scr.placed[i] !== correctWord) {
-                const displaced = scr.placed.splice(i, 1, correctWord);
-                if (displaced.length > 0 && displaced[0]) {
-                    scr.available.push(displaced[0]);
-                }
-            } else if (i >= scr.placed.length) {
-                // Pad with available words if needed
-                while (scr.placed.length < i) {
-                    if (scr.available.length > 0) {
-                        scr.placed.push(scr.available.shift());
-                    } else break;
-                }
-                scr.placed.splice(i, 0, correctWord);
+    // First space that isn't locked yet gets its right part
+    const words = scr.puzzle.words;
+    const i = words.findIndex((_, n) => !isLockedAt(n));
+    if (i >= 0) {
+        if (scr.placed[i] !== words[i]) {
+            const displaced = scr.placed[i];
+            const inPool = scr.available.indexOf(words[i]);
+            if (inPool >= 0) {
+                scr.available.splice(inPool, 1, ...(displaced ? [displaced] : []));
+            } else {
+                const at = scr.placed.findIndex((w, n) => w === words[i] && !isLockedAt(n));
+                scr.placed[at] = displaced;
+                delete scr.marks[at];
             }
-            lockedIdx = i;
-            break;
-        } else if (inPlacedIdx >= 0 && inPlacedIdx !== i) {
-            // Word is placed but in wrong position — swap
-            const otherWord = scr.placed[i];
-            scr.placed[i] = correctWord;
-            scr.placed[inPlacedIdx] = otherWord;
-            lockedIdx = i;
-            break;
-        } else if (inPlacedIdx === i) {
-            // Already in correct position — just lock it
-            lockedIdx = i;
-            break;
+            scr.placed[i] = words[i];
         }
+        delete scr.marks[i];
+        scr.lockedPositions[i.toString()] = words[i];
+        scr.note = `🔒 Part ${i + 1} is now in its <b>right place</b>`;
     }
-
-    if (lockedIdx === -1) {
-        // All positions either locked or correct — find any unlocked correct one
-        for (let i = 0; i < correctWords.length; i++) {
-            if (!isLockedAt(i) && scr.placed[i] === correctWords[i]) {
-                lockedIdx = i;
-                break;
-            }
-        }
-    }
-
-    if (lockedIdx >= 0) {
-        scr.lockedPositions[lockedIdx.toString()] = scr.placed[lockedIdx];
-        const word = scr.placed[lockedIdx];
-        showToast(`🔒 Locked "${word}" in position ${lockedIdx + 1}`);
-        announce(`Hint: Locked segment "${word}" into correct position`);
-    } else {
-        showToast('No more segments to lock');
-    }
+    scr.history = [];   // undoing past a locked part would lose it
 
     saveScrState();
     renderScramble();
-
-
+    if (i >= 0) scrReveal(document.querySelectorAll('#scramble-dropzone .scramble-slot')[i], 'start');
 }
 
+/** Start over: everything but locked parts goes back below. Undo brings it back. */
 function resetScramble() {
     if (scr.gameOver) return;
-
-    // Collect all non-locked words
-    const lockedIndices = Object.keys(scr.lockedPositions).map(Number);
-    const nonLockedWords = [];
-
-    scr.placed.forEach((word, i) => {
-        if (!isLockedAt(i)) nonLockedWords.push(word);
-    });
-    nonLockedWords.push(...scr.available);
-
-    // Shuffle non-locked words
-    const shuffled = shuffle(nonLockedWords);
-
-    // Rebuild placed array preserving locked positions
-    if (lockedIndices.length > 0) {
-        const newPlaced = new Array(scr.puzzle.words.length).fill(null);
-        // Place locked words
-        lockedIndices.forEach(i => {
-            newPlaced[i] = scr.lockedPositions[i.toString()];
-        });
-        // Fill remaining with shuffled words — put them in available
-        scr.placed = [];
-        scr.available = shuffled;
-        // Actually keep locked in placed
-        const maxLocked = Math.max(...lockedIndices) + 1;
-        scr.placed = newPlaced.slice(0, maxLocked).map((w, i) => {
-            if (w !== null) return w;
-            if (scr.available.length > 0) return scr.available.shift();
-            return null;
-        }).filter(w => w !== null);
-    } else {
-        scr.available = shuffled;
-        scr.placed = [];
-    }
-
-    saveScrState();
-    renderScramble();
-    announce('Puzzle reset. Non-locked words shuffled.');
+    scrRemember();
+    const loose = scr.placed.filter((w, i) => w && !isLockedAt(i));
+    scr.available = shuffle([...loose, ...scr.available]);
+    scr.placed = scr.placed.map((w, i) => isLockedAt(i) ? w : null);
+    scr.marks = {};
+    scrMoved();
+    scr.note = 'Cleared. <b>Tap a part</b> to start again';
+    paintScrTargets();
+    scrReveal(document.querySelector('#scramble-dropzone .scramble-slot'), 'start');
 }
 
 function normalizeArabicForCompare(text) {
@@ -687,7 +692,8 @@ function normalizeArabicForCompare(text) {
 }
 
 function checkScramble() {
-    if (scr.available.length > 0 || scr.gameOver) return;
+    if (scrPlacedCount() < scr.placed.length || scr.gameOver) return;
+    scr.held = null;
 
     const correct = scr.puzzle.words;
     let isCorrect = scr.placed.length === correct.length &&
@@ -703,11 +709,8 @@ function checkScramble() {
         scr.won = true;
         scr.gameOver = true;
         scr.lastChecked = null;
-        document.querySelectorAll('#scramble-dropzone .scramble-word').forEach(el => {
-            el.classList.add('correct-pos');
-        });
-        document.getElementById('scramble-dropzone').classList.add('correct');
         saveScrState();
+        renderScramble();
 
         // Submit score immediately
         if (typeof submitFirebaseScore === 'function') {
@@ -715,31 +718,26 @@ function checkScramble() {
             submitFirebaseScore('scramble', moons).catch(console.error);
         }
 
-        announce('Correct! Verse complete!');
         setTimeout(() => showScrResult(), 800);
     } else {
         // Prevent duplicate deductions for same arrangement
         const currentArrangement = scr.placed.join('|');
         if (scr.lastChecked === currentArrangement) {
-            showToast('Rearrange the words before checking again');
+            scr.note = 'Same order as before. <b>Move a part</b> first';
+            renderScramble();
             return;
         }
         scr.lastChecked = currentArrangement;
 
         scr.moves++;
 
-        const dropWords = document.querySelectorAll('#scramble-dropzone .scramble-word');
-        let correctCount = 0;
-        dropWords.forEach((el, i) => {
-            if (scr.placed[i] === correct[i]) {
-                el.classList.add('correct-pos');
-                correctCount++;
-            } else {
-                el.classList.add('wrong-pos');
-            }
-        });
-        showToast('Not quite right - try again!');
-        announce(`${correctCount} of ${correct.length} words in correct position.`);
+        // Right and wrong stay marked until that part is moved
+        scr.marks = {};
+        scr.placed.forEach((w, i) => { scr.marks[i] = w === correct[i]; });
+        const right = Object.values(scr.marks).filter(Boolean).length;
+        scr.note = right
+            ? `Good try! <b>${right} of ${correct.length} are right.</b> Move those marked\u00a0✗`
+            : 'Good try! None are in place yet. <b>Tap one to move it</b>';
 
         if (scr.moves >= scr.maxMoves) {
             scr.gameOver = true;
@@ -756,12 +754,7 @@ function checkScramble() {
         }
 
         renderScramble();
-
-        setTimeout(() => {
-            dropWords.forEach(el => {
-                el.classList.remove('correct-pos', 'wrong-pos');
-            });
-        }, 1500);
+        scrReveal(document.querySelector('#scramble-dropzone .wrong-pos'));
     }
 }
 
@@ -775,7 +768,8 @@ function saveScrState() {
         lockedPositions: scr.lockedPositions,
         gameOver: scr.gameOver,
         won: scr.won,
-        lastChecked: scr.lastChecked
+        lastChecked: scr.lastChecked,
+        marks: scr.marks
     });
     saveState(app.state);
 }
@@ -785,7 +779,7 @@ function resetScrambleProgress() {
     delete app.state[`scr_${app.dayNumber}`];
     saveState(app.state);
     // Reset all state
-    scr.placed = [];
+    scr.placed = scr.puzzle.words.map(() => null);
     scr.available = shuffle([...scr.puzzle.words]);
     scr.moves = 0;
     scr.hintsUsed = 0;
@@ -794,6 +788,10 @@ function resetScrambleProgress() {
     scr.gameOver = false;
     scr.won = false;
     scr.lastChecked = null;
+    scr.marks = {};
+    scr.held = null;
+    scr.note = '';
+    scr.history = [];
     // Remove any View Results button
     delete app.lastResults['scramble'];
     const vrBtn = document.querySelector('#scramble-game .view-results-btn');
