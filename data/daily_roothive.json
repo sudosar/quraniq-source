@@ -1,637 +1,606 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "puzzle": {
-    "center": "ن",
+    "center": "ب",
     "outer": [
-      "ع",
-      "ا",
-      "ء",
+      "ق",
+      "ن",
+      "ه",
       "ي",
-      "م",
-      "ه"
+      "ا",
+      "ت"
     ],
     "root": {
-      "letters": "نعم",
-      "display": "ن ع م",
-      "translit": "n-ʿ-m",
-      "meaning": "The root points to goodness that is given and enjoyed, a blessing that brings comfort and ease. From this idea come words for favors, pleasant living, fine cattle, and praise for what is excellent.",
-      "occurrences": 140,
-      "lemmaCount": 9
+      "letters": "بقي",
+      "display": "ب ق ي",
+      "translit": "b-q-y",
+      "meaning": "The core idea is staying on after something else is gone or ends. So words from this root describe what remains, lasts longer, or is left behind.",
+      "occurrences": 21,
+      "lemmaCount": 7
     },
     "words": [
       {
-        "w": "امن",
+        "w": "ابن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آمَنَ",
-            "gloss": "believe",
-            "type": "verb",
-            "root": "أمن",
-            "count": 537,
-            "ref": "2:13",
-            "pos": 6,
-            "alt": [
-              "believed",
-              "believes"
-            ],
-            "form": 4
-          },
-          {
-            "lemma": "أَمِنَ",
-            "gloss": "entrusts",
-            "type": "verb",
-            "root": "أمن",
-            "count": 20,
-            "ref": "2:283",
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
             "pos": 11,
             "alt": [
-              "feel secure"
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَبَى",
+            "gloss": "refused",
+            "type": "verb",
+            "root": "أبي",
+            "count": 13,
+            "ref": "2:34",
+            "pos": 9,
+            "alt": [
+              "refuse"
             ],
             "form": 1
-          },
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
           {
-            "lemma": "آمِن",
-            "gloss": "secure",
-            "type": "active participle",
-            "root": "أمن",
-            "count": 16,
-            "ref": "2:126",
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
             "pos": 8,
             "alt": [
-              "safe",
-              "safely"
-            ]
-          },
-          {
-            "lemma": "أَمْن",
-            "gloss": "security",
-            "type": "noun",
-            "root": "أمن",
-            "count": 5,
-            "ref": "24:55",
-            "pos": 26
-          }
-        ]
-      },
-      {
-        "w": "عهن",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عِهْن",
-            "gloss": "like wool",
-            "type": "noun",
-            "root": "عهن",
-            "count": 2,
-            "ref": "70:9",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "عين",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَيْن",
-            "gloss": "eyes",
-            "type": "noun",
-            "root": "عين",
-            "count": 57,
-            "ref": "2:60",
-            "pos": 13,
-            "alt": [
-              "spring",
-              "springs"
-            ]
-          },
-          {
-            "lemma": "عِين",
-            "gloss": "large eyes",
-            "type": "noun",
-            "root": "عين",
-            "count": 4,
-            "ref": "37:48",
-            "pos": 4,
-            "alt": [
-              "beautiful eyes",
-              "companions with beautiful eyes"
+              "gate",
+              "doors"
             ]
           }
         ]
       },
       {
-        "w": "منع",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَنَعَ",
-            "gloss": "prevents",
-            "type": "verb",
-            "root": "منع",
-            "count": 12,
-            "ref": "2:114",
-            "pos": 4,
-            "alt": [
-              "has been denied",
-              "prevented"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "نعم",
+        "w": "باق",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "نَعَم",
-            "gloss": "cattle",
-            "type": "noun",
-            "root": "نعم",
-            "count": 33,
-            "ref": "6:138",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "نهي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نُهَى",
-            "gloss": "intelligence",
-            "type": "noun",
-            "root": "نهي",
-            "count": 2,
-            "ref": "20:54",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "هين",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَيِّن",
-            "gloss": "easy",
-            "type": "noun",
-            "root": "هون",
-            "count": 3,
-            "ref": "19:9",
-            "pos": 7,
-            "alt": [
-              "easy for",
-              "insignificant"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اعان",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَعانَ",
-            "gloss": "assist",
-            "type": "verb",
-            "root": "عون",
-            "count": 2,
-            "ref": "18:95",
-            "pos": 7,
-            "alt": [
-              "helped"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "امنه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَمَنَة",
-            "gloss": "security",
-            "type": "noun",
-            "root": "أمن",
-            "count": 2,
-            "ref": "3:154",
+            "lemma": "باق",
+            "gloss": "be remaining",
+            "type": "active participle",
+            "root": "بقي",
+            "count": 1,
+            "ref": "16:96",
             "pos": 7
           }
         ]
       },
       {
-        "w": "امين",
-        "family": false,
-        "points": 2,
+        "w": "بقي",
+        "family": true,
+        "points": 3,
         "senses": [
           {
-            "lemma": "أَمِين",
-            "gloss": "trustworthy",
-            "type": "adjective",
-            "root": "أمن",
-            "count": 14,
-            "ref": "7:68",
-            "pos": 7,
+            "lemma": "بَقِيَ",
+            "gloss": "spared",
+            "type": "verb",
+            "root": "بقي",
+            "count": 3,
+            "ref": "2:278",
+            "pos": 8,
             "alt": [
-              "trusted",
-              "secure"
+              "remained"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "بنت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بِنْت",
+            "gloss": "daughters",
+            "type": "noun",
+            "root": "بني",
+            "count": 17,
+            "ref": "43:16",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "بني",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بُنَىّ",
+            "gloss": "children",
+            "type": "noun",
+            "root": "بني",
+            "count": 80,
+            "ref": "2:83",
+            "pos": 4,
+            "alt": [
+              "children of israel",
+              "sons"
+            ]
+          },
+          {
+            "lemma": "بَنَى",
+            "gloss": "construct",
+            "type": "verb",
+            "root": "بني",
+            "count": 11,
+            "ref": "40:36",
+            "pos": 4,
+            "alt": [
+              "build"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "بهت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بُهِتَ",
+            "gloss": "became dumbfounded",
+            "type": "verb",
+            "root": "بهت",
+            "count": 2,
+            "ref": "2:258",
+            "pos": 36,
+            "alt": [
+              "bewilder"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "بيت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَيْت",
+            "gloss": "houses",
+            "type": "noun",
+            "root": "بيت",
+            "count": 65,
+            "ref": "3:96",
+            "pos": 3,
+            "alt": [
+              "house",
+              "homes"
+            ]
+          },
+          {
+            "lemma": "بَيَّتَ",
+            "gloss": "plan by night",
+            "type": "verb",
+            "root": "بيت",
+            "count": 4,
+            "ref": "4:81",
+            "pos": 7,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "بين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَيْن",
+            "gloss": "between",
+            "type": "noun",
+            "root": "بين",
+            "count": 266,
+            "ref": "2:66",
+            "pos": 4,
+            "alt": [
+              "before",
+              "among"
+            ]
+          },
+          {
+            "lemma": "بَيَّنُ",
+            "gloss": "makes clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 35,
+            "ref": "2:68",
+            "pos": 5,
+            "alt": [
+              "to make clear",
+              "allah makes clear"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
             ]
           }
         ]
       },
       {
-        "w": "اناء",
+        "w": "نبي",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "آناء",
-            "gloss": "hours",
+            "lemma": "نَبِيّ",
+            "gloss": "prophet",
             "type": "noun",
-            "root": "أني",
-            "count": 3,
-            "ref": "3:113",
-            "pos": 11
+            "root": "نبأ",
+            "count": 75,
+            "ref": "2:91",
+            "pos": 24,
+            "alt": [
+              "prophets",
+              "any prophet"
+            ]
           }
         ]
       },
       {
-        "w": "انعم",
+        "w": "ابقي",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "أَنْعَمَ",
-            "gloss": "favored",
-            "type": "verb",
-            "root": "نعم",
-            "count": 17,
-            "ref": "4:69",
-            "pos": 8,
+            "lemma": "أَبْقَى",
+            "gloss": "everlasting",
+            "type": "noun",
+            "root": "بقي",
+            "count": 7,
+            "ref": "20:71",
+            "pos": 26,
             "alt": [
-              "allah bestowed favor",
-              "has bestowed favor"
+              "more lasting",
+              "ever lasting"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابنت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ابْنَت",
+            "gloss": "daughter",
+            "type": "noun",
+            "root": "بني",
+            "count": 2,
+            "ref": "66:12",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
             ],
             "form": 4
           }
         ]
       },
       {
-        "w": "انيه",
+        "w": "انبا",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "آنِيَة",
-            "gloss": "boiling",
-            "type": "active participle",
-            "root": "أني",
-            "count": 2,
-            "ref": "88:5",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "اهان",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَهانَ",
-            "gloss": "allah humiliates",
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
             "type": "verb",
-            "root": "هون",
-            "count": 2,
-            "ref": "22:18",
-            "pos": 27,
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
             "form": 4
           }
         ]
       },
       {
-        "w": "ايمن",
+        "w": "انبت",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَيْمَن",
-            "gloss": "right",
-            "type": "adjective",
-            "root": "يمن",
-            "count": 3,
-            "ref": "19:52",
-            "pos": 5
-          }
-        ]
-      },
-      {
-        "w": "معين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَعِين",
-            "gloss": "flowing spring",
-            "type": "noun",
-            "root": "عين",
-            "count": 4,
-            "ref": "37:45",
-            "pos": 5,
+            "lemma": "أَنۢبَتَ",
+            "gloss": "grows",
+            "type": "verb",
+            "root": "نبت",
+            "count": 16,
+            "ref": "2:61",
+            "pos": 15,
             "alt": [
-              "flowing stream",
-              "flowing"
-            ]
+              "causes to grow"
+            ],
+            "form": 4
           }
         ]
       },
       {
-        "w": "مناع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَنّاع",
-            "gloss": "forbidder",
-            "type": "adjective",
-            "root": "منع",
-            "count": 2,
-            "ref": "50:25",
-            "pos": 1,
-            "alt": [
-              "preventer"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "منام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَنام",
-            "gloss": "dream",
-            "type": "noun",
-            "root": "نوم",
-            "count": 4,
-            "ref": "8:43",
-            "pos": 5,
-            "alt": [
-              "sleep"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مهين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُهِين",
-            "gloss": "humiliating",
-            "type": "active participle",
-            "root": "هون",
-            "count": 14,
-            "ref": "2:90",
-            "pos": 27
-          },
-          {
-            "lemma": "مَهِين",
-            "gloss": "despised",
-            "type": "adjective",
-            "root": "مهن",
-            "count": 4,
-            "ref": "32:8",
-            "pos": 8,
-            "alt": [
-              "insignificant",
-              "worthless"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نايم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "نائِم",
-            "gloss": "asleep",
-            "type": "active participle",
-            "root": "نوم",
-            "count": 2,
-            "ref": "7:97",
-            "pos": 9,
-            "alt": [
-              "were asleep"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نعمه",
+        "w": "باقي",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "نِعْمَة",
-            "gloss": "favor",
-            "type": "noun",
-            "root": "نعم",
-            "count": 50,
-            "ref": "2:211",
-            "pos": 11,
-            "alt": [
-              "favor of allah",
-              "favors"
-            ]
-          },
-          {
-            "lemma": "نَعْمَة",
-            "gloss": "pleasant things",
-            "type": "noun",
-            "root": "نعم",
+            "lemma": "باقي",
+            "gloss": "survivors",
+            "type": "active participle",
+            "root": "بقي",
             "count": 2,
-            "ref": "44:27",
-            "pos": 1,
+            "ref": "26:120",
+            "pos": 4,
             "alt": [
-              "ease"
+              "remaining ones"
             ]
           }
         ]
       },
       {
-        "w": "نعيم",
+        "w": "بقيت",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "نَعِيم",
-            "gloss": "bliss",
+            "lemma": "بَقِيَّت",
+            "gloss": "possessing a remnant",
             "type": "noun",
-            "root": "نعم",
-            "count": 17,
-            "ref": "9:21",
-            "pos": 9,
-            "alt": [
-              "pleasure",
-              "delight"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "هنيي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "هَنِيئ",
-            "gloss": "satisfaction",
-            "type": "noun",
-            "root": "هنأ",
-            "count": 4,
-            "ref": "4:4",
-            "pos": 13
-          }
-        ]
-      },
-      {
-        "w": "يمين",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "يَمِين",
-            "gloss": "oaths",
-            "type": "noun",
-            "root": "يمن",
-            "count": 65,
-            "ref": "5:108",
-            "pos": 12,
-            "alt": [
-              "right"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "امانه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "أَمانَة",
-            "gloss": "trusts",
-            "type": "noun",
-            "root": "أمن",
-            "count": 4,
-            "ref": "4:58",
-            "pos": 6
-          }
-        ]
-      },
-      {
-        "w": "ايمان",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "إِيمان",
-            "gloss": "faith",
-            "type": "verbal noun",
-            "root": "أمن",
-            "count": 45,
-            "ref": "3:173",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "مهيمن",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مُهَيْمِن",
-            "gloss": "guardian",
-            "type": "active participle",
-            "root": "همن",
-            "count": 2,
-            "ref": "5:48",
-            "pos": 11
-          }
-        ]
-      },
-      {
-        "w": "ميمنه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مَيْمَنَة",
-            "gloss": "right",
-            "type": "noun",
-            "root": "يمن",
+            "root": "بقي",
             "count": 3,
-            "ref": "56:8",
+            "ref": "11:86",
+            "pos": 1,
+            "alt": [
+              "remains"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "بيات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَيات",
+            "gloss": "night",
+            "type": "noun",
+            "root": "بيت",
+            "count": 3,
+            "ref": "7:4",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "بيان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَيان",
+            "gloss": "declaration",
+            "type": "noun",
+            "root": "بين",
+            "count": 3,
+            "ref": "3:138",
             "pos": 2
           }
         ]
       },
       {
-        "w": "ناعمه",
-        "family": true,
-        "points": 5,
+        "w": "بينه",
+        "family": false,
+        "points": 2,
         "senses": [
           {
-            "lemma": "ناعِمَة",
-            "gloss": "joyful",
-            "type": "active participle",
-            "root": "نعم",
-            "count": 1,
-            "ref": "88:8",
-            "pos": 3
+            "lemma": "بَيِّنَة",
+            "gloss": "clear proof",
+            "type": "noun",
+            "root": "بين",
+            "count": 71,
+            "ref": "2:99",
+            "pos": 5,
+            "alt": [
+              "clear",
+              "clear proofs"
+            ]
           }
         ]
       },
       {
-        "w": "نعماء",
+        "w": "تبين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَبَيَّنَ",
+            "gloss": "became clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 18,
+            "ref": "2:109",
+            "pos": 19,
+            "alt": [
+              "become clear",
+              "becomes distinct"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "نبات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَبات",
+            "gloss": "vegetation",
+            "type": "noun",
+            "root": "نبت",
+            "count": 9,
+            "ref": "3:37",
+            "pos": 6,
+            "alt": [
+              "plants",
+              "rearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باقيه",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "نَعْماء",
-            "gloss": "favor",
+            "lemma": "باقِيَة",
+            "gloss": "lasting",
+            "type": "active participle",
+            "root": "بقي",
+            "count": 4,
+            "ref": "43:28",
+            "pos": 3,
+            "alt": [
+              "remains"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنيان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بُنْيان",
+            "gloss": "structure",
             "type": "noun",
-            "root": "نعم",
-            "count": 1,
-            "ref": "11:10",
-            "pos": 3
+            "root": "بني",
+            "count": 7,
+            "ref": "18:21",
+            "pos": 21
+          }
+        ]
+      },
+      {
+        "w": "بهتان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بُهْتان",
+            "gloss": "slander",
+            "type": "noun",
+            "root": "بهت",
+            "count": 6,
+            "ref": "4:20",
+            "pos": 15,
+            "alt": [
+              "false accusation"
+            ]
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 71,
-    "featuredRoot": "نعم"
+    "otherFamily": [
+      {
+        "lemma": "تُبْقِي",
+        "gloss": "lets remain",
+        "type": "verb",
+        "root": "بقي",
+        "count": 1,
+        "ref": "74:28",
+        "pos": 2,
+        "form": 4
+      }
+    ],
+    "maxScore": 59,
+    "featuredRoot": "بقي"
   },
   "generated": true,
   "model": "auto (chain)"

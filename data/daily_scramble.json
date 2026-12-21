@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "puzzle": {
-    "verseRef": "5:8",
-    "reference": "Surah Al-Ma'idah (5:8)",
+    "verseRef": "42:41",
+    "reference": "Surah Ash-Shura (42:41)",
     "segments": [
       "words 1-2",
-      "words 3-4",
-      "words 5-6",
-      "words 7-9"
+      "words 3-3",
+      "words 4-5",
+      "words 6-8"
     ],
     "translations": [
-      "O you who believe Be steadfast for Allah (as) witnesses",
-      "in justice and let not prevent you hatred (of) a people [upon] that not",
-      "you do justice Be just it (is) nearer to [the] piety And fear",
-      "Allah indeed Allah (is) All-Aware of what you do"
+      "And surely whosoever defends himself after",
+      "he has been wronged then those",
+      "not (is) against them",
+      "any way"
     ],
-    "hint": "A call to believers to stand firm for Allah as witnesses with justice",
-    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+    "hint": "Patience and forgiveness are praised as matters of strong resolve",
+    "arabic": "وَلَمَنِ ٱنتَصَرَ بَعْدَ ظُلْمِهِۦ فَأُو۟لَـٰٓئِكَ مَا عَلَيْهِم مِّن سَبِيلٍ",
     "words": [
-      "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ",
-      "بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا",
-      "تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟",
-      "ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ"
+      "وَلَمَنِ ٱنتَصَرَ بَعْدَ",
+      "ظُلْمِهِۦ فَأُو۟لَـٰٓئِكَ",
+      "مَا عَلَيْهِم",
+      "مِّن سَبِيلٍ"
     ],
-    "verseEn": "O you who have believed, be persistently standing firm for Allāh, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. And fear Allāh; indeed, Allāh is [fully] Aware of what you do."
+    "verseEn": "And whoever retaliates after having been wronged - those have not upon them any cause [for blame]."
   },
   "generated": true,
   "model": "auto (chain)"
