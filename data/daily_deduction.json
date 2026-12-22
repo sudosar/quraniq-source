@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "puzzle": {
-    "title": "The Messenger Who Warned against Ba'l",
-    "intro": "You are tracing a messenger's warning in the Quran, where a people are called away from a false object of worship toward the best of creators. Follow the clues from a broad mission to a unique closing tribute, and identify the figure behind the story.",
+    "title": "The Winged Scout Bearing Distant News",
+    "intro": "Imagine following a swift journey across a vast distance, where a single report brought back to a powerful ruler could decide between punishment and pardon. You are about to trace the steps of a small messenger whose words carried news of a distant land, a throne, and a form of worship unlike that of the ruler's own people. Listen closely, for every detail in this account comes from the Quran itself.",
     "clues": [
-      "I was sent as a messenger to my people.",
-      "My people denied me, except for the sincere servants of Allah among them.",
-      "I asked my people whether they would not fear Allah.",
-      "I warned them against calling upon Ba'l and leaving the best of creators, Allah, their Lord and the Lord of their forefathers.",
-      "Allah sent peace upon me and described me as being among the believing servants.",
-      "Allah left for me a favorable mention among later generations."
+      "I could speak, and my words were understood by a prophet who understood the speech of birds.",
+      "I was absent when my ruler reviewed the birds, and I returned quickly with news from a place I had surveyed.",
+      "I was threatened with punishment or slaughter unless I brought a clear authority for my absence.",
+      "My ruler said he would test my report to see whether I was truthful or among the liars.",
+      "I had flown to a distant land and seen what my ruler's host had not seen, including a people who worshipped besides Allah.",
+      "I reported a woman in Saba who had been given a throne and ruled over a great people, who prostrated to the sun besides Allah."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Hud",
-          "Prophet Shuayb",
-          "Prophet Al-Yasa",
-          "Prophet Ilyas",
-          "Prophet Salih"
+          "The Raven Sent by Allah",
+          "The Hoopoe (Hud-hud)",
+          "The Ant of the Valley",
+          "The She-Camel of Salih",
+          "The Whale That Swallowed Yunus"
         ],
-        "answer": "Prophet Ilyas"
+        "answer": "The Hoopoe (Hud-hud)"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
+          "Being commanded to enter the valley of ants",
+          "Bringing news from Saba to Sulayman",
           "Being swallowed by a great fish",
-          "Calling a people away from calling upon Ba'l",
-          "Building an ark",
-          "Parting the sea",
-          "Being thrown into a fire"
+          "Being sent to find water for Ibrahim",
+          "Being commanded to drink from a river as a test"
         ],
-        "answer": "Calling a people away from calling upon Ba'l"
+        "answer": "Bringing news from Saba to Sulayman"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "Ba'l",
-          "The golden calf",
-          "The burning bush",
-          "The ark",
-          "The Kaaba"
+          "The garden of two gardens",
+          "The valley of the ants",
+          "The cave of the sleepers",
+          "The land of Saba",
+          "The sea that divided"
         ],
-        "answer": "Ba'l"
+        "answer": "The land of Saba"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Drowning in a flood",
-          "Parting of the sea",
-          "A favorable mention left among later generations",
-          "Being cast into a fire",
-          "Being swallowed by a great fish"
+          "It is slaughtered for its absence",
+          "Sulayman spares it after it brings a clear authority and news",
+          "It is swallowed by a great fish",
+          "It leads the people to the valley of ants",
+          "It is sent to find water for Ibrahim"
         ],
-        "answer": "A favorable mention left among later generations"
+        "answer": "Sulayman spares it after it brings a clear authority and news"
       }
     },
-    "verseRef": "37:130",
-    "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
-    "verse": "\"Peace upon Elias.\" (37:130)"
+    "verseRef": "27:22",
+    "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+    "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
   },
   "generated": true,
   "model": "auto (chain)"

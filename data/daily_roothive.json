@@ -1,166 +1,89 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "puzzle": {
-    "center": "ب",
+    "center": "ت",
     "outer": [
-      "ق",
-      "ن",
-      "ه",
       "ي",
+      "و",
+      "ب",
+      "م",
       "ا",
-      "ت"
+      "ه"
     ],
     "root": {
-      "letters": "بقي",
-      "display": "ب ق ي",
-      "translit": "b-q-y",
-      "meaning": "The core idea is staying on after something else is gone or ends. So words from this root describe what remains, lasts longer, or is left behind.",
-      "occurrences": 21,
+      "letters": "توب",
+      "display": "ت و ب",
+      "translit": "t-w-b",
+      "meaning": "The core idea is turning back from wrongdoing to God with sincere regret. From this, words grow for the act of repentance and for the person who turns back to God.",
+      "occurrences": 87,
       "lemmaCount": 7
     },
     "words": [
       {
-        "w": "ابن",
+        "w": "اتم",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "ابْن",
-            "gloss": "son",
-            "type": "noun",
-            "root": "بني",
-            "count": 63,
-            "ref": "2:87",
-            "pos": 11,
-            "alt": [
-              "sons",
-              "children"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ابي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "أَبَى",
-            "gloss": "refused",
+            "lemma": "أَتَمَّ",
+            "gloss": "perfect",
             "type": "verb",
-            "root": "أبي",
-            "count": 13,
-            "ref": "2:34",
+            "root": "تمم",
+            "count": 16,
+            "ref": "2:233",
             "pos": 9,
             "alt": [
-              "refuse"
+              "complete",
+              "completes"
             ],
-            "form": 1
+            "form": 4
           }
         ]
       },
       {
-        "w": "باب",
+        "w": "اتي",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "باب",
-            "gloss": "gates",
-            "type": "noun",
-            "root": "بوب",
-            "count": 27,
-            "ref": "6:44",
-            "pos": 8,
-            "alt": [
-              "gate",
-              "doors"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "باق",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "باق",
-            "gloss": "be remaining",
-            "type": "active participle",
-            "root": "بقي",
-            "count": 1,
-            "ref": "16:96",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "بقي",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "بَقِيَ",
-            "gloss": "spared",
+            "lemma": "آتَى",
+            "gloss": "was given",
             "type": "verb",
-            "root": "بقي",
-            "count": 3,
-            "ref": "2:278",
-            "pos": 8,
+            "root": "أتي",
+            "count": 271,
+            "ref": "2:136",
+            "pos": 16,
             "alt": [
-              "remained"
+              "is given",
+              "has been given"
             ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "بنت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بِنْت",
-            "gloss": "daughters",
-            "type": "noun",
-            "root": "بني",
-            "count": 17,
-            "ref": "43:16",
-            "pos": 5
-          }
-        ]
-      },
-      {
-        "w": "بني",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بُنَىّ",
-            "gloss": "children",
-            "type": "noun",
-            "root": "بني",
-            "count": 80,
-            "ref": "2:83",
-            "pos": 4,
-            "alt": [
-              "children of israel",
-              "sons"
-            ]
+            "form": 4
           },
           {
-            "lemma": "بَنَى",
-            "gloss": "construct",
+            "lemma": "أَتَى",
+            "gloss": "comes",
             "type": "verb",
-            "root": "بني",
-            "count": 11,
-            "ref": "40:36",
-            "pos": 4,
+            "root": "أتي",
+            "count": 264,
+            "ref": "2:106",
+            "pos": 7,
             "alt": [
-              "build"
+              "come",
+              "bring"
             ],
             "form": 1
+          },
+          {
+            "lemma": "آتِي",
+            "gloss": "come",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 9,
+            "ref": "19:93",
+            "pos": 8,
+            "alt": [
+              "coming"
+            ]
           }
         ]
       },
@@ -215,227 +138,120 @@
         ]
       },
       {
-        "w": "بين",
+        "w": "توب",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "تَوْب",
+            "gloss": "repentance",
+            "type": "noun",
+            "root": "توب",
+            "count": 1,
+            "ref": "40:3",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مات",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "بَيْن",
-            "gloss": "between",
-            "type": "noun",
-            "root": "بين",
-            "count": 266,
-            "ref": "2:66",
-            "pos": 4,
+            "lemma": "ماتَ",
+            "gloss": "die",
+            "type": "verb",
+            "root": "موت",
+            "count": 39,
+            "ref": "3:144",
+            "pos": 11,
             "alt": [
-              "before",
-              "among"
+              "dies",
+              "died"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "موت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَوْت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 50,
+            "ref": "25:3",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "ميت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيِّت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 38,
+            "ref": "2:28",
+            "pos": 5,
+            "alt": [
+              "die"
             ]
           },
           {
-            "lemma": "بَيَّنُ",
-            "gloss": "makes clear",
-            "type": "verb",
-            "root": "بين",
-            "count": 35,
-            "ref": "2:68",
-            "pos": 5,
-            "alt": [
-              "to make clear",
-              "allah makes clear"
-            ],
-            "form": 2
+            "lemma": "مَيْت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 5,
+            "ref": "6:122",
+            "pos": 3
           }
         ]
       },
       {
-        "w": "نبا",
+        "w": "هات",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "نَبَأ",
-            "gloss": "news",
-            "type": "noun",
-            "root": "نبأ",
-            "count": 29,
-            "ref": "3:44",
-            "pos": 3,
-            "alt": [
-              "story"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نبي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نَبِيّ",
-            "gloss": "prophet",
-            "type": "noun",
-            "root": "نبأ",
-            "count": 75,
-            "ref": "2:91",
-            "pos": 24,
-            "alt": [
-              "prophets",
-              "any prophet"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ابقي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "أَبْقَى",
-            "gloss": "everlasting",
-            "type": "noun",
-            "root": "بقي",
-            "count": 7,
-            "ref": "20:71",
-            "pos": 26,
-            "alt": [
-              "more lasting",
-              "ever lasting"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ابنت",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "ابْنَت",
-            "gloss": "daughter",
-            "type": "noun",
-            "root": "بني",
-            "count": 2,
-            "ref": "66:12",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "اناب",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنابَ",
-            "gloss": "turns",
+            "lemma": "هاتُ",
+            "gloss": "bring",
             "type": "verb",
-            "root": "نوب",
-            "count": 11,
-            "ref": "11:88",
-            "pos": 35,
-            "alt": [
-              "turn",
-              "turns back"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "انبا",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنۢبَأَ",
-            "gloss": "inform",
-            "type": "verb",
-            "root": "نبأ",
+            "root": "هات",
             "count": 4,
-            "ref": "2:31",
-            "pos": 10,
+            "ref": "2:111",
+            "pos": 14,
             "alt": [
-              "had informed",
-              "informed"
+              "bring forth"
             ],
-            "form": 4
+            "form": 1
           }
         ]
       },
       {
-        "w": "انبت",
+        "w": "امات",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "أَنۢبَتَ",
-            "gloss": "grows",
+            "lemma": "أَماتَ",
+            "gloss": "causes death",
             "type": "verb",
-            "root": "نبت",
-            "count": 16,
-            "ref": "2:61",
-            "pos": 15,
-            "alt": [
-              "causes to grow"
-            ],
+            "root": "موت",
+            "count": 21,
+            "ref": "53:44",
+            "pos": 3,
             "form": 4
-          }
-        ]
-      },
-      {
-        "w": "باقي",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "باقي",
-            "gloss": "survivors",
-            "type": "active participle",
-            "root": "بقي",
-            "count": 2,
-            "ref": "26:120",
-            "pos": 4,
-            "alt": [
-              "remaining ones"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بقيت",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "بَقِيَّت",
-            "gloss": "possessing a remnant",
-            "type": "noun",
-            "root": "بقي",
-            "count": 3,
-            "ref": "11:86",
-            "pos": 1,
-            "alt": [
-              "remains"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بنان",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "بَنان",
-            "gloss": "fingertip",
-            "type": "noun",
-            "root": "بنن",
-            "count": 2,
-            "ref": "8:12",
-            "pos": 23
           }
         ]
       },
@@ -456,151 +272,199 @@
         ]
       },
       {
-        "w": "بيان",
-        "family": false,
-        "points": 2,
+        "w": "تايب",
+        "family": true,
+        "points": 4,
         "senses": [
           {
-            "lemma": "بَيان",
-            "gloss": "declaration",
-            "type": "noun",
-            "root": "بين",
-            "count": 3,
-            "ref": "3:138",
-            "pos": 2
+            "lemma": "تائِب",
+            "gloss": "turn in repentance",
+            "type": "active participle",
+            "root": "توب",
+            "count": 1,
+            "ref": "9:112",
+            "pos": 1
           }
         ]
       },
       {
-        "w": "بينه",
-        "family": false,
-        "points": 2,
+        "w": "تواب",
+        "family": true,
+        "points": 4,
         "senses": [
           {
-            "lemma": "بَيِّنَة",
-            "gloss": "clear proof",
-            "type": "noun",
-            "root": "بين",
-            "count": 71,
-            "ref": "2:99",
-            "pos": 5,
+            "lemma": "تَوّاب",
+            "gloss": "oft-returning",
+            "type": "active participle",
+            "root": "توب",
+            "count": 12,
+            "ref": "4:16",
+            "pos": 13,
             "alt": [
-              "clear",
-              "clear proofs"
+              "oft-forgiving"
             ]
           }
         ]
       },
       {
-        "w": "تبين",
+        "w": "توبه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَوْبَة",
+            "gloss": "repentance",
+            "type": "noun",
+            "root": "توب",
+            "count": 7,
+            "ref": "4:92",
+            "pos": 54
+          }
+        ]
+      },
+      {
+        "w": "تيمم",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "تَبَيَّنَ",
-            "gloss": "became clear",
+            "lemma": "تَيَمَّمُ",
+            "gloss": "aim",
             "type": "verb",
-            "root": "بين",
-            "count": 18,
-            "ref": "2:109",
-            "pos": 19,
+            "root": "يمم",
+            "count": 3,
+            "ref": "2:267",
+            "pos": 15,
             "alt": [
-              "become clear",
-              "becomes distinct"
+              "tayammum",
+              "tayyammum"
             ],
             "form": 5
           }
         ]
       },
       {
-        "w": "نبات",
+        "w": "متاب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مَتاب",
+            "gloss": "repentance",
+            "type": "noun",
+            "root": "توب",
+            "count": 2,
+            "ref": "25:71",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "ممات",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "نَبات",
-            "gloss": "vegetation",
+            "lemma": "مَمات",
+            "gloss": "dying",
             "type": "noun",
-            "root": "نبت",
-            "count": 9,
-            "ref": "3:37",
+            "root": "موت",
+            "count": 3,
+            "ref": "6:162",
             "pos": 6,
             "alt": [
-              "plants",
-              "rearing"
+              "death"
             ]
           }
         ]
       },
       {
-        "w": "باقيه",
+        "w": "موتت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْتَت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "37:59",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ميته",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَيْتَة",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 6,
+            "ref": "6:139",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "يتيم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَتِيم",
+            "gloss": "orphan",
+            "type": "noun",
+            "root": "يتم",
+            "count": 23,
+            "ref": "4:127",
+            "pos": 14,
+            "alt": [
+              "orphans",
+              "two orphan boys"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تايبه",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "باقِيَة",
-            "gloss": "lasting",
-            "type": "active participle",
-            "root": "بقي",
-            "count": 4,
-            "ref": "43:28",
-            "pos": 3,
-            "alt": [
-              "remains"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بنيان",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "بُنْيان",
-            "gloss": "structure",
-            "type": "noun",
-            "root": "بني",
-            "count": 7,
-            "ref": "18:21",
-            "pos": 21
-          }
-        ]
-      },
-      {
-        "w": "بهتان",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "بُهْتان",
-            "gloss": "slander",
-            "type": "noun",
-            "root": "بهت",
-            "count": 6,
-            "ref": "4:20",
-            "pos": 15,
-            "alt": [
-              "false accusation"
-            ]
+            "lemma": "تائِبَة",
+            "gloss": "repentant",
+            "type": "adjective",
+            "root": "توب",
+            "count": 1,
+            "ref": "66:5",
+            "pos": 13
           }
         ]
       }
     ],
     "otherFamily": [
       {
-        "lemma": "تُبْقِي",
-        "gloss": "lets remain",
+        "lemma": "تابَ",
+        "gloss": "repents",
         "type": "verb",
-        "root": "بقي",
-        "count": 1,
-        "ref": "74:28",
-        "pos": 2,
-        "form": 4
+        "root": "توب",
+        "count": 63,
+        "ref": "2:160",
+        "pos": 7,
+        "alt": [
+          "repented",
+          "turned"
+        ],
+        "form": 1
       }
     ],
-    "maxScore": 59,
-    "featuredRoot": "بقي"
+    "maxScore": 46,
+    "featuredRoot": "توب"
   },
   "generated": true,
   "model": "auto (chain)"

@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "puzzle": {
-    "verseRef": "42:41",
-    "reference": "Surah Ash-Shura (42:41)",
+    "verseRef": "23:109",
+    "reference": "Surah Al-Mu'minun (23:109)",
     "segments": [
       "words 1-2",
-      "words 3-3",
-      "words 4-5",
-      "words 6-8"
+      "words 3-4",
+      "words 5-6",
+      "words 7-8"
     ],
     "translations": [
-      "And surely whosoever defends himself after",
-      "he has been wronged then those",
-      "not (is) against them",
-      "any way"
+      "Indeed (there) was a party of",
+      "My slaves (who) said Our Lord We believe",
+      "so forgive us and have mercy on us",
+      "and You (are) best (of) those who show mercy"
     ],
-    "hint": "Patience and forgiveness are praised as matters of strong resolve",
-    "arabic": "وَلَمَنِ ٱنتَصَرَ بَعْدَ ظُلْمِهِۦ فَأُو۟لَـٰٓئِكَ مَا عَلَيْهِم مِّن سَبِيلٍ",
+    "hint": "A beloved du'a of the believers asking Allah for forgiveness and mercy, affirming that He is the best of the merciful",
+    "arabic": "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
     "words": [
-      "وَلَمَنِ ٱنتَصَرَ بَعْدَ",
-      "ظُلْمِهِۦ فَأُو۟لَـٰٓئِكَ",
-      "مَا عَلَيْهِم",
-      "مِّن سَبِيلٍ"
+      "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ",
+      "عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا",
+      "فَٱغْفِرْ لَنَا وَٱرْحَمْنَا",
+      "وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ"
     ],
-    "verseEn": "And whoever retaliates after having been wronged - those have not upon them any cause [for blame]."
+    "verseEn": "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'"
   },
   "generated": true,
   "model": "auto (chain)"
