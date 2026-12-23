@@ -38,6 +38,7 @@ from datetime import datetime, timedelta
 from tashaphyne.stemming import ArabicLightStemmer
 
 from deduction_checks import answer_leaks, surah_claim_issues
+import hint_checks
 
 _stemmer = ArabicLightStemmer()
 
@@ -3040,12 +3041,15 @@ def build_scramble_prompt(history, today, previous_violations=None):
     fresh = scramble_fresh_candidates(history, today)
     fresh_block = ""
     if fresh:
+        _, texts = _load_verse_corpus()
+        # With the text: bare refs made the model guess what each verse says.
+        listed = "\n".join(f"- {r}: {texts[r]}" for r in fresh)
         fresh_block = f"""
 
 NEVER-FEATURED VERSES (strongly preferred): no QuranIQ puzzle has used these yet,
 and players are credited for every new verse they meet. Pick the one from this list
 that is most meaningful on its own:
-{', '.join(fresh)}"""
+{listed}"""
 
     violation_block = ""
     if previous_violations:
@@ -3078,7 +3082,10 @@ RULES:
 2. Provide the verse reference in surah:ayah format (e.g. "2:152")
 3. Split the verse into 4-7 consecutive segments (1-3 words each)
 4. For each segment, provide its English translation
-5. Provide a hint about the verse's theme
+5. Provide a hint about the theme of the EXACT verse in "verseRef"
+   - Describe what that verse itself says, not the surah and not a more famous verse in it
+   - BAD: verseRef 21:9 with a hint about the Prophet as a mercy to all creation (that is 21:107)
+   - The segments, translations and hint must all come from that same verse. This is checked
 6. The verse MUST be from a surah NOT in the forbidden surahs list
 
 FORBIDDEN verse refs (used recently - includes ALL games): {avoided_refs}
@@ -3092,7 +3099,7 @@ OUTPUT FORMAT: Return a valid JSON object:
   "reference": "Surah Name (surah:ayah)",
   "segments": ["segment boundary description 1", "segment boundary description 2", ...],
   "translations": ["English for segment 1", "English for segment 2", ...],
-  "hint": "A hint about the verse's theme or context"
+  "hint": "A hint about what this exact verse says"
 }}
 
 IMPORTANT:
@@ -3119,6 +3126,9 @@ def validate_scramble(puzzle, history):
         errors.append("Missing 'verseRef' or 'reference'")
     if not puzzle.get("hint"):
         errors.append("Missing 'hint'")
+    label_ref = extract_ref(puzzle.get("reference", ""))
+    if verse_ref and label_ref and label_ref != verse_ref:
+        errors.append(f"reference names {label_ref} but verseRef is {verse_ref}")
 
     # Validate translations
     translations = puzzle.get("translations", [])
@@ -3653,6 +3663,65 @@ def enrich_scramble_with_verses(puzzle):
     return puzzle
 
 
+def _ask_hint_model(prompt, model_config, read):
+    """First usable reply: the generating model, then the rest of the chain."""
+    models = [model_config] + [m for m in MODEL_CHAIN if m["label"] != model_config["label"]]
+    for model in models:
+        try:
+            raw = call_model(prompt, model,
+                             system_msg="You check Quran puzzle hints. Reply with JSON only.")
+            if raw in (None, "", "SKIP", "RATE_LIMITED"):
+                continue
+            answer = read(parse_json_response(raw))
+        except Exception as e:
+            print(f"  ⚠ Hint check via {model['label']} failed: {e}")
+            continue
+        if answer is not None:
+            return answer
+    return None
+
+
+def ensure_scramble_hint(puzzle, model_config):
+    """Publish only a hint that was checked against the fetched verse.
+
+    Keep the model's hint if it passes, else rewrite it from the verse
+    text (two tries), else use a neutral hint. Fails closed: no verdict
+    counts as a failure. Never rejects the puzzle, whose verse is sound.
+    """
+    ref = puzzle["verseRef"]
+    arabic = puzzle.get("arabic", "")
+    english = puzzle.get("verseEn") or " ".join(puzzle.get("translations") or [])
+
+    def fits(hint):
+        prompt = hint_checks.judge_prompt(hint, ref, arabic, english)
+        return _ask_hint_model(prompt, model_config, hint_checks.read_verdict)
+
+    _, texts = _load_verse_corpus()
+    problem = hint_checks.wrong_verse_evidence(puzzle.get("segments"), texts.get(ref, ""))
+    if not problem:
+        hint = hint_checks.read_hint(puzzle)
+        verdict = fits(hint) if hint else False
+        if verdict:
+            puzzle["hint"] = hint
+            print(f"  ✓ Hint checked against {ref}")
+            return puzzle
+        problem = "no checker answered" if verdict is None else "it does not describe this verse"
+    print(f"  ✗ Hint rejected for {ref} ({problem}): {puzzle.get('hint')}")
+
+    for _ in range(2):
+        hint = _ask_hint_model(hint_checks.rewrite_prompt(ref, arabic, english),
+                               model_config, hint_checks.read_hint)
+        if not hint:
+            break
+        if fits(hint):
+            puzzle["hint"] = hint
+            print(f"  ✓ Hint rewritten from the verse text: {hint}")
+            return puzzle
+    puzzle["hint"] = hint_checks.neutral_hint(ref)
+    print(f"  ⚠ No verified hint for {ref}; using the neutral one")
+    return puzzle
+
+
 def enrich_deduction_with_verses(puzzle):
     """Post-process a Deduction puzzle: look up full verse text from Quran API.
 
@@ -3946,7 +4015,7 @@ def generate_game(game_type, history, today):
                     print(f"  ✗ SCRAMBLE ENRICHMENT FAILED (rejecting): Could not fetch verse text")
                     previous_violations = (previous_violations or []) + ["Could not fetch verse text from API"]
                     continue
-                puzzle = enriched
+                puzzle = ensure_scramble_hint(enriched, model_config)
             elif game_type == "harf":
                 original_ref = freshen_harf_ref(puzzle, history)
                 enriched = enrich_harf_with_verses(dict(puzzle))

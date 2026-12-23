@@ -501,19 +501,29 @@ def scr_fetch(ref):
             "wbw": [{"arabic": f"w{i}", "english": f"e{i}"} for i in range(1, 7)]}
 
 
+def scr_model(pick_ref):
+    """Stub model for the whole Scramble flow; st.calls counts puzzle prompts only."""
+    def reply(prompt, _n):
+        if "Is the hint an accurate description" in prompt:
+            st.calls -= 1
+            return '{"match": true, "why": ""}'
+        return scr_json(pick_ref(st.calls))
+    return reply
+
+
 h_scr = empty_history()
 h_scr["featured"] = dict(h["featured"])
 stale_ref = next(r for r in ALL_REFS[:100] if 5 <= len(texts[r].split()) <= 15)
-with Stubs(lambda pr, n: scr_json(stale_ref), scr_fetch) as st:
+with Stubs(scr_model(lambda n: stale_ref), scr_fetch) as st:
     out = gen.generate_game("scramble", h_scr, "2026-12-21")
     test("model keeps citing a featured verse: accepted on attempt 3 (never fails the game)",
          out is not None and out["verseRef"] == stale_ref and st.calls == 3, f"calls={st.calls}")
 fresh_pick = gen.scramble_fresh_candidates(h_scr, "2026-12-21")[0]
-with Stubs(lambda pr, n: scr_json(stale_ref if n == 1 else fresh_pick), scr_fetch) as st:
+with Stubs(scr_model(lambda n: stale_ref if n == 1 else fresh_pick), scr_fetch) as st:
     out = gen.generate_game("scramble", h_scr, "2026-12-21")
     test("model switches to a listed verse after feedback: accepted on attempt 2",
          out is not None and out["verseRef"] == fresh_pick and st.calls == 2, f"calls={st.calls}")
-with Stubs(lambda pr, n: scr_json(stale_ref), scr_fetch) as st:
+with Stubs(scr_model(lambda n: stale_ref), scr_fetch) as st:
     out = gen.generate_game("scramble", empty_history(), "2026-12-21")
     test("no featured map: first attempt accepted as before", out is not None and st.calls == 1, f"calls={st.calls}")
 
