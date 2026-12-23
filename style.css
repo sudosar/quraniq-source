@@ -773,11 +773,6 @@ textarea {
     transform: scale(0.97);
 }
 
-.conn-tile.shake,
-.harf-row.shake {
-    animation: shake 0.5s ease;
-}
-
 @keyframes shake {
 
     0%,
@@ -2153,6 +2148,40 @@ textarea {
 }
 
 /* 💡 marker at the end of a hint row */
+/* Shapes as well as colours: ✓ right place, ↔ wrong place, ✗ not in word */
+.harf-cell,
+.key {
+    position: relative;
+}
+
+.harf-legend-swatch {
+    text-align: center;
+    color: #fff;
+    font-size: 1.05em;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.harf-cell::after,
+.key::after {
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    font-family: var(--font-main);
+    font-size: clamp(9px, calc(var(--harf-cell, 40px) * 0.22), 15px);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.key::after {
+    left: 3px;
+    font-size: 10px;
+}
+
+.harf-cell.correct::after, .key.correct::after, .harf-legend-swatch.correct::after { content: '✓'; }
+.harf-cell.present::after, .key.present::after, .harf-legend-swatch.present::after { content: '↔'; }
+.harf-cell.absent::after, .key.absent::after, .harf-legend-swatch.absent::after { content: '✗'; }
+
 .harf-row.hint-row {
     position: relative;
 }
@@ -2166,13 +2195,8 @@ textarea {
     font-size: 0.95rem;
 }
 
-/* Colour key + inline messages, in one fixed-height slot under the board */
+/* Colour key + inline messages, in one slot under the board */
 .harf-status {
-    position: relative;
-    min-height: 2.2rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     margin: 2px 0;
 }
 
@@ -2202,42 +2226,6 @@ textarea {
 .harf-legend-swatch.correct { background: var(--correct); }
 .harf-legend-swatch.present { background: var(--present); }
 .harf-legend-swatch.absent { background: var(--absent); }
-
-.harf-message {
-    position: absolute;
-    inset: 0;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2px 8px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    line-height: 1.2;
-}
-
-.harf-message.visible {
-    display: flex;
-}
-
-.harf-message.error {
-    background: #fdecea;
-    color: #9b1c1c;
-    border: 1px solid #f3b8b4;
-}
-
-.harf-message.info {
-    background: var(--bg-card);
-    color: var(--text);
-    border: 1px solid var(--border);
-}
-
-[data-theme="dark"] .harf-message.error {
-    background: #3a1d1d;
-    color: #ffb4ab;
-    border-color: #6b2b2b;
-}
 
 /* Keyboard stays pinned to the bottom of the screen so its last row is
    never cut off (was styled through the dead .wordle-keyboard class) */
@@ -2558,6 +2546,31 @@ textarea {
     border-color: var(--accent);
 }
 
+/* After the answer: ticks and crosses, not only green and red */
+.deduction-opt.right::before { content: '✓\00a0'; }
+.deduction-opt.wrong::before { content: '✗\00a0'; }
+
+.deduction-opt.right,
+.deduction-opt.wrong {
+    font-weight: 700;
+}
+
+.deduction-opt.wrong {
+    background: #c0392b;
+    border-color: #c0392b;
+    color: #fff;
+}
+
+[data-theme="dark"] .deduction-opt.wrong {
+    background: #c0392b;
+    border-color: #c0392b;
+}
+
+.ded-instruction {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
 .deduction-opt.eliminated {
     opacity: 0.35;
     text-decoration: line-through;
@@ -2568,7 +2581,7 @@ textarea {
 }
 
 .deduction-answer .btn {
-    margin-top: 8px;
+    margin-top: 0;
 }
 
 /* ============ SCRAMBLE GAME ============ */
@@ -4607,6 +4620,222 @@ body:has(#result-modal:not(.hidden)) .toast {
     }
 }
 
+/* ============ WRONG-GUESS FEEDBACK (all games; see showFeedback in utils.js) ============ */
+:root {
+    --fb-bad: #b3261e;
+    --fb-bad-bg: #fdecea;
+    --fb-bad-text: #8c1d18;
+    --fb-near: #8a6500;
+    --fb-near-bg: #fff4d1;
+    --fb-near-text: #5c4300;
+}
+
+[data-theme="dark"] {
+    --fb-bad: #f2706a;
+    --fb-bad-bg: #3a1d1d;
+    --fb-bad-text: #ffd0cb;
+    --fb-near: #f1c40f;
+    --fb-near-bg: #352b08;
+    --fb-near-text: #ffe9a3;
+}
+
+/* The message lies over the slot's usual text, so showing it does not move the buttons */
+.feedback-slot {
+    display: grid;
+    align-items: center;
+    min-height: 3.3rem; /* two lines */
+    margin-bottom: 10px;
+}
+
+.feedback-slot > * {
+    grid-area: 1 / 1;
+    min-width: 0;
+}
+
+.feedback-idle {
+    margin: 0;
+    text-align: center;
+}
+
+.feedback-slot:has(.feedback:not(:empty)) .feedback-idle {
+    visibility: hidden;
+}
+
+/* Always rendered, even when empty: screen readers only follow a live region that is there */
+.feedback {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 12px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    line-height: 1.3;
+}
+
+/* Once Who Am I? is over there is nothing left to instruct */
+.feedback-slot:has(> .feedback-idle[hidden]):has(> .feedback:empty) {
+    display: none;
+}
+
+.feedback:empty {
+    pointer-events: none;
+}
+
+.feedback:not(:empty) {
+    background: var(--fb-bad-bg);
+    border-color: var(--fb-bad);
+    color: var(--fb-bad-text);
+}
+
+.feedback.near:not(:empty) {
+    background: var(--fb-near-bg);
+    border-color: var(--fb-near);
+    color: var(--fb-near-text);
+}
+
+.feedback.info:not(:empty) {
+    background: var(--bg-card);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.feedback-icon {
+    flex: none;
+    width: 1.6em;
+    height: 1.6em;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--fb-bad);
+    color: var(--fb-bad-bg);
+    font-weight: 800;
+}
+
+.feedback.near .feedback-icon {
+    background: var(--fb-near);
+    color: var(--fb-near-bg);
+}
+
+.feedback.info .feedback-icon {
+    background: var(--text-secondary);
+    color: var(--bg-card);
+}
+
+.feedback bdi {
+    font-family: var(--font-arabic);
+    font-size: 1.15em;
+    line-height: 1;
+}
+
+/* What the player just used. The flash is a held style, not an animation,
+   so reduced motion only loses the shake. */
+.fb-shake {
+    animation: shake 0.5s ease;
+}
+
+.fb-flash {
+    --fb-flash: #b3261e;
+    border-color: var(--fb-flash) !important;
+    box-shadow: 0 0 0 3px var(--fb-flash) !important;
+}
+
+.fb-flash.fb-near {
+    --fb-flash: #8a6500;
+}
+
+.conn-tile.fb-flash,
+.deduction-opt.fb-flash {
+    background: var(--fb-flash) !important;
+    color: #fff !important;
+}
+
+.harf-row.fb-flash,
+.rh-input.fb-flash {
+    border-radius: 8px;
+}
+
+[data-theme="dark"] .fb-flash:not(.conn-tile, .deduction-opt) {
+    --fb-flash: #f2706a;
+}
+
+[data-theme="dark"] .fb-flash.fb-near:not(.conn-tile, .deduction-opt) {
+    --fb-flash: #f1c40f;
+}
+
+/* The message row's height comes from the title, which the highlighted game
+   tab already says, so Submit stays as high on the screen as before */
+@media (max-width: 480px) {
+    #connections-game .game-header {
+        margin-bottom: 12px;
+    }
+
+    #connections-game .game-header h2,
+    #connections-game .game-header::after {
+        display: none;
+    }
+}
+
+/* Harf's board and keyboard must fit a short phone together with the message */
+@media (max-width: 480px) and (max-height: 780px) {
+    .harf-status {
+        min-height: 2.4rem;
+    }
+
+    .harf-status .feedback {
+        padding: 1px 8px;
+        font-size: 0.82rem;
+        line-height: 1.2;
+    }
+}
+
+/* Taps on a disabled button reach its parent, which explains (onBlockedPress) */
+#conn-submit:disabled,
+#ded-submit:disabled,
+#scramble-check:disabled {
+    pointer-events: none;
+}
+
+#conn-submit {
+    justify-content: center;
+}
+
+#conn-submit.is-repeat:disabled {
+    background: var(--bg-card);
+    color: var(--text);
+    box-shadow: inset 0 0 0 2px var(--text-secondary);
+    opacity: 1;
+}
+
+@media (max-width: 480px) {
+    /* Room for "Already guessed" without the row wrapping or the buttons moving */
+    .connections-controls .btn {
+        padding-inline: 12px;
+    }
+
+    #conn-submit {
+        flex: 1 0 auto;
+        max-width: 11rem;
+    }
+}
+
+@media (max-width: 420px) {
+    #conn-submit {
+        order: -1; /* own row, right under the message */
+        flex-basis: 100%;
+        max-width: none;
+        min-height: 46px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fb-shake {
+        animation: none !important;
+    }
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar {
     width: 6px;
@@ -6027,6 +6256,32 @@ body[data-mode="harf"] .bug-nub {
     color: var(--text-secondary);
 }
 
+.rh-app > .feedback-slot {
+    margin-bottom: 0;
+}
+
+/* Short phones: Enter stays on screen with the message above it */
+@media (max-width: 480px) and (max-height: 820px) {
+    #roothive-game .game-header { display: none; }
+    .rh-app:not(.has-clue) .rh-hive { width: min(262px, 70vw); }
+}
+
+@media (max-width: 480px) and (max-height: 780px) {
+    #roothive-game .has-clue .rh-hive { width: min(222px, 60vw); }
+}
+
+.rh-rule {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.rh-rule bdi {
+    font-family: var(--font-arabic);
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--rh-gold);
+}
+
 .rh-caret {
     width: 2px;
     height: 1.6rem;
@@ -6039,14 +6294,7 @@ body[data-mode="harf"] .bug-nub {
 
 @keyframes rh-blink { 50% { opacity: 0; } }
 
-.rh-input.rh-shake { animation: shake 0.45s ease; }
-.rh-input.rh-nudge { animation: rh-nudge 0.25s ease; }
 .rh-input.rh-good .rh-input-word { color: var(--accent); transition: color 0.1s; }
-
-@keyframes rh-nudge {
-    25% { transform: translateX(-3px); }
-    75% { transform: translateX(3px); }
-}
 
 /* Honeycomb — flat-top hexagons, sized in container units so it scales smoothly */
 .rh-hive {

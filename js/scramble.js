@@ -115,7 +115,9 @@ function bindScramble() {
     document.getElementById('scramble-hint').addEventListener('click', useScrambleHint);
     document.getElementById('scramble-undo').addEventListener('click', undoScramble);
     document.getElementById('scramble-reset').addEventListener('click', resetScramble);
-    document.getElementById('scramble-check').addEventListener('click', checkScramble);
+    const checkBtn = document.getElementById('scramble-check');
+    checkBtn.addEventListener('click', checkScramble);
+    onBlockedPress(checkBtn.parentElement, 'scramble-check', explainBlockedCheck);
 
     ['scramble-dropzone', 'scramble-words'].forEach(id => {
         const zone = document.getElementById(id);
@@ -389,6 +391,9 @@ function scrTap(spot) {
         scr.held = { zone: 'pool', i: spot.i };
     } else if (isLockedAt(spot.i)) {
         scr.note = `🔒 Space ${spot.i + 1} is already right. Choose another.`;
+        renderScramble();
+        nudge([getScrSlot(spot.i)]);
+        return;
     } else if (held) {
         scrPlace(held, spot.i);
         return;
@@ -397,6 +402,7 @@ function scrTap(spot) {
     } else {
         scr.note = 'First <b>tap a part</b> of the verse below\u00a0↓';
         renderScramble();
+        nudge([getScrSlot(spot.i)]);
         scrShowNext();
         return;
     }
@@ -435,6 +441,7 @@ function scrReturn(i) {
 function scrMoved() {
     scr.held = null;
     scr.note = '';
+    clearFeedback('scramble-feedback');
     saveScrState();
     renderScramble();
 }
@@ -615,6 +622,7 @@ function isLockedAt(index) {
 /* ---- NEW HINT SYSTEM ---- */
 function useScrambleHint() {
     if (scr.gameOver || scr.hintsUsed >= scr.maxHints) return;
+    clearFeedback('scramble-feedback');
 
     if (scr.hintsUsed === 0) {
         // Hint 1: Reveal ALL English translations at once
@@ -691,6 +699,28 @@ function normalizeArabicForCompare(text) {
     return text.replace(/\s+/g, ' ').trim();
 }
 
+const getScrSlot = (i) => document.querySelector(`.scramble-slot[data-i="${i}"]`);
+const getWrongScrSlots = () => document.querySelectorAll('#scramble-dropzone .wrong-pos');
+
+/** Check pressed before every space is filled. */
+function explainBlockedCheck() {
+    if (scr.gameOver) return;
+    const left = scr.placed.length - scrPlacedCount();
+    showFeedback('scramble-feedback', 'invalid',
+        `<b>Place all ${scr.placed.length} parts first.</b> ${left} still to place.`,
+        document.querySelectorAll('.scramble-slot:not(.filled)'));
+}
+
+/** After a check: the result sits by the button. The guide at the top changes
+ *  too, but stays quiet so screen readers hear the outcome once. */
+function showCheckOutcome(kind, html) {
+    const guide = document.getElementById('scramble-guide-text');
+    guide.setAttribute('aria-live', 'off');
+    renderScramble();
+    setTimeout(() => guide.setAttribute('aria-live', 'polite'), 200);
+    showFeedback('scramble-feedback', kind, html, getWrongScrSlots());
+}
+
 function checkScramble() {
     if (scrPlacedCount() < scr.placed.length || scr.gameOver) return;
     scr.held = null;
@@ -709,6 +739,7 @@ function checkScramble() {
         scr.won = true;
         scr.gameOver = true;
         scr.lastChecked = null;
+        clearFeedback('scramble-feedback');
         saveScrState();
         renderScramble();
 
@@ -724,7 +755,7 @@ function checkScramble() {
         const currentArrangement = scr.placed.join('|');
         if (scr.lastChecked === currentArrangement) {
             scr.note = 'Same order as before. <b>Move a part</b> first';
-            renderScramble();
+            showCheckOutcome('repeat', '<b>You already checked this order.</b> Move a part marked\u00a0✗ first.');
             return;
         }
         scr.lastChecked = currentArrangement;
@@ -753,8 +784,14 @@ function checkScramble() {
             saveScrState();
         }
 
-        renderScramble();
-        scrReveal(document.querySelector('#scramble-dropzone .wrong-pos'));
+        const left = scr.maxMoves - scr.moves;
+        showCheckOutcome('wrong', `<b>Not right yet.</b> ${right} of ${correct.length} in place. ${left || 'No'} ${left === 1 ? 'try' : 'tries'} left.`);
+
+        // Keep the message and button in view if a wrong part already is
+        const wrong = [...getWrongScrSlots()];
+        const top = document.getElementById('scramble-guide').getBoundingClientRect().bottom;
+        const seen = wrong.some(el => el.getBoundingClientRect().top >= top && el.getBoundingClientRect().bottom <= window.innerHeight);
+        if (!seen) scrReveal(wrong[wrong.length - 1]);
     }
 }
 

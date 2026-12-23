@@ -57,6 +57,7 @@ const hive = {
     listOpen: null,
     lastFound: null,
     revealArmed: false,
+    rejectTimer: 0,       // running while a rejected word is still shown
     keyHandler: null,
 };
 
@@ -72,6 +73,8 @@ function normalizeHive(str) {
 function hiveEsc(str) {
     return String(str ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+
+const hiveArabic = (str) => `<bdi lang="ar">${hiveEsc(str)}</bdi>`;
 
 function hiveStateKey() {
     return `roothive_${app.dayNumber}`;
@@ -204,13 +207,18 @@ function hiveLetters() {
 }
 
 function addHiveLetter(letter) {
-    if (hive.revealed || hive.input.length >= 14) return;
+    if (hive.revealed) return;
+    flushRejectedHiveWord();
+    if (hive.input.length >= 14) return;
+    clearFeedback('rh-feedback');
     hive.input.push(letter);
     renderHiveInput();
 }
 
 function deleteHiveLetter() {
     if (hive.revealed || !hive.input.length) return;
+    clearFeedback('rh-feedback');
+    if (flushRejectedHiveWord()) return;
     hive.input.pop();
     renderHiveInput();
 }
@@ -226,34 +234,45 @@ function shuffleHive() {
     }, 140);
 }
 
-function rejectHiveWord(msg) {
-    const el = document.getElementById('rh-input');
-    el.classList.remove('rh-shake');
-    void el.offsetWidth;
-    el.classList.add('rh-shake');
-    showToast(msg);
-    announce(msg);
-    setTimeout(() => {
-        hive.input = [];
-        renderHiveInput();
-    }, 550);
+/** The word shakes, then clears; the message stays until the next letter. */
+function rejectHiveWord(kind, html) {
+    showFeedback('rh-feedback', kind, html, [document.getElementById('rh-input')]);
+    clearTimeout(hive.rejectTimer);
+    hive.rejectTimer = setTimeout(flushRejectedHiveWord, FEEDBACK_FLASH_MS);
+}
+
+/** Clear a rejected word now, so a quick next letter starts a new word. */
+function flushRejectedHiveWord() {
+    if (!hive.rejectTimer) return false;
+    clearTimeout(hive.rejectTimer);
+    hive.rejectTimer = 0;
+    hive.input = [];
+    renderHiveInput();
+    return true;
 }
 
 function submitHiveWord() {
-    if (hive.revealed || !hive.input.length) return;
+    if (hive.revealed || hive.rejectTimer) return;
+    if (!hive.input.length) {
+        // The last word was just rejected: keep saying why
+        if (!document.querySelector('#rh-feedback:not(:empty)')) {
+            showFeedback('rh-feedback', 'invalid', '<b>Make a word first.</b> Tap the letters above.', [document.getElementById('rh-input')]);
+        }
+        return;
+    }
     const w = normalizeHive(hive.input.join(''));
     const center = hive.puzzle.center;
 
-    if (w.length < HIVE_MIN_LEN) return rejectHiveWord(`Too short — at least ${HIVE_MIN_LEN} letters`);
-    if (!w.includes(center)) return rejectHiveWord(`Missing the centre letter ${center}`);
-    if (hive.found.includes(w)) return rejectHiveWord('Already found');
+    if (w.length < HIVE_MIN_LEN) return rejectHiveWord('invalid', `<b>Too short.</b> Use at least ${HIVE_MIN_LEN} letters.`);
+    if (!w.includes(center)) return rejectHiveWord('invalid', `<b>Use the centre letter ${hiveArabic(center)}</b> in every word.`);
+    if (hive.found.includes(w)) return rejectHiveWord('repeat', `<b>You already found ${hiveArabic(w)}.</b> Try a different word.`);
 
     const entry = hive.words.get(w);
     if (!entry) {
         if (w.startsWith('ال') && hive.words.has(w.slice(2))) {
-            return rejectHiveWord('Drop the ال — use the plain dictionary form');
+            return rejectHiveWord('near', `<b>Almost!</b> Leave off the ${hiveArabic('ال')} at the start.`);
         }
-        return rejectHiveWord('Not in today’s Quranic word list');
+        return rejectHiveWord('wrong', `<b>${hiveArabic(w)} is not in today’s list.</b> Try another word.`);
     }
     acceptHiveWord(entry);
 }
@@ -263,6 +282,7 @@ function acceptHiveWord(entry) {
     hive.found.push(entry.w);
     hive.lastFound = entry.w;
     hive.input = [];
+    clearFeedback('rh-feedback');
     if (hive.clue === entry.w) hive.clue = null;
     saveHiveState();
 
@@ -346,10 +366,7 @@ function handleHiveKey(e) {
             addHiveLetter(c);
             flashHiveCell(idx);
         } else if (c) {
-            const el = document.getElementById('rh-input');
-            el.classList.remove('rh-nudge');
-            void el.offsetWidth;
-            el.classList.add('rh-nudge');
+            showFeedback('rh-feedback', 'invalid', `<b>${hiveArabic(e.key)} is not in today’s hive.</b> Use the letters above.`, [document.getElementById('rh-input')]);
         }
     }
 }
@@ -494,6 +511,7 @@ function revealAllHiveWords() {
     }
     hive.revealed = true;
     hive.input = [];
+    clearFeedback('rh-feedback');
     hive.listOpen = true;
     hive.listTab = 'found';
     saveHiveState();
@@ -752,6 +770,8 @@ function renderHiveProgress() {
 }
 
 function renderHiveInput() {
+    const rule = document.getElementById('rh-rule');
+    if (rule) rule.innerHTML = hive.revealed ? '' : `Every word uses the centre letter ${hiveArabic(hive.puzzle.center)}`;
     const el = document.getElementById('rh-input');
     if (!el) return;
     if (hive.revealed) {

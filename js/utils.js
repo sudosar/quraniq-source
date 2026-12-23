@@ -56,6 +56,82 @@ function announce(msg) {
     }
 }
 
+// ==================== WRONG-GUESS FEEDBACK ====================
+/* One language for all five games. The things the player just used shake and
+   flash; a message in plain words sits beside the controls and stays until
+   their next move. Kinds:
+     wrong    ✗  a guess that was checked and is not right
+     repeat   ↻  the same guess as before
+     invalid  !  can't be checked yet (too few tiles, too short…)
+     near     ≈  wrong, but almost right
+     info     i  neutral */
+const FEEDBACK_ICONS = { wrong: '✗', repeat: '↻', invalid: '!', near: '≈', info: 'i' };
+const FEEDBACK_FLASH_MS = 900;
+
+/** The message alone. `html` is trusted markup: escape anything typed by the player. */
+function renderFeedback(id, kind, html) {
+    const text = document.createElement('span');
+    text.className = 'feedback-text';
+    text.innerHTML = html;
+    const el = document.getElementById(id);
+    if (el) {
+        const icon = document.createElement('span');
+        icon.className = 'feedback-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.textContent = FEEDBACK_ICONS[kind];
+        el.className = `feedback ${kind}`;
+        el.replaceChildren(icon, text);
+    } else {
+        showToast(text.textContent, 4000); // an older cached page without the message box
+    }
+}
+
+/** The message, plus shake, flash and a gentle buzz for what the player just used. */
+function showFeedback(id, kind, html, targets = []) {
+    renderFeedback(id, kind, html);
+    nudge(targets, kind);
+    if (kind === 'near') buzz(40);
+    else if (kind === 'wrong' || kind === 'repeat') buzz([40, 60, 40]);
+}
+
+function clearFeedback(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.replaceChildren();
+    el.className = 'feedback';
+}
+
+/** Shake and flash. The flash is a plain style held for a moment, not an
+ *  animation, so it still shows with reduced motion (CSS drops the shake). */
+function nudge(targets, kind = 'wrong') {
+    [...targets].filter(Boolean).forEach(el => {
+        clearTimeout(el._nudgeTimer);
+        el.classList.remove('fb-shake', 'fb-flash', 'fb-near');
+        void el.offsetWidth; // restart the shake
+        el.classList.add('fb-shake', 'fb-flash');
+        el.classList.toggle('fb-near', kind === 'near');
+        el._nudgeTimer = setTimeout(() => el.classList.remove('fb-shake', 'fb-flash', 'fb-near'), FEEDBACK_FLASH_MS);
+    });
+}
+
+function buzz(pattern) {
+    try {
+        if (navigator.vibrate) navigator.vibrate(pattern);
+    } catch { /* not allowed here: the shake and message are enough */ }
+}
+
+/** A disabled button swallows taps without a word. CSS lets them through to
+ *  `parent`, so the game can say why nothing happened. */
+function onBlockedPress(parent, buttonId, explain) {
+    parent.addEventListener('click', (e) => {
+        const btn = document.getElementById(buttonId);
+        // A press on the live button may have just disabled it: not a blocked press
+        if (!btn || !btn.disabled || btn.contains(e.target)) return;
+        const r = btn.getBoundingClientRect();
+        if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) explain();
+    });
+}
+
 // ==================== STATE MANAGEMENT ====================
 const STATE_KEY = 'quraniq_state';
 const STATS_KEY = 'quraniq_stats_v2'; // v2 = per-mode stats

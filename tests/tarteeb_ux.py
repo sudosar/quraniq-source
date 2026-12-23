@@ -177,6 +177,7 @@ def wrong_then_right(p, move):
     p.ok(s["moves"] == 1 and not s["over"], "wrong check should cost one try")
     p.ok(s["tags"] == ["✗", "✗"] + ["✓"] * (n - 2), f"marks {s['tags']}")
     p.ok(s["guide"].startswith("Good try!"), s["guide"])
+    p.page.wait_for_timeout(600)  # the wrong parts shake for half a second
     p.geometry("after check")
     p.shot("4-wrong-check")
     p.page.wait_for_timeout(1700)

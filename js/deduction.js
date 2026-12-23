@@ -71,10 +71,37 @@ function setupDeductionGame() {
     saveDedState();
 
     renderDeduction();
+    onBlockedPress(document.getElementById('deduction-answer'), 'ded-submit', explainBlockedDedSubmit);
 
     // Restore View Results button for completed games
     if (ded.gameOver) {
+        if (!ded.won) showDedVerdict(false);
         showDedResult(true);
+    }
+}
+
+/** Submit pressed too early: name the boxes that still need an answer. */
+function explainBlockedDedSubmit() {
+    const missing = Object.entries(ded.puzzle.categories).filter(([key]) => !ded.selections[key]);
+    if (ded.gameOver || !missing.length) return;
+    showFeedback('ded-feedback', 'invalid',
+        `<b>Choose one answer in every box.</b> ${missing.length > 2 ? `${missing.length} still to do.` : `Still to do: ${missing.map(([, cat]) => cat.label).join(', ')}`}`,
+        missing.map(([key]) => document.querySelector(`.deduction-options[data-cat="${key}"]`)?.parentElement));
+}
+
+/** One answer is allowed, so this stays for the rest of the day. `fresh`: just submitted. */
+function showDedVerdict(fresh) {
+    const cats = Object.entries(ded.puzzle.categories);
+    const right = cats.filter(([key, cat]) => ded.selections[key] === cat.answer).length;
+    const near = right === cats.length - 1;
+    const html = `<b>${near ? 'So close!' : 'Not quite.'} ${right} of ${cats.length} right.</b> The right answers are marked\u00a0✓`;
+    const kind = near ? 'near' : 'wrong';
+    if (fresh) {
+        showFeedback('ded-feedback', kind, html, document.querySelectorAll('.deduction-opt.wrong'));
+        // The ticks and crosses can make the page longer and push this down
+        document.getElementById('ded-feedback')?.scrollIntoView({ block: 'nearest' });
+    } else {
+        renderFeedback('ded-feedback', kind, html);
     }
 }
 
@@ -167,17 +194,14 @@ function renderDeduction() {
             btn.setAttribute('aria-checked', ded.selections[key] === opt ? 'true' : 'false');
             if (ded.selections[key] === opt) btn.classList.add('selected');
             if (ded.gameOver) {
-                if (opt === cat.answer) btn.classList.add('selected');
-                else if (ded.selections[key] === opt && opt !== cat.answer) {
-                    btn.style.background = '#e74c3c';
-                    btn.style.color = 'white';
-                    btn.style.borderColor = '#e74c3c';
-                }
+                if (opt === cat.answer) btn.classList.add('selected', 'right');
+                else if (ded.selections[key] === opt) btn.classList.add('wrong');
             }
             btn.textContent = opt;
             btn.disabled = ded.gameOver;
             btn.addEventListener('click', () => {
                 ded.selections[key] = opt;
+                clearFeedback('ded-feedback');
                 saveDedState();
                 renderDeduction();
                 announce(`Selected ${opt} for ${cat.label}`);
@@ -188,14 +212,16 @@ function renderDeduction() {
         catContainer.appendChild(catEl);
     });
 
+    const instruction = document.getElementById('ded-instruction');
+    if (instruction) instruction.hidden = ded.gameOver;
+
     // Answer button
     const ansEl = document.getElementById('deduction-answer');
     if (ded.gameOver) {
-        ansEl.innerHTML = `<p style="color:var(--accent);font-weight:600;margin-top:12px">${ded.won ? 'Correct! MashaAllah!' : 'Not quite - keep learning!'}</p>`;
+        ansEl.innerHTML = ded.won ? '<p style="color:var(--accent);font-weight:600;margin-top:12px">Correct! MashaAllah!</p>' : '';
     } else {
         const allSelected = Object.keys(ded.puzzle.categories).every(k => ded.selections[k]);
-        ansEl.innerHTML = `<button class="btn btn-primary" id="ded-submit" ${!allSelected ? 'disabled' : ''}>Submit Answer</button>
-            <p style="font-size:0.8rem;color:var(--text-secondary);margin-top:8px">Reveal clues for hints, then select one answer per category</p>`;
+        ansEl.innerHTML = `<button class="btn btn-primary" id="ded-submit" ${!allSelected ? 'disabled' : ''}>Submit Answer</button>`;
         if (allSelected) {
             document.getElementById('ded-submit').addEventListener('click', submitDeduction);
         }
@@ -228,7 +254,8 @@ function submitDeduction() {
         submitFirebaseScore('deduction', moons).catch(console.error);
     }
 
-    announce(ded.won ? 'Correct! All answers are right!' : 'Not quite right. Keep learning!');
+    if (ded.won) announce('Correct! All answers are right!');
+    else showDedVerdict(true);
     setTimeout(() => showDedResult(), 600);
 }
 

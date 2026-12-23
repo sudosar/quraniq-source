@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261221-conn-overflow">
+    <link rel="stylesheet" href="style.css?v=20261223-feedback">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20261218-levels">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -172,10 +172,13 @@
             <div id="connections-solved" aria-label="Solved groups"></div>
             <div id="connections-grid" class="connections-grid" role="grid" aria-label="Connection tiles"></div>
             <div id="connections-theme-verses" class="connections-theme-verses"></div>
-            <p class="conn-tooltip-hint">Tap any word in the verse to see its English meaning.</p>
             <div class="connections-controls">
                 <div id="connections-mistakes" class="mistakes-display" aria-live="polite">
                     Mistakes remaining: <span id="mistakes-dots"></span>
+                </div>
+                <div class="feedback-slot">
+                    <p class="conn-tooltip-hint feedback-idle">Tap any word in the verse to see its English meaning.</p>
+                    <div id="conn-feedback" class="feedback" role="status" aria-live="assertive"></div>
                 </div>
                 <div class="btn-row">
                     <button id="conn-shuffle" class="btn btn-secondary">Shuffle</button>
@@ -192,13 +195,13 @@
                 <p class="game-desc">Discover the Quranic word in 6 attempts</p>
             </div>
             <div id="harf-board" class="harf-board" role="grid" aria-label="Harf by Harf game board"></div>
-            <div class="harf-status">
-                <div class="harf-legend" aria-label="Colour key">
+            <div class="harf-status feedback-slot">
+                <div class="harf-legend feedback-idle" aria-label="Colour key">
                     <span class="harf-legend-item"><span class="harf-legend-swatch correct" aria-hidden="true"></span>Right place</span>
                     <span class="harf-legend-item"><span class="harf-legend-swatch present" aria-hidden="true"></span>In word, wrong place</span>
                     <span class="harf-legend-item"><span class="harf-legend-swatch absent" aria-hidden="true"></span>Not in word</span>
                 </div>
-                <div id="harf-message" class="harf-message" role="status" aria-live="assertive"></div>
+                <div id="harf-message" class="feedback" role="status" aria-live="assertive"></div>
             </div>
             <div id="harf-hint" class="harf-hint" aria-live="polite"></div>
             <div id="harf-keyboard" class="harf-keyboard" role="group" aria-label="Arabic keyboard"></div>
@@ -214,7 +217,11 @@
             <div id="ded-crescent-meter" class="ded-crescent-meter" aria-live="polite"></div>
             <div id="deduction-clues" class="deduction-clues" role="list" aria-label="Clues"></div>
             <div id="deduction-grid" class="deduction-grid-container"></div>
-            <div id="deduction-answer" class="deduction-answer" aria-live="polite"></div>
+            <div class="feedback-slot">
+                <p id="ded-instruction" class="ded-instruction feedback-idle">Reveal clues for hints, then select one answer per category</p>
+                <div id="ded-feedback" class="feedback" role="status" aria-live="assertive"></div>
+            </div>
+            <div id="deduction-answer" class="deduction-answer"></div>
         </section>
 
         <!-- ==================== SCRAMBLE MODE ==================== -->
@@ -231,6 +238,10 @@
             <div id="scramble-dropzone" class="scramble-dropzone" dir="rtl" role="group" aria-label="Numbered spaces"></div>
             <div id="scramble-words" class="scramble-words" dir="rtl" role="group" aria-label="Parts to place"></div>
             <div class="scramble-controls">
+                <div class="feedback-slot">
+                    <div id="scramble-moves" class="moves-display feedback-idle" aria-live="polite"></div>
+                    <div id="scramble-feedback" class="feedback" role="status" aria-live="assertive"></div>
+                </div>
                 <button id="scramble-check" class="btn btn-primary">Check my order</button>
                 <div class="scramble-tools">
                     <button id="scramble-undo" class="btn btn-secondary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
@@ -239,7 +250,6 @@
                     <button id="scramble-reset" class="btn btn-secondary">Start over</button>
                     <button id="scramble-hint" class="btn btn-secondary">Hint</button>
                 </div>
-                <div id="scramble-moves" class="moves-display" aria-live="polite"></div>
             </div>
             <div id="scr-crescent-meter" class="ded-crescent-meter" aria-live="polite"></div>
         </section>
@@ -257,6 +267,10 @@
                 <div id="rh-input" class="rh-input" aria-live="polite" aria-label="Current word"></div>
                 <div id="rh-clue" class="rh-clue" aria-live="polite" hidden></div>
                 <div id="rh-hive" class="rh-hive" role="group" aria-label="Letter hive"></div>
+                <div class="feedback-slot">
+                    <p id="rh-rule" class="rh-rule feedback-idle"></p>
+                    <div id="rh-feedback" class="feedback" role="status" aria-live="assertive"></div>
+                </div>
                 <div class="rh-controls">
                     <button id="rh-delete" class="btn btn-secondary rh-btn">Delete</button>
                     <button id="rh-shuffle" class="btn btn-secondary rh-btn rh-btn-round" aria-label="Shuffle letters" title="Shuffle (space)">
@@ -682,16 +696,16 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
 
     <script src="puzzles.js?v=20260210m"></script>
-    <script src="js/utils.js?v=20261220-results"></script>
-    <script src="js/connections.js?v=20261221-conn-overflow"></script>
-    <script src="js/harf.js?v=20261214-harf-ux"></script>
-    <script src="js/deduction.js?v=20261202-stale-state"></script>
-    <script src="js/scramble.js?v=20261220-tarteeb-ux"></script>
+    <script src="js/utils.js?v=20261223-feedback"></script>
+    <script src="js/connections.js?v=20261223-feedback"></script>
+    <script src="js/harf.js?v=20261223-feedback"></script>
+    <script src="js/deduction.js?v=20261223-feedback"></script>
+    <script src="js/scramble.js?v=20261223-feedback"></script>
     <script src="js/onboarding.js?v=20261214-harf-ux"></script>
     <script src="js/bugreport.js?v=46"></script>
     <script src="js/analytics.js?v=20260210m"></script>
     <script src="js/juz-puzzle.js?v=20261218-levels"></script>
-    <script src="js/roothive.js?v=20261213-meaning-free"></script>
+    <script src="js/roothive.js?v=20261223-feedback"></script>
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=20261218-levels"></script>
     <script src="js/leaderboard-ui.js?v=20261218-levels"></script>

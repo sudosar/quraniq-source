@@ -142,17 +142,21 @@ function setupConnectionsGame() {
     document.getElementById('conn-shuffle').addEventListener('click', () => {
         conn.items = shuffle(conn.items);
         conn.selected = [];
+        clearFeedback('conn-feedback');
         renderConnections();
         announce('Tiles shuffled');
     });
 
     document.getElementById('conn-deselect').addEventListener('click', () => {
         conn.selected = [];
+        clearFeedback('conn-feedback');
         renderConnections();
         announce('All tiles deselected');
     });
 
-    document.getElementById('conn-submit').addEventListener('click', submitConnections);
+    const submitBtn = document.getElementById('conn-submit');
+    submitBtn.addEventListener('click', submitConnections);
+    onBlockedPress(submitBtn.parentElement, 'conn-submit', explainBlockedConnSubmit);
 
     if (conn.gameOver) {
         revealAllConnections();
@@ -209,7 +213,42 @@ function renderConnections() {
         });
         grid.appendChild(tile);
     });
-    document.getElementById('conn-submit').disabled = conn.selected.length !== 4;
+    updateConnSubmit();
+}
+
+/** Signature of the selected tiles, whatever order they were tapped in */
+function getConnGuessKey() {
+    return conn.selected.map(i => getConnItemKey(i)).sort().join('|');
+}
+
+function isRepeatConnGuess() {
+    return conn.selected.length === 4 && conn.submittedGuesses.has(getConnGuessKey());
+}
+
+// Four tiles already tried together cannot be sent again: the button says so
+function updateConnSubmit() {
+    const btn = document.getElementById('conn-submit');
+    const repeat = isRepeatConnGuess();
+    btn.disabled = conn.selected.length !== 4 || repeat;
+    btn.textContent = repeat ? 'Already guessed' : 'Submit';
+    btn.classList.toggle('is-repeat', repeat);
+}
+
+const getSelectedConnTiles = () => document.querySelectorAll('.conn-tile.selected');
+
+function showRepeatConnGuess() {
+    showFeedback('conn-feedback', 'repeat', '<b>You already tried these 4.</b> Change at least one tile.', getSelectedConnTiles());
+}
+
+function explainBlockedConnSubmit() {
+    if (conn.gameOver) return;
+    if (isRepeatConnGuess()) {
+        showRepeatConnGuess();
+        return;
+    }
+    const n = conn.selected.length;
+    showFeedback('conn-feedback', 'invalid',
+        `<b>Choose 4 tiles first.</b> ${n ? `You have chosen ${n}.` : 'Tap a tile to choose it.'}`, getSelectedConnTiles());
 }
 
 function toggleConnTile(item) {
@@ -219,9 +258,15 @@ function toggleConnTile(item) {
         conn.selected.splice(idx, 1);
     } else if (conn.selected.length < 4) {
         conn.selected.push(item);
+    } else {
+        const tile = document.querySelectorAll('.conn-tile')[conn.items.indexOf(item)];
+        showFeedback('conn-feedback', 'invalid', '<b>4 tiles are already chosen.</b> Tap one of them to take it out.', [tile]);
+        return;
     }
+    clearFeedback('conn-feedback');
     renderConnections();
-    announce(`${conn.selected.length} of 4 selected`);
+    if (isRepeatConnGuess()) showRepeatConnGuess();
+    else announce(`${conn.selected.length} of 4 selected`);
 }
 
 function updateMistakes() {
@@ -233,23 +278,15 @@ function updateMistakes() {
 function submitConnections() {
     if (conn.selected.length !== 4 || conn.gameOver) return;
 
-    // Sort selected keys to create a unique signature for this combination
-    const selectedKeys = conn.selected.map(i => getConnItemKey(i)).sort();
-    const guessKey = selectedKeys.join('|');
-
-    if (conn.submittedGuesses.has(guessKey)) {
-        showToast('Already guessed!');
-
-        // Shake animation to indicate rejection
-        document.querySelectorAll('.conn-tile.selected').forEach(t => {
-            t.classList.add('shake');
-            setTimeout(() => t.classList.remove('shake'), 500);
-        });
+    if (isRepeatConnGuess()) {
+        showRepeatConnGuess();
         return;
     }
+    const guessKey = getConnGuessKey();
+    clearFeedback('conn-feedback');
 
     // Check if selection matches any unsolved category
-    const selectedKeysSet = new Set(selectedKeys);
+    const selectedKeysSet = new Set(conn.selected.map(i => getConnItemKey(i)));
     const match = conn.puzzle.categories.find(cat =>
         !conn.solved.some(s => s.name === cat.name) &&
         cat.items.every(i => selectedKeysSet.has(getConnItemKey(i))) &&
@@ -303,22 +340,19 @@ function submitConnections() {
             }
         });
 
-        if (oneAway) {
-            showToast('One away!');
-            announce('One away! 3 of 4 items are from the same group.');
-        } else {
-            announce('Incorrect guess.');
-        }
-
         trackConnGuess(false, null);
         conn.mistakes--;
         updateMistakes();
+        updateConnSubmit();
 
-        // Shake animation
-        document.querySelectorAll('.conn-tile.selected').forEach(t => {
-            t.classList.add('shake');
-            setTimeout(() => t.classList.remove('shake'), 500);
-        });
+        const left = conn.mistakes > 0
+            ? `${conn.mistakes} mistake${conn.mistakes === 1 ? '' : 's'} left.`
+            : 'No mistakes left.';
+        if (oneAway) {
+            showFeedback('conn-feedback', 'near', `<b>One away!</b> 3 of these 4 belong together. ${left}`, getSelectedConnTiles());
+        } else {
+            showFeedback('conn-feedback', 'wrong', `<b>Not a group.</b> ${left}${conn.mistakes > 0 ? ' Change a tile and try again.' : ''}`, getSelectedConnTiles());
+        }
 
         if (conn.mistakes <= 0) {
             conn.gameOver = true;
@@ -327,7 +361,10 @@ function submitConnections() {
             renderConnections();
             revealAllConnections();
             saveConnState();
-            setTimeout(() => showConnResult(false), 1000);
+            setTimeout(() => {
+                clearFeedback('conn-feedback'); // the results sheet takes over
+                showConnResult(false);
+            }, 1000);
         }
     }
     saveConnState();

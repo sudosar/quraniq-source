@@ -238,19 +238,30 @@ function colorHarfKey(letter, status) {
    Errors used to flash as a 1.8s toast at the top of the screen, far from
    the keyboard the player is looking at. They now stay under the board
    until the next key press. */
-function showHarfMessage(msg, kind = 'error') {
-    const el = document.getElementById('harf-message');
-    if (!el) { showToast(msg, 4000); return; }
-    el.textContent = msg;
-    el.className = `harf-message visible ${kind}`;
+function showHarfMessage(msg, kind = 'invalid', row = null) {
+    const rowEl = row === null ? null : document.getElementById(`hc-${row}-0`)?.parentElement;
+    showFeedback('harf-message', kind, msg, [rowEl]);
 }
 
 function clearHarfMessage() {
-    const el = document.getElementById('harf-message');
-    if (el && el.classList.contains('visible')) {
-        el.textContent = '';
-        el.className = 'harf-message';
-    }
+    clearFeedback('harf-message');
+}
+
+/** A word already tried still costs a turn, so say so before Enter is pressed. */
+function isRepeatHarfGuess() {
+    const fold = (row) => foldArabicLetters(normalizeArabic(row.join('')));
+    const guess = fold(harf.board[harf.currentRow]);
+    return harf.evaluations.some((_, r) => !harf.hintRows.includes(r) && fold(harf.board[r]) === guess);
+}
+
+/** This guess's colours put into words. */
+function harfWrongMessage(evaluation) {
+    const counts = [['correct', 'right place'], ['present', 'wrong place']]
+        .map(([status, label]) => [status, label, evaluation.filter(e => e === status).length])
+        .filter(([, , n]) => n > 0)
+        .map(([status, label, n]) => `<span class="harf-legend-item"><span class="harf-legend-swatch ${status}" aria-hidden="true"></span>${n} ${label}</span>`);
+    const left = harf.maxRows - harf.currentRow;
+    return `<b>Not this word.</b> ${left} ${left === 1 ? 'try' : 'tries'} left.<br>${counts.join(', ') || 'None of these letters are in it.'}`;
 }
 
 /* ---------- Hint Button ---------- */
@@ -439,7 +450,6 @@ function useHarfHint() {
                 harf.gameOver = true;
                 const displayWord = harf.puzzle.display || harf.word;
                 showHarfMessage(`The word was: ${displayWord}`, 'info');
-                announce(`Game over. The word was ${displayWord}.`);
                 setTimeout(() => showHarfResult(false), 300);
             }
 
@@ -453,8 +463,13 @@ function useHarfHint() {
 
 function addHarfLetter(letter) {
     if (harf.gameOver || harf.animating) return;
+    if (harf.currentCol >= harf.wordLen) {
+        if (!document.querySelector('#harf-message:not(:empty)')) {
+            showHarfMessage('<b>The row is full.</b> Press Enter (إدخال) or Delete (حذف).', 'invalid', harf.currentRow);
+        }
+        return;
+    }
     clearHarfMessage();
-    if (harf.currentCol >= harf.wordLen) return;
     const cell = document.getElementById(`hc-${harf.currentRow}-${harf.currentCol}`);
     if (!cell) return;
     cell.textContent = letter;
@@ -463,6 +478,9 @@ function addHarfLetter(letter) {
     if (!harf.board[harf.currentRow]) harf.board[harf.currentRow] = [];
     harf.board[harf.currentRow][harf.currentCol] = letter;
     harf.currentCol++;
+    if (harf.currentCol === harf.wordLen && isRepeatHarfGuess()) {
+        showHarfMessage('<b>You already tried this word.</b> Entering it again uses a turn.', 'repeat', harf.currentRow);
+    }
 }
 
 function deleteHarfLetter() {
@@ -489,29 +507,23 @@ function handleHarfKey(e) {
 function submitHarfGuess() {
     if (harf.gameOver || harf.animating) return;
     if (harf.currentCol < harf.wordLen) {
-        showHarfMessage(`Type all ${harf.wordLen} letters, then press Enter (إدخال)`, 'info');
+        showHarfMessage(`<b>Type all ${harf.wordLen} letters</b>, then press Enter (إدخال)`, 'invalid', harf.currentRow);
         return;
     }
 
     const guess = normalizeArabic(harf.board[harf.currentRow].join(''));
 
     if (guess.length !== harf.wordLen) {
-        showHarfMessage('Word must be ' + harf.wordLen + ' letters');
+        showHarfMessage('Word must be ' + harf.wordLen + ' letters', 'invalid', harf.currentRow);
         return;
     }
 
     // Validate against Quranic word list
     if (!isValidHarfWord(guess)) {
-        showHarfMessage("This word isn't in our Quranic word list. Try another word, or tap 💡 Reveal a Letter.");
-        // Shake the current row to indicate invalid
-        const row = document.querySelector(`#hc-${harf.currentRow}-0`)?.parentElement;
-        if (row) {
-            row.classList.add('shake');
-            setTimeout(() => row.classList.remove('shake'), 600);
-        }
-        announce('Not a valid Quranic word. Try again.');
+        showHarfMessage('<b>Not in our word list.</b> Try another, or tap 💡 Reveal a Letter.', 'invalid', harf.currentRow);
         return;
     }
+    clearHarfMessage();
 
     // Evaluate
     const evaluation = evaluateHarfGuess(guess);
@@ -540,11 +552,6 @@ function submitHarfGuess() {
 
     setTimeout(() => {
         try {
-            // Announce result to screen reader
-            const correctCount = evaluation.filter(e => e === 'correct').length;
-            const presentCount = evaluation.filter(e => e === 'present').length;
-            announce(`Row ${harf.currentRow + 1}: ${correctCount} correct, ${presentCount} in wrong position.`);
-
             // Check win
             if (isCorrect) {
                 harf.gameOver = true;
@@ -577,11 +584,13 @@ function submitHarfGuess() {
                 }
 
                 showHarfMessage(`The word was: ${displayWord}`, 'info');
-                announce(`Game over. The word was ${displayWord}.`);
+                nudge([document.getElementById(`hc-${harf.maxRows - 1}-0`)?.parentElement]);
+                buzz([40, 60, 40]);
                 setTimeout(() => showHarfResult(false), 300);
                 return;
             }
 
+            showHarfMessage(harfWrongMessage(evaluation), 'wrong', harf.currentRow - 1);
             saveHarfState();
         } finally {
             harf.animating = false;
@@ -744,7 +753,7 @@ function showHarfResult(won, cacheOnly) {
    capped at 56px × the text-size scale (so Large / Extra Large give
    bigger boxes where there is room) and by the available width. */
 const HARF_BASE_CELL = 56;
-const HARF_MIN_CELL = 34;
+const HARF_MIN_CELL = 32;
 
 function fitHarfLayout() {
     const game = document.getElementById('harf-game');
