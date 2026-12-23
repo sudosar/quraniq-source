@@ -1,470 +1,546 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "puzzle": {
-    "center": "ت",
+    "center": "ر",
     "outer": [
       "ي",
-      "و",
-      "ب",
-      "م",
-      "ا",
-      "ه"
+      "س",
+      "ن",
+      "ت",
+      "ص",
+      "ا"
     ],
     "root": {
-      "letters": "توب",
-      "display": "ت و ب",
-      "translit": "t-w-b",
-      "meaning": "The core idea is turning back from wrongdoing to God with sincere regret. From this, words grow for the act of repentance and for the person who turns back to God.",
-      "occurrences": 87,
-      "lemmaCount": 7
+      "letters": "نصر",
+      "display": "ن ص ر",
+      "translit": "n-ṣ-r",
+      "meaning": "The core idea is help and support, especially in need or difficulty. From this, words grow for helpers and for people who are helped or who seek help or who defend themselves with support.",
+      "occurrences": 158,
+      "lemmaCount": 10
     },
     "words": [
       {
-        "w": "اتم",
+        "w": "اري",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَتَمَّ",
-            "gloss": "perfect",
+            "lemma": "أَرَيْ",
+            "gloss": "show",
             "type": "verb",
-            "root": "تمم",
-            "count": 16,
-            "ref": "2:233",
-            "pos": 9,
+            "root": "رأي",
+            "count": 40,
+            "ref": "6:75",
+            "pos": 2,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اسر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَسَرَّ",
+            "gloss": "conceals",
+            "type": "verb",
+            "root": "سرر",
+            "count": 18,
+            "ref": "13:10",
+            "pos": 4,
             "alt": [
-              "complete",
-              "completes"
+              "confided"
             ],
             "form": 4
           }
         ]
       },
       {
-        "w": "اتي",
+        "w": "اصر",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "آتَى",
-            "gloss": "was given",
+            "lemma": "أَصَرُّ",
+            "gloss": "persists",
             "type": "verb",
-            "root": "أتي",
-            "count": 271,
-            "ref": "2:136",
-            "pos": 16,
-            "alt": [
-              "is given",
-              "has been given"
-            ],
+            "root": "صرر",
+            "count": 4,
+            "ref": "45:8",
+            "pos": 7,
             "form": 4
           },
           {
-            "lemma": "أَتَى",
-            "gloss": "comes",
-            "type": "verb",
-            "root": "أتي",
-            "count": 264,
-            "ref": "2:106",
-            "pos": 7,
-            "alt": [
-              "come",
-              "bring"
-            ],
-            "form": 1
-          },
+            "lemma": "إِصْر",
+            "gloss": "burden",
+            "type": "noun",
+            "root": "أصر",
+            "count": 3,
+            "ref": "2:286",
+            "pos": 24
+          }
+        ]
+      },
+      {
+        "w": "راس",
+        "family": false,
+        "points": 1,
+        "senses": [
           {
-            "lemma": "آتِي",
-            "gloss": "come",
-            "type": "active participle",
-            "root": "أتي",
-            "count": 9,
-            "ref": "19:93",
+            "lemma": "رَأْس",
+            "gloss": "heads",
+            "type": "noun",
+            "root": "رأس",
+            "count": 18,
+            "ref": "2:279",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "راي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَأَى",
+            "gloss": "see",
+            "type": "verb",
+            "root": "رأي",
+            "count": 271,
+            "ref": "2:55",
             "pos": 8,
             "alt": [
-              "coming"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بهت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بُهِتَ",
-            "gloss": "became dumbfounded",
-            "type": "verb",
-            "root": "بهت",
-            "count": 2,
-            "ref": "2:258",
-            "pos": 36,
-            "alt": [
-              "bewilder"
+              "saw",
+              "seen"
             ],
             "form": 1
-          }
-        ]
-      },
-      {
-        "w": "بيت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بَيْت",
-            "gloss": "houses",
-            "type": "noun",
-            "root": "بيت",
-            "count": 65,
-            "ref": "3:96",
-            "pos": 3,
-            "alt": [
-              "house",
-              "homes"
-            ]
           },
           {
-            "lemma": "بَيَّتَ",
-            "gloss": "plan by night",
-            "type": "verb",
-            "root": "بيت",
-            "count": 4,
-            "ref": "4:81",
-            "pos": 7,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "توب",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "تَوْب",
-            "gloss": "repentance",
+            "lemma": "رَأْى",
+            "gloss": "sight",
             "type": "noun",
-            "root": "توب",
-            "count": 1,
-            "ref": "40:3",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "مات",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "ماتَ",
-            "gloss": "die",
-            "type": "verb",
-            "root": "موت",
-            "count": 39,
-            "ref": "3:144",
-            "pos": 11,
-            "alt": [
-              "dies",
-              "died"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "موت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَوْت",
-            "gloss": "death",
-            "type": "noun",
-            "root": "موت",
-            "count": 50,
-            "ref": "25:3",
-            "pos": 18
-          }
-        ]
-      },
-      {
-        "w": "ميت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَيِّت",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
-            "count": 38,
-            "ref": "2:28",
-            "pos": 5,
-            "alt": [
-              "die"
-            ]
-          },
-          {
-            "lemma": "مَيْت",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
-            "count": 5,
-            "ref": "6:122",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "هات",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هاتُ",
-            "gloss": "bring",
-            "type": "verb",
-            "root": "هات",
-            "count": 4,
-            "ref": "2:111",
-            "pos": 14,
-            "alt": [
-              "bring forth"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "امات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَماتَ",
-            "gloss": "causes death",
-            "type": "verb",
-            "root": "موت",
-            "count": 21,
-            "ref": "53:44",
-            "pos": 3,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "بيات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "بَيات",
-            "gloss": "night",
-            "type": "noun",
-            "root": "بيت",
-            "count": 3,
-            "ref": "7:4",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "تايب",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تائِب",
-            "gloss": "turn in repentance",
-            "type": "active participle",
-            "root": "توب",
-            "count": 1,
-            "ref": "9:112",
-            "pos": 1
-          }
-        ]
-      },
-      {
-        "w": "تواب",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تَوّاب",
-            "gloss": "oft-returning",
-            "type": "active participle",
-            "root": "توب",
-            "count": 12,
-            "ref": "4:16",
-            "pos": 13,
-            "alt": [
-              "oft-forgiving"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "توبه",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تَوْبَة",
-            "gloss": "repentance",
-            "type": "noun",
-            "root": "توب",
-            "count": 7,
-            "ref": "4:92",
-            "pos": 54
-          }
-        ]
-      },
-      {
-        "w": "تيمم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَيَمَّمُ",
-            "gloss": "aim",
-            "type": "verb",
-            "root": "يمم",
-            "count": 3,
-            "ref": "2:267",
-            "pos": 15,
-            "alt": [
-              "tayammum",
-              "tayyammum"
-            ],
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "متاب",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مَتاب",
-            "gloss": "repentance",
-            "type": "noun",
-            "root": "توب",
+            "root": "رأي",
             "count": 2,
-            "ref": "25:71",
+            "ref": "3:13",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "سار",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سارَ",
+            "gloss": "was traveling",
+            "type": "verb",
+            "root": "سير",
+            "count": 16,
+            "ref": "3:137",
+            "pos": 6,
+            "alt": [
+              "travel",
+              "traveled"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سرر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سُرُر",
+            "gloss": "thrones",
+            "type": "noun",
+            "root": "سرر",
+            "count": 6,
+            "ref": "15:47",
             "pos": 9
           }
         ]
       },
       {
-        "w": "ممات",
+        "w": "سير",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مَمات",
-            "gloss": "dying",
+            "lemma": "سَيْر",
+            "gloss": "movement",
             "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "6:162",
-            "pos": 6,
+            "root": "سير",
+            "count": 2,
+            "ref": "52:10",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "نار",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نار",
+            "gloss": "fire",
+            "type": "noun",
+            "root": "نور",
+            "count": 145,
+            "ref": "2:17",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "نصر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نَصْر",
+            "gloss": "victory",
+            "type": "noun",
+            "root": "نصر",
+            "count": 22,
+            "ref": "2:214",
+            "pos": 24,
             "alt": [
-              "death"
+              "help",
+              "any help"
             ]
           }
         ]
       },
       {
-        "w": "موتت",
+        "w": "يسر",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مَوْتَت",
-            "gloss": "death",
+            "lemma": "يُسْر",
+            "gloss": "ease",
             "type": "noun",
-            "root": "موت",
-            "count": 3,
-            "ref": "37:59",
-            "pos": 2
+            "root": "يسر",
+            "count": 7,
+            "ref": "18:88",
+            "pos": 13
           }
         ]
       },
       {
-        "w": "ميته",
+        "w": "اسري",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَيْتَة",
-            "gloss": "dead",
-            "type": "noun",
-            "root": "موت",
+            "lemma": "أَسْرَى",
+            "gloss": "travel by night",
+            "type": "verb",
+            "root": "سري",
             "count": 6,
-            "ref": "6:139",
-            "pos": 14
+            "ref": "17:1",
+            "pos": 3,
+            "alt": [
+              "took"
+            ],
+            "form": 4
           }
         ]
       },
       {
-        "w": "يتيم",
+        "w": "اسير",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "يَتِيم",
-            "gloss": "orphan",
+            "lemma": "أَسِير",
+            "gloss": "captives",
             "type": "noun",
-            "root": "يتم",
-            "count": 23,
-            "ref": "4:127",
-            "pos": 14,
+            "root": "أسر",
+            "count": 4,
+            "ref": "2:85",
+            "pos": 17,
             "alt": [
-              "orphans",
-              "two orphan boys"
+              "prisoners of war"
             ]
           }
         ]
       },
       {
-        "w": "تايبه",
+        "w": "تيسر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَيَسَّرَ",
+            "gloss": "is easy",
+            "type": "verb",
+            "root": "يسر",
+            "count": 2,
+            "ref": "73:20",
+            "pos": 28,
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "سيرت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سُيِّرَتْ",
+            "gloss": "could be moved",
+            "type": "verb",
+            "root": "سير",
+            "count": 5,
+            "ref": "13:31",
+            "pos": 4,
+            "alt": [
+              "cause move",
+              "are moved away"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "صرصر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "صَرْصَر",
+            "gloss": "furious",
+            "type": "adjective",
+            "root": "صرصر",
+            "count": 3,
+            "ref": "41:16",
+            "pos": 4,
+            "alt": [
+              "screaming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ناصر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ناصِر",
+            "gloss": "helpers",
+            "type": "active participle",
+            "root": "نصر",
+            "count": 11,
+            "ref": "3:22",
+            "pos": 11,
+            "alt": [
+              "helper",
+              "any helper"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَصِير",
+            "gloss": "any helper",
+            "type": "noun",
+            "root": "نصر",
+            "count": 35,
+            "ref": "2:107",
+            "pos": 17,
+            "alt": [
+              "helper",
+              "helpers"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يسري",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يُسْرَى",
+            "gloss": "to the ease",
+            "type": "noun",
+            "root": "يسر",
+            "count": 2,
+            "ref": "87:8",
+            "pos": 2,
+            "alt": [
+              "towards ease"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يسير",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَسِير",
+            "gloss": "gradual",
+            "type": "noun",
+            "root": "يسر",
+            "count": 15,
+            "ref": "4:30",
+            "pos": 13,
+            "alt": [
+              "easy",
+              "little"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اسرار",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِسْرار",
+            "gloss": "secretly",
+            "type": "verbal noun",
+            "root": "سرر",
+            "count": 2,
+            "ref": "71:9",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "انتصر",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "تائِبَة",
-            "gloss": "repentant",
-            "type": "adjective",
-            "root": "توب",
+            "lemma": "انتَصَرَ",
+            "gloss": "defends himself",
+            "type": "verb",
+            "root": "نصر",
+            "count": 7,
+            "ref": "42:41",
+            "pos": 2,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "تناصر",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَناصَرُ",
+            "gloss": "help one another",
+            "type": "verb",
+            "root": "نصر",
             "count": 1,
-            "ref": "66:5",
-            "pos": 13
+            "ref": "37:25",
+            "pos": 4,
+            "form": 6
+          }
+        ]
+      },
+      {
+        "w": "استنصر",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "اسْتَنصَرَ",
+            "gloss": "seek your help",
+            "type": "verb",
+            "root": "نصر",
+            "count": 2,
+            "ref": "8:72",
+            "pos": 31,
+            "alt": [
+              "sought his help"
+            ],
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استيسر",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْسَرَ",
+            "gloss": "obtained with ease",
+            "type": "verb",
+            "root": "يسر",
+            "count": 2,
+            "ref": "2:196",
+            "pos": 8,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "نصراني",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "نَصْرانِيّ",
+            "gloss": "christians",
+            "type": "proper noun",
+            "root": "نصر",
+            "count": 15,
+            "ref": "2:111",
+            "pos": 10,
+            "alt": [
+              "christian"
+            ]
           }
         ]
       }
     ],
     "otherFamily": [
       {
-        "lemma": "تابَ",
-        "gloss": "repents",
-        "type": "verb",
-        "root": "توب",
-        "count": 63,
-        "ref": "2:160",
-        "pos": 7,
+        "lemma": "مُنتَصِر",
+        "gloss": "supported",
+        "type": "active participle",
+        "root": "نصر",
+        "count": 4,
+        "ref": "18:43",
+        "pos": 11,
         "alt": [
-          "repented",
-          "turned"
-        ],
-        "form": 1
+          "help themselves",
+          "helping"
+        ]
+      },
+      {
+        "lemma": "مَنصُور",
+        "gloss": "helped",
+        "type": "passive participle",
+        "root": "نصر",
+        "count": 2,
+        "ref": "17:33",
+        "pos": 22
       }
     ],
-    "maxScore": 46,
-    "featuredRoot": "توب"
+    "maxScore": 64,
+    "featuredRoot": "نصر"
   },
   "generated": true,
   "model": "auto (chain)"

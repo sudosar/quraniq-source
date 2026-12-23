@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "puzzle": {
-    "title": "The Winged Scout Bearing Distant News",
-    "intro": "Imagine following a swift journey across a vast distance, where a single report brought back to a powerful ruler could decide between punishment and pardon. You are about to trace the steps of a small messenger whose words carried news of a distant land, a throne, and a form of worship unlike that of the ruler's own people. Listen closely, for every detail in this account comes from the Quran itself.",
+    "title": "The Witnesses Beside the Burning Pits",
+    "intro": "Imagine a scene described in the Quran where a group sits around a fire they prepared, watching a painful trial unfold for believers who refuse to abandon their faith. This figure is cursed in revelation for what was done in that place, and the details that follow reveal a story of persecution witnessed up close.",
     "clues": [
-      "I could speak, and my words were understood by a prophet who understood the speech of birds.",
-      "I was absent when my ruler reviewed the birds, and I returned quickly with news from a place I had surveyed.",
-      "I was threatened with punishment or slaughter unless I brought a clear authority for my absence.",
-      "My ruler said he would test my report to see whether I was truthful or among the liars.",
-      "I had flown to a distant land and seen what my ruler's host had not seen, including a people who worshipped besides Allah.",
-      "I reported a woman in Saba who had been given a throne and ruled over a great people, who prostrated to the sun besides Allah."
+      "We were a people in a land where faith was opposed.",
+      "We dug pits in the earth.",
+      "We filled those pits with fire and fuel.",
+      "We sat around the fire as witnesses.",
+      "We saw what was done to believers who would not turn away from their faith.",
+      "Those believers were hated by us only because they believed in Allah, the Almighty, the Praiseworthy."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The Raven Sent by Allah",
-          "The Hoopoe (Hud-hud)",
-          "The Ant of the Valley",
-          "The She-Camel of Salih",
-          "The Whale That Swallowed Yunus"
+          "The People of Lut",
+          "The People of Thamud",
+          "The Companions of the Trench",
+          "The People of 'Ad",
+          "The People of Shuayb"
         ],
-        "answer": "The Hoopoe (Hud-hud)"
+        "answer": "The Companions of the Trench"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being commanded to enter the valley of ants",
-          "Bringing news from Saba to Sulayman",
+          "Being cast into a well",
+          "Being drowned in a flood",
           "Being swallowed by a great fish",
-          "Being sent to find water for Ibrahim",
-          "Being commanded to drink from a river as a test"
+          "Burning believers in fire-filled pits",
+          "Being turned into stone"
         ],
-        "answer": "Bringing news from Saba to Sulayman"
+        "answer": "Burning believers in fire-filled pits"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "The garden of two gardens",
-          "The valley of the ants",
-          "The cave of the sleepers",
-          "The land of Saba",
-          "The sea that divided"
+          "A well in Egypt",
+          "A cave in a mountain",
+          "Pits filled with fire",
+          "The belly of a great fish",
+          "A burning bush"
         ],
-        "answer": "The land of Saba"
+        "answer": "Pits filled with fire"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "It is slaughtered for its absence",
-          "Sulayman spares it after it brings a clear authority and news",
-          "It is swallowed by a great fish",
-          "It leads the people to the valley of ants",
-          "It is sent to find water for Ibrahim"
+          "Cursed for persecuting believers",
+          "Given a kingdom",
+          "Raised up as a prophet",
+          "Saved from drowning",
+          "Swallowed by a great fish"
         ],
-        "answer": "Sulayman spares it after it brings a clear authority and news"
+        "answer": "Cursed for persecuting believers"
       }
     },
-    "verseRef": "27:22",
-    "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
-    "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+    "verseRef": "85:8",
+    "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+    "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
   },
   "generated": true,
   "model": "auto (chain)"

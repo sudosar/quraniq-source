@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "puzzle": {
     "categories": [
       {
-        "name": "أَنْبِيَاءُ وَرُسُلٌ",
-        "nameEn": "Prophets and messengers named in the Qur'an",
+        "name": "أَشْجَارٌ وَنَبَاتَاتٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Trees and plants named in the Qur'an",
         "color": "yellow",
         "items": [
           {
-            "ar": "مُحَمَّدٌ",
-            "en": "(is) Muhammad ",
-            "ref": "3:144",
-            "verse": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ ۚ أَفَإِي۟ن مَّاتَ أَوْ قُتِلَ ٱنقَلَبْتُمْ عَلَىٰٓ أَعْقَـٰبِكُمْ ۚ وَمَن يَنقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَن يَضُرَّ ٱللَّهَ شَيْـًۭٔا ۗ وَسَيَجْزِى ٱللَّهُ ٱلشَّـٰكِرِينَ",
-            "verseEn": "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allāh at all; but Allāh will reward the grateful."
+            "ar": "شَجَرَةِ",
+            "en": "[the] tree",
+            "ref": "7:20",
+            "verse": "فَوَسْوَسَ لَهُمَا ٱلشَّيْطَـٰنُ لِيُبْدِىَ لَهُمَا مَا وُۥرِىَ عَنْهُمَا مِن سَوْءَٰتِهِمَا وَقَالَ مَا نَهَىٰكُمَا رَبُّكُمَا عَنْ هَـٰذِهِ ٱلشَّجَرَةِ إِلَّآ أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ ٱلْخَـٰلِدِينَ",
+            "verseEn": "But Satan whispered to them to make apparent to them that which was concealed from them of their private parts. He said, \"Your Lord did not forbid you this tree except that you become angels or become of the immortal.\""
           },
           {
-            "ar": "إِبْرَاهِيمَ",
-            "en": "(to) Ibrahim",
-            "ref": "6:83",
-            "verse": "وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍۢ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌۭ",
-            "verseEn": "And that was Our [conclusive] argument which We gave Abraham against his people. We raise by degrees whom We will. Indeed, your Lord is Wise and Knowing."
+            "ar": "يَقْطِينٍ",
+            "en": "gourd",
+            "ref": "37:146",
+            "verse": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةًۭ مِّن يَقْطِينٍۢ",
+            "verseEn": "And We caused to grow over him a gourd vine."
           },
           {
-            "ar": "لُوطًا",
-            "en": "and Lut",
-            "ref": "21:71",
-            "verse": "وَنَجَّيْنَـٰهُ وَلُوطًا إِلَى ٱلْأَرْضِ ٱلَّتِى بَـٰرَكْنَا فِيهَا لِلْعَـٰلَمِينَ",
-            "verseEn": "And We delivered him and Lot to the land which We had blessed for the worlds [i.e., peoples]."
+            "ar": "نَخْلٍ",
+            "en": "and date-palms",
+            "ref": "26:148",
+            "verse": "وَزُرُوعٍۢ وَنَخْلٍۢ طَلْعُهَا هَضِيمٌۭ",
+            "verseEn": "And fields of crops and palm trees with softened fruit?"
           },
           {
-            "ar": "عِيسَى",
-            "en": "O Isa",
-            "ref": "5:110",
-            "verse": "إِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ٱذْكُرْ نِعْمَتِى عَلَيْكَ وَعَلَىٰ وَٰلِدَتِكَ إِذْ أَيَّدتُّكَ بِرُوحِ ٱلْقُدُسِ تُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًۭا ۖ وَإِذْ عَلَّمْتُكَ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ ۖ وَإِذْ تَخْلُقُ مِنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ بِإِذْنِى فَتَنفُخُ فِيهَا فَتَكُونُ طَيْرًۢا بِإِذْنِى ۖ وَتُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ بِإِذْنِى ۖ وَإِذْ تُخْرِجُ ٱلْمَوْتَىٰ بِإِذْنِى ۖ وَإِذْ كَفَفْتُ بَنِىٓ إِسْرَٰٓءِيلَ عَنكَ إِذْ جِئْتَهُم بِٱلْبَيِّنَـٰتِ فَقَالَ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ إِنْ هَـٰذَآ إِلَّا سِحْرٌۭ مُّبِينٌۭ",
-            "verseEn": "[The Day] when Allāh will say, \"O Jesus, Son of Mary, remember My favor upon you and upon your mother when I supported you with the Pure Spirit [i.e., the angel Gabriel] and you spoke to the people in the cradle and in maturity; and [remember] when I taught you writing and wisdom and the Torah and the Gospel; and when you designed from clay [what was] like the form of a bird with My permission, then you breathed into it, and it became a bird with My permission; and you healed the blind [from birth] and the leper with My permission; and when you brought forth the dead with My permission; and when I restrained the Children of Israel from [killing] you when you came to them with clear proofs and those who disbelieved among them said, \"This is not but obvious magic.\""
+            "ar": "زَيْتُونًا",
+            "en": "And olive",
+            "ref": "80:29",
+            "verse": "وَزَيْتُونًۭا وَنَخْلًۭا",
+            "verseEn": "And olive and palm trees"
           }
         ]
       },
       {
-        "name": "أَعْدَادٌ",
-        "nameEn": "Cardinal numbers mentioned in the Qur'an",
+        "name": "أَسْمَاءُ النَّارِ وَأَوْصَافُهَا فِي الْقُرْآنِ",
+        "nameEn": "Names and descriptions of Hellfire in the Qur'an",
         "color": "green",
         "items": [
           {
-            "ar": "وَاحِدَةً",
-            "en": "one",
-            "ref": "16:93",
-            "verse": "وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَـٰكِن يُضِلُّ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَلَتُسْـَٔلُنَّ عَمَّا كُنتُمْ تَعْمَلُونَ",
-            "verseEn": "And if Allāh had willed, He could have made you [of] one religion, but He sends astray whom He wills and guides whom He wills. And you will surely be questioned about what you used to do."
+            "ar": "جَهَنَّمَ",
+            "en": "(in) Hell",
+            "ref": "4:115",
+            "verse": "وَمَن يُشَاقِقِ ٱلرَّسُولَ مِنۢ بَعْدِ مَا تَبَيَّنَ لَهُ ٱلْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ ٱلْمُؤْمِنِينَ نُوَلِّهِۦ مَا تَوَلَّىٰ وَنُصْلِهِۦ جَهَنَّمَ ۖ وَسَآءَتْ مَصِيرًا",
+            "verseEn": "And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken and drive him into Hell, and evil it is as a destination."
           },
           {
-            "ar": "ثَلَاثَةٍ",
-            "en": "(for) three",
-            "ref": "11:65",
-            "verse": "فَعَقَرُوهَا فَقَالَ تَمَتَّعُوا۟ فِى دَارِكُمْ ثَلَـٰثَةَ أَيَّامٍۢ ۖ ذَٰلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍۢ",
-            "verseEn": "But they hamstrung her, so he said, \"Enjoy yourselves in your homes for three days. That is a promise not to be denied [i.e., unfailing].\""
+            "ar": "سَقَرَ",
+            "en": "(into) Hell",
+            "ref": "74:26",
+            "verse": "سَأُصْلِيهِ سَقَرَ",
+            "verseEn": "I will drive him into Saqar."
           },
           {
-            "ar": "أَرْبَعَةَ",
-            "en": "(for) four",
-            "ref": "2:234",
-            "verse": "وَٱلَّذِينَ يُتَوَفَّوْنَ مِنكُمْ وَيَذَرُونَ أَزْوَٰجًۭا يَتَرَبَّصْنَ بِأَنفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍۢ وَعَشْرًۭا ۖ فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِىٓ أَنفُسِهِنَّ بِٱلْمَعْرُوفِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
-            "verseEn": "And those who are taken in death among you and leave wives behind - they, [the wives, shall] wait four months and ten [days]. And when they have fulfilled their term, then there is no blame upon you for what they do with themselves in an acceptable manner. And Allāh is [fully] Aware of what you do."
+            "ar": "ٱلسَّعِيرِ",
+            "en": "the Blazing Fire",
+            "ref": "42:7",
+            "verse": "وَكَذَٰلِكَ أَوْحَيْنَآ إِلَيْكَ قُرْءَانًا عَرَبِيًّۭا لِّتُنذِرَ أُمَّ ٱلْقُرَىٰ وَمَنْ حَوْلَهَا وَتُنذِرَ يَوْمَ ٱلْجَمْعِ لَا رَيْبَ فِيهِ ۚ فَرِيقٌۭ فِى ٱلْجَنَّةِ وَفَرِيقٌۭ فِى ٱلسَّعِيرِ",
+            "verseEn": "And thus We have revealed to you an Arabic Qur’ān that you may warn the Mother of Cities [i.e., Makkah] and those around it and warn of the Day of Assembly, about which there is no doubt. A party will be in Paradise and a party in the Blaze."
           },
           {
-            "ar": "ثَمَانِيَ",
-            "en": "(for) eight",
-            "ref": "28:27",
-            "verse": "قَالَ إِنِّىٓ أُرِيدُ أَنْ أُنكِحَكَ إِحْدَى ٱبْنَتَىَّ هَـٰتَيْنِ عَلَىٰٓ أَن تَأْجُرَنِى ثَمَـٰنِىَ حِجَجٍۢ ۖ فَإِنْ أَتْمَمْتَ عَشْرًۭا فَمِنْ عِندِكَ ۖ وَمَآ أُرِيدُ أَنْ أَشُقَّ عَلَيْكَ ۚ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّـٰلِحِينَ",
-            "verseEn": "He said, \"Indeed, I wish to wed you one of these, my two daughters, on [the condition] that you serve me for eight years; but if you complete ten, it will be [as a favor] from you. And I do not wish to put you in difficulty. You will find me, if Allāh wills, from among the righteous.\""
+            "ar": "ٱلنَّارِ",
+            "en": "(of) the Fire",
+            "ref": "3:116",
+            "verse": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ لَن تُغْنِىَ عَنْهُمْ أَمْوَٰلُهُمْ وَلَآ أَوْلَـٰدُهُم مِّنَ ٱللَّهِ شَيْـًۭٔا ۖ وَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۚ هُمْ فِيهَا خَـٰلِدُونَ",
+            "verseEn": "Indeed, those who disbelieve - never will their wealth or their children avail them against Allāh at all, and those are the companions of the Fire; they will abide therein eternally."
           }
         ]
       },
       {
-        "name": "أَسْمَاءُ الْكُتُبِ الْمُنَزَّلَةِ",
-        "nameEn": "Titles of revealed scriptures in the Qur'an",
+        "name": "نَعِيمُ الْجَنَّةِ لِلْمُتَّقِينَ",
+        "nameEn": "Blessings of Paradise for the righteous",
         "color": "blue",
         "items": [
           {
-            "ar": "الْقُرْآنَ",
-            "en": "the Quran",
-            "ref": "27:92",
-            "verse": "وَأَنْ أَتْلُوَا۟ ٱلْقُرْءَانَ ۖ فَمَنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَقُلْ إِنَّمَآ أَنَا۠ مِنَ ٱلْمُنذِرِينَ",
-            "verseEn": "And to recite the Qur’ān.\" And whoever is guided is only guided for [the benefit of] himself; and whoever strays - say, \"I am only [one] of the warners.\""
+            "ar": "أَنْهَارٌ",
+            "en": "(are) rivers",
+            "ref": "47:15",
+            "verse": "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَـٰرٌۭ مِّن مَّآءٍ غَيْرِ ءَاسِنٍۢ وَأَنْهَـٰرٌۭ مِّن لَّبَنٍۢ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَـٰرٌۭ مِّنْ خَمْرٍۢ لَّذَّةٍۢ لِّلشَّـٰرِبِينَ وَأَنْهَـٰرٌۭ مِّنْ عَسَلٍۢ مُّصَفًّۭى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌۭ مِّن رَّبِّهِمْ ۖ كَمَنْ هُوَ خَـٰلِدٌۭ فِى ٱلنَّارِ وَسُقُوا۟ مَآءً حَمِيمًۭا فَقَطَّعَ أَمْعَآءَهُمْ",
+            "verseEn": "Is the description of Paradise, which the righteous are promised, wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all [kinds of] fruits and forgiveness from their Lord... [Are its inhabitants] like those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines?"
           },
           {
-            "ar": "الْكِتَابَ",
-            "en": "the Book",
-            "ref": "3:164",
-            "verse": "لَقَدْ مَنَّ ٱللَّهُ عَلَى ٱلْمُؤْمِنِينَ إِذْ بَعَثَ فِيهِمْ رَسُولًۭا مِّنْ أَنفُسِهِمْ يَتْلُوا۟ عَلَيْهِمْ ءَايَـٰتِهِۦ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَإِن كَانُوا۟ مِن قَبْلُ لَفِى ضَلَـٰلٍۢ مُّبِينٍ",
-            "verseEn": "Certainly did Allāh confer [great] favor upon the believers when He sent among them a Messenger from themselves, reciting to them His verses and purifying them and teaching them the Book [i.e., the Qur’ān] and wisdom, although they had been before in manifest error."
+            "ar": "عِينٌ",
+            "en": "(having) beautiful eyes",
+            "ref": "37:48",
+            "verse": "وَعِندَهُمْ قَـٰصِرَٰتُ ٱلطَّرْفِ عِينٌۭ",
+            "verseEn": "And with them will be women limiting [their] glances, with large, [beautiful] eyes,"
           },
           {
-            "ar": "الذِّكْرُ",
-            "en": "the Reminder",
-            "ref": "54:25",
-            "verse": "أَءُلْقِىَ ٱلذِّكْرُ عَلَيْهِ مِنۢ بَيْنِنَا بَلْ هُوَ كَذَّابٌ أَشِرٌۭ",
-            "verseEn": "Has the message been sent down upon him from among us? Rather, he is an insolent liar.\""
+            "ar": "الْأَرَائِكِ",
+            "en": "[the] couches",
+            "ref": "36:56",
+            "verse": "هُمْ وَأَزْوَٰجُهُمْ فِى ظِلَـٰلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكِـُٔونَ",
+            "verseEn": "They and their spouses - in shade, reclining on adorned couches."
           },
           {
-            "ar": "الْفُرْقَانَ",
-            "en": "the Criterion",
-            "ref": "21:48",
-            "verse": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ وَهَـٰرُونَ ٱلْفُرْقَانَ وَضِيَآءًۭ وَذِكْرًۭا لِّلْمُتَّقِينَ",
-            "verseEn": "And We had already given Moses and Aaron the criterion and a light and a reminder for the righteous"
+            "ar": "وِلْدَانٌ",
+            "en": "boys",
+            "ref": "56:17",
+            "verse": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ",
+            "verseEn": "There will circulate among them young boys made eternal."
           }
         ]
       },
       {
-        "name": "أَسْمَاءُ الْجَنَّةِ فِي الْقُرْآنِ",
-        "nameEn": "Names of Paradise in the Qur'an",
+        "name": "أَزْوَاجٌ مِنَ الْمُتَضَادَّاتِ فِي الْقُرْآنِ",
+        "nameEn": "Pairs of opposites in the Qur'an",
         "color": "purple",
         "items": [
           {
-            "ar": "الْجَنَّةَ",
-            "en": "Paradise",
-            "ref": "3:142",
-            "verse": "أَمْ حَسِبْتُمْ أَن تَدْخُلُوا۟ ٱلْجَنَّةَ وَلَمَّا يَعْلَمِ ٱللَّهُ ٱلَّذِينَ جَـٰهَدُوا۟ مِنكُمْ وَيَعْلَمَ ٱلصَّـٰبِرِينَ",
-            "verseEn": "Or do you think that you will enter Paradise while Allāh has not yet made evident those of you who fight in His cause and made evident those who are steadfast?"
+            "ar": "هَدَىٰ",
+            "en": "He guided (it)",
+            "ref": "20:50",
+            "verse": "قَالَ رَبُّنَا ٱلَّذِىٓ أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ",
+            "verseEn": "He said, \"Our Lord is He who gave each thing its form and then guided [it].\""
           },
           {
-            "ar": "عَدْنٍ",
-            "en": "(of) everlasting bliss",
-            "ref": "9:72",
-            "verse": "وَعَدَ ٱللَّهُ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ جَنَّـٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا وَمَسَـٰكِنَ طَيِّبَةًۭ فِى جَنَّـٰتِ عَدْنٍۢ ۚ وَرِضْوَٰنٌۭ مِّنَ ٱللَّهِ أَكْبَرُ ۚ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
-            "verseEn": "Allāh has promised the believing men and believing women gardens beneath which rivers flow, wherein they abide eternally, and pleasant dwellings in gardens of perpetual residence; but approval from Allāh is greater. It is that which is the great attainment."
+            "ar": "يُضِلُّهُ",
+            "en": "will misguide him",
+            "ref": "22:4",
+            "verse": "كُتِبَ عَلَيْهِ أَنَّهُۥ مَن تَوَلَّاهُ فَأَنَّهُۥ يُضِلُّهُۥ وَيَهْدِيهِ إِلَىٰ عَذَابِ ٱلسَّعِيرِ",
+            "verseEn": "It has been decreed for him [i.e., every devil] that whoever turns to him - he will misguide him and will lead him to the punishment of the Blaze."
           },
           {
-            "ar": "النَّعِيمِ",
-            "en": "(of) Bliss",
-            "ref": "5:65",
-            "verse": "وَلَوْ أَنَّ أَهْلَ ٱلْكِتَـٰبِ ءَامَنُوا۟ وَٱتَّقَوْا۟ لَكَفَّرْنَا عَنْهُمْ سَيِّـَٔاتِهِمْ وَلَأَدْخَلْنَـٰهُمْ جَنَّـٰتِ ٱلنَّعِيمِ",
-            "verseEn": "And if only the People of the Scripture had believed and feared Allāh, We would have removed from them their misdeeds and admitted them to Gardens of Pleasure."
+            "ar": "السَّمَاءِ",
+            "en": "the sky",
+            "ref": "7:162",
+            "verse": "فَبَدَّلَ ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ قَوْلًا غَيْرَ ٱلَّذِى قِيلَ لَهُمْ فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًۭا مِّنَ ٱلسَّمَآءِ بِمَا كَانُوا۟ يَظْلِمُونَ",
+            "verseEn": "But those who wronged among them changed [the words] to a statement other than that which had been said to them. So We sent upon them a punishment from the sky for the wrong that they were doing."
           },
           {
-            "ar": "الْمَأْوَىٰ",
-            "en": "(of) Abode",
-            "ref": "53:15",
-            "verse": "عِندَهَا جَنَّةُ ٱلْمَأْوَىٰٓ",
-            "verseEn": "Near it is the Garden of Refuge [i.e., Paradise] -"
+            "ar": "الْأَرْضِ",
+            "en": "the earth",
+            "ref": "3:109",
+            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
+            "verseEn": "To Allāh belongs whatever is in the heavens and whatever is on the earth. And to Allāh will [all] matters be returned."
           }
         ]
       }

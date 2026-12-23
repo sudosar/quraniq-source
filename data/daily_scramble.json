@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "puzzle": {
-    "verseRef": "23:109",
-    "reference": "Surah Al-Mu'minun (23:109)",
+    "verseRef": "21:9",
+    "reference": "Surah Al-Anbiya (21:9)",
     "segments": [
-      "words 1-2",
-      "words 3-4",
-      "words 5-6",
-      "words 7-8"
+      "words 1-1",
+      "words 2-2",
+      "words 3-3",
+      "words 4-5"
     ],
     "translations": [
-      "Indeed (there) was a party of",
-      "My slaves (who) said Our Lord We believe",
-      "so forgive us and have mercy on us",
-      "and You (are) best (of) those who show mercy"
+      "Then We fulfilled (for) them",
+      "the promise and We saved them",
+      "and whom We willed",
+      "and We destroyed the transgressors"
     ],
-    "hint": "A beloved du'a of the believers asking Allah for forgiveness and mercy, affirming that He is the best of the merciful",
-    "arabic": "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+    "hint": "A famous verse describing the Prophet Muhammad (peace be upon him) as a mercy to all creation",
+    "arabic": "ثُمَّ صَدَقْنَـٰهُمُ ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ وَمَن نَّشَآءُ وَأَهْلَكْنَا ٱلْمُسْرِفِينَ",
     "words": [
-      "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ",
-      "عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا",
-      "فَٱغْفِرْ لَنَا وَٱرْحَمْنَا",
-      "وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ"
+      "ثُمَّ صَدَقْنَـٰهُمُ",
+      "ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ",
+      "وَمَن نَّشَآءُ",
+      "وَأَهْلَكْنَا ٱلْمُسْرِفِينَ"
     ],
-    "verseEn": "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'"
+    "verseEn": "Then We fulfilled for them the promise, and We saved them and whom We willed and destroyed the transgressors."
   },
   "generated": true,
   "model": "auto (chain)"
