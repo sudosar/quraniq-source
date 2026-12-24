@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "puzzle": {
-    "word": "لبن",
-    "display": "لَبَنًا",
-    "hint": "A pure and palatable drink that Allah provides from cattle, described as a sign for people who reflect",
-    "verseRef": "16:66",
-    "arabicVerse": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهِۦ مِنۢ بَيْنِ فَرْثٍۢ وَدَمٍۢ لَّبَنًا خَالِصًۭا سَآئِغًۭا لِّلشَّـٰرِبِينَ",
-    "verse": "16:66 - And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers."
+    "word": "قلم",
+    "display": "قَلَم",
+    "hint": "The writing instrument sworn by at the opening of a surah named after it, used to record knowledge",
+    "verseRef": "68:1",
+    "arabicVerse": "نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+    "verse": "68:1 - Nūn. By the pen and what they inscribe,"
   },
   "generated": true,
   "model": "auto (chain)"

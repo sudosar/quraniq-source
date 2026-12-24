@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "puzzle": {
-    "verseRef": "21:9",
-    "reference": "Surah Al-Anbiya (21:9)",
+    "verseRef": "26:62",
+    "reference": "Surah Ash-Shu'ara (26:62)",
     "segments": [
-      "words 1-1",
-      "words 2-2",
-      "words 3-3",
-      "words 4-5"
+      "words 1",
+      "words 2-3",
+      "words 4-5",
+      "words 6"
     ],
     "translations": [
-      "Then We fulfilled (for) them",
-      "the promise and We saved them",
-      "and whom We willed",
-      "and We destroyed the transgressors"
+      "He said Nay",
+      "indeed with me",
+      "(is) my Lord",
+      "He will guide me"
     ],
-    "hint": "Allah keeps His promise to His messengers: rescue for some, ruin for those who transgressed",
-    "arabic": "ثُمَّ صَدَقْنَـٰهُمُ ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ وَمَن نَّشَآءُ وَأَهْلَكْنَا ٱلْمُسْرِفِينَ",
+    "hint": "Musa's reply when Pharaoh's forces pursue him and his people are trapped at the sea: he declares with certainty that his Lord is with him and will guide him",
+    "arabic": "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
     "words": [
-      "ثُمَّ صَدَقْنَـٰهُمُ",
-      "ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ",
-      "وَمَن نَّشَآءُ",
-      "وَأَهْلَكْنَا ٱلْمُسْرِفِينَ"
+      "قَالَ كَلَّآ ۖ",
+      "إِنَّ مَعِىَ",
+      "رَبِّى",
+      "سَيَهْدِينِ"
     ],
-    "verseEn": "Then We fulfilled for them the promise, and We saved them and whom We willed and destroyed the transgressors."
+    "verseEn": "[Moses] said, \"No! Indeed, with me is my Lord; He will guide me.\""
   },
   "generated": true,
   "model": "auto (chain)"

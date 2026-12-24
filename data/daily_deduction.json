@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "puzzle": {
-    "title": "The Witnesses Beside the Burning Pits",
-    "intro": "Imagine a scene described in the Quran where a group sits around a fire they prepared, watching a painful trial unfold for believers who refuse to abandon their faith. This figure is cursed in revelation for what was done in that place, and the details that follow reveal a story of persecution witnessed up close.",
+    "title": "The Overturned City at Sunrise",
+    "intro": "You are tracing a community mentioned in the Quran, a people who received a messenger and a warning, yet chose rejection over reflection. Follow their story through six clues, from a general warning to a final moment at dawn, and uncover who they were.",
     "clues": [
-      "We were a people in a land where faith was opposed.",
-      "We dug pits in the earth.",
-      "We filled those pits with fire and fuel.",
-      "We sat around the fire as witnesses.",
-      "We saw what was done to believers who would not turn away from their faith.",
-      "Those believers were hated by us only because they believed in Allah, the Almighty, the Praiseworthy."
+      "We were a people to whom a messenger was sent, and we rejected him",
+      "We committed shameful deeds in public and were warned against them",
+      "We sought to assault the guests who came to our messenger's home",
+      "Our eyes were blinded, yet we persisted in our rejection",
+      "Our city was overturned and a rain of stones fell upon us",
+      "A mighty blast seized us at sunrise, leaving us overturned in our dwellings"
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The People of Lut",
           "The People of Thamud",
-          "The Companions of the Trench",
+          "The People of Lut",
           "The People of 'Ad",
-          "The People of Shuayb"
+          "The People of Madyan",
+          "The People of Nuh"
         ],
-        "answer": "The Companions of the Trench"
+        "answer": "The People of Lut"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being cast into a well",
-          "Being drowned in a flood",
-          "Being swallowed by a great fish",
-          "Burning believers in fire-filled pits",
-          "Being turned into stone"
+          "Rejecting their messenger and seeking to assault his guests",
+          "Asking for a table spread from heaven",
+          "Demanding a she-camel emerge from rock",
+          "Building a tower so a ruler could look at the heavens",
+          "Being saved in an ark from a flood"
         ],
-        "answer": "Burning believers in fire-filled pits"
+        "answer": "Rejecting their messenger and seeking to assault his guests"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A well in Egypt",
-          "A cave in a mountain",
-          "Pits filled with fire",
-          "The belly of a great fish",
-          "A burning bush"
+          "A she-camel emerging from rock",
+          "A garden swallowed by the earth",
+          "A table spread from heaven",
+          "A city overturned with stones raining upon it",
+          "An ark floating on a great flood"
         ],
-        "answer": "Pits filled with fire"
+        "answer": "A city overturned with stones raining upon it"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Cursed for persecuting believers",
-          "Given a kingdom",
-          "Raised up as a prophet",
-          "Saved from drowning",
-          "Swallowed by a great fish"
+          "They were saved and given a table from heaven",
+          "They were swallowed by the earth",
+          "A mighty blast seized them at sunrise",
+          "They were struck by a thunderbolt after demanding a she-camel",
+          "They were destroyed by a violent wind for seven nights"
         ],
-        "answer": "Cursed for persecuting believers"
+        "answer": "A mighty blast seized them at sunrise"
       }
     },
-    "verseRef": "85:8",
-    "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
-    "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+    "verseRef": "15:73",
+    "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+    "verse": "So the shriek seized them at sunrise. (15:73)"
   },
   "generated": true,
   "model": "auto (chain)"
