@@ -361,6 +361,7 @@ FALLBACK_PUZZLES = os.path.join(SCRIPT_DIR, "..", "puzzles.js")
 COOLING_DAYS = 365          # Default cooldown for most games
 DEDUCTION_COOLING_DAYS = 60 # Shorter cooldown for Who Am I (limited character pool ~70-200)
 THEME_COOLING_DAYS = 30     # Shorter cooldown for English themes to allow more flexibility
+RELAXED_TOPIC_COOLING_DAYS = 7  # Reworded-topic window once a category has failed a full model cycle
 SURAH_COOLING_DAYS = 30    # Surah-level cooldown for single-verse games (Scramble, Wordle, Deduction)
 CONNECTIONS_COOLING_DAYS = 60  # Shorter cooldown: Connections burns 16 verses/day
 ROOT_HIVE_COOLING_DAYS = 180   # ~230 usable featured roots, so a year-long cooldown would exhaust them
@@ -415,7 +416,9 @@ def load_history(exclude_date=None):
     cutoff_connections = datetime.utcnow() - timedelta(days=CONNECTIONS_COOLING_DAYS)
 
     history = {
-        "connections": {"themes": set(), "verses": set(), "words": set(), "meanings": {}},
+        "connections": {"themes": set(), "verses": set(), "words": set(), "meanings": {},
+                        # [(date, nameEn, items)] inside the theme window
+                        "recent": []},
         "harf": {"words": set(), "verses": set(), "hints": set(), "verseRefs": set(), "surahs": set()},
         "deduction": {"titles": set(), "characters": set(), "verseRefs": set(), "surahs": set()},
         "scramble": {"verses": set(), "references": set(), "surahs": set()},
@@ -469,13 +472,15 @@ def load_history(exclude_date=None):
 
         note_featured(history["featured"], featured_refs_in_day(data), date_str)
 
-        # Connections history (120-day cooldown)
+        # Connections history (verses: CONNECTIONS_COOLING_DAYS)
         conn = data.get("connections")
         if conn:
             for cat in conn.get("categories", []):
                 # Only add theme to history if it's within the theme cooldown window
                 if fdate >= cutoff_theme:
                     history["connections"]["themes"].add(cat.get("nameEn", "").lower().strip())
+                    history["connections"]["recent"].append(
+                        (fdate, cat.get("nameEn", ""), cat.get("items", [])))
                 for item in cat.get("items", []):
                     if item.get("ref"):
                         if fdate >= cutoff_connections:
@@ -1137,7 +1142,16 @@ def build_single_category_prompt(history, today, cat_index, accumulated_cats, pr
     } | _RUN_REJECTED_THEMES
     this_run_themes.discard("")
     cooled = set(history["connections"]["themes"])
-    kept = sorted(this_run_themes) + sorted(cooled - this_run_themes)
+    # Newest first: an alphabetical cut dropped yesterday's Hellfire theme
+    # from the list, and the model picked Hellfire again (24 Dec 2026).
+    last_seen = {}
+    for rdate, rname, _ in history["connections"].get("recent", []):
+        key = rname.lower().strip()
+        last_seen[key] = max(last_seen.get(key, rdate), rdate)
+    kept = sorted(this_run_themes) + sorted(
+        cooled - this_run_themes,
+        key=lambda t: (-last_seen[t].toordinal() if t in last_seen else 0, t),
+    )
     avoided_themes = ", ".join(kept[:30]) or "(none)"
 
     # ── Cooldown constraint: POSITIVE allowlist, not a negative blocklist ──
@@ -1292,7 +1306,8 @@ RULES:
    "Elements of…", "Dialogue of…", "Words from/in…", or "… in Surah X".
    Those describe WHERE words appear, not a pattern between them,
    and categories named that way will be rejected.
-   FORBIDDEN themes (used recently - do NOT reuse): {avoided_themes}
+   FORBIDDEN themes (used recently - do NOT reuse, and do NOT reword:
+   the same topic under a new title is rejected): {avoided_themes}
 3. CRITICAL: Every word must actually appear in its cited verse. No guessing.
    The verse must also use the word in the sense your theme needs. The player
    is shown the word's meaning IN THAT VERSE: بَيْنَ أَيْدِينَا means "before us",
@@ -2394,7 +2409,63 @@ def is_grammatical_category(cat):
     return any(term in name_ar for term in _GRAMMAR_TERMS_AR)
 
 
-def validate_single_category(cat, cat_index, history, accumulated_cats):
+# ── Reworded-topic cooldown (24 Dec 2026) ───────────────────────────
+# The theme cooldown compares whole titles, so "Terms for the Hellfire in
+# the Qur'an" ran the day after "Names and descriptions of Hellfire in the
+# Qur'an" with three of the same four words. A category now also counts as
+# a repeat of a recent one when they share at least two words, or when
+# their titles are equal once filler ("terms for", "mentioned in the
+# Qur'an") is removed.
+_TOPIC_FILLER = frozenset(
+    "a an the of in on for and or to by with from its his her their is are as "
+    "qur'an quran qur'anic quranic term word name named mentioned vocabulary "
+    "type kind description describing denoting related used different various "
+    "expression".split()
+)
+
+
+def _topic_key(name_en):
+    """Title words that carry the topic, filler and plural -s removed."""
+    text = (name_en or "").lower().replace("\u2019", "'").replace("\u02bc", "'")
+    key = set()
+    for w in re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)*", text):
+        if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        if w not in _TOPIC_FILLER:
+            key.add(w)
+    return frozenset(key)
+
+
+def _topic_word(ar):
+    """Arabic word without case endings, article or article-bearing prefix."""
+    w = normalize_arabic(ar or "").replace("\u0649\u0627", "\u0649")  # موسىٰ = موسى
+    if "\u064b" in (ar or "") and len(w) > 3 and w.endswith("\u0627"):
+        w = w[:-1]  # tanween alef: نارًا -> نار
+    return re.sub(r"^(?:[وف]?[بك]?ال|[وف]?لل)(?=..)", "", w)
+
+
+def find_repeated_topic(cat, history, days=THEME_COOLING_DAYS):
+    """Violation text if `cat` repeats a recent category's topic, else None."""
+    cutoff = datetime.utcnow() - timedelta(days=days)
+    key = _topic_key(cat.get("nameEn"))
+    words = {_topic_word(i.get("ar")) for i in cat.get("items", [])} - {""}
+    recent = history["connections"].get("recent", [])
+    for rdate, rname, ritems in sorted(recent, key=lambda r: r[0], reverse=True):
+        if rdate < cutoff:
+            break
+        shared = words & ({_topic_word(i.get("ar")) for i in ritems} - {""})
+        if len(shared) >= 2 or (key and key == _topic_key(rname)):
+            overlap = f"; shared words: {', '.join(sorted(shared))}" if shared else ""
+            return (
+                f"Theme '{(cat.get('nameEn') or '').lower().strip()}' reused (cooldown: same topic "
+                f"as \"{rname}\" on {rdate:%Y-%m-%d}{overlap}). Rewording the title is not "
+                "enough; choose a different topic with different words."
+            )
+    return None
+
+
+def validate_single_category(cat, cat_index, history, accumulated_cats,
+                             topic_days=THEME_COOLING_DAYS):
     """Validate one category against history and already-accumulated categories."""
     errors, violations, warnings = [], [], []
 
@@ -2432,6 +2503,10 @@ def validate_single_category(cat, cat_index, history, accumulated_cats):
     theme = cat.get("nameEn", "").lower().strip()
     if theme in all_avoided_themes:
         violations.append(f"Theme '{theme}' reused (cooldown or duplicate in puzzle)")
+    else:
+        repeated = find_repeated_topic(cat, history, topic_days)
+        if repeated:
+            violations.append(repeated)
 
     # Grammar cap (issue #238): at most ONE grammatical category per puzzle.
     if is_grammatical_category(cat):
@@ -4518,6 +4593,9 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
 
     for pass_no in range(1, _MAX_CATEGORY_PASSES + 1):
         narrow_pass = pass_no > 1
+        # A slightly repetitive day beats no puzzle: once a whole model cycle
+        # has failed, only block reworded topics from the last week.
+        topic_days = RELAXED_TOPIC_COOLING_DAYS if narrow_pass else THEME_COOLING_DAYS
         if narrow_pass:
             print(f"  ↻ Cycle {pass_no} of {_MAX_CATEGORY_PASSES} for category {cat_index+1} after {_SECOND_PASS_COOLDOWN_S}s cooldown (narrowed passages)...")
             time.sleep(_SECOND_PASS_COOLDOWN_S)
@@ -4598,14 +4676,14 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
                 fresh_snapshot = copy.deepcopy(cat) if moved else None
 
                 errors, violations, warnings = validate_single_category(
-                    cat, cat_index, history, accumulated_cats
+                    cat, cat_index, history, accumulated_cats, topic_days
                 )
                 if moved and (errors or violations):
                     print("    ↺ Fresh verses failed validation; using the model's verses")
                     cat = _restore_category_refs(fresh_snapshot, moved)
                     moved, fresh_snapshot = {}, None
                     errors, violations, warnings = validate_single_category(
-                        cat, cat_index, history, accumulated_cats
+                        cat, cat_index, history, accumulated_cats, topic_days
                     )
 
                 if errors:
@@ -4677,7 +4755,7 @@ def _generate_single_category(cat_index, accumulated_cats, history, today):
                     alt = _restore_category_refs(fresh_snapshot, moved)
                     moved, fresh_snapshot = {}, None
                     alt_errors, alt_violations, _ = validate_single_category(
-                        alt, cat_index, history, accumulated_cats
+                        alt, cat_index, history, accumulated_cats, topic_days
                     )
                     if not alt_errors and not alt_violations:
                         cat, mismatches = enrich_single_category(alt)
