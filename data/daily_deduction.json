@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "puzzle": {
-    "title": "The Overturned City at Sunrise",
-    "intro": "You are tracing a community mentioned in the Quran, a people who received a messenger and a warning, yet chose rejection over reflection. Follow their story through six clues, from a general warning to a final moment at dawn, and uncover who they were.",
+    "title": "The Ruler Who Heard the Valley Speak",
+    "intro": "You are about to meet a figure from the Quran whose story joins a vast kingdom, a tiny voice in a valley, and a sign that only became clear after death. Follow the clues from the broadest hints to the most specific detail, and try to name this servant of Allah before the final clue reveals the answer.",
     "clues": [
-      "We were a people to whom a messenger was sent, and we rejected him",
-      "We committed shameful deeds in public and were warned against them",
-      "We sought to assault the guests who came to our messenger's home",
-      "Our eyes were blinded, yet we persisted in our rejection",
-      "Our city was overturned and a rain of stones fell upon us",
-      "A mighty blast seized us at sunrise, leaving us overturned in our dwellings"
+      "I was given wisdom and a kingdom by Allah, and I judged among people",
+      "I asked Allah for a kingdom that would not belong to anyone after me",
+      "An army of jinn, men, and birds was marshalled for me",
+      "I heard a small creature in a valley warn its people about my approaching army",
+      "I smiled at what I heard and prayed to be grateful for Allah's blessings and to do righteous deeds",
+      "After my death, the jinn continued their work until a creature of the earth ate my staff and I fell, so they only knew of my death then"
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The People of Thamud",
-          "The People of Lut",
-          "The People of 'Ad",
-          "The People of Madyan",
-          "The People of Nuh"
+          "Prophet Dawud",
+          "Prophet Yusuf",
+          "Prophet Musa",
+          "Prophet Sulaiman",
+          "Prophet Harun"
         ],
-        "answer": "The People of Lut"
+        "answer": "Prophet Sulaiman"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Rejecting their messenger and seeking to assault his guests",
-          "Asking for a table spread from heaven",
-          "Demanding a she-camel emerge from rock",
-          "Building a tower so a ruler could look at the heavens",
-          "Being saved in an ark from a flood"
+          "Granted wisdom and a kingdom and asked for a kingdom unlike any after",
+          "Thrown into a well by brothers and later freed from prison in Egypt",
+          "Built an ark and called people aboard before a great flood",
+          "Was swallowed by a great fish after leaving in anger",
+          "Parted the sea for a people fleeing a tyrant"
         ],
-        "answer": "Rejecting their messenger and seeking to assault his guests"
+        "answer": "Granted wisdom and a kingdom and asked for a kingdom unlike any after"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A she-camel emerging from rock",
-          "A garden swallowed by the earth",
-          "A table spread from heaven",
-          "A city overturned with stones raining upon it",
-          "An ark floating on a great flood"
+          "A burning bush on a sacred valley side",
+          "A cave where sleepers remained for years",
+          "A well in Egypt where a coat was found",
+          "An army of jinn, men, and birds marshalled for me",
+          "A great ark built far from the sea"
         ],
-        "answer": "A city overturned with stones raining upon it"
+        "answer": "An army of jinn, men, and birds marshalled for me"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "They were saved and given a table from heaven",
-          "They were swallowed by the earth",
-          "A mighty blast seized them at sunrise",
-          "They were struck by a thunderbolt after demanding a she-camel",
-          "They were destroyed by a violent wind for seven nights"
+          "I was taken up to Allah after being given the Gospel",
+          "I was saved from a fire that was made cool and peaceful",
+          "I was given a son named in the Book after a glad tiding",
+          "The jinn kept working after my death until a creature ate my staff and I fell",
+          "I was raised to a high place and given a kingdom in Egypt"
         ],
-        "answer": "A mighty blast seized them at sunrise"
+        "answer": "The jinn kept working after my death until a creature ate my staff and I fell"
       }
     },
-    "verseRef": "15:73",
-    "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
-    "verse": "So the shriek seized them at sunrise. (15:73)"
+    "verseRef": "6:84",
+    "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+    "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
   },
   "generated": true,
   "model": "auto (chain)"

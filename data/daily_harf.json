@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "puzzle": {
-    "word": "قلم",
-    "display": "قَلَم",
-    "hint": "The writing instrument sworn by at the opening of a surah named after it, used to record knowledge",
-    "verseRef": "68:1",
-    "arabicVerse": "نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
-    "verse": "68:1 - Nūn. By the pen and what they inscribe,"
+    "word": "حجارة",
+    "display": "حِجَارَة",
+    "hint": "Stones of baked clay rained down upon a people",
+    "verseRef": "15:74",
+    "arabicVerse": "فَجَعَلْنَا عَـٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةًۭ مِّن سِجِّيلٍ",
+    "verse": "15:74 - And We made the highest part [of the city] its lowest and rained upon them stones of hard clay."
   },
   "generated": true,
   "model": "auto (chain)"
