@@ -1,605 +1,489 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "puzzle": {
-    "center": "ل",
+    "center": "ح",
     "outer": [
+      "ج",
+      "ا",
       "و",
+      "ر",
       "م",
-      "ه",
-      "ي",
-      "ت",
-      "ك"
+      "ه"
     ],
     "root": {
-      "letters": "وكل",
-      "display": "و ك ل",
-      "translit": "w-k-l",
-      "meaning": "The core idea is entrusting something to a reliable person and relying on them to handle it. From this come words for trusting, a guardian in charge, and someone who has been given responsibility.",
-      "occurrences": 70,
-      "lemmaCount": 4
+      "letters": "حجر",
+      "display": "ح ج ر",
+      "translit": "ḥ-j-r",
+      "meaning": "The core idea is a hard barrier that keeps things apart. Stones are that solid block, while forbidden things and private protected spaces are what the barrier sets apart.",
+      "occurrences": 21,
+      "lemmaCount": 6
     },
     "words": [
       {
-        "w": "كلم",
+        "w": "حاج",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "كَلَّمَ",
-            "gloss": "speak",
+            "lemma": "حاجَّ",
+            "gloss": "argued",
             "type": "verb",
-            "root": "كلم",
-            "count": 20,
-            "ref": "2:253",
-            "pos": 9,
-            "alt": [
-              "spoke",
-              "could be made to speak"
-            ],
-            "form": 2
-          },
-          {
-            "lemma": "كَلِم",
-            "gloss": "words",
-            "type": "noun",
-            "root": "كلم",
-            "count": 4,
-            "ref": "4:46",
-            "pos": 5
+            "root": "حجج",
+            "count": 12,
+            "ref": "2:258",
+            "pos": 5,
+            "form": 3
           }
         ]
       },
       {
-        "w": "كهل",
-        "family": false,
-        "points": 1,
+        "w": "حجر",
+        "family": true,
+        "points": 3,
         "senses": [
           {
-            "lemma": "كَهْل",
-            "gloss": "maturity",
-            "type": "noun",
-            "root": "كهل",
-            "count": 2,
-            "ref": "3:46",
-            "pos": 5
-          }
-        ]
-      },
-      {
-        "w": "كيل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "كَيْل",
-            "gloss": "measure",
-            "type": "noun",
-            "root": "كيل",
-            "count": 10,
-            "ref": "12:60",
-            "pos": 6,
-            "alt": [
-              "measurement"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "لهو",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "لَهْو",
-            "gloss": "amusement",
-            "type": "noun",
-            "root": "لهو",
-            "count": 10,
-            "ref": "7:51",
-            "pos": 4,
-            "alt": [
-              "pastime",
-              "idle tales"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ليل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "لَيْل",
-            "gloss": "night",
-            "type": "noun",
-            "root": "ليل",
-            "count": 84,
-            "ref": "10:24",
-            "pos": 30,
-            "alt": [
-              "nights"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ملك",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَلَك",
-            "gloss": "angel",
-            "type": "noun",
-            "root": "ملك",
-            "count": 88,
-            "ref": "6:8",
+            "lemma": "حِجْر",
+            "gloss": "partition",
+            "type": "adjective",
+            "root": "حجر",
+            "count": 5,
+            "ref": "6:138",
             "pos": 5,
             "alt": [
-              "angels"
+              "forbidden",
+              "understand"
             ]
           },
           {
-            "lemma": "مُلْك",
-            "gloss": "dominion",
+            "lemma": "حَجَر",
+            "gloss": "stone",
             "type": "noun",
-            "root": "ملك",
-            "count": 48,
-            "ref": "2:102",
-            "pos": 6,
+            "root": "حجر",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "حجه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حُجَّة",
+            "gloss": "any argument",
+            "type": "noun",
+            "root": "حجج",
+            "count": 7,
+            "ref": "2:150",
+            "pos": 19,
             "alt": [
-              "kingdom"
+              "argument"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "w": "حرج",
+        "family": false,
+        "points": 1,
+        "senses": [
           {
-            "lemma": "مَلِك",
-            "gloss": "king",
+            "lemma": "حَرَج",
+            "gloss": "any blame",
             "type": "noun",
-            "root": "ملك",
+            "root": "حرج",
             "count": 15,
-            "ref": "2:246",
+            "ref": "4:65",
+            "pos": 15,
+            "alt": [
+              "any discomfort",
+              "difficulty"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حرم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَرَّمَ",
+            "gloss": "allah has made unlawful",
+            "type": "verb",
+            "root": "حرم",
+            "count": 39,
+            "ref": "2:173",
+            "pos": 2,
+            "alt": [
+              "forbidden",
+              "has forbidden"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "حما",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَمَإ",
+            "gloss": "black mud",
+            "type": "noun",
+            "root": "حمأ",
+            "count": 3,
+            "ref": "15:26",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "حور",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حُور",
+            "gloss": "fair ones",
+            "type": "noun",
+            "root": "حور",
+            "count": 4,
+            "ref": "55:72",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "رحم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَحِمَ",
+            "gloss": "has mercy",
+            "type": "verb",
+            "root": "رحم",
+            "count": 28,
+            "ref": "11:43",
             "pos": 17,
             "alt": [
-              "kings"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "مله",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مِلَّة",
-            "gloss": "religion",
-            "type": "noun",
-            "root": "ملل",
-            "count": 15,
-            "ref": "2:130",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "مهل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مُهْل",
-            "gloss": "like molten brass",
-            "type": "noun",
-            "root": "مهل",
-            "count": 3,
-            "ref": "18:29",
-            "pos": 22,
-            "alt": [
-              "like the murky oil",
-              "like molten copper"
-            ]
-          },
-          {
-            "lemma": "مَهِّلِ",
-            "gloss": "allow them respite",
-            "type": "verb",
-            "root": "مهل",
-            "count": 2,
-            "ref": "73:11",
-            "pos": 5,
-            "alt": [
-              "give respite"
-            ],
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "ميل",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَيْل",
-            "gloss": "deviation",
-            "type": "noun",
-            "root": "ميل",
-            "count": 2,
-            "ref": "4:27",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "هلك",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "هَلَكَ",
-            "gloss": "died",
-            "type": "verb",
-            "root": "هلك",
-            "count": 5,
-            "ref": "4:176",
-            "pos": 9,
-            "alt": [
-              "destroyed",
-              "is gone"
+              "lord has bestowed mercy",
+              "bestows mercy"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "هلم",
+        "w": "روح",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "هَلُمّ",
-            "gloss": "bring forward",
+            "lemma": "رُوح",
+            "gloss": "holy spirit",
             "type": "noun",
-            "root": "هلم",
-            "count": 2,
-            "ref": "6:150",
-            "pos": 2,
+            "root": "روح",
+            "count": 21,
+            "ref": "16:102",
+            "pos": 3,
             "alt": [
-              "come"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "وكل",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "وُكِّلَ",
-            "gloss": "has been put in charge",
-            "type": "verb",
-            "root": "وكل",
-            "count": 2,
-            "ref": "32:11",
-            "pos": 6,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "ولي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "وَلِيّ",
-            "gloss": "protector",
-            "type": "noun",
-            "root": "ولي",
-            "count": 86,
-            "ref": "2:107",
-            "pos": 15,
-            "alt": [
-              "allies",
-              "protectors"
+              "inspiration"
             ]
           },
           {
-            "lemma": "وَلَّى",
-            "gloss": "make friends",
-            "type": "verb",
-            "root": "ولي",
-            "count": 30,
-            "ref": "6:129",
-            "pos": 2,
-            "alt": [
-              "turned back",
-              "turned"
-            ],
-            "form": 2
+            "lemma": "رَوْح",
+            "gloss": "mercy of allah",
+            "type": "noun",
+            "root": "روح",
+            "count": 3,
+            "ref": "12:87",
+            "pos": 10
           }
         ]
       },
       {
-        "w": "توكل",
+        "w": "محو",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَحَوْ",
+            "gloss": "eliminated",
+            "type": "verb",
+            "root": "محو",
+            "count": 3,
+            "ref": "13:39",
+            "pos": 1,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مرح",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَرَح",
+            "gloss": "insolence",
+            "type": "noun",
+            "root": "مرح",
+            "count": 2,
+            "ref": "17:37",
+            "pos": 5,
+            "alt": [
+              "exultantly"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ارحم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَرْحَم",
+            "gloss": "most merciful",
+            "type": "noun",
+            "root": "رحم",
+            "count": 4,
+            "ref": "7:151",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "حاجه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حاجَة",
+            "gloss": "need",
+            "type": "noun",
+            "root": "حوج",
+            "count": 3,
+            "ref": "12:68",
+            "pos": 16,
+            "alt": [
+              "any want"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حجره",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "تَوَكَّلْ",
-            "gloss": "puts trust",
-            "type": "verb",
-            "root": "وكل",
-            "count": 40,
-            "ref": "8:49",
-            "pos": 12,
-            "alt": [
-              "put our trust",
-              "put trust"
-            ],
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "تولي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "تَوَلَّى",
-            "gloss": "turns away",
-            "type": "verb",
-            "root": "ولي",
-            "count": 78,
-            "ref": "2:205",
-            "pos": 2,
-            "alt": [
-              "turned",
-              "takes as an ally"
-            ],
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "كلمه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "كَلِمَة",
-            "gloss": "word",
+            "lemma": "حُجُرَة",
+            "gloss": "private chambers",
             "type": "noun",
-            "root": "كلم",
-            "count": 42,
-            "ref": "2:37",
-            "pos": 5,
-            "alt": [
-              "words",
-              "word of your lord"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "لولو",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "لُؤْلُؤ",
-            "gloss": "pearls",
-            "type": "noun",
-            "root": "لؤلؤ",
-            "count": 6,
-            "ref": "52:24",
+            "root": "حجر",
+            "count": 1,
+            "ref": "49:4",
             "pos": 6
           }
         ]
       },
       {
-        "w": "ليله",
+        "w": "حجور",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "حُجُور",
+            "gloss": "guardianship",
+            "type": "noun",
+            "root": "حجر",
+            "count": 1,
+            "ref": "4:23",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حرام",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "لَيْلَة",
-            "gloss": "night",
-            "type": "noun",
-            "root": "ليل",
-            "count": 8,
-            "ref": "2:51",
-            "pos": 5,
+            "lemma": "حَرام",
+            "gloss": "ihram",
+            "type": "adjective",
+            "root": "حرم",
+            "count": 33,
+            "ref": "5:1",
+            "pos": 18,
             "alt": [
-              "nights"
+              "sanctuary",
+              "sacred"
             ]
           }
         ]
       },
       {
-        "w": "ملكت",
+        "w": "حرمه",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَلَكَتْ",
-            "gloss": "possess",
-            "type": "verb",
-            "root": "ملك",
-            "count": 44,
-            "ref": "4:3",
-            "pos": 23,
-            "alt": [
-              "have power",
-              "rightfully possess"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "ملوم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَلُوم",
-            "gloss": "blameworthy",
-            "type": "passive participle",
-            "root": "لوم",
-            "count": 5,
-            "ref": "17:29",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "مليت",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُلِئَتْ",
-            "gloss": "filled",
-            "type": "verb",
-            "root": "ملأ",
-            "count": 6,
-            "ref": "72:8",
-            "pos": 5,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "مليم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مُلِيم",
-            "gloss": "blameworthy",
-            "type": "active participle",
-            "root": "لوم",
+            "lemma": "حُرُمَة",
+            "gloss": "sacred rites",
+            "type": "noun",
+            "root": "حرم",
             "count": 2,
-            "ref": "37:142",
+            "ref": "22:30",
             "pos": 4
           }
         ]
       },
       {
-        "w": "مهلك",
+        "w": "حمار",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مُهْلِك",
-            "gloss": "one to destroy",
-            "type": "active participle",
-            "root": "هلك",
+            "lemma": "حِمار",
+            "gloss": "donkeys",
+            "type": "noun",
+            "root": "حمر",
             "count": 5,
-            "ref": "6:131",
-            "pos": 6,
-            "alt": [
-              "one who destroys",
-              "going to destroy"
-            ]
-          },
-          {
-            "lemma": "مَهْلِك",
-            "gloss": "destruction",
-            "type": "noun",
-            "root": "هلك",
-            "count": 2,
-            "ref": "27:49",
-            "pos": 11
+            "ref": "74:50",
+            "pos": 2
           }
         ]
       },
       {
-        "w": "مولي",
+        "w": "راحم",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَوْلَى",
-            "gloss": "relation",
-            "type": "noun",
-            "root": "ولي",
-            "count": 18,
-            "ref": "44:41",
-            "pos": 4,
-            "alt": [
-              "protector"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "وكيل",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "وَكِيل",
-            "gloss": "disposer of affairs",
-            "type": "noun",
-            "root": "وكل",
-            "count": 24,
-            "ref": "4:81",
-            "pos": 24,
-            "alt": [
-              "guardian",
-              "trustee"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "متوكل",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "مُتَوَكِّل",
-            "gloss": "ones who put trust",
+            "lemma": "راحِم",
+            "gloss": "show mercy",
             "type": "active participle",
-            "root": "وكل",
-            "count": 4,
-            "ref": "3:159",
-            "pos": 30,
+            "root": "رحم",
+            "count": 6,
+            "ref": "7:151",
+            "pos": 11,
             "alt": [
-              "trust"
+              "merciful"
             ]
           }
         ]
       },
       {
-        "w": "ملكوت",
+        "w": "رحمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "رَحْمَة",
+            "gloss": "mercy from",
+            "type": "noun",
+            "root": "رحم",
+            "count": 114,
+            "ref": "2:218",
+            "pos": 12,
+            "alt": [
+              "mercy",
+              "mercy of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "محرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُحَرَّم",
+            "gloss": "forbidden",
+            "type": "passive participle",
+            "root": "حرم",
+            "count": 4,
+            "ref": "2:85",
+            "pos": 20
+          }
+        ]
+      },
+      {
+        "w": "ارحام",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "مَلَكُوت",
-            "gloss": "dominion",
+            "lemma": "أَرْحام",
+            "gloss": "wombs",
             "type": "noun",
-            "root": "ملك",
+            "root": "رحم",
+            "count": 12,
+            "ref": "6:143",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "حجاره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "حِجارَة",
+            "gloss": "stones",
+            "type": "noun",
+            "root": "حجر",
+            "count": 10,
+            "ref": "8:32",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "محجور",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مَحْجُور",
+            "gloss": "forbidden",
+            "type": "passive participle",
+            "root": "حجر",
+            "count": 2,
+            "ref": "25:22",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "محروم",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَحْرُوم",
+            "gloss": "deprived",
+            "type": "passive participle",
+            "root": "حرم",
             "count": 4,
-            "ref": "6:75",
-            "pos": 4,
-            "alt": [
-              "kingdom",
-              "is dominion"
-            ]
+            "ref": "56:67",
+            "pos": 3
           }
         ]
       }
     ],
     "otherFamily": [],
-    "maxScore": 51,
-    "featuredRoot": "وكل"
+    "maxScore": 53,
+    "featuredRoot": "حجر"
   },
   "generated": true,
   "model": "auto (chain)"

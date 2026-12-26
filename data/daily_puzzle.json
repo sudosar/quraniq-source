@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "puzzle": {
     "categories": [
       {
-        "name": "حَيَوَانَاتٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
-        "nameEn": "Animals and creatures mentioned in the Qur'an",
+        "name": "أَفْعَالُ الْإِيمَانِ وَالتَّكْذِيبِ",
+        "nameEn": "Verbs of believing and denying",
         "color": "yellow",
         "items": [
           {
-            "ar": "بَعِيرٍ",
-            "en": "(of) a camel",
-            "ref": "12:72",
-            "verse": "قَالُوا۟ نَفْقِدُ صُوَاعَ ٱلْمَلِكِ وَلِمَن جَآءَ بِهِۦ حِمْلُ بَعِيرٍۢ وَأَنَا۠ بِهِۦ زَعِيمٌۭ",
-            "verseEn": "They said, \"We are missing the measure of the king. And for he who produces it is [the reward of] a camel's load, and I am responsible for it.\""
+            "ar": "يُؤْمِنُونَ",
+            "en": "they believe",
+            "ref": "4:38",
+            "verse": "وَٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ رِئَآءَ ٱلنَّاسِ وَلَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ ۗ وَمَن يَكُنِ ٱلشَّيْطَـٰنُ لَهُۥ قَرِينًۭا فَسَآءَ قَرِينًۭا",
+            "verseEn": "And [also] those who spend of their wealth to be seen by the people and believe not in Allāh nor in the Last Day. And he to whom Satan is a companion - then evil is he as a companion."
           },
           {
-            "ar": "الْأَنْعَامِ",
-            "en": "(of) the cattle",
-            "ref": "4:119",
-            "verse": "وَلَأُضِلَّنَّهُمْ وَلَأُمَنِّيَنَّهُمْ وَلَـَٔامُرَنَّهُمْ فَلَيُبَتِّكُنَّ ءَاذَانَ ٱلْأَنْعَـٰمِ وَلَـَٔامُرَنَّهُمْ فَلَيُغَيِّرُنَّ خَلْقَ ٱللَّهِ ۚ وَمَن يَتَّخِذِ ٱلشَّيْطَـٰنَ وَلِيًّۭا مِّن دُونِ ٱللَّهِ فَقَدْ خَسِرَ خُسْرَانًۭا مُّبِينًۭا",
-            "verseEn": "And I will mislead them, and I will arouse in them [sinful] desires, and I will command them so they will slit the ears of cattle, and I will command them so they will change the creation of Allāh.\" And whoever takes Satan as an ally instead of Allāh has certainly sustained a clear loss."
+            "ar": "كَفَرُوا",
+            "en": "disbelieve[d]",
+            "ref": "2:212",
+            "verse": "زُيِّنَ لِلَّذِينَ كَفَرُوا۟ ٱلْحَيَوٰةُ ٱلدُّنْيَا وَيَسْخَرُونَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ ۘ وَٱلَّذِينَ ٱتَّقَوْا۟ فَوْقَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ ۗ وَٱللَّهُ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍۢ",
+            "verseEn": "Beautified for those who disbelieve is the life of this world, and they ridicule those who believe. But those who fear Allāh are above them on the Day of Resurrection. And Allāh gives provision to whom He wills without account."
           },
           {
-            "ar": "الْحُوتُ",
-            "en": "the fish",
-            "ref": "37:142",
-            "verse": "فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌۭ",
-            "verseEn": "Then the fish swallowed him, while he was blameworthy."
+            "ar": "تُكَذِّبُونَ",
+            "en": "deny them",
+            "ref": "23:105",
+            "verse": "أَلَمْ تَكُنْ ءَايَـٰتِى تُتْلَىٰ عَلَيْكُمْ فَكُنتُم بِهَا تُكَذِّبُونَ",
+            "verseEn": "[It will be said], \"Were not My verses recited to you and you used to deny them?\""
           },
           {
-            "ar": "دَابَّةً",
-            "en": "a creature",
-            "ref": "27:82",
-            "verse": "۞ وَإِذَا وَقَعَ ٱلْقَوْلُ عَلَيْهِمْ أَخْرَجْنَا لَهُمْ دَآبَّةًۭ مِّنَ ٱلْأَرْضِ تُكَلِّمُهُمْ أَنَّ ٱلنَّاسَ كَانُوا۟ بِـَٔايَـٰتِنَا لَا يُوقِنُونَ",
-            "verseEn": "And when the word [i.e., decree] befalls them, We will bring forth for them a creature from the earth speaking to them, [saying] that the people were, of Our verses, not certain [in faith]."
+            "ar": "يُصَدِّقُونَ",
+            "en": "they confirm",
+            "ref": "70:27",
+            "verse": "وَٱلَّذِينَ هُم مِّنْ عَذَابِ رَبِّهِم مُّشْفِقُونَ",
+            "verseEn": "And those who are fearful of the punishment of their Lord -"
           }
         ]
       },
       {
-        "name": "الْقَرَابَةُ",
-        "nameEn": "Family relations mentioned in the Qur'an",
+        "name": "أَفْعَالُ الْخَوْفِ وَالْفَزَعِ",
+        "nameEn": "Verbs meaning to fear or be alarmed",
         "color": "green",
         "items": [
           {
-            "ar": "أَهْلِي",
-            "en": "my family",
-            "ref": "20:29",
-            "verse": "وَٱجْعَل لِّى وَزِيرًۭا مِّنْ أَهْلِى",
-            "verseEn": "And appoint for me a minister [i.e., assistant] from my family -"
+            "ar": "خِفْتُمْ",
+            "en": "you fear",
+            "ref": "4:101",
+            "verse": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَـٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+            "verseEn": "And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy."
           },
           {
-            "ar": "أَخٍ",
-            "en": "a brother",
-            "ref": "12:77",
-            "verse": "۞ قَالُوٓا۟ إِن يَسْرِقْ فَقَدْ سَرَقَ أَخٌۭ لَّهُۥ مِن قَبْلُ ۚ فَأَسَرَّهَا يُوسُفُ فِى نَفْسِهِۦ وَلَمْ يُبْدِهَا لَهُمْ ۚ قَالَ أَنتُمْ شَرٌّۭ مَّكَانًۭا ۖ وَٱللَّهُ أَعْلَمُ بِمَا تَصِفُونَ",
-            "verseEn": "They said, \"If he steals - a brother of his has stolen before.\" But Joseph kept it within himself and did not reveal it to them. He said, \"You are worse in position, and Allāh is most knowing of what you describe.\""
+            "ar": "تَخْشَوْهُمْ",
+            "en": "fear them",
+            "ref": "2:150",
+            "verse": "وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِى وَلِأُتِمَّ نِعْمَتِى عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ",
+            "verseEn": "And from wherever you go out [for prayer], turn your face toward al-Masjid al-Ḥarām. And wherever you [believers] may be, turn your faces toward it in order that the people will not have any argument against you, except for those of them who commit wrong; so fear them not but fear Me. And [it is] so I may complete My favor upon you and that you may be guided,"
           },
           {
-            "ar": "أَزْوَاجًا",
-            "en": "wives",
-            "ref": "13:38",
-            "verse": "وَلَقَدْ أَرْسَلْنَا رُسُلًۭا مِّن قَبْلِكَ وَجَعَلْنَا لَهُمْ أَزْوَٰجًۭا وَذُرِّيَّةًۭ ۚ وَمَا كَانَ لِرَسُولٍ أَن يَأْتِىَ بِـَٔايَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ لِكُلِّ أَجَلٍۢ كِتَابٌۭ",
-            "verseEn": "And We have already sent messengers before you and assigned to them wives and descendants. And it was not for a messenger to come with a sign except by permission of Allāh. For every term is a decree."
+            "ar": "يَحْذَرُ",
+            "en": "Fear",
+            "ref": "9:64",
+            "verse": "يَحْذَرُ ٱلْمُنَـٰفِقُونَ أَن تُنَزَّلَ عَلَيْهِمْ سُورَةٌۭ تُنَبِّئُهُم بِمَا فِى قُلُوبِهِمْ ۚ قُلِ ٱسْتَهْزِءُوٓا۟ إِنَّ ٱللَّهَ مُخْرِجٌۭ مَّا تَحْذَرُونَ",
+            "verseEn": "The hypocrites are apprehensive lest a sūrah be revealed about them, informing them of what is in their hearts. Say, \"Mock [as you wish]; indeed, Allāh will expose that which you fear.\""
           },
           {
-            "ar": "وَلَدٌ",
-            "en": "a son",
-            "ref": "43:81",
-            "verse": "قُلْ إِن كَانَ لِلرَّحْمَـٰنِ وَلَدٌۭ فَأَنَا۠ أَوَّلُ ٱلْعَـٰبِدِينَ",
-            "verseEn": "Say, [O Muḥammad], \"If the Most Merciful had a son, then I would be the first of [his] worshippers.\""
+            "ar": "فَفَزِعَ",
+            "en": "and will be terrified",
+            "ref": "27:87",
+            "verse": "وَيَوْمَ يُنفَخُ فِى ٱلصُّورِ فَفَزِعَ مَن فِى ٱلسَّمَـٰوَٰتِ وَمَن فِى ٱلْأَرْضِ إِلَّا مَن شَآءَ ٱللَّهُ ۚ وَكُلٌّ أَتَوْهُ دَٰخِرِينَ",
+            "verseEn": "And [warn of] the Day the Horn will be blown, and whoever is in the heavens and whoever is on the earth will be terrified except whom Allāh wills. And all will come to Him humbled."
           }
         ]
       },
       {
-        "name": "فِرَقُ الصَّالِحِينَ",
-        "nameEn": "Groups of the righteous promised Paradise",
+        "name": "أَسْمَاءُ اللَّهِ الدَّالَّةُ عَلَى الْمَغْفِرَةِ وَالرَّحْمَةِ",
+        "nameEn": "Divine names denoting forgiveness and mercy",
         "color": "blue",
         "items": [
           {
-            "ar": "الْمُتَّقِينَ",
-            "en": "the righteous",
-            "ref": "2:241",
-            "verse": "وَلِلْمُطَلَّقَـٰتِ مَتَـٰعٌۢ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
-            "verseEn": "And for divorced women is a provision according to what is acceptable - a duty upon the righteous."
+            "ar": "غَفُورٌ",
+            "en": "(is) Oft-Forgiving",
+            "ref": "3:129",
+            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُ ۚ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+            "verseEn": "And to Allāh belongs whatever is in the heavens and whatever is on the earth. He forgives whom He wills and punishes whom He wills. And Allāh is Forgiving and Merciful."
           },
           {
-            "ar": "الْمُحْسِنِينَ",
-            "en": "the good-doers",
-            "ref": "9:91",
-            "verse": "لَّيْسَ عَلَى ٱلضُّعَفَآءِ وَلَا عَلَى ٱلْمَرْضَىٰ وَلَا عَلَى ٱلَّذِينَ لَا يَجِدُونَ مَا يُنفِقُونَ حَرَجٌ إِذَا نَصَحُوا۟ لِلَّهِ وَرَسُولِهِۦ ۚ مَا عَلَى ٱلْمُحْسِنِينَ مِن سَبِيلٍۢ ۚ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
-            "verseEn": "There is not upon the weak or upon the ill or upon those who do not find anything to spend any discomfort [i.e., guilt] when they are sincere to Allāh and His Messenger. There is not upon the doers of good any cause [for blame]. And Allāh is Forgiving and Merciful."
+            "ar": "عَفُوًّا",
+            "en": "Oft-Pardoning",
+            "ref": "4:99",
+            "verse": "فَأُو۟لَـٰٓئِكَ عَسَى ٱللَّهُ أَن يَعْفُوَ عَنْهُمْ ۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورًۭا",
+            "verseEn": "For those it is expected that Allāh will pardon them, and Allāh is ever Pardoning and Forgiving."
           },
           {
-            "ar": "الْمُجَاهِدِينَ",
-            "en": "the ones who strive",
-            "ref": "4:95",
-            "verse": "لَّا يَسْتَوِى ٱلْقَـٰعِدُونَ مِنَ ٱلْمُؤْمِنِينَ غَيْرُ أُو۟لِى ٱلضَّرَرِ وَٱلْمُجَـٰهِدُونَ فِى سَبِيلِ ٱللَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ ۚ فَضَّلَ ٱللَّهُ ٱلْمُجَـٰهِدِينَ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ عَلَى ٱلْقَـٰعِدِينَ دَرَجَةًۭ ۚ وَكُلًّۭا وَعَدَ ٱللَّهُ ٱلْحُسْنَىٰ ۚ وَفَضَّلَ ٱللَّهُ ٱلْمُجَـٰهِدِينَ عَلَى ٱلْقَـٰعِدِينَ أَجْرًا عَظِيمًۭا",
-            "verseEn": "Not equal are those believers remaining [at home] - other than the disabled - and the mujāhideen, [who strive and fight] in the cause of Allāh with their wealth and their lives. Allāh has preferred the mujāhideen through their wealth and their lives over those who remain [behind], by degrees. And to all [i.e., both] Allāh has promised the best [reward]. But Allāh has preferred the mujāhideen over those who remain [behind] with a great reward -"
+            "ar": "التَّوَّابُ",
+            "en": "(is) the Acceptor of repentance",
+            "ref": "9:118",
+            "verse": "وَعَلَى ٱلثَّلَـٰثَةِ ٱلَّذِينَ خُلِّفُوا۟ حَتَّىٰٓ إِذَا ضَاقَتْ عَلَيْهِمُ ٱلْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنفُسُهُمْ وَظَنُّوٓا۟ أَن لَّا مَلْجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوٓا۟ ۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            "verseEn": "And [He also forgave] the three who were left alone [i.e., boycotted, regretting their error] to the point that the earth closed in on them in spite of its vastness and their souls confined [i.e., anguished] them and they were certain that there is no refuge from Allāh except in Him. Then He turned to them so they could repent. Indeed, Allāh is the Accepting of Repentance, the Merciful."
           },
           {
-            "ar": "الْمُقَرَّبُونَ",
-            "en": "those brought near",
-            "ref": "83:21",
-            "verse": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
-            "verseEn": "Which is witnessed by those brought near [to Allāh]."
+            "ar": "الرَّحِيمُ",
+            "en": "the Most Merciful",
+            "ref": "10:107",
+            "verse": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّۢ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍۢ فَلَا رَآدَّ لِفَضْلِهِۦ ۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۚ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+            "verseEn": "And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful."
           }
         ]
       },
       {
-        "name": "أَشْيَاءُ تَغْطِي أَوْ تُظِلُّ",
-        "nameEn": "Things that cover or provide shade",
+        "name": "كَلِمَاتٌ هِيَ أَيْضًا أَسْمَاءُ سُوَرٍ",
+        "nameEn": "Words that are also names of surahs",
         "color": "purple",
         "items": [
           {
-            "ar": "قَمِيصَهُ",
-            "en": "his shirt",
-            "ref": "12:25",
-            "verse": "وَٱسْتَبَقَا ٱلْبَابَ وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍۢ وَأَلْفَيَا سَيِّدَهَا لَدَا ٱلْبَابِ ۚ قَالَتْ مَا جَزَآءُ مَنْ أَرَادَ بِأَهْلِكَ سُوٓءًا إِلَّآ أَن يُسْجَنَ أَوْ عَذَابٌ أَلِيمٌۭ",
-            "verseEn": "And they both raced to the door, and she tore his shirt from the back, and they found her husband at the door. She said, \"What is the recompense of one who intended evil for your wife but that he be imprisoned or a painful punishment?\""
+            "ar": "الْوَاقِعَةُ",
+            "en": "the Occurrence",
+            "ref": "69:15",
+            "verse": "فَيَوْمَئِذٍۢ وَقَعَتِ ٱلْوَاقِعَةُ",
+            "verseEn": "Then on that Day, the Occurrence [i.e., Resurrection] will occur,"
           },
           {
-            "ar": "سَقْفًا",
-            "en": "a roof",
-            "ref": "21:32",
-            "verse": "وَجَعَلْنَا ٱلسَّمَآءَ سَقْفًۭا مَّحْفُوظًۭا ۖ وَهُمْ عَنْ ءَايَـٰتِهَا مُعْرِضُونَ",
-            "verseEn": "And We made the sky a protected ceiling, but they, from its signs, are turning away."
+            "ar": "الْقَمَرَ",
+            "en": "and the moon",
+            "ref": "21:33",
+            "verse": "وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ فِى فَلَكٍۢ يَسْبَحُونَ",
+            "verseEn": "And it is He who created the night and the day and the sun and the moon; all [heavenly bodies] in an orbit are swimming."
           },
           {
-            "ar": "غَوَاشٍ",
-            "en": "coverings",
-            "ref": "7:41",
-            "verse": "لَهُم مِّن جَهَنَّمَ مِهَادٌۭ وَمِن فَوْقِهِمْ غَوَاشٍۢ ۚ وَكَذَٰلِكَ نَجْزِى ٱلظَّـٰلِمِينَ",
-            "verseEn": "They will have from Hell a bed and over them coverings [of fire]. And thus do We recompense the wrongdoers."
+            "ar": "الْجِنِّ",
+            "en": "(of) [the] jinn",
+            "ref": "6:130",
+            "verse": "يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ أَلَمْ يَأْتِكُمْ رُسُلٌۭ مِّنكُمْ يَقُصُّونَ عَلَيْكُمْ ءَايَـٰتِى وَيُنذِرُونَكُمْ لِقَآءَ يَوْمِكُمْ هَـٰذَا ۚ قَالُوا۟ شَهِدْنَا عَلَىٰٓ أَنفُسِنَا ۖ وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا وَشَهِدُوا۟ عَلَىٰٓ أَنفُسِهِمْ أَنَّهُمْ كَانُوا۟ كَـٰفِرِينَ",
+            "verseEn": "\"O company of jinn and mankind, did there not come to you messengers from among you, relating to you My verses and warning you of the meeting of this Day of yours?\" They will say, \"We bear witness against ourselves\"; and the worldly life had deluded them, and they will bear witness against themselves that they were disbelievers."
           },
           {
-            "ar": "ظِلٍّ",
-            "en": "shade",
-            "ref": "28:24",
-            "verse": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍۢ فَقِيرٌۭ",
-            "verseEn": "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\""
+            "ar": "الْأَنْعَامِ",
+            "en": "(of) cattle",
+            "ref": "22:28",
+            "verse": "لِّيَشْهَدُوا۟ مَنَـٰفِعَ لَهُمْ وَيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ فِىٓ أَيَّامٍۢ مَّعْلُومَـٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَـٰمِ ۖ فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْبَآئِسَ ٱلْفَقِيرَ",
+            "verseEn": "That they may witness [i.e., attend] benefits for themselves and mention the name of Allāh on known [i.e., specific] days over what He has provided for them of [sacrificial] animals. So eat of them and feed the miserable and poor."
           }
         ]
       }

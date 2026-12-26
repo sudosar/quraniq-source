@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "puzzle": {
-    "word": "حجارة",
-    "display": "حِجَارَة",
-    "hint": "Stones of baked clay rained down upon a people",
-    "verseRef": "15:74",
-    "arabicVerse": "فَجَعَلْنَا عَـٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةًۭ مِّن سِجِّيلٍ",
-    "verse": "15:74 - And We made the highest part [of the city] its lowest and rained upon them stones of hard clay."
+    "word": "زيتون",
+    "display": "زَيْتُونِ",
+    "hint": "A blessed fruit mentioned alongside figs in an oath",
+    "verseRef": "95:1",
+    "arabicVerse": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
+    "verse": "95:1 - By the fig and the olive"
   },
   "generated": true,
   "model": "auto (chain)"

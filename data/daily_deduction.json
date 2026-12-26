@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "puzzle": {
-    "title": "The Ruler Who Heard the Valley Speak",
-    "intro": "You are about to meet a figure from the Quran whose story joins a vast kingdom, a tiny voice in a valley, and a sign that only became clear after death. Follow the clues from the broadest hints to the most specific detail, and try to name this servant of Allah before the final clue reveals the answer.",
+    "title": "The Offering Accepted and the Life Taken",
+    "intro": "Imagine a household where two offerings are presented, only one is accepted, and a warning about accountability echoes before a grave injustice unfolds. This figure stands at the center of a story about envy, restraint, and a life taken unjustly, as told in the Quran.",
     "clues": [
-      "I was given wisdom and a kingdom by Allah, and I judged among people",
-      "I asked Allah for a kingdom that would not belong to anyone after me",
-      "An army of jinn, men, and birds was marshalled for me",
-      "I heard a small creature in a valley warn its people about my approaching army",
-      "I smiled at what I heard and prayed to be grateful for Allah's blessings and to do righteous deeds",
-      "After my death, the jinn continued their work until a creature of the earth ate my staff and I fell, so they only knew of my death then"
+      "I belonged to the children of Adam and I brought an offering to Allah.",
+      "My offering was accepted by Allah, while the offering of my sibling was not accepted.",
+      "I warned my sibling that Allah only accepts from the righteous.",
+      "I said that even if my sibling stretched a hand toward me to kill me, I would not stretch my hand to kill in return.",
+      "I was killed unjustly, and my sibling bore my sin and his own sin.",
+      "After my death, my sibling learned from Allah sending a raven scratching the earth how to bury my remains, and became among the companions of the Fire."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Dawud",
-          "Prophet Yusuf",
-          "Prophet Musa",
-          "Prophet Sulaiman",
-          "Prophet Harun"
+          "Prophet Isa",
+          "Qabil (Cain)",
+          "Habil (Abel)",
+          "Prophet Nuh",
+          "Prophet Adam"
         ],
-        "answer": "Prophet Sulaiman"
+        "answer": "Habil (Abel)"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Granted wisdom and a kingdom and asked for a kingdom unlike any after",
-          "Thrown into a well by brothers and later freed from prison in Egypt",
-          "Built an ark and called people aboard before a great flood",
-          "Was swallowed by a great fish after leaving in anger",
-          "Parted the sea for a people fleeing a tyrant"
+          "Being murdered by a sibling after an offering was accepted",
+          "Being thrown into a well",
+          "Building a wooden ark",
+          "Parting a sea with a staff",
+          "Being swallowed by a great fish"
         ],
-        "answer": "Granted wisdom and a kingdom and asked for a kingdom unlike any after"
+        "answer": "Being murdered by a sibling after an offering was accepted"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A burning bush on a sacred valley side",
-          "A cave where sleepers remained for years",
-          "A well in Egypt where a coat was found",
-          "An army of jinn, men, and birds marshalled for me",
-          "A great ark built far from the sea"
+          "A wooden ark",
+          "An offering accepted by Allah",
+          "A great fish",
+          "A well in Egypt",
+          "A burning bush"
         ],
-        "answer": "An army of jinn, men, and birds marshalled for me"
+        "answer": "An offering accepted by Allah"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "I was taken up to Allah after being given the Gospel",
-          "I was saved from a fire that was made cool and peaceful",
-          "I was given a son named in the Book after a glad tiding",
-          "The jinn kept working after my death until a creature ate my staff and I fell",
-          "I was raised to a high place and given a kingdom in Egypt"
+          "Was swallowed by a fish and later emerged",
+          "Killed unjustly, while the killer bore both sins and became among the companions of the Fire",
+          "Was raised to a high place",
+          "Was thrown into a well and later raised to authority in Egypt",
+          "Survived a great flood in an ark"
         ],
-        "answer": "The jinn kept working after my death until a creature ate my staff and I fell"
+        "answer": "Killed unjustly, while the killer bore both sins and became among the companions of the Fire"
       }
     },
-    "verseRef": "6:84",
-    "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
-    "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+    "verseRef": "5:31",
+    "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+    "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
   },
   "generated": true,
   "model": "auto (chain)"
