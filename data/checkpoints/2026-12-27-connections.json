@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-27",
+  "categories": [
+    {
+      "name": "مَا يَنْزِلُ مِنَ السَّمَاءِ",
+      "nameEn": "Things sent down from the sky",
+      "color": "yellow",
+      "items": [
+        {
+          "ar": "مَاءً",
+          "en": "water",
+          "ref": "2:164",
+          "verse": "إِنَّ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَٱلْفُلْكِ ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٍۢ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍۢ وَتَصْرِيفِ ٱلرِّيَـٰحِ وَٱلسَّحَابِ ٱلْمُسَخَّرِ بَيْنَ ٱلسَّمَآءِ وَٱلْأَرْضِ لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَعْقِلُونَ",
+          "verseEn": "Indeed, in the creation of the heavens and the earth, and the alternation of the night and the day, and the [great] ships which sail through the sea with that which benefits people, and what Allāh has sent down from the heavens of rain, giving life thereby to the earth after its lifelessness and dispersing therein every [kind of] moving creature, and [His] directing of the winds and the clouds controlled between the heaven and earth are signs for a people who use reason."
+        },
+        {
+          "ar": "الرِّيَاحَ",
+          "en": "the winds",
+          "ref": "27:63",
+          "verse": "أَمَّن يَهْدِيكُمْ فِى ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ وَمَن يُرْسِلُ ٱلرِّيَـٰحَ بُشْرًۢا بَيْنَ يَدَىْ رَحْمَتِهِۦٓ ۗ أَءِلَـٰهٌۭ مَّعَ ٱللَّهِ ۚ تَعَـٰلَى ٱللَّهُ عَمَّا يُشْرِكُونَ",
+          "verseEn": "Is He [not best] who guides you through the darknesses of the land and sea and who sends the winds as good tidings before His mercy? Is there a deity with Allāh? High is Allāh above whatever they associate with Him."
+        },
+        {
+          "ar": "الصَّاعِقَةُ",
+          "en": "the thunderbolt",
+          "ref": "4:153",
+          "verse": "يَسْـَٔلُكَ أَهْلُ ٱلْكِتَـٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَـٰبًۭا مِّنَ ٱلسَّمَآءِ ۚ فَقَدْ سَأَلُوا۟ مُوسَىٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓا۟ أَرِنَا ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْهُمُ ٱلصَّـٰعِقَةُ بِظُلْمِهِمْ ۚ ثُمَّ ٱتَّخَذُوا۟ ٱلْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَـٰتُ فَعَفَوْنَا عَن ذَٰلِكَ ۚ وَءَاتَيْنَا مُوسَىٰ سُلْطَـٰنًۭا مُّبِينًۭا",
+          "verseEn": "The People of the Scripture ask you to bring down to them a book from the heaven. But they had asked of Moses [even] greater than that and said, \"Show us Allāh outright,\" so the thunderbolt struck them for their wrongdoing. Then they took the calf [for worship] after clear evidences had come to them, and We pardoned that. And We gave Moses a clear authority."
+        },
+        {
+          "ar": "حَاصِبًا",
+          "en": "a storm of stones",
+          "ref": "54:34",
+          "verse": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍۢ ۖ نَّجَّيْنَـٰهُم بِسَحَرٍۢ",
+          "verseEn": "Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn."
+        }
+      ]
+    },
+    {
+      "name": "أَمْكِنَة مَذْكُورَة فِي الْقُرْآن",
+      "nameEn": "Places mentioned in the Qur'an",
+      "color": "green",
+      "items": [
+        {
+          "ar": "قَرْيَةٍ",
+          "en": "city",
+          "ref": "6:123",
+          "verse": "وَكَذَٰلِكَ جَعَلْنَا فِى كُلِّ قَرْيَةٍ أَكَـٰبِرَ مُجْرِمِيهَا لِيَمْكُرُوا۟ فِيهَا ۖ وَمَا يَمْكُرُونَ إِلَّا بِأَنفُسِهِمْ وَمَا يَشْعُرُونَ",
+          "verseEn": "And thus We have placed within every city the greatest of its criminals to conspire therein. But they conspire not except against themselves, and they perceive [it] not."
+        },
+        {
+          "ar": "مِصْرِ",
+          "en": "(of) Egypt",
+          "ref": "43:51",
+          "verse": "وَنَادَىٰ فِرْعَوْنُ فِى قَوْمِهِۦ قَالَ يَـٰقَوْمِ أَلَيْسَ لِى مُلْكُ مِصْرَ وَهَـٰذِهِ ٱلْأَنْهَـٰرُ تَجْرِى مِن تَحْتِىٓ ۖ أَفَلَا تُبْصِرُونَ",
+          "verseEn": "And Pharaoh called out among his people; he said, \"O my people, does not the kingdom of Egypt belong to me, and these rivers flowing beneath me; then do you not see?"
+        },
+        {
+          "ar": "جَهَنَّمَ",
+          "en": "(of) Hell",
+          "ref": "16:29",
+          "verse": "فَٱدْخُلُوٓا۟ أَبْوَٰبَ جَهَنَّمَ خَـٰلِدِينَ فِيهَا ۖ فَلَبِئْسَ مَثْوَى ٱلْمُتَكَبِّرِينَ",
+          "verseEn": "So enter the gates of Hell to abide eternally therein, and how wretched is the residence of the arrogant."
+        },
+        {
+          "ar": "الْأَرْضِ",
+          "en": "and the earth",
+          "ref": "12:105",
+          "verse": "وَكَأَيِّن مِّنْ ءَايَةٍۢ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ يَمُرُّونَ عَلَيْهَا وَهُمْ عَنْهَا مُعْرِضُونَ",
+          "verseEn": "And how many a sign within the heavens and earth do they pass over while they, therefrom, are turning away."
+        }
+      ]
+    },
+    {
+      "name": "أَلْفَاظُ الْحَمْدِ وَالذِّكْرِ",
+      "nameEn": "Words for praise and remembrance of Allah in the Qur'an",
+      "color": "blue",
+      "items": [
+        {
+          "ar": "وَاشْكُرُوا",
+          "en": "and be grateful",
+          "ref": "2:172",
+          "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ وَٱشْكُرُوا۟ لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+          "verseEn": "O you who have believed, eat from the good [i.e., lawful] things which We have provided for you and be grateful to Allāh if it is [indeed] Him that you worship."
+        },
+        {
+          "ar": "الْحَامِدُونَ",
+          "en": "those who praise",
+          "ref": "9:112",
+          "verse": "ٱلتَّـٰٓئِبُونَ ٱلْعَـٰبِدُونَ ٱلْحَـٰمِدُونَ ٱلسَّـٰٓئِحُونَ ٱلرَّٰكِعُونَ ٱلسَّـٰجِدُونَ ٱلْـَٔامِرُونَ بِٱلْمَعْرُوفِ وَٱلنَّاهُونَ عَنِ ٱلْمُنكَرِ وَٱلْحَـٰفِظُونَ لِحُدُودِ ٱللَّهِ ۗ وَبَشِّرِ ٱلْمُؤْمِنِينَ",
+          "verseEn": "[Such believers are] the repentant, the worshippers, the praisers [of Allāh], the travelers [for His cause], those who bow and prostrate [in prayer], those who enjoin what is right and forbid what is wrong, and those who observe the limits [set by] Allāh. And give good tidings to the believers."
+        },
+        {
+          "ar": "لِتُسَبِّحَ",
+          "en": "that you glorify",
+          "ref": "56:74",
+          "verse": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+          "verseEn": "So exalt the name of your Lord, the Most Great."
+        },
+        {
+          "ar": "ذِكْرِي",
+          "en": "My remembrance",
+          "ref": "20:124",
+          "verse": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةًۭ ضَنكًۭا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَـٰمَةِ أَعْمَىٰ",
+          "verseEn": "And whoever turns away from My remembrance - indeed, he will have a depressed [i.e., difficult] life, and We will gather [i.e., raise] him on the Day of Resurrection blind.\""
+        }
+      ]
+    }
+  ]
+}

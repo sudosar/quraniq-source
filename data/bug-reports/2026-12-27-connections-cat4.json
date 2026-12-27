@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "game": "connections",
+  "category": 4,
+  "color": "purple",
+  "difficulty": "tricky",
+  "cycles": 3,
+  "attempts": 28,
+  "attempts_by_model": {
+    "Muse Ember 1.0": 13,
+    "DeepSeek Flash via MiniMax": 9,
+    "DeepSeek V4 Pro": 3,
+    "Kimi K3": 3
+  },
+  "chain": [
+    "Muse Ember 1.0",
+    "DeepSeek Flash via MiniMax",
+    "DeepSeek V4 Pro",
+    "Kimi K3"
+  ],
+  "last_violations": [
+    "Theme 'punishments inflicted on the disbelievers' names the 'thing_noble' field but none of the 4 items match it; 3 match 'legal_term' instead. Items should each be a concrete example of the stated theme."
+  ],
+  "run_id": "52033870048",
+  "written_at_utc": "2026-12-27T01:49:29.486421Z"
+}
