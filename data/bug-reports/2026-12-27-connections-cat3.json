@@ -5,9 +5,9 @@
   "color": "blue",
   "difficulty": "hard",
   "cycles": 3,
-  "attempts": 30,
+  "attempts": 28,
   "attempts_by_model": {
-    "Muse Ember 1.0": 15,
+    "Muse Ember 1.0": 13,
     "DeepSeek Flash via MiniMax": 9,
     "DeepSeek V4 Pro": 3,
     "Kimi K3": 3
@@ -19,8 +19,8 @@
     "Kimi K3"
   ],
   "last_violations": [
-    "Items scatter across 4 unrelated fields (['signs', 'light', 'heart', 'thing_clear']) with no dominant field (signs=1/4). Items must share a common Quranic concept."
+    "No items match theme 'verbs of sight and knowledge' (claimed fields: ['knowledge']). Category appears entirely off-topic."
   ],
-  "run_id": "52062811731",
-  "written_at_utc": "2026-12-27T06:43:37.807981Z"
+  "run_id": "52147727615",
+  "written_at_utc": "2026-12-27T18:30:33.485852Z"
 }
