@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "game": "connections",
+  "category": 3,
+  "color": "blue",
+  "difficulty": "hard",
+  "cycles": 3,
+  "attempts": 30,
+  "attempts_by_model": {
+    "Muse Ember 1.0": 15,
+    "DeepSeek Flash via MiniMax": 9,
+    "DeepSeek V4 Pro": 3,
+    "Kimi K3": 3
+  },
+  "chain": [
+    "Muse Ember 1.0",
+    "DeepSeek Flash via MiniMax",
+    "DeepSeek V4 Pro",
+    "Kimi K3"
+  ],
+  "last_violations": [
+    "Items scatter across 4 unrelated fields (['signs', 'light', 'heart', 'thing_clear']) with no dominant field (signs=1/4). Items must share a common Quranic concept."
+  ],
+  "run_id": "52062811731",
+  "written_at_utc": "2026-12-27T06:43:37.807981Z"
+}
