@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "puzzle": {
-    "verseRef": "8:9",
-    "reference": "Surah Al-Anfal (8:9)",
+    "verseRef": "40:51",
+    "reference": "Surah Ghafir (40:51)",
     "segments": [
-      "words 1-2",
-      "words 3-5",
+      "words 1-3",
+      "words 4-5",
       "words 6-8",
       "words 9-11"
     ],
     "translations": [
-      "When you were seeking help (of) your Lord",
-      "and He answered [to] you Indeed, I am",
-      "going to reinforce you with a thousand of",
-      "the Angels one after another"
+      "Indeed We We will surely help Our Messengers",
+      "and those who believe in",
+      "the life (of) the world and (on the) Day",
+      "(when) will stand the witnesses"
     ],
-    "hint": "Allah answers the believers' plea for help and promises to reinforce them with a thousand angels following one another in succession.",
-    "arabic": "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَٱسْتَجَابَ لَكُمْ أَنِّى مُمِدُّكُم بِأَلْفٍۢ مِّنَ ٱلْمَلَـٰٓئِكَةِ مُرْدِفِينَ",
+    "hint": "This verse promises that Allah will support His messengers and those who believe, both in the life of this world and on the Day when the witnesses stand.",
+    "arabic": "إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ يَقُومُ ٱلْأَشْهَـٰدُ",
     "words": [
-      "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ",
-      "فَٱسْتَجَابَ لَكُمْ أَنِّى",
-      "مُمِدُّكُم بِأَلْفٍۢ مِّنَ",
-      "ٱلْمَلَـٰٓئِكَةِ مُرْدِفِينَ"
+      "إِنَّا لَنَنصُرُ رُسُلَنَا",
+      "وَٱلَّذِينَ ءَامَنُوا۟ فِى",
+      "ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ",
+      "يَقُومُ ٱلْأَشْهَـٰدُ"
     ],
-    "verseEn": "[Remember] when you were asking help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another.\""
+    "verseEn": "Indeed, We will support Our messengers and those who believe during the life of this world and on the Day when the witnesses will stand -"
   },
   "generated": true,
   "model": "auto (chain)"

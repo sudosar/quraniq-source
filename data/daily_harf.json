@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "puzzle": {
-    "word": "زيتون",
-    "display": "زَيْتُونِ",
-    "hint": "A blessed fruit mentioned alongside figs in an oath",
-    "verseRef": "95:1",
-    "arabicVerse": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
-    "verse": "95:1 - By the fig and the olive"
+    "word": "عقود",
+    "display": "عُقُود",
+    "hint": "Sacred covenants and binding agreements that believers are commanded to fulfil at the very start of this chapter",
+    "verseRef": "5:1",
+    "arabicVerse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+    "verse": "5:1 - O you who have believed, fulfill [all] contracts. Lawful for you are the animals of grazing livestock except for that which is recited to you [in this Qur’ān] - hunting not being permitted while you are in the state of iḥrām. Indeed, Allāh ordains what He intends."
   },
   "generated": true,
   "model": "auto (chain)"

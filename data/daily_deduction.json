@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "puzzle": {
-    "title": "The Offering Accepted and the Life Taken",
-    "intro": "Imagine a household where two offerings are presented, only one is accepted, and a warning about accountability echoes before a grave injustice unfolds. This figure stands at the center of a story about envy, restraint, and a life taken unjustly, as told in the Quran.",
+    "title": "The Sign with a Known Day of Drink",
+    "intro": "You are about to meet a figure sent as a clear sign to a people who carved homes in stone. This individual was given a special place in their daily life, a warning was given to leave them untouched, and a single act of harm set in motion a swift and powerful consequence. Listen carefully to the voice that speaks in the first person, and trace the signs from the first vague clue to the detail that belongs to no one else.",
     "clues": [
-      "I belonged to the children of Adam and I brought an offering to Allah.",
-      "My offering was accepted by Allah, while the offering of my sibling was not accepted.",
-      "I warned my sibling that Allah only accepts from the righteous.",
-      "I said that even if my sibling stretched a hand toward me to kill me, I would not stretch my hand to kill in return.",
-      "I was killed unjustly, and my sibling bore my sin and his own sin.",
-      "After my death, my sibling learned from Allah sending a raven scratching the earth how to bury my remains, and became among the companions of the Fire."
+      "I was sent as a clear sign to a people who carved houses out of the mountains.",
+      "I was left to move among them, and they were warned not to touch me with harm.",
+      "My drink and their drink were shared in turn, each drink on a known day.",
+      "They called their companion, and that companion took and hamstrung me.",
+      "After I was harmed, a seizure came upon my people, and they were warned before it came.",
+      "The seizure that came upon them was described as the seizure of a mighty, potent one, after the warning about my drink had already been given."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Isa",
-          "Qabil (Cain)",
-          "Habil (Abel)",
-          "Prophet Nuh",
-          "Prophet Adam"
+          "The Hoopoe of Sulaiman",
+          "The Dog of the People of the Cave",
+          "The She-Camel of Salih",
+          "The Fish that swallowed Yunus",
+          "The Ram ransomed for Ibrahim"
         ],
-        "answer": "Habil (Abel)"
+        "answer": "The She-Camel of Salih"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being murdered by a sibling after an offering was accepted",
           "Being thrown into a well",
-          "Building a wooden ark",
-          "Parting a sea with a staff",
-          "Being swallowed by a great fish"
+          "Sleeping in a cave for years",
+          "Being hamstrung by the people",
+          "Being swallowed by a great fish",
+          "Being cast into a fire"
         ],
-        "answer": "Being murdered by a sibling after an offering was accepted"
+        "answer": "Being hamstrung by the people"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A wooden ark",
-          "An offering accepted by Allah",
-          "A great fish",
+          "A known day's drink from the water",
           "A well in Egypt",
-          "A burning bush"
+          "A burning pit",
+          "The belly of a fish",
+          "A cave"
         ],
-        "answer": "An offering accepted by Allah"
+        "answer": "A known day's drink from the water"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Was swallowed by a fish and later emerged",
-          "Killed unjustly, while the killer bore both sins and became among the companions of the Fire",
-          "Was raised to a high place",
-          "Was thrown into a well and later raised to authority in Egypt",
-          "Survived a great flood in an ark"
+          "Its people were swallowed by the earth",
+          "Its people were seized as by a mighty potent one",
+          "Its people were turned into monkeys",
+          "Its people were saved in an ark",
+          "Its people were drowned in a flood"
         ],
-        "answer": "Killed unjustly, while the killer bore both sins and became among the companions of the Fire"
+        "answer": "Its people were seized as by a mighty potent one"
       }
     },
-    "verseRef": "5:31",
-    "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
-    "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+    "verseRef": "54:29",
+    "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+    "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
   },
   "generated": true,
   "model": "auto (chain)"

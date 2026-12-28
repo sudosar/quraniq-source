@@ -1,489 +1,522 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "puzzle": {
-    "center": "ح",
+    "center": "س",
     "outer": [
-      "ج",
       "ا",
-      "و",
-      "ر",
-      "م",
-      "ه"
+      "ب",
+      "ت",
+      "ه",
+      "ي",
+      "ق"
     ],
     "root": {
-      "letters": "حجر",
-      "display": "ح ج ر",
-      "translit": "ḥ-j-r",
-      "meaning": "The core idea is a hard barrier that keeps things apart. Stones are that solid block, while forbidden things and private protected spaces are what the barrier sets apart.",
-      "occurrences": 21,
-      "lemmaCount": 6
+      "letters": "سبق",
+      "display": "س ب ق",
+      "translit": "s-b-q",
+      "meaning": "The core idea is moving ahead of others in a contest or race. From this come words for being first and for trying to outrun others and for being left behind.",
+      "occurrences": 37,
+      "lemmaCount": 7
     },
     "words": [
       {
-        "w": "حاج",
+        "w": "اسس",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "حاجَّ",
-            "gloss": "argued",
+            "lemma": "أَسَّسَ",
+            "gloss": "founded",
             "type": "verb",
-            "root": "حجج",
-            "count": 12,
-            "ref": "2:258",
-            "pos": 5,
-            "form": 3
-          }
-        ]
-      },
-      {
-        "w": "حجر",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "حِجْر",
-            "gloss": "partition",
-            "type": "adjective",
-            "root": "حجر",
-            "count": 5,
-            "ref": "6:138",
-            "pos": 5,
-            "alt": [
-              "forbidden",
-              "understand"
-            ]
-          },
-          {
-            "lemma": "حَجَر",
-            "gloss": "stone",
-            "type": "noun",
-            "root": "حجر",
-            "count": 2,
-            "ref": "2:60",
-            "pos": 8
-          }
-        ]
-      },
-      {
-        "w": "حجه",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حُجَّة",
-            "gloss": "any argument",
-            "type": "noun",
-            "root": "حجج",
-            "count": 7,
-            "ref": "2:150",
-            "pos": 19,
-            "alt": [
-              "argument"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "حرج",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حَرَج",
-            "gloss": "any blame",
-            "type": "noun",
-            "root": "حرج",
-            "count": 15,
-            "ref": "4:65",
-            "pos": 15,
-            "alt": [
-              "any discomfort",
-              "difficulty"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "حرم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حَرَّمَ",
-            "gloss": "allah has made unlawful",
-            "type": "verb",
-            "root": "حرم",
-            "count": 39,
-            "ref": "2:173",
-            "pos": 2,
-            "alt": [
-              "forbidden",
-              "has forbidden"
-            ],
+            "root": "أسس",
+            "count": 3,
+            "ref": "9:108",
+            "pos": 6,
             "form": 2
           }
         ]
       },
       {
-        "w": "حما",
+        "w": "باس",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "حَمَإ",
-            "gloss": "black mud",
+            "lemma": "بَأْس",
+            "gloss": "might",
             "type": "noun",
-            "root": "حمأ",
-            "count": 3,
-            "ref": "15:26",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "حور",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "حُور",
-            "gloss": "fair ones",
-            "type": "noun",
-            "root": "حور",
-            "count": 4,
-            "ref": "55:72",
-            "pos": 1
-          }
-        ]
-      },
-      {
-        "w": "رحم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "رَحِمَ",
-            "gloss": "has mercy",
-            "type": "verb",
-            "root": "رحم",
-            "count": 28,
-            "ref": "11:43",
-            "pos": 17,
+            "root": "بأس",
+            "count": 25,
+            "ref": "4:84",
+            "pos": 15,
             "alt": [
-              "lord has bestowed mercy",
-              "bestows mercy"
+              "punishment",
+              "violence"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بيس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بِئْسَ",
+            "gloss": "wretched",
+            "type": "verb",
+            "root": "بأس",
+            "count": 40,
+            "ref": "11:99",
+            "pos": 7,
+            "alt": [
+              "wretched is"
             ],
             "form": 1
           }
         ]
       },
       {
-        "w": "روح",
+        "w": "ساق",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "رُوح",
-            "gloss": "holy spirit",
+            "lemma": "ساق",
+            "gloss": "shin",
             "type": "noun",
-            "root": "روح",
-            "count": 21,
-            "ref": "16:102",
-            "pos": 3,
-            "alt": [
-              "inspiration"
-            ]
-          },
-          {
-            "lemma": "رَوْح",
-            "gloss": "mercy of allah",
-            "type": "noun",
-            "root": "روح",
-            "count": 3,
-            "ref": "12:87",
-            "pos": 10
-          }
-        ]
-      },
-      {
-        "w": "محو",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَحَوْ",
-            "gloss": "eliminated",
-            "type": "verb",
-            "root": "محو",
-            "count": 3,
-            "ref": "13:39",
-            "pos": 1,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "مرح",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَرَح",
-            "gloss": "insolence",
-            "type": "noun",
-            "root": "مرح",
-            "count": 2,
-            "ref": "17:37",
-            "pos": 5,
-            "alt": [
-              "exultantly"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "ارحم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَرْحَم",
-            "gloss": "most merciful",
-            "type": "noun",
-            "root": "رحم",
+            "root": "سوق",
             "count": 4,
-            "ref": "7:151",
-            "pos": 10
-          }
-        ]
-      },
-      {
-        "w": "حاجه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حاجَة",
-            "gloss": "need",
-            "type": "noun",
-            "root": "حوج",
-            "count": 3,
-            "ref": "12:68",
-            "pos": 16,
-            "alt": [
-              "any want"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "حجره",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "حُجُرَة",
-            "gloss": "private chambers",
-            "type": "noun",
-            "root": "حجر",
-            "count": 1,
-            "ref": "49:4",
-            "pos": 6
-          }
-        ]
-      },
-      {
-        "w": "حجور",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "حُجُور",
-            "gloss": "guardianship",
-            "type": "noun",
-            "root": "حجر",
-            "count": 1,
-            "ref": "4:23",
-            "pos": 23
-          }
-        ]
-      },
-      {
-        "w": "حرام",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حَرام",
-            "gloss": "ihram",
-            "type": "adjective",
-            "root": "حرم",
-            "count": 33,
-            "ref": "5:1",
-            "pos": 18,
-            "alt": [
-              "sanctuary",
-              "sacred"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "حرمه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "حُرُمَة",
-            "gloss": "sacred rites",
-            "type": "noun",
-            "root": "حرم",
-            "count": 2,
-            "ref": "22:30",
+            "ref": "68:42",
             "pos": 4
           }
         ]
       },
       {
-        "w": "حمار",
+        "w": "سبا",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "حِمار",
-            "gloss": "donkeys",
+            "lemma": "سَبَإ",
+            "gloss": "saba",
+            "type": "proper noun",
+            "root": "سبأ",
+            "count": 2,
+            "ref": "27:22",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "سبب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَب",
+            "gloss": "course",
             "type": "noun",
-            "root": "حمر",
-            "count": 5,
-            "ref": "74:50",
+            "root": "سبب",
+            "count": 9,
+            "ref": "18:84",
+            "pos": 10,
+            "alt": [
+              "means",
+              "ways"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سبت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبْت",
+            "gloss": "sabbath",
+            "type": "noun",
+            "root": "سبت",
+            "count": 6,
+            "ref": "2:65",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "سبق",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "سَبَقَ",
+            "gloss": "preceded",
+            "type": "verb",
+            "root": "سبق",
+            "count": 20,
+            "ref": "8:68",
+            "pos": 5,
+            "alt": [
+              "has preceded",
+              "advance"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "سَبْق",
+            "gloss": "race",
+            "type": "verbal noun",
+            "root": "سبق",
+            "count": 1,
+            "ref": "79:4",
             "pos": 2
           }
         ]
       },
       {
-        "w": "راحم",
+        "w": "سته",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "راحِم",
-            "gloss": "show mercy",
-            "type": "active participle",
-            "root": "رحم",
-            "count": 6,
-            "ref": "7:151",
+            "lemma": "سِتَّة",
+            "gloss": "six",
+            "type": "noun",
+            "root": "ستت",
+            "count": 7,
+            "ref": "7:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "سقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَقَى",
+            "gloss": "cannot water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 12,
+            "ref": "2:71",
             "pos": 11,
             "alt": [
-              "merciful"
-            ]
+              "water",
+              "watered"
+            ],
+            "form": 1
           }
         ]
       },
       {
-        "w": "رحمه",
+        "w": "سيق",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "رَحْمَة",
-            "gloss": "mercy from",
-            "type": "noun",
-            "root": "رحم",
-            "count": 114,
-            "ref": "2:218",
-            "pos": 12,
-            "alt": [
-              "mercy",
-              "mercy of allah"
-            ]
+            "lemma": "سِيقَ",
+            "gloss": "drive",
+            "type": "verb",
+            "root": "سوق",
+            "count": 7,
+            "ref": "32:27",
+            "pos": 4,
+            "form": 1
           }
         ]
       },
       {
-        "w": "محرم",
+        "w": "سيي",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مُحَرَّم",
-            "gloss": "forbidden",
-            "type": "passive participle",
-            "root": "حرم",
+            "lemma": "سَيِّئ",
+            "gloss": "evil",
+            "type": "adjective",
+            "root": "سوأ",
             "count": 4,
-            "ref": "2:85",
-            "pos": 20
+            "ref": "9:102",
+            "pos": 8
           }
         ]
       },
       {
-        "w": "ارحام",
+        "w": "قبس",
         "family": false,
-        "points": 3,
+        "points": 1,
         "senses": [
           {
-            "lemma": "أَرْحام",
-            "gloss": "wombs",
+            "lemma": "قَبَس",
+            "gloss": "burning",
             "type": "noun",
-            "root": "رحم",
-            "count": 12,
-            "ref": "6:143",
-            "pos": 17
-          }
-        ]
-      },
-      {
-        "w": "حجاره",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "حِجارَة",
-            "gloss": "stones",
-            "type": "noun",
-            "root": "حجر",
-            "count": 10,
-            "ref": "8:32",
-            "pos": 13
-          }
-        ]
-      },
-      {
-        "w": "محجور",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "مَحْجُور",
-            "gloss": "forbidden",
-            "type": "passive participle",
-            "root": "حجر",
+            "root": "قبس",
             "count": 2,
-            "ref": "25:22",
-            "pos": 10
+            "ref": "27:7",
+            "pos": 14
           }
         ]
       },
       {
-        "w": "محروم",
+        "w": "قست",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَسَتْ",
+            "gloss": "hardened",
+            "type": "verb",
+            "root": "قسو",
+            "count": 3,
+            "ref": "2:74",
+            "pos": 2,
+            "alt": [
+              "became hardened"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اسقي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَسْقَيْ",
+            "gloss": "gave it to you to drink",
+            "type": "verb",
+            "root": "سقي",
+            "count": 8,
+            "ref": "15:22",
+            "pos": 8,
+            "alt": [
+              "be given to drink",
+              "give you to drink"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "سابق",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "سابِق",
+            "gloss": "foremost",
+            "type": "active participle",
+            "root": "سبق",
+            "count": 7,
+            "ref": "23:61",
+            "pos": 7,
+            "alt": [
+              "outstrip"
+            ]
+          },
+          {
+            "lemma": "سابِقُ",
+            "gloss": "race",
+            "type": "verb",
+            "root": "سبق",
+            "count": 1,
+            "ref": "57:21",
+            "pos": 1,
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "ساهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ساهي",
+            "gloss": "heedlessness",
+            "type": "active participle",
+            "root": "سهو",
+            "count": 2,
+            "ref": "51:11",
+            "pos": 5,
+            "alt": [
+              "neglectful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سبات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سُبات",
+            "gloss": "rest",
+            "type": "noun",
+            "root": "سبت",
+            "count": 2,
+            "ref": "25:47",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "سييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سَيِّئَة",
+            "gloss": "misfortune",
+            "type": "noun",
+            "root": "سوأ",
+            "count": 58,
+            "ref": "2:81",
+            "pos": 4,
+            "alt": [
+              "evil",
+              "evils"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "استبق",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اسْتَبَقَ",
+            "gloss": "racing each other",
+            "type": "verb",
+            "root": "سبق",
+            "count": 5,
+            "ref": "12:17",
+            "pos": 5,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "سابقه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "سابِقَة",
+            "gloss": "race each other",
+            "type": "active participle",
+            "root": "سبق",
+            "count": 1,
+            "ref": "79:4",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "سقايه",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "مَحْرُوم",
-            "gloss": "deprived",
-            "type": "passive participle",
-            "root": "حرم",
-            "count": 4,
-            "ref": "56:67",
-            "pos": 3
+            "lemma": "سِقايَة",
+            "gloss": "providing of water",
+            "type": "noun",
+            "root": "سقي",
+            "count": 2,
+            "ref": "9:19",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "قاسيه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قاسِيَة",
+            "gloss": "hard",
+            "type": "active participle",
+            "root": "قسو",
+            "count": 3,
+            "ref": "5:13",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "يابسه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "يابِسَة",
+            "gloss": "dry",
+            "type": "adjective",
+            "root": "يبس",
+            "count": 2,
+            "ref": "12:43",
+            "pos": 15
+          }
+        ]
+      },
+      {
+        "w": "استسقي",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَسْقَى",
+            "gloss": "asked water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 2,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استياس",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْأَسَ",
+            "gloss": "gave up hope",
+            "type": "verb",
+            "root": "يأس",
+            "count": 2,
+            "ref": "12:110",
+            "pos": 3,
+            "form": 10
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 53,
-    "featuredRoot": "حجر"
+    "otherFamily": [
+      {
+        "lemma": "مَسْبُوق",
+        "gloss": "outrun",
+        "type": "passive participle",
+        "root": "سبق",
+        "count": 2,
+        "ref": "56:60",
+        "pos": 7,
+        "alt": [
+          "to be outrun"
+        ]
+      }
+    ],
+    "maxScore": 55,
+    "featuredRoot": "سبق"
   },
   "generated": true,
   "model": "auto (chain)"
