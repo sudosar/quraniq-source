@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "puzzle": {
     "categories": [
       {
-        "name": "أَفْعَالُ الخَلْقِ وَالصُّنْعِ",
-        "nameEn": "Verbs meaning to create or make",
+        "name": "أَفْعَالُ الْكَلَامِ وَالسُّؤَالِ وَالْجَوَابِ",
+        "nameEn": "Verbs of speaking, asking, and responding",
         "color": "yellow",
         "items": [
           {
-            "ar": "خَلَقَ",
-            "en": "He created",
-            "ref": "16:3",
-            "verse": "خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۚ تَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
-            "verseEn": "He created the heavens and earth in truth. High is He above what they associate with Him."
+            "ar": "قَالَ",
+            "en": "He said",
+            "ref": "2:246",
+            "verse": "أَلَمْ تَرَ إِلَى ٱلْمَلَإِ مِنۢ بَنِىٓ إِسْرَٰٓءِيلَ مِنۢ بَعْدِ مُوسَىٰٓ إِذْ قَالُوا۟ لِنَبِىٍّۢ لَّهُمُ ٱبْعَثْ لَنَا مَلِكًۭا نُّقَـٰتِلْ فِى سَبِيلِ ٱللَّهِ ۖ قَالَ هَلْ عَسَيْتُمْ إِن كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ أَلَّا تُقَـٰتِلُوا۟ ۖ قَالُوا۟ وَمَا لَنَآ أَلَّا نُقَـٰتِلَ فِى سَبِيلِ ٱللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَـٰرِنَا وَأَبْنَآئِنَا ۖ فَلَمَّا كُتِبَ عَلَيْهِمُ ٱلْقِتَالُ تَوَلَّوْا۟ إِلَّا قَلِيلًۭا مِّنْهُمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّـٰلِمِينَ",
+            "verseEn": "Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, \"Send to us a king, and we will fight in the way of Allāh\"? He said, \"Would you perhaps refrain from fighting if battle was prescribed for you?\" They said, \"And why should we not fight in the cause of Allāh when we have been driven out from our homes and from our children?\" But when battle was prescribed for them, they turned away, except for a few of them. And Allāh is Knowing of the wrongdoers."
           },
           {
-            "ar": "فَطَرَهُنَّ",
-            "en": "created them",
-            "ref": "21:56",
-            "verse": "قَالَ بَل رَّبُّكُمْ رَبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ٱلَّذِى فَطَرَهُنَّ وَأَنَا۠ عَلَىٰ ذَٰلِكُم مِّنَ ٱلشَّـٰهِدِينَ",
-            "verseEn": "He said, \"[No], rather, your Lord is the Lord of the heavens and the earth who created them, and I, to that, am of those who testify."
+            "ar": "يَسْأَلُونَكَ",
+            "en": "They ask you",
+            "ref": "7:187",
+            "verse": "يَسْـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرْسَىٰهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّى ۖ لَا يُجَلِّيهَا لِوَقْتِهَآ إِلَّا هُوَ ۚ ثَقُلَتْ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ لَا تَأْتِيكُمْ إِلَّا بَغْتَةًۭ ۗ يَسْـَٔلُونَكَ كَأَنَّكَ حَفِىٌّ عَنْهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ ٱللَّهِ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+            "verseEn": "They ask you, [O Muḥammad], about the Hour: when is its arrival? Say, \"Its knowledge is only with my Lord. None will reveal its time except Him. It lays heavily upon the heavens and the earth. It will not come upon you except unexpectedly.\" They ask you as if you are familiar with it. Say, \"Its knowledge is only with Allāh, but most of the people do not know.\""
           },
           {
-            "ar": "أَنشَأْنَاهُنَّ",
-            "en": "[We] have produced them",
-            "ref": "56:35",
-            "verse": "إِنَّآ أَنشَأْنَـٰهُنَّ إِنشَآءًۭ",
-            "verseEn": "Indeed, We have produced them [i.e., the women of Paradise] in a [new] creation"
+            "ar": "اسْتَجَابُوا",
+            "en": "responded",
+            "ref": "13:18",
+            "verse": "لِلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمُ ٱلْحُسْنَىٰ ۚ وَٱلَّذِينَ لَمْ يَسْتَجِيبُوا۟ لَهُۥ لَوْ أَنَّ لَهُم مَّا فِى ٱلْأَرْضِ جَمِيعًۭا وَمِثْلَهُۥ مَعَهُۥ لَٱفْتَدَوْا۟ بِهِۦٓ ۚ أُو۟لَـٰٓئِكَ لَهُمْ سُوٓءُ ٱلْحِسَابِ وَمَأْوَىٰهُمْ جَهَنَّمُ ۖ وَبِئْسَ ٱلْمِهَادُ",
+            "verseEn": "For those who have responded to their Lord is the best [reward], but those who did not respond to Him - if they had all that is in the earth entirely and the like of it with it, they would [attempt to] ransom themselves thereby. Those will have the worst account, and their refuge is Hell, and wretched is the resting place."
           },
           {
-            "ar": "جَعَلَ",
-            "en": "made",
-            "ref": "50:26",
-            "verse": "ٱلَّذِى جَعَلَ مَعَ ٱللَّهِ إِلَـٰهًا ءَاخَرَ فَأَلْقِيَاهُ فِى ٱلْعَذَابِ ٱلشَّدِيدِ",
-            "verseEn": "Who made [as equal] with Allāh another deity; then throw him into the severe punishment.\""
+            "ar": "خَاطَبَهُمُ",
+            "en": "address them",
+            "ref": "25:63",
+            "verse": "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًۭا وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًۭا",
+            "verseEn": "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,"
           }
         ]
       },
       {
-        "name": "كَلِمَاتُ الْإِرْسَالِ",
-        "nameEn": "Words meaning to send or send forth",
+        "name": "الشُّعُوبُ وَالْأُمَمُ",
+        "nameEn": "Peoples, nations and tribes mentioned in the Qur'an",
         "color": "green",
         "items": [
           {
-            "ar": "أَرْسَلْنَا",
-            "en": "We sent",
-            "ref": "36:14",
-            "verse": "إِذْ أَرْسَلْنَآ إِلَيْهِمُ ٱثْنَيْنِ فَكَذَّبُوهُمَا فَعَزَّزْنَا بِثَالِثٍۢ فَقَالُوٓا۟ إِنَّآ إِلَيْكُم مُّرْسَلُونَ",
-            "verseEn": "When We sent to them two but they denied them, so We strengthened [them] with a third, and they said, \"Indeed, we are messengers to you.\""
+            "ar": "قَوْمٍ",
+            "en": "(of) the people",
+            "ref": "4:104",
+            "verse": "وَلَا تَهِنُوا۟ فِى ٱبْتِغَآءِ ٱلْقَوْمِ ۖ إِن تَكُونُوا۟ تَأْلَمُونَ فَإِنَّهُمْ يَأْلَمُونَ كَمَا تَأْلَمُونَ ۖ وَتَرْجُونَ مِنَ ٱللَّهِ مَا لَا يَرْجُونَ ۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+            "verseEn": "And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering, but you expect from Allāh that which they expect not. And Allāh is ever Knowing and Wise."
           },
           {
-            "ar": "أَنْزَلْنَاهُ",
-            "en": "We sent it down",
-            "ref": "43:3",
-            "verse": "إِنَّا جَعَلْنَـٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
-            "verseEn": "Indeed, We have made it an Arabic Qur’ān that you might understand."
+            "ar": "أُمَمًا",
+            "en": "(as) nations",
+            "ref": "7:168",
+            "verse": "وَقَطَّعْنَـٰهُمْ فِى ٱلْأَرْضِ أُمَمًۭا ۖ مِّنْهُمُ ٱلصَّـٰلِحُونَ وَمِنْهُمْ دُونَ ذَٰلِكَ ۖ وَبَلَوْنَـٰهُم بِٱلْحَسَنَـٰتِ وَٱلسَّيِّـَٔاتِ لَعَلَّهُمْ يَرْجِعُونَ",
+            "verseEn": "And We divided them throughout the earth into nations. Of them some were righteous, and of them some were otherwise. And We tested them with good [times] and bad that perhaps they would return [to obedience]."
           },
           {
-            "ar": "فَأَوْحَىٰ",
-            "en": "So he revealed",
-            "ref": "53:10",
-            "verse": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
-            "verseEn": "And he revealed to His Servant what he revealed [i.e., conveyed]."
+            "ar": "طَائِفَةٌ",
+            "en": "a party",
+            "ref": "9:66",
+            "verse": "لَا تَعْتَذِرُوا۟ قَدْ كَفَرْتُم بَعْدَ إِيمَـٰنِكُمْ ۚ إِن نَّعْفُ عَن طَآئِفَةٍۢ مِّنكُمْ نُعَذِّبْ طَآئِفَةًۢ بِأَنَّهُمْ كَانُوا۟ مُجْرِمِينَ",
+            "verseEn": "Make no excuse; you have disbelieved [i.e., rejected faith] after your belief. If We pardon one faction of you - We will punish another faction because they were criminals."
           },
           {
-            "ar": "مَبْعُوثُونَ",
-            "en": "surely be resurrected",
-            "ref": "23:82",
-            "verse": "قَالُوٓا۟ أَءِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
-            "verseEn": "They said, \"When we have died and become dust and bones, are we indeed to be resurrected?"
+            "ar": "الْأَسْبَاطِ",
+            "en": "and the descendants",
+            "ref": "2:136",
+            "verse": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+            "verseEn": "Say, [O believers], \"We have believed in Allāh and what has been revealed to us and what has been revealed to Abraham and Ishmael and Isaac and Jacob and the Descendants [al-Asbāṭ] and what was given to Moses and Jesus and what was given to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [in submission] to Him.\""
           }
         ]
       },
       {
-        "name": "أَلْفَاظُ الْحِفْظِ وَالنَّصْرِ وَالْوَلَايَةِ وَالْوَكَالَةِ",
-        "nameEn": "Words for a protector, helper, guardian, or trustee",
+        "name": "كَلِمَاتٌ بِمَعْنَى آيَةٍ أَوْ بُرْهَانٍ أَوْ سُلْطَانٍ",
+        "nameEn": "Words meaning a sign, proof, or conclusive authority",
         "color": "blue",
         "items": [
           {
-            "ar": "أَوْلِيَاءَ",
-            "en": "(as) allies",
-            "ref": "4:144",
-            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّخِذُوا۟ ٱلْكَـٰفِرِينَ أَوْلِيَآءَ مِن دُونِ ٱلْمُؤْمِنِينَ ۚ أَتُرِيدُونَ أَن تَجْعَلُوا۟ لِلَّهِ عَلَيْكُمْ سُلْطَـٰنًۭا مُّبِينًا",
-            "verseEn": "O you who have believed, do not take the disbelievers as allies instead of the believers. Do you wish to give Allāh against yourselves a clear case?"
+            "ar": "بَيِّنَاتٍ",
+            "en": "(from) the clear proofs",
+            "ref": "2:209",
+            "verse": "فَإِن زَلَلْتُم مِّنۢ بَعْدِ مَا جَآءَتْكُمُ ٱلْبَيِّنَـٰتُ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
+            "verseEn": "But if you slip [i.e., deviate] after clear proofs have come to you, then know that Allāh is Exalted in Might and Wise."
           },
           {
-            "ar": "نَصِيرٍ",
-            "en": "(is) the Helper",
-            "ref": "8:40",
-            "verse": "وَإِن تَوَلَّوْا۟ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَوْلَىٰكُمْ ۚ نِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
-            "verseEn": "But if they turn away - then know that Allāh is your protector. Excellent is the protector, and excellent is the helper."
+            "ar": "آيَاتِي",
+            "en": "My signs",
+            "ref": "21:37",
+            "verse": "خُلِقَ ٱلْإِنسَـٰنُ مِنْ عَجَلٍۢ ۚ سَأُو۟رِيكُمْ ءَايَـٰتِى فَلَا تَسْتَعْجِلُونِ",
+            "verseEn": "Man was created of haste [i.e., impatience]. I will show you My signs [i.e., vengeance], so do not impatiently urge Me."
           },
           {
-            "ar": "حَافِظًا",
-            "en": "Guardian",
-            "ref": "12:64",
-            "verse": "قَالَ هَلْ ءَامَنُكُمْ عَلَيْهِ إِلَّا كَمَآ أَمِنتُكُمْ عَلَىٰٓ أَخِيهِ مِن قَبْلُ ۖ فَٱللَّهُ خَيْرٌ حَـٰفِظًۭا ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
-            "verseEn": "He said, \"Should I entrust you with him except [under coercion] as I entrusted you with his brother before? But Allāh is the best guardian, and He is the most merciful of the merciful.\""
+            "ar": "بُرْهَانَكُمْ",
+            "en": "your proof",
+            "ref": "28:75",
+            "verse": "وَنَزَعْنَا مِن كُلِّ أُمَّةٍۢ شَهِيدًۭا فَقُلْنَا هَاتُوا۟ بُرْهَـٰنَكُمْ فَعَلِمُوٓا۟ أَنَّ ٱلْحَقَّ لِلَّهِ وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ",
+            "verseEn": "And We will extract from every nation a witness and say, \"Produce your proof,\" and they will know that the truth belongs to Allāh, and lost from them is that which they used to invent."
           },
           {
-            "ar": "الْوَكِيلُ",
-            "en": "a Guardian",
-            "ref": "11:12",
-            "verse": "فَلَعَلَّكَ تَارِكٌۢ بَعْضَ مَا يُوحَىٰٓ إِلَيْكَ وَضَآئِقٌۢ بِهِۦ صَدْرُكَ أَن يَقُولُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ كَنزٌ أَوْ جَآءَ مَعَهُۥ مَلَكٌ ۚ إِنَّمَآ أَنتَ نَذِيرٌۭ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ وَكِيلٌ",
-            "verseEn": "Then would you possibly leave [out] some of what is revealed to you, or is your breast constrained by it because they say, \"Why has there not been sent down to him a treasure or come with him an angel?\" But you are only a warner. And Allāh is Disposer of all things."
+            "ar": "سُلْطَانٍ",
+            "en": "authority",
+            "ref": "10:68",
+            "verse": "قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًۭا ۗ سُبْحَـٰنَهُۥ ۖ هُوَ ٱلْغَنِىُّ ۖ لَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ إِنْ عِندَكُم مِّن سُلْطَـٰنٍۭ بِهَـٰذَآ ۚ أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعْلَمُونَ",
+            "verseEn": "They have said, \"Allāh has taken a son.\" Exalted is He; He is the [one] Free of need. To Him belongs whatever is in the heavens and whatever is in the earth. You have no authority for this [claim]. Do you say about Allāh that which you do not know?"
           }
         ]
       },
       {
-        "name": "أَفْعَالُ الإِعْرَاضِ وَالرُّجُوعِ",
-        "nameEn": "Verbs meaning to turn away, turn back, or return",
+        "name": "آلِهَةٌ بَاطِلَةٌ مَعْبُودَةٌ مِنْ دُونِ اللَّهِ",
+        "nameEn": "False gods and idols worshipped besides Allah",
         "color": "purple",
         "items": [
           {
-            "ar": "فَأَعْرَضَ",
-            "en": "but turns away",
-            "ref": "18:57",
-            "verse": "وَمَنْ أَظْلَمُ مِمَّن ذُكِّرَ بِـَٔايَـٰتِ رَبِّهِۦ فَأَعْرَضَ عَنْهَا وَنَسِىَ مَا قَدَّمَتْ يَدَاهُ ۚ إِنَّا جَعَلْنَا عَلَىٰ قُلُوبِهِمْ أَكِنَّةً أَن يَفْقَهُوهُ وَفِىٓ ءَاذَانِهِمْ وَقْرًۭا ۖ وَإِن تَدْعُهُمْ إِلَى ٱلْهُدَىٰ فَلَن يَهْتَدُوٓا۟ إِذًا أَبَدًۭا",
-            "verseEn": "And who is more unjust than one who is reminded of the verses of his Lord but turns away from them and forgets what his hands have put forth? Indeed, We have placed over their hearts coverings, lest they understand it, and in their ears deafness. And if you invite them to guidance - they will never be guided, then - ever."
+            "ar": "بَعْلًا",
+            "en": "Baal",
+            "ref": "37:125",
+            "verse": "أَتَدْعُونَ بَعْلًۭا وَتَذَرُونَ أَحْسَنَ ٱلْخَـٰلِقِينَ",
+            "verseEn": "Do you call upon Baʿl and leave the best of creators -"
           },
           {
-            "ar": "أَدْبَرَ",
-            "en": "he turned back",
-            "ref": "74:23",
-            "verse": "ثُمَّ أَدْبَرَ وَٱسْتَكْبَرَ",
-            "verseEn": "Then he turned back and was arrogant"
+            "ar": "الطَّاغُوتِ",
+            "en": "(of) the false deities",
+            "ref": "4:76",
+            "verse": "ٱلَّذِينَ ءَامَنُوا۟ يُقَـٰتِلُونَ فِى سَبِيلِ ٱللَّهِ ۖ وَٱلَّذِينَ كَفَرُوا۟ يُقَـٰتِلُونَ فِى سَبِيلِ ٱلطَّـٰغُوتِ فَقَـٰتِلُوٓا۟ أَوْلِيَآءَ ٱلشَّيْطَـٰنِ ۖ إِنَّ كَيْدَ ٱلشَّيْطَـٰنِ كَانَ ضَعِيفًا",
+            "verseEn": "Those who believe fight in the cause of Allāh, and those who disbelieve fight in the cause of ṭāghūt. So fight against the allies of Satan. Indeed, the plot of Satan has ever been weak."
           },
           {
-            "ar": "فَتَنقَلِبُوا",
-            "en": "then you will turn back",
-            "ref": "3:149",
-            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تُطِيعُوا۟ ٱلَّذِينَ كَفَرُوا۟ يَرُدُّوكُمْ عَلَىٰٓ أَعْقَـٰبِكُمْ فَتَنقَلِبُوا۟ خَـٰسِرِينَ",
-            "verseEn": "O you who have believed, if you obey those who disbelieve, they will turn you back on your heels, and you will [then] become losers."
+            "ar": "الْعِجْلَ",
+            "en": "the calf (for worship)",
+            "ref": "4:153",
+            "verse": "يَسْـَٔلُكَ أَهْلُ ٱلْكِتَـٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَـٰبًۭا مِّنَ ٱلسَّمَآءِ ۚ فَقَدْ سَأَلُوا۟ مُوسَىٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓا۟ أَرِنَا ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْهُمُ ٱلصَّـٰعِقَةُ بِظُلْمِهِمْ ۚ ثُمَّ ٱتَّخَذُوا۟ ٱلْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَـٰتُ فَعَفَوْنَا عَن ذَٰلِكَ ۚ وَءَاتَيْنَا مُوسَىٰ سُلْطَـٰنًۭا مُّبِينًۭا",
+            "verseEn": "The People of the Scripture ask you to bring down to them a book from the heaven. But they had asked of Moses [even] greater than that and said, \"Show us Allāh outright,\" so the thunderbolt struck them for their wrongdoing. Then they took the calf [for worship] after clear evidences had come to them, and We pardoned that. And We gave Moses a clear authority."
           },
           {
-            "ar": "يَرْجِعُونَ",
-            "en": "they return",
-            "ref": "27:28",
-            "verse": "ٱذْهَب بِّكِتَـٰبِى هَـٰذَا فَأَلْقِهْ إِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَٱنظُرْ مَاذَا يَرْجِعُونَ",
-            "verseEn": "Take this letter of mine and deliver it to them. Then leave them and see what [answer] they will return.\""
+            "ar": "أَندَادًا",
+            "en": "rivals",
+            "ref": "39:8",
+            "verse": "۞ وَإِذَا مَسَّ ٱلْإِنسَـٰنَ ضُرٌّۭ دَعَا رَبَّهُۥ مُنِيبًا إِلَيْهِ ثُمَّ إِذَا خَوَّلَهُۥ نِعْمَةًۭ مِّنْهُ نَسِىَ مَا كَانَ يَدْعُوٓا۟ إِلَيْهِ مِن قَبْلُ وَجَعَلَ لِلَّهِ أَندَادًۭا لِّيُضِلَّ عَن سَبِيلِهِۦ ۚ قُلْ تَمَتَّعْ بِكُفْرِكَ قَلِيلًا ۖ إِنَّكَ مِنْ أَصْحَـٰبِ ٱلنَّارِ",
+            "verseEn": "And when adversity touches man, he calls upon his Lord, turning to Him [alone]; then when He bestows on him a favor from Himself, he forgets Him whom he called upon before, and he attributes to Allāh equals to mislead [people] from His way. Say, \"Enjoy your disbelief for a little; indeed, you are of the companions of the Fire.\""
           }
         ]
       }

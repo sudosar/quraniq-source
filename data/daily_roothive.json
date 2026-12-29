@@ -1,522 +1,521 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "puzzle": {
-    "center": "س",
+    "center": "ن",
     "outer": [
-      "ا",
-      "ب",
-      "ت",
-      "ه",
+      "د",
+      "م",
+      "ء",
       "ي",
-      "ق"
+      "ا",
+      "ت"
     ],
     "root": {
-      "letters": "سبق",
-      "display": "س ب ق",
-      "translit": "s-b-q",
-      "meaning": "The core idea is moving ahead of others in a contest or race. From this come words for being first and for trying to outrun others and for being left behind.",
-      "occurrences": 37,
-      "lemmaCount": 7
+      "letters": "ندي",
+      "display": "ن د ي",
+      "translit": "n-d-y",
+      "meaning": "The core idea is calling out loudly to get attention and bring people together. From this come words for a caller, a call, and a gathering or assembly where people are summoned to listen.",
+      "occurrences": 53,
+      "lemmaCount": 8
     },
     "words": [
       {
-        "w": "اسس",
+        "w": "امن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَسَّسَ",
-            "gloss": "founded",
+            "lemma": "آمَنَ",
+            "gloss": "believe",
             "type": "verb",
-            "root": "أسس",
-            "count": 3,
-            "ref": "9:108",
+            "root": "أمن",
+            "count": 537,
+            "ref": "2:13",
             "pos": 6,
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "باس",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بَأْس",
-            "gloss": "might",
-            "type": "noun",
-            "root": "بأس",
-            "count": 25,
-            "ref": "4:84",
-            "pos": 15,
             "alt": [
-              "punishment",
-              "violence"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "بيس",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "بِئْسَ",
-            "gloss": "wretched",
-            "type": "verb",
-            "root": "بأس",
-            "count": 40,
-            "ref": "11:99",
-            "pos": 7,
-            "alt": [
-              "wretched is"
+              "believed",
+              "believes"
             ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "ساق",
-        "family": false,
-        "points": 1,
-        "senses": [
+            "form": 4
+          },
           {
-            "lemma": "ساق",
-            "gloss": "shin",
-            "type": "noun",
-            "root": "سوق",
-            "count": 4,
-            "ref": "68:42",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "سبا",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَبَإ",
-            "gloss": "saba",
-            "type": "proper noun",
-            "root": "سبأ",
-            "count": 2,
-            "ref": "27:22",
-            "pos": 12
-          }
-        ]
-      },
-      {
-        "w": "سبب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَبَب",
-            "gloss": "course",
-            "type": "noun",
-            "root": "سبب",
-            "count": 9,
-            "ref": "18:84",
-            "pos": 10,
-            "alt": [
-              "means",
-              "ways"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "سبت",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَبْت",
-            "gloss": "sabbath",
-            "type": "noun",
-            "root": "سبت",
-            "count": 6,
-            "ref": "2:65",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "سبق",
-        "family": true,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "سَبَقَ",
-            "gloss": "preceded",
+            "lemma": "أَمِنَ",
+            "gloss": "entrusts",
             "type": "verb",
-            "root": "سبق",
+            "root": "أمن",
             "count": 20,
-            "ref": "8:68",
-            "pos": 5,
+            "ref": "2:283",
+            "pos": 11,
             "alt": [
-              "has preceded",
-              "advance"
+              "feel secure"
             ],
             "form": 1
           },
           {
-            "lemma": "سَبْق",
-            "gloss": "race",
-            "type": "verbal noun",
-            "root": "سبق",
-            "count": 1,
-            "ref": "79:4",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "سته",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سِتَّة",
-            "gloss": "six",
-            "type": "noun",
-            "root": "ستت",
-            "count": 7,
-            "ref": "7:54",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "سقي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَقَى",
-            "gloss": "cannot water",
-            "type": "verb",
-            "root": "سقي",
-            "count": 12,
-            "ref": "2:71",
-            "pos": 11,
-            "alt": [
-              "water",
-              "watered"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "سيق",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سِيقَ",
-            "gloss": "drive",
-            "type": "verb",
-            "root": "سوق",
-            "count": 7,
-            "ref": "32:27",
-            "pos": 4,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "سيي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "سَيِّئ",
-            "gloss": "evil",
-            "type": "adjective",
-            "root": "سوأ",
-            "count": 4,
-            "ref": "9:102",
-            "pos": 8
-          }
-        ]
-      },
-      {
-        "w": "قبس",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "قَبَس",
-            "gloss": "burning",
-            "type": "noun",
-            "root": "قبس",
-            "count": 2,
-            "ref": "27:7",
-            "pos": 14
-          }
-        ]
-      },
-      {
-        "w": "قست",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "قَسَتْ",
-            "gloss": "hardened",
-            "type": "verb",
-            "root": "قسو",
-            "count": 3,
-            "ref": "2:74",
-            "pos": 2,
-            "alt": [
-              "became hardened"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "اسقي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَسْقَيْ",
-            "gloss": "gave it to you to drink",
-            "type": "verb",
-            "root": "سقي",
-            "count": 8,
-            "ref": "15:22",
+            "lemma": "آمِن",
+            "gloss": "secure",
+            "type": "active participle",
+            "root": "أمن",
+            "count": 16,
+            "ref": "2:126",
             "pos": 8,
             "alt": [
-              "be given to drink",
-              "give you to drink"
-            ],
+              "safe",
+              "safely"
+            ]
+          },
+          {
+            "lemma": "أَمْن",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 5,
+            "ref": "24:55",
+            "pos": 26
+          }
+        ]
+      },
+      {
+        "w": "دنا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دَنا",
+            "gloss": "approached",
+            "type": "verb",
+            "root": "دنو",
+            "count": 2,
+            "ref": "53:8",
+            "pos": 2,
             "form": 4
           }
         ]
       },
       {
-        "w": "سابق",
-        "family": true,
-        "points": 4,
+        "w": "دين",
+        "family": false,
+        "points": 1,
         "senses": [
           {
-            "lemma": "سابِق",
-            "gloss": "foremost",
-            "type": "active participle",
-            "root": "سبق",
-            "count": 7,
-            "ref": "23:61",
-            "pos": 7,
+            "lemma": "دِين",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "دين",
+            "count": 92,
+            "ref": "3:83",
+            "pos": 2,
             "alt": [
-              "outstrip"
+              "law",
+              "religion of allah"
             ]
           },
           {
-            "lemma": "سابِقُ",
-            "gloss": "race",
-            "type": "verb",
-            "root": "سبق",
-            "count": 1,
-            "ref": "57:21",
-            "pos": 1,
-            "form": 3
-          }
-        ]
-      },
-      {
-        "w": "ساهي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "ساهي",
-            "gloss": "heedlessness",
-            "type": "active participle",
-            "root": "سهو",
-            "count": 2,
-            "ref": "51:11",
-            "pos": 5,
-            "alt": [
-              "neglectful"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "سبات",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "سُبات",
-            "gloss": "rest",
+            "lemma": "دَيْن",
+            "gloss": "any debt",
             "type": "noun",
-            "root": "سبت",
-            "count": 2,
-            "ref": "25:47",
-            "pos": 8
-          }
-        ]
-      },
-      {
-        "w": "سييه",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "سَيِّئَة",
-            "gloss": "misfortune",
-            "type": "noun",
-            "root": "سوأ",
-            "count": 58,
-            "ref": "2:81",
-            "pos": 4,
-            "alt": [
-              "evil",
-              "evils"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "استبق",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "اسْتَبَقَ",
-            "gloss": "racing each other",
-            "type": "verb",
-            "root": "سبق",
+            "root": "دين",
             "count": 5,
-            "ref": "12:17",
-            "pos": 5,
-            "form": 8
+            "ref": "4:11",
+            "pos": 55
           }
         ]
       },
       {
-        "w": "سابقه",
+        "w": "ندي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نَدِيّ",
+            "gloss": "assembly",
+            "type": "noun",
+            "root": "ندي",
+            "count": 1,
+            "ref": "19:73",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "ادني",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَدْنَى",
+            "gloss": "more suitable",
+            "type": "noun",
+            "root": "دنو",
+            "count": 12,
+            "ref": "2:61",
+            "pos": 27,
+            "alt": [
+              "less",
+              "inferior"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمِين",
+            "gloss": "trustworthy",
+            "type": "adjective",
+            "root": "أمن",
+            "count": 14,
+            "ref": "7:68",
+            "pos": 7,
+            "alt": [
+              "trusted",
+              "secure"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اناء",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آناء",
+            "gloss": "hours",
+            "type": "noun",
+            "root": "أني",
+            "count": 3,
+            "ref": "3:113",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "ايمن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْمَن",
+            "gloss": "right",
+            "type": "adjective",
+            "root": "يمن",
+            "count": 3,
+            "ref": "19:52",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "تناد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَناد",
+            "gloss": "calling",
+            "type": "verbal noun",
+            "root": "ندي",
+            "count": 1,
+            "ref": "40:32",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "دنيا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "دُنْيا",
+            "gloss": "world",
+            "type": "adjective",
+            "root": "دنو",
+            "count": 115,
+            "ref": "2:85",
+            "pos": 38,
+            "alt": [
+              "nearer",
+              "nearest"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "متين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَتِين",
+            "gloss": "firm",
+            "type": "noun",
+            "root": "متن",
+            "count": 3,
+            "ref": "7:183",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مدين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَدْيَن",
+            "gloss": "madyan",
+            "type": "proper noun",
+            "root": "مدن",
+            "count": 10,
+            "ref": "7:85",
+            "pos": 2
+          },
+          {
+            "lemma": "مَدِين",
+            "gloss": "to be recompensed",
+            "type": "passive participle",
+            "root": "دين",
+            "count": 2,
+            "ref": "56:86",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مناد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُناد",
+            "gloss": "caller",
+            "type": "active participle",
+            "root": "ندي",
+            "count": 1,
+            "ref": "50:41",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "منام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنام",
+            "gloss": "dream",
+            "type": "noun",
+            "root": "نوم",
+            "count": 4,
+            "ref": "8:43",
+            "pos": 5,
+            "alt": [
+              "sleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نادم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نادِم",
+            "gloss": "regretful",
+            "type": "active participle",
+            "root": "ندم",
+            "count": 5,
+            "ref": "5:52",
+            "pos": 28
+          }
+        ]
+      },
+      {
+        "w": "نادي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نادِي",
+            "gloss": "meetings",
+            "type": "active participle",
+            "root": "ندي",
+            "count": 2,
+            "ref": "29:29",
+            "pos": 8,
+            "alt": [
+              "associates"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نائِم",
+            "gloss": "asleep",
+            "type": "active participle",
+            "root": "نوم",
+            "count": 2,
+            "ref": "7:97",
+            "pos": 9,
+            "alt": [
+              "were asleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نداء",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نِداء",
+            "gloss": "call",
+            "type": "verbal noun",
+            "root": "ندي",
+            "count": 2,
+            "ref": "19:3",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "يمين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَمِين",
+            "gloss": "oaths",
+            "type": "noun",
+            "root": "يمن",
+            "count": 65,
+            "ref": "5:108",
+            "pos": 12,
+            "alt": [
+              "right"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امانت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَمانَت",
+            "gloss": "trust",
+            "type": "noun",
+            "root": "أمن",
+            "count": 2,
+            "ref": "2:283",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "امنيت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أُمْنِيَّت",
+            "gloss": "wishful thinking",
+            "type": "noun",
+            "root": "مني",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 7,
+            "alt": [
+              "desire"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انداد",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَنداد",
+            "gloss": "rivals",
+            "type": "noun",
+            "root": "ندد",
+            "count": 6,
+            "ref": "2:22",
+            "pos": 21,
+            "alt": [
+              "equals"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايمان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِيمان",
+            "gloss": "faith",
+            "type": "verbal noun",
+            "root": "أمن",
+            "count": 45,
+            "ref": "3:173",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مداين",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَدائِن",
+            "gloss": "cities",
+            "type": "noun",
+            "root": "مدن",
+            "count": 3,
+            "ref": "7:111",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "منادي",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "سابِقَة",
-            "gloss": "race each other",
+            "lemma": "مُنادِي",
+            "gloss": "caller",
             "type": "active participle",
-            "root": "سبق",
+            "root": "ندي",
             "count": 1,
-            "ref": "79:4",
-            "pos": 1
-          }
-        ]
-      },
-      {
-        "w": "سقايه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "سِقايَة",
-            "gloss": "providing of water",
-            "type": "noun",
-            "root": "سقي",
-            "count": 2,
-            "ref": "9:19",
-            "pos": 2
-          }
-        ]
-      },
-      {
-        "w": "قاسيه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "قاسِيَة",
-            "gloss": "hard",
-            "type": "active participle",
-            "root": "قسو",
-            "count": 3,
-            "ref": "5:13",
-            "pos": 7
-          }
-        ]
-      },
-      {
-        "w": "يابسه",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "يابِسَة",
-            "gloss": "dry",
-            "type": "adjective",
-            "root": "يبس",
-            "count": 2,
-            "ref": "12:43",
-            "pos": 15
-          }
-        ]
-      },
-      {
-        "w": "استسقي",
-        "family": false,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "اسْتَسْقَى",
-            "gloss": "asked water",
-            "type": "verb",
-            "root": "سقي",
-            "count": 2,
-            "ref": "2:60",
-            "pos": 2,
-            "form": 10
-          }
-        ]
-      },
-      {
-        "w": "استياس",
-        "family": false,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "اسْتَيْأَسَ",
-            "gloss": "gave up hope",
-            "type": "verb",
-            "root": "يأس",
-            "count": 2,
-            "ref": "12:110",
-            "pos": 3,
-            "form": 10
+            "ref": "3:193",
+            "pos": 4
           }
         ]
       }
     ],
-    "otherFamily": [
-      {
-        "lemma": "مَسْبُوق",
-        "gloss": "outrun",
-        "type": "passive participle",
-        "root": "سبق",
-        "count": 2,
-        "ref": "56:60",
-        "pos": 7,
-        "alt": [
-          "to be outrun"
-        ]
-      }
-    ],
-    "maxScore": 55,
-    "featuredRoot": "سبق"
+    "otherFamily": [],
+    "maxScore": 64,
+    "featuredRoot": "ندي"
   },
   "generated": true,
   "model": "auto (chain)"

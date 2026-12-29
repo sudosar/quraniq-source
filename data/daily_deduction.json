@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "puzzle": {
-    "title": "The Sign with a Known Day of Drink",
-    "intro": "You are about to meet a figure sent as a clear sign to a people who carved homes in stone. This individual was given a special place in their daily life, a warning was given to leave them untouched, and a single act of harm set in motion a swift and powerful consequence. Listen carefully to the voice that speaks in the first person, and trace the signs from the first vague clue to the detail that belongs to no one else.",
+    "title": "The Long Wait through Sorrow",
+    "intro": "Imagine a household marked by deep love and sudden loss, where one individual endures years of separation, warns loved ones with caution, and refuses to despair of relief from Allah. Follow the signs of grief, patience, and restored sight to uncover who this servant of Allah is.",
     "clues": [
-      "I was sent as a clear sign to a people who carved houses out of the mountains.",
-      "I was left to move among them, and they were warned not to touch me with harm.",
-      "My drink and their drink were shared in turn, each drink on a known day.",
-      "They called their companion, and that companion took and hamstrung me.",
-      "After I was harmed, a seizure came upon my people, and they were warned before it came.",
-      "The seizure that came upon them was described as the seizure of a mighty, potent one, after the warning about my drink had already been given."
+      "I am a servant of Allah who received guidance and was chosen among the righteous.",
+      "I had many children, and one of them saw in a dream eleven stars, the sun, and the moon prostrating to them.",
+      "I warned my children to enter through separate gates and entrusted their affairs to Allah.",
+      "I lost a beloved child, and I said that Allah is the best guardian and the most merciful of the merciful.",
+      "My eyes whitened from sorrow over the one I missed, yet I told my children not to despair of relief from Allah.",
+      "I turned away from my children saying, O sorrow for the one I lost, and my sight returned when a garment of my child was cast over my face."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "The Hoopoe of Sulaiman",
-          "The Dog of the People of the Cave",
-          "The She-Camel of Salih",
-          "The Fish that swallowed Yunus",
-          "The Ram ransomed for Ibrahim"
+          "Prophet Yaqub (Jacob)",
+          "Prophet Yusuf (Joseph)",
+          "Prophet Ishaq (Isaac)",
+          "Prophet Harun (Aaron)",
+          "Prophet Musa (Moses)"
         ],
-        "answer": "The She-Camel of Salih"
+        "answer": "Prophet Yaqub (Jacob)"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being thrown into a well",
-          "Sleeping in a cave for years",
-          "Being hamstrung by the people",
-          "Being swallowed by a great fish",
-          "Being cast into a fire"
+          "Being thrown into a well by siblings",
+          "Parting the sea with a staff",
+          "Building a large vessel for a flood",
+          "Losing a beloved child and grieving until eyes whitened",
+          "Being swallowed by a great fish"
         ],
-        "answer": "Being hamstrung by the people"
+        "answer": "Losing a beloved child and grieving until eyes whitened"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A known day's drink from the water",
-          "A well in Egypt",
-          "A burning pit",
-          "The belly of a fish",
-          "A cave"
+          "A garment cast over the face restoring sight",
+          "A she-camel sent as a sign",
+          "A staff that became a serpent",
+          "A burning bush in a sacred valley",
+          "A whale that swallowed a prophet"
         ],
-        "answer": "A known day's drink from the water"
+        "answer": "A garment cast over the face restoring sight"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Its people were swallowed by the earth",
-          "Its people were seized as by a mighty potent one",
-          "Its people were turned into monkeys",
-          "Its people were saved in an ark",
-          "Its people were drowned in a flood"
+          "A great fish cast the prophet onto a shore",
+          "Sight returned after the garment was cast over the face",
+          "The sea split into two parts",
+          "A flood destroyed the disbelievers",
+          "A kingdom was given and wisdom was granted"
         ],
-        "answer": "Its people were seized as by a mighty potent one"
+        "answer": "Sight returned after the garment was cast over the face"
       }
     },
-    "verseRef": "54:29",
-    "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
-    "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+    "verseRef": "12:84",
+    "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+    "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
   },
   "generated": true,
   "model": "auto (chain)"

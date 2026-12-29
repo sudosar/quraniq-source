@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "puzzle": {
-    "verseRef": "40:51",
-    "reference": "Surah Ghafir (40:51)",
+    "verseRef": "45:36",
+    "reference": "Al-Jathiyah (45:36)",
     "segments": [
-      "words 1-3",
-      "words 4-5",
-      "words 6-8",
-      "words 9-11"
+      "words 1-2",
+      "words 3-4",
+      "words 5-6",
+      "words 7-8"
     ],
     "translations": [
-      "Indeed We We will surely help Our Messengers",
-      "and those who believe in",
-      "the life (of) the world and (on the) Day",
-      "(when) will stand the witnesses"
+      "Then for Allah (is) all the praise",
+      "(the) Lord (of) the heavens",
+      "and (the) Lord (of) the earth",
+      "(the) lord (of) the worlds"
     ],
-    "hint": "This verse promises that Allah will support His messengers and those who believe, both in the life of this world and on the Day when the witnesses stand.",
-    "arabic": "إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ يَقُومُ ٱلْأَشْهَـٰدُ",
+    "hint": "This verse declares that all praise belongs to Allah, who is the Lord of the heavens, the Lord of the earth, and the Lord of the worlds.",
+    "arabic": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَـٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَـٰلَمِينَ",
     "words": [
-      "إِنَّا لَنَنصُرُ رُسُلَنَا",
-      "وَٱلَّذِينَ ءَامَنُوا۟ فِى",
-      "ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ",
-      "يَقُومُ ٱلْأَشْهَـٰدُ"
+      "فَلِلَّهِ ٱلْحَمْدُ",
+      "رَبِّ ٱلسَّمَـٰوَٰتِ",
+      "وَرَبِّ ٱلْأَرْضِ",
+      "رَبِّ ٱلْعَـٰلَمِينَ"
     ],
-    "verseEn": "Indeed, We will support Our messengers and those who believe during the life of this world and on the Day when the witnesses will stand -"
+    "verseEn": "Then, to Allāh belongs [all] praise - Lord of the heavens and Lord of the earth, Lord of the worlds."
   },
   "generated": true,
   "model": "auto (chain)"
