@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "game": "connections",
+  "category": 3,
+  "color": "blue",
+  "difficulty": "hard",
+  "cycles": 3,
+  "attempts": 32,
+  "attempts_by_model": {
+    "Muse Ember 1.0": 15,
+    "DeepSeek Flash via MiniMax": 11,
+    "DeepSeek V4 Pro": 3,
+    "Kimi K3": 3
+  },
+  "chain": [
+    "Muse Ember 1.0",
+    "DeepSeek Flash via MiniMax",
+    "DeepSeek V4 Pro",
+    "Kimi K3"
+  ],
+  "last_violations": [
+    "Items scatter across 4 unrelated fields (['hell', 'creation', 'earth', 'water']) with no dominant field (hell=1/4). Items must share a common Quranic concept.",
+    "Word 'نَنتَقِمُ' (We take revenge) NOT found in verse 37:46. Verse text: بَيْضَآءَ لَذَّةٍۢ لِّلشَّـٰرِبِينَ...",
+    "Word 'أَهْلَكْنَاهَا' (We destroyed it) NOT found in verse 21:11. Verse text: وَكَمْ قَصَمْنَا مِن قَرْيَةٍۢ كَانَتْ ظَالِمَةًۭ وَأَنشَأْنَا بَعْدَهَا قَوْمًا ءَاخَرِينَ...",
+    "Word 'دَمَّرْنَا' (We destroyed) NOT found in verse 37:121. Verse text: إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ...",
+    "Word 'الدُّنْيَا' (world) NOT found in verse 37:127. Verse text: فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ...",
+    "Word 'حَاصِبًا' (A storm of stones) NOT found in verse 54:33. Verse text: كَذَّبَتْ قَوْمُ لُوطٍۭ بِٱلنُّذُرِ..."
+  ],
+  "run_id": "52420001079",
+  "written_at_utc": "2026-12-29T01:57:25.983758Z"
+}
