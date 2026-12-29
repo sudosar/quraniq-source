@@ -2,9 +2,9 @@
 """
 Round-robin tests (Nov 2026).
 
-Chain order (18 Dec 2026): Meta, DeepSeek Flash via MiniMax, direct
-DeepSeek V4 Pro, Kimi, cycling round robin. Plan-covered/working models
-go first; direct DeepSeek (402 until topped up) and Kimi (suspended)
+Chain order (29 Dec 2026): Meta Muse Ember 1.1, Meta Muse Spark 1.3,
+DeepSeek Flash via MiniMax, direct DeepSeek V4 Pro, Kimi, cycling
+round robin. Plan-covered/working models go first; direct DeepSeek (402 until topped up) and Kimi (suspended)
 are last-resort only. A category
 gets up to 3 full cycles; giving up after 3 writes a bug report file
 under data/bug-reports (committed by the workflow's always() step) and
@@ -43,25 +43,25 @@ REUSED = "prophets named in the qur'an"
 def main():
     test("max cycles is 3",
          gen._MAX_CATEGORY_PASSES == 3, str(gen._MAX_CATEGORY_PASSES))
-    test("chain order is meta, minimax_m3, deepseek, kimi",
-         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "minimax_m3",
+    test("chain order is meta, meta, minimax_m3, deepseek, kimi",
+         [m["api"] for m in gen.MODEL_CHAIN] == ["meta", "meta", "minimax_m3",
                                                 "deepseek", "kimi"],
          str([m["api"] for m in gen.MODEL_CHAIN]))
 
-    # Meta tried first on a clean category.
+    # Ember tried first on a clean category.
     with Stubs(lambda label, n: json.dumps(good_cat())) as st:
         cat = gen._generate_single_category(0, [], fresh_history(), "2026-11-03")
-        test("Meta first: clean category accepted on the first call",
-             cat is not None and st.calls == {"Muse Ember 1.0": 1}, str(st.calls))
+        test("Ember first: clean category accepted on the first call",
+             cat is not None and st.calls == {"Muse Ember 1.1": 1}, str(st.calls))
         test("no bug file on success",
              os.listdir(st.bug_dir) == [], str(os.listdir(st.bug_dir)))
 
-    # Cycle 1 transport-fails on every model, cycle 2 succeeds on Meta.
+    # Cycle 1 transport-fails on every model, cycle 2 succeeds on Ember.
     state = {"n": 0}
 
     def cycle_fn(label, n):
         state["n"] += 1
-        if state["n"] <= 4:
+        if state["n"] <= 5:
             return None
         return json.dumps(good_cat())
 
@@ -69,8 +69,9 @@ def main():
         cat = gen._generate_single_category(0, [], fresh_history(), "2026-11-03")
         test("round robin: cycle-1 wipeout still succeeds on cycle 2",
              cat is not None, "None" if cat is None else "")
-        test("round robin: Meta retried on cycle 2, others once",
-             st.calls.get("Muse Ember 1.0") == 2
+        test("round robin: Ember retried on cycle 2, others once",
+             st.calls.get("Muse Ember 1.1") == 2
+             and st.calls.get("Muse Spark 1.3") == 1
              and st.calls.get("DeepSeek Flash via MiniMax") == 1
              and st.calls.get("DeepSeek V4 Pro") == 1
              and st.calls.get("Kimi K3") == 1, str(st.calls))
@@ -85,11 +86,11 @@ def main():
         test("give-up: exhausted category returns None", cat is None)
         test("give-up: each model visited 3 times (3 cycles)",
              all(st.calls.get(lbl) == 9 for lbl in
-                 ["Muse Ember 1.0", "DeepSeek Flash via MiniMax",
-                  "DeepSeek V4 Pro", "Kimi K3"]),
+                 ["Muse Ember 1.1", "Muse Spark 1.3",
+                  "DeepSeek Flash via MiniMax", "DeepSeek V4 Pro", "Kimi K3"]),
              str(st.calls))
-        test("give-up: 36 attempts total (12 visits x early switch at 3)",
-             sum(st.calls.values()) == 36, str(sum(st.calls.values())))
+        test("give-up: 45 attempts total (15 visits x early switch at 3)",
+             sum(st.calls.values()) == 45, str(sum(st.calls.values())))
         files = os.listdir(st.bug_dir)
         test("give-up: exactly one bug report file",
              len(files) == 1, str(files))
@@ -99,10 +100,10 @@ def main():
             test("bug file: name pins date and category",
                  files[0] == "2026-11-03-connections-cat1.json", files[0])
             test("bug file: attempts and cycles recorded",
-                 rep.get("attempts") == 36 and rep.get("cycles") == 3, str(rep))
+                 rep.get("attempts") == 45 and rep.get("cycles") == 3, str(rep))
             test("bug file: chain labels in order",
-                 rep.get("chain") == ["Muse Ember 1.0", "DeepSeek Flash via MiniMax",
-                                      "DeepSeek V4 Pro", "Kimi K3"],
+                 rep.get("chain") == ["Muse Ember 1.1", "Muse Spark 1.3",
+                                      "DeepSeek Flash via MiniMax", "DeepSeek V4 Pro", "Kimi K3"],
                  str(rep.get("chain")))
             test("bug file: last violations recorded",
                  bool(rep.get("last_violations")), str(rep.get("last_violations")))

@@ -4,8 +4,9 @@ Meta provider tests (Nov 2026).
 
 Verifies the Meta fallback wiring added after the 3 Nov 2026 retest
 proved api.meta.ai serves muse-spark-1.3-contributor (replaced by
-muse-ember-1.0 on 18 Dec 2026 after Spark was removed): chain position, missing-key
-skip, the exact payload the generator sends (temperature 0.6,
+muse-ember-1.0 on 18 Dec 2026 after Spark was removed, then by
+muse-ember-1.1 with standard muse-spark-1.3 behind it on 29 Dec 2026):
+chain position, missing-key skip, the exact payload the generator sends (temperature 0.6,
 top_p 0.95, max_tokens 16384, response_format json_object,
 reasoning_effort low -- all verified live 3 Nov 2026 via the
 connector helper), the 300s timeout, continuation cost control, and
@@ -48,12 +49,13 @@ class FakeResp:
         return None
 
 
-META_CFG = {"id": "muse-ember-1.0", "api": "meta", "label": "Muse Ember 1.0"}
+META_CFG = {"id": "muse-ember-1.1", "api": "meta", "label": "Muse Ember 1.1"}
+SPARK_CFG = {"id": "muse-spark-1.3", "api": "meta", "label": "Muse Spark 1.3"}
 PROMPT = "Return a JSON object."
 FULL_JSON = '{"words": ["apple", "banana", "cherry"]}'
 
 
-def run_meta(first_text, cont_text=None):
+def run_meta(first_text, cont_text=None, cfg=META_CFG):
     """Run call_model with stubbed HTTP; return (result, captured, cont)."""
     captured = {}
     cont_captured = {}
@@ -79,7 +81,7 @@ def run_meta(first_text, cont_text=None):
             return FakeResp(body)
         gen.requests.post = fake_requests_post
     try:
-        result = gen.call_model(PROMPT, META_CFG)
+        result = gen.call_model(PROMPT, cfg)
     finally:
         gen._post_with_retries = old_post_with_retries
         gen.requests.post = old_requests_post
@@ -89,9 +91,9 @@ def run_meta(first_text, cont_text=None):
 
 def main():
     apis = [m["api"] for m in gen.MODEL_CHAIN]
-    test("meta is first in chain with contributor id",
-         apis[0] == "meta" and gen.MODEL_CHAIN[0]["id"] == "muse-ember-1.0",
-         str(apis))
+    test("meta holds the first two chain slots: Ember 1.1, then Spark 1.3",
+         gen.MODEL_CHAIN[:2] == [META_CFG, SPARK_CFG]
+         and apis.count("meta") == 2, str(gen.MODEL_CHAIN[:2]))
 
     orig_key = gen.META_API_KEY
     gen.META_API_KEY = ""
@@ -111,8 +113,13 @@ def main():
          str(cap.get("url")))
     test("meta sends Bearer auth from META_API_KEY",
          cap.get("headers", {}).get("Authorization") == "Bearer test-meta-key")
-    test("meta payload model is muse-ember-1.0",
-         payload.get("model") == "muse-ember-1.0", str(payload.get("model")))
+    test("meta payload model is muse-ember-1.1",
+         payload.get("model") == "muse-ember-1.1", str(payload.get("model")))
+    _, spark_cap, _ = run_meta(FULL_JSON, cfg=SPARK_CFG)
+    test("Spark 1.3 sends the same request apart from the model ID",
+         spark_cap.get("payload") == {**payload, "model": "muse-spark-1.3"}
+         and spark_cap.get("url") == cap.get("url"),
+         str(spark_cap.get("payload", {}).get("model")))
     test("meta payload temperature 0.6 and top_p 0.95 (shared payload)",
          payload.get("temperature") == 0.6 and payload.get("top_p") == 0.95,
          str({k: payload.get(k) for k in ("temperature", "top_p")}))

@@ -7,12 +7,13 @@ Generates daily puzzles for:
   3. Deduction (Who Am I?)
   4. Scramble (Ayah Scramble)
 
-Model fallback chain (18 Dec 2026, see MODEL_CHAIN)
+Model fallback chain (29 Dec 2026, see MODEL_CHAIN)
 ──────────────────────────────────────────────────
-1. Muse Ember 1.0             (Meta)
-2. DeepSeek Flash via MiniMax (Token Plan)
-3. DeepSeek V4 Pro            (direct - last resort, 402 until topped up)
-4. Kimi K3                    (last resort, suspended)
+1. Muse Ember 1.1             (Meta)
+2. Muse Spark 1.3             (Meta fallback, standard tier)
+3. DeepSeek Flash via MiniMax (Token Plan)
+4. DeepSeek V4 Pro            (direct - last resort, 402 until topped up)
+5. Kimi K3                    (last resort, suspended)
 
 Each game uses 1 API call (up to 5 retries), so worst case = 25 calls/day.
 A 60-second pause between games respects rate limits.
@@ -314,7 +315,7 @@ MINIMAX_M3_API_URL = "https://api.minimax.io/v1/chat/completions"
 KIMI_API_URL = "https://api.moonshot.ai/v1/chat/completions"
 META_API_URL = "https://api.meta.ai/v1/chat/completions"
 
-# Model fallback chain: Muse Ember 1.0 (Meta) -> DeepSeek Flash via MiniMax -> DeepSeek V4 Pro (direct) -> Kimi K3
+# Model fallback chain: Muse Ember 1.1 (Meta) -> Muse Spark 1.3 (Meta) -> DeepSeek Flash via MiniMax -> DeepSeek V4 Pro (direct) -> Kimi K3
 # Plan-covered/working models first (user direction, 18 Dec 2026):
 # direct DeepSeek (balance empty, 402 until topped up) and Kimi
 # (suspended; quota-429 stalls ~8 min/pass) are last-resort only, kept
@@ -325,8 +326,12 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # with the generator payload (temperature 0.6, response_format
 # json_object, reasoning_effort low all accepted). Meta removed
 # muse-spark-1.3-contributor on 17 Dec 2026 (404 model_not_found);
-# muse-ember-1.0 replaces it as a model-ID-only drop-in (smoke-tested
-# 12 Dec 2026 with the same payload: valid JSON, passed the validator).
+# muse-ember-1.0 replaced it as a model-ID-only drop-in.
+# 29 Dec 2026 (user direction): muse-ember-1.1 replaces 1.0, and standard
+# (non-contributor) muse-spark-1.3 follows it as the Meta fallback, after
+# Ember 1.0 alone failed Connections while the other providers were down.
+# Both IDs returned 200 with valid JSON on a minimal call that day, using
+# the same payload settings.
 # DeepSeek Flash via MiniMax replaced MiniMax M3 in the MiniMax slot on
 # 18 Dec 2026 (M3 timed out at 900s and failed Connections + Harf
 # validation that day). It is a third-party model served on MiniMax's
@@ -341,13 +346,14 @@ META_API_URL = "https://api.meta.ai/v1/chat/completions"
 # reasoning_effort low passed Harf in 8s but timed out on the hard
 # Connections category, so it did not go in.
 # It moved from third to second later the same day (see the order note
-# above).
+# above), and is third again since Spark 1.3 was added on 29 Dec 2026.
 # Cycles: a category gets up to _MAX_CATEGORY_PASSES full chain cycles;
 # giving up after the last writes a bug report (see _write_bug_report)
 # and the run fails, which the workflow's Notify step turns into a
 # GitHub issue. Later cycles keep the narrowed 6-surah passages.
 MODEL_CHAIN = [
-    {"id": "muse-ember-1.0", "api": "meta", "label": "Muse Ember 1.0"},
+    {"id": "muse-ember-1.1", "api": "meta", "label": "Muse Ember 1.1"},
+    {"id": "muse-spark-1.3", "api": "meta", "label": "Muse Spark 1.3"},
     {"id": "DeepSeek-Flash", "api": "minimax_m3", "label": "DeepSeek Flash via MiniMax"},
     {"id": "deepseek-v4-pro", "api": "deepseek", "label": "DeepSeek V4 Pro"},
     {"id": "kimi-k3", "api": "kimi", "label": "Kimi K3"},
@@ -885,7 +891,7 @@ def call_model(prompt, model_config, system_msg=None):
     # response_format JSON mode — not all models support it; Kimi K3 returns 400 with it
     if model_id.lower().startswith("gpt-") or api_type in ("deepseek", "gemini", "minimax_m3", "meta"):
         payload["response_format"] = {"type": "json_object"}
-    # Meta Muse (Spark, now Ember) is a reasoning model with a high default effort
+    # Meta Muse (Ember and Spark) are reasoning models with a high default effort
     # (verified 3 Nov 2026: ~600 reasoning tokens on a hello). Low
     # effort keeps fallback calls cheap; the validator and retries
     # still catch a weak category. Meta is first in the chain
@@ -5060,7 +5066,7 @@ def main():
     else:
         print(f"  ✗ DeepSeek API (DEEPSEEK_API_KEY not set)")
     if META_API_KEY:
-        print(f"  ✓ Meta API (muse-ember-1.0)")
+        print(f"  ✓ Meta API (muse-ember-1.1, muse-spark-1.3)")
     else:
         print(f"  ✗ Meta API (META_API_KEY not set)")
 
