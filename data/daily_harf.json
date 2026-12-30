@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "puzzle": {
-    "word": "وضع",
-    "display": "وَضَعَ",
-    "hint": "To set down or place in position",
-    "verseRef": "55:10",
-    "arabicVerse": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
-    "verse": "55:10 - And the earth He laid [out] for the creatures."
+    "word": "بصير",
+    "display": "بَصِير",
+    "hint": "One of Allah's names describing perfect sight and awareness of all hidden things",
+    "verseRef": "31:28",
+    "arabicVerse": "مَّا خَلْقُكُمْ وَلَا بَعْثُكُمْ إِلَّا كَنَفْسٍۢ وَٰحِدَةٍ ۗ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+    "verse": "31:28 - Your creation and your resurrection will not be but as that of a single soul. Indeed, Allāh is Hearing and Seeing."
   },
   "generated": true,
   "model": "auto (chain)"

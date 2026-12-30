@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "puzzle": {
-    "verseRef": "45:36",
-    "reference": "Al-Jathiyah (45:36)",
+    "verseRef": "50:43",
+    "reference": "Surah Qaf (50:43)",
     "segments": [
       "words 1-2",
-      "words 3-4",
-      "words 5-6",
-      "words 7-8"
+      "word 3",
+      "word 4",
+      "words 5-6"
     ],
     "translations": [
-      "Then for Allah (is) all the praise",
-      "(the) Lord (of) the heavens",
-      "and (the) Lord (of) the earth",
-      "(the) lord (of) the worlds"
+      "Indeed, We [We]",
+      "[We] give life and [We] cause death",
+      "and to Us",
+      "(is) the final return"
     ],
-    "hint": "This verse declares that all praise belongs to Allah, who is the Lord of the heavens, the Lord of the earth, and the Lord of the worlds.",
-    "arabic": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَـٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَـٰلَمِينَ",
+    "hint": "Allah declares that He alone gives life and causes death, and that the final return of all people is to Him.",
+    "arabic": "إِنَّا نَحْنُ نُحْىِۦ وَنُمِيتُ وَإِلَيْنَا ٱلْمَصِيرُ",
     "words": [
-      "فَلِلَّهِ ٱلْحَمْدُ",
-      "رَبِّ ٱلسَّمَـٰوَٰتِ",
-      "وَرَبِّ ٱلْأَرْضِ",
-      "رَبِّ ٱلْعَـٰلَمِينَ"
+      "إِنَّا نَحْنُ",
+      "نُحْىِۦ وَنُمِيتُ",
+      "وَإِلَيْنَا",
+      "ٱلْمَصِيرُ"
     ],
-    "verseEn": "Then, to Allāh belongs [all] praise - Lord of the heavens and Lord of the earth, Lord of the worlds."
+    "verseEn": "Indeed, it is We who give life and cause death, and to Us is the destination"
   },
   "generated": true,
   "model": "auto (chain)"

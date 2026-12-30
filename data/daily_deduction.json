@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "puzzle": {
-    "title": "The Long Wait through Sorrow",
-    "intro": "Imagine a household marked by deep love and sudden loss, where one individual endures years of separation, warns loved ones with caution, and refuses to despair of relief from Allah. Follow the signs of grief, patience, and restored sight to uncover who this servant of Allah is.",
+    "title": "The Vow Spoken before Birth",
+    "intro": "Before a birth arrives, a solemn promise is made in hope of devoted service. A prayer for protection is offered, a name is chosen, and trust is placed in Allah for what follows. Trace the unfolding signs from vow to entrustment and uncover the identity behind this account.",
     "clues": [
-      "I am a servant of Allah who received guidance and was chosen among the righteous.",
-      "I had many children, and one of them saw in a dream eleven stars, the sun, and the moon prostrating to them.",
-      "I warned my children to enter through separate gates and entrusted their affairs to Allah.",
-      "I lost a beloved child, and I said that Allah is the best guardian and the most merciful of the merciful.",
-      "My eyes whitened from sorrow over the one I missed, yet I told my children not to despair of relief from Allah.",
-      "I turned away from my children saying, O sorrow for the one I lost, and my sight returned when a garment of my child was cast over my face."
+      "I made a vow to Allah concerning what was in my womb, consecrated for devoted service.",
+      "I delivered a female, and Allah knew best what I delivered.",
+      "I named the newborn Maryam.",
+      "I sought refuge in Allah for the newborn and for descendants from Satan the outcast.",
+      "Allah accepted the newborn with goodly acceptance and caused growth in a good manner.",
+      "Allah entrusted the newborn to Zakariya, who found provision with the newborn in the sacred chamber."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Prophet Yaqub (Jacob)",
-          "Prophet Yusuf (Joseph)",
-          "Prophet Ishaq (Isaac)",
-          "Prophet Harun (Aaron)",
-          "Prophet Musa (Moses)"
+          "Maryam, the mother of Isa",
+          "The Wife of Prophet Lut",
+          "The Mother of Musa",
+          "The Wife of Imran",
+          "The Wife of Pharaoh"
         ],
-        "answer": "Prophet Yaqub (Jacob)"
+        "answer": "The Wife of Imran"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being thrown into a well by siblings",
-          "Parting the sea with a staff",
-          "Building a large vessel for a flood",
-          "Losing a beloved child and grieving until eyes whitened",
+          "Being cast into a fire that became cool and peaceful",
+          "Vowing the unborn child to devoted service",
+          "Crossing a divided sea to safety",
+          "Raising a staff that became a serpent",
           "Being swallowed by a great fish"
         ],
-        "answer": "Losing a beloved child and grieving until eyes whitened"
+        "answer": "Vowing the unborn child to devoted service"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A garment cast over the face restoring sight",
+          "A staff turned into a serpent",
           "A she-camel sent as a sign",
-          "A staff that became a serpent",
-          "A burning bush in a sacred valley",
-          "A whale that swallowed a prophet"
+          "A basket cast into the river",
+          "The child in the womb",
+          "An ark built upon dry land"
         ],
-        "answer": "A garment cast over the face restoring sight"
+        "answer": "The child in the womb"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "A great fish cast the prophet onto a shore",
-          "Sight returned after the garment was cast over the face",
-          "The sea split into two parts",
-          "A flood destroyed the disbelievers",
-          "A kingdom was given and wisdom was granted"
+          "Drowned with a tyrant and an army",
+          "Accepted by Allah with goodly acceptance",
+          "Led across the sea to safety",
+          "Destroyed by a mighty blast",
+          "Swallowed by a fish and then cast ashore"
         ],
-        "answer": "Sight returned after the garment was cast over the face"
+        "answer": "Accepted by Allah with goodly acceptance"
       }
     },
-    "verseRef": "12:84",
-    "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
-    "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+    "verseRef": "3:35",
+    "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+    "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
   },
   "generated": true,
   "model": "auto (chain)"
