@@ -5488,6 +5488,10 @@ body:has(#result-modal:not(.hidden)) .toast {
 }
 
 /* Light mode adjustments */
+[data-theme="light"] .shukr-body {
+    color: #333333;
+}
+
 [data-theme="light"] .shukr-dua {
     background: rgba(201, 162, 39, 0.08);
 }
