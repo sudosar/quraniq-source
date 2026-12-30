@@ -2340,6 +2340,168 @@ textarea {
     margin-right: auto;
 }
 
+/* ---------- Letter help (opt-in; js/letter-help.js) ---------- */
+.harf-keyboard.letter-help .key:not(.key-action) {
+    /* Same key height as without labels, so the board keeps its size */
+    flex-direction: column;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+/* Tall enough for Amiri's deep tails (ح ع ج) to clear the label */
+.key-letter {
+    font-size: 0.92em;
+    line-height: 1.62;
+}
+
+.key-latin {
+    font-family: var(--font-main);
+    font-size: max(12px, 0.72rem);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/* ʾ and ʿ alone are specks at label size */
+.key-latin.is-mark {
+    height: 1.1em;
+    font-size: max(12px, 0.72rem);
+}
+
+.key-latin.is-mark::first-line {
+    font-size: 1.9em;
+    line-height: 0.95;
+}
+
+/* Floats over the hint, so nothing moves under the player's finger */
+.letter-card {
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    bottom: calc(100% + 4px);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 14px;
+    border: 2px solid var(--accent);
+    border-radius: 14px;
+    background: var(--bg-card);
+    color: var(--text);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+}
+
+.letter-card-key {
+    flex: none;
+    min-width: 1.4em;
+    font-family: var(--font-arabic);
+    font-size: 2.4rem;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--accent);
+}
+
+.letter-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    font-size: 0.95rem;
+    line-height: 1.35;
+}
+
+.letter-card-text bdi {
+    font-family: var(--font-arabic);
+    font-size: 1.25em;
+}
+
+.letter-help-tip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2px;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.letter-help-tip button {
+    min-height: 32px;
+    border: none;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.letter-help-tip-on {
+    padding: 0 2px;
+    font-weight: 700 !important;
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.letter-help-tip-close {
+    flex: none;
+    width: 40px;
+    font-size: 1.3rem !important;
+    color: var(--text-secondary);
+}
+
+.sidebar-switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 44px;
+    padding: 6px 16px;
+    border: none;
+    border-top: 1px solid var(--border);
+    background: none;
+    color: var(--text);
+    font-family: var(--font-main);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    flex: 1 0 auto;
+}
+
+.sidebar-switch small {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+.sidebar-switch-track {
+    flex: none;
+    width: 48px;
+    height: 28px;
+    padding: 3px;
+    border-radius: 14px;
+    background: var(--text-secondary);
+    transition: background 0.15s;
+}
+
+.sidebar-switch-track::before {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 0.15s;
+}
+
+.sidebar-switch[aria-checked="true"] .sidebar-switch-track {
+    background: var(--accent);
+}
+
+.sidebar-switch[aria-checked="true"] .sidebar-switch-track::before {
+    transform: translateX(20px);
+}
+
 /* ============ DEDUCTION GAME ============ */
 .deduction-story {
     background: var(--bg-card);
@@ -3283,6 +3445,79 @@ body:has(#result-modal:not(.hidden)) .toast {
     visibility: visible;
 }
 
+/* Harf: the word just played, above its verse */
+.result-learn {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 14px;
+    padding: 10px 16px;
+    font-family: var(--font-main);
+    text-align: left;
+}
+
+.result-learn[hidden] {
+    display: none;
+}
+
+.result-learn-play {
+    grid-row: 1 / span 2;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+[data-theme="dark"] .result-learn-play {
+    color: #0d0e12;
+}
+
+.result-learn-head,
+.result-learn-info {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 12px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.result-learn-word {
+    font-family: var(--font-arabic);
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.result-learn-translit {
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+.result-learn-meaning {
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.result-learn-root {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.result-learn-root bdi {
+    font-family: var(--font-arabic);
+    font-size: 1.2em;
+    color: var(--text);
+}
+
+.result-learn,
 .result-verse,
 .result-score {
     background: var(--panel-bg);

@@ -41,7 +41,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261223-feedback">
+    <link rel="stylesheet" href="style.css?v=20261230-letter-help">
     <link rel="stylesheet" href="css/juz-puzzle.css?v=20260212">
     <link rel="stylesheet" href="css/leaderboard.css?v=20261218-levels">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -373,6 +373,7 @@
                 </div>
                 <div class="result-body">
                     <div class="result-scroll" id="result-scroll">
+                        <div id="result-learn" class="result-learn" role="group" aria-label="Today’s word" hidden></div>
                         <div id="result-verse" class="result-verse"></div>
                         <div id="result-audio" class="result-audio-row" style="display:none;">
                             <button id="result-autoplay-btn" class="result-autoplay-btn"
@@ -502,6 +503,12 @@
                     <button class="text-size-option" data-size="2" aria-label="Extra large text">A++</button>
                 </div>
             </div>
+            <button id="letter-help-switch" class="sidebar-switch" type="button" role="switch" aria-checked="false"
+                aria-describedby="letter-help-switch-note">
+                <span class="sidebar-switch-text">Letter help
+                    <small id="letter-help-switch-note">Harf by Harf: see and hear each letter</small></span>
+                <span class="sidebar-switch-track" aria-hidden="true"></span>
+            </button>
             <div class="sidebar-actions">
                 <button id="save-progress-btn" class="sidebar-action-btn half">
                     <span aria-hidden="true">💾</span> Save Progress
@@ -696,9 +703,10 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
 
     <script src="puzzles.js?v=20260210m"></script>
-    <script src="js/utils.js?v=20261223-feedback"></script>
+    <script src="js/utils.js?v=20261230-letter-help"></script>
     <script src="js/connections.js?v=20261223-feedback"></script>
-    <script src="js/harf.js?v=20261223-feedback"></script>
+    <script src="js/letter-help.js?v=20261230-letter-help"></script>
+    <script src="js/harf.js?v=20261230-letter-help"></script>
     <script src="js/deduction.js?v=20261223-feedback"></script>
     <script src="js/scramble.js?v=20261223-feedback"></script>
     <script src="js/onboarding.js?v=20261214-harf-ux"></script>
@@ -709,7 +717,7 @@
     <!-- Firebase Setup & Configuration -->
     <script src="js/firebase-groups.js?v=20261218-levels"></script>
     <script src="js/leaderboard-ui.js?v=20261218-levels"></script>
-    <script src="js/app.js?v=20261221-conn-overflow"></script>
+    <script src="js/app.js?v=20261230-letter-help"></script>
     <script>
         // Register Service Worker for PWA
         if ('serviceWorker' in navigator) {

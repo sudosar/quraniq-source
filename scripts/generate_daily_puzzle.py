@@ -2753,7 +2753,10 @@ OUTPUT FORMAT: Return a valid JSON object:
   "word": "Arabic word WITHOUT diacritics (for matching, e.g. رحمة)",
   "display": "Arabic word WITH diacritics (for display, e.g. رَحْمَة)",
   "hint": "English hint that helps guess the word",
-  "verseRef": "surah:ayah (e.g. 2:255)"
+  "verseRef": "surah:ayah (e.g. 2:255)",
+  "meaning": "Plain English meaning of the word, 1-6 words (e.g. mercy)",
+  "translit": "Transliteration with macrons and dots (e.g. raḥmah)",
+  "root": "Arabic root letters without spaces (e.g. رحم)"
 }}
 
 IMPORTANT:
@@ -2763,6 +2766,7 @@ IMPORTANT:
 - The hint MUST NOT directly reveal or contain the Arabic word (e.g. if the word is "hear", the hint must not be "hear" or "the word is hear")
 - Choose words that are meaningful Islamic concepts
 - The verse MUST be from a surah NOT in the forbidden surahs list
+- meaning, translit and root are shown only after the game, on a learning card
 - Do NOT include full verse text - only the ref. Verse text will be looked up separately."""
 
 
@@ -3524,7 +3528,8 @@ def fetch_verse_text(ref, max_retries=3):
             # Build word-by-word translations list (excluding end markers)
             wbw = []
             for w in words:
-                if w.get("char_type_name") == "end":
+                # Words only, as js/utils.js fetchWordByWord() counts them
+                if w.get("char_type_name", "word") != "word":
                     continue
                 text = w.get("text_uthmani", "")
                 trans = w.get("translation", {})
@@ -3595,6 +3600,24 @@ def enrich_single_category(cat):
     return cat, mismatches
 
 
+def add_harf_learning(puzzle, wbw):
+    """Set the learning-card fields (see harf_learning.py) on a finished puzzle.
+
+    Extras only: whatever goes wrong here, the puzzle is published without them.
+    """
+    fields = {}
+    try:
+        from harf_learning import learning_fields
+        with open(ROOT_LEXICON_PATH, encoding="utf-8") as f:
+            fields = learning_fields(puzzle, wbw, json.load(f), normalize_arabic)
+    except Exception as e:
+        print(f"  ⚠ Learning card fields skipped: {type(e).__name__}: {e}")
+    for key in ("translit", "meaning", "root", "wordPosition"):
+        puzzle.pop(key, None)  # the model's unchecked versions
+    puzzle.update(fields)
+    print(f"  ✓ Learning card: {fields or 'no fields'}")
+
+
 def enrich_harf_with_verses(puzzle):
     """Post-process a Harf puzzle: look up full verse text from Quran API.
 
@@ -3642,6 +3665,7 @@ def enrich_harf_with_verses(puzzle):
         if not puzzle.get("verse"):
             puzzle["verse"] = ref
 
+    add_harf_learning(puzzle, (verse_data or {}).get("wbw"))
     return puzzle
 def enrich_scramble_with_verses(puzzle):
     """Post-process a Scramble puzzle: look up full verse text from Quran API.

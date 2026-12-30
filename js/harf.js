@@ -141,6 +141,8 @@ function setupHarfGame() {
         showHarfResult(won, true);
     }
 
+    if (typeof renderLetterHelpTip === 'function') renderLetterHelpTip();
+
     // Size the board so it and the full keyboard fit on one screen
     scheduleHarfFit();
 }
@@ -209,6 +211,8 @@ function renderHarfKeyboard() {
         });
         kb.appendChild(rowEl);
     });
+    // letter-help.js is missing from an older cached page
+    if (typeof applyLetterHelp === 'function') applyLetterHelp();
 }
 
 /**
@@ -723,6 +727,14 @@ function showHarfResult(won, cacheOnly) {
         title: won ? `Solved in ${guessRows}!${hintNote}` : `The word was: ${displayWord}`,
         arabic: harf.puzzle.arabicVerse || displayWord,
         translation: harf.puzzle.verse,
+        learn: {
+            word: displayWord,
+            translit: harf.puzzle.translit,
+            meaning: harf.puzzle.meaning,
+            root: harf.puzzle.root,
+            ref: harf.puzzle.verseRef || extractVerseRef(harf.puzzle.verse),
+            position: harf.puzzle.wordPosition
+        },
         emojiGrid: emojiGrid.trim(),
         moons: won ? moons : null,
         statsText: `${tries}/${harf.maxRows}${hintNote}`,
@@ -737,6 +749,7 @@ function showHarfResult(won, cacheOnly) {
     }
 
     showResultModal(resultData);
+    if (typeof renderLetterHelpTip === 'function') renderLetterHelpTip(); // not a newcomer any more
     trackGameComplete('harf', won, won ? guessRows : 0);
     updateModeStats('harf', won, won ? guessRows : 0);
 

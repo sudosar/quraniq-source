@@ -701,6 +701,7 @@ function showHelpModal() {
             <p>Hamza and letter forms don't matter: ا = أ = إ = آ, ي = ى, ه = ة. Type the word as you normally would.</p>
             <p><strong>💡 Reveal a Letter</strong> shows one correct letter in its own row. It uses one of your 6 tries and one 🌙.</p>
             <p>Press <strong>إدخال / Enter</strong> to check a word and <strong>حذف / Delete</strong> to remove a letter.</p>
+            <p><strong>New to Arabic letters?</strong> Turn on <strong>Letter help</strong> in the ☰ menu. Each key shows its sound in English letters and says it when you tap. Hold a key to hear it without typing. It’s free and doesn’t change your score.</p>
         `,
         deduction: `
             <h3>Who Am I?</h3>
@@ -761,9 +762,9 @@ function showHelpModal() {
 }
 
 // ==================== RESULT MODAL ====================
-function showResultModal({ icon, title, verse, arabic, translation, emojiGrid, statsText, shareText, moons, verseRef, crescentRow, connScore, exploredCount, totalVerses, dynamicShareFn }) {
+function showResultModal({ icon, title, learn, verse, arabic, translation, emojiGrid, statsText, shareText, moons, verseRef, crescentRow, connScore, exploredCount, totalVerses, dynamicShareFn }) {
     // Cache the result so it can be re-opened later
-    app.lastResults[app.currentMode] = { icon, title, verse, arabic, translation, emojiGrid, statsText, shareText, moons, verseRef, crescentRow, connScore, exploredCount, totalVerses, dynamicShareFn };
+    app.lastResults[app.currentMode] = { icon, title, learn, verse, arabic, translation, emojiGrid, statsText, shareText, moons, verseRef, crescentRow, connScore, exploredCount, totalVerses, dynamicShareFn };
     // Show the "View Results" button in the game area
     showViewResultsButton(app.currentMode);
 
@@ -781,6 +782,8 @@ function showResultModal({ icon, title, verse, arabic, translation, emojiGrid, s
 
     document.getElementById('result-icon').textContent = icon;
     document.getElementById('result-title').textContent = title;
+
+    renderResultLearn(learn);
 
     const verseEl = document.getElementById('result-verse');
     // Try to extract a surah:ayah ref for linking
@@ -976,6 +979,54 @@ function showResultModal({ icon, title, verse, arabic, translation, emojiGrid, s
     }
 
     openResultSheet(app.currentMode);
+}
+
+/**
+ * The word just played, above the verse: vowelled word, transliteration,
+ * meaning, root and its recitation. Only `word` is certain to exist (puzzles
+ * made before Dec 2026 have nothing else), so every other part is optional.
+ */
+function renderResultLearn(learn) {
+    const el = document.getElementById('result-learn');
+    if (!el) return; // an older cached page
+    el.replaceChildren();
+    el.hidden = !learn?.word;
+    if (el.hidden) return;
+
+    const add = (parent, tag, cls, text, lang) => {
+        const value = typeof text === 'string' ? text.trim() : '';
+        if (!value) return;
+        const node = document.createElement(tag);
+        node.className = cls;
+        node.textContent = value;
+        if (lang) { node.lang = lang; node.dir = 'rtl'; }
+        parent.appendChild(node);
+        return node;
+    };
+
+    if (learn.ref) {
+        const play = add(el, 'button', 'result-learn-play', '▶');
+        play.type = 'button';
+        play.setAttribute('aria-label', 'Hear the word recited');
+        play.addEventListener('click', () => {
+            stopQuranAudio(); // the verse may be playing itself
+            speakArabic(learn.word, learn.ref, learn.position);
+        });
+        fetchWordByWord(learn.ref); // ready before the tap: iOS blocks sound that starts late
+    }
+    const head = el.appendChild(document.createElement('div'));
+    head.className = 'result-learn-head';
+    add(head, 'span', 'result-learn-word', learn.word, 'ar');
+    add(head, 'span', 'result-learn-translit', learn.translit);
+    const info = el.appendChild(document.createElement('div'));
+    info.className = 'result-learn-info';
+    add(info, 'span', 'result-learn-meaning', learn.meaning);
+    if (typeof learn.root === 'string' && learn.root.trim()) {
+        const root = add(info, 'span', 'result-learn-root', 'Root ');
+        root.append(' ');
+        add(root, 'bdi', '', [...learn.root.replace(/\s/g, '')].join(' '), 'ar');
+    }
+    if (!info.childNodes.length) info.remove();
 }
 
 // ==================== RESULT SHEET ====================

@@ -346,70 +346,66 @@ function stripSuffixes(str) {
 }
 
 /**
+ * The verse word that `text` stands for, or null. Puzzles use dictionary
+ * spellings (أَنْهَار) while the verse has Uthmani ones with attached particles
+ * (وَٱلْأَنْهَٰرَ), so each pass is looser than the one before, and every word is
+ * tried at one strictness before moving on: a loose match early in the verse
+ * must not beat an exact one later. Returns null rather than guess wildly.
+ * @param {{arabic: string, isSeparator?: boolean}[]} words
+ */
+function findVerseWord(words, text) {
+    const stem = (s) => stripSuffixes(stripPrefixes(s));
+    const noAlif = (s) => s.replace(/ا/g, '');
+    const forms = (s) => ({ full: s, stem: stem(s), deep: noAlif(deepNormalize(stem(s))) });
+
+    const verse = words.filter(w => !w.isSeparator)
+        .map(word => ({ word, ...forms(normalizeForMatch(word.arabic)) }))
+        .filter(w => w.full);
+    const whole = normalizeForMatch(text);
+    const tile = whole.split(/\s+/).filter(Boolean).map(forms); // a tile can hold several words
+    if (!tile.length) return null;
+
+    const same = (a, b, min) => a.length >= min && a === b;
+    const starts = (a, b) => Math.min(a.length, b.length) >= 3 && (a.startsWith(b) || b.startsWith(a));
+    const passes = [
+        w => w.full === whole,
+        w => w.full === tile[0].full,
+        w => same(noAlif(w.full), noAlif(tile[0].full), 2),
+        w => noAlif(tile[0].full).length >= 3 && noAlif(w.full).endsWith(noAlif(tile[0].full)), // يَٰحَسْرَةً
+        w => tile.some(t => same(w.stem, t.stem, 2)),
+        w => tile.some(t => same(w.deep, t.deep, 2)),
+        w => tile.some(t => starts(w.stem, t.stem) || starts(w.deep, t.deep))
+    ];
+    for (const pass of passes) {
+        const hit = verse.find(pass);
+        if (hit) return hit.word;
+    }
+    return null;
+}
+
+/**
  * Speak Arabic text using Quranic word-by-word audio if a reference is provided,
  * otherwise falling back to client-side Text-to-Speech (Web Speech API).
  * @param {string} text - The Arabic text to speak (usually a single word)
  * @param {string} [ref] - Optional Quranic reference for high-quality audio
+ * @param {number} [position] - The word's place in the verse (1 = first), when known
  */
-async function speakArabic(text, ref) {
+async function speakArabic(text, ref, position) {
     if (!text) return;
-    const cleanText = normalizeForMatch(text);
 
     // 1. Try high-quality word-by-word audio if ref is available
     if (ref) {
         try {
             const words = await fetchWordByWord(ref);
-            if (words && words.length > 0) {
-                const cleanRoot = stripSuffixes(stripPrefixes(cleanText));
-                const tileWords = cleanText.split(/\s+/);
-                // 1. Try exact match first
-                let match = words.find(w => !w.isSeparator && normalizeForMatch(w.arabic) === cleanText);
-
-                // 2. Try matching the first word of a multi-word tile
-                if (!match && tileWords.length > 1) {
-                    match = words.find(w => !w.isSeparator && normalizeForMatch(w.arabic) === tileWords[0]);
-                }
-
-                // 3. Try root-to-root match
-                if (!match) {
-                    match = words.find(w => {
-                        if (w.isSeparator) return false;
-                        const wNorm = normalizeForMatch(w.arabic);
-                        const wRoot = stripSuffixes(stripPrefixes(wNorm));
-
-                        // Match entire root
-                        if (wRoot === cleanRoot && wRoot.length >= 2) return true;
-
-                        // Match any word's root in a multi-word sequence
-                        for (const tr of tileRoots) {
-                            if (tr.length >= 2 && (wRoot === tr || wRoot.startsWith(tr) || tr.startsWith(wRoot))) {
-                                return true;
-                            }
-                        }
-
-                        // Deep normalize fallback
-                        const wDeep = deepNormalize(wRoot);
-                        if (wDeep.length >= 2) {
-                            for (const tr of tileRoots) {
-                                const tDeep = deepNormalize(tr);
-                                if (tDeep.length >= 2 && (wDeep === tDeep || wDeep.startsWith(tDeep) || tDeep.startsWith(wDeep))) {
-                                    return true;
-                                }
-                            }
-                        }
-                        return false;
-                    });
-                }
-
-                if (match && match.audio_url) {
-                    const audioUrl = `https://audio.qurancdn.com/${match.audio_url}`;
-                    const audio = new Audio(audioUrl);
-                    audio.play().catch(e => {
-                        console.warn('WBW audio play failed, falling back to TTS', e);
-                        speakWithTTS(text);
-                    });
-                    return;
-                }
+            const known = Number.isInteger(position) ? words?.[position - 1] : null;
+            const match = known && !known.isSeparator ? known : findVerseWord(words || [], text);
+            if (match && match.audio_url) {
+                const audio = new Audio(`https://audio.qurancdn.com/${match.audio_url}`);
+                audio.play().catch(e => {
+                    console.warn('WBW audio play failed, falling back to TTS', e);
+                    speakWithTTS(text);
+                });
+                return;
             }
         } catch (e) {
             console.warn('WBW audio fetch failed', e);
