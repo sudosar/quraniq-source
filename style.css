@@ -5411,7 +5411,7 @@ body:has(#result-modal:not(.hidden)) .toast {
 
 .shukr-body {
     font-size: 0.88rem;
-    color: var(--text-primary, #e0e0e0);
+    color: var(--text);
     line-height: 1.65;
     margin-bottom: 8px;
     text-align: left;
@@ -5484,14 +5484,10 @@ body:has(#result-modal:not(.hidden)) .toast {
 }
 
 .shukr-contact a:hover {
-    color: var(--text-primary, #e0e0e0);
+    color: var(--text);
 }
 
 /* Light mode adjustments */
-[data-theme="light"] .shukr-body {
-    color: #333333;
-}
-
 [data-theme="light"] .shukr-dua {
     background: rgba(201, 162, 39, 0.08);
 }
