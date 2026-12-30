@@ -5411,7 +5411,7 @@ body:has(#result-modal:not(.hidden)) .toast {
 
 .shukr-body {
     font-size: 0.88rem;
-    color: var(--text-primary, #e0e0e0);
+    color: var(--text);
     line-height: 1.65;
     margin-bottom: 8px;
     text-align: left;
@@ -5474,6 +5474,17 @@ body:has(#result-modal:not(.hidden)) .toast {
 
 .shukr-closing .shukr-body {
     text-align: center;
+}
+
+.shukr-contact a {
+    color: var(--islamic-gold, #c9a227);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.shukr-contact a:hover {
+    color: var(--text);
 }
 
 /* Light mode adjustments */
