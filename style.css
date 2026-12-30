@@ -5476,6 +5476,17 @@ body:has(#result-modal:not(.hidden)) .toast {
     text-align: center;
 }
 
+.shukr-contact a {
+    color: var(--islamic-gold, #c9a227);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.shukr-contact a:hover {
+    color: var(--text-primary, #e0e0e0);
+}
+
 /* Light mode adjustments */
 [data-theme="light"] .shukr-dua {
     background: rgba(201, 162, 39, 0.08);
