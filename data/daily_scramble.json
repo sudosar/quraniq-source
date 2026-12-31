@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "puzzle": {
-    "verseRef": "50:43",
-    "reference": "Surah Qaf (50:43)",
+    "verseRef": "20:98",
+    "reference": "Surah Ta-Ha (20:98)",
     "segments": [
-      "words 1-2",
-      "word 3",
-      "word 4",
-      "words 5-6"
+      "words 1-3",
+      "words 4-6",
+      "words 7-9",
+      "words 10-12"
     ],
     "translations": [
-      "Indeed, We [We]",
-      "[We] give life and [We] cause death",
-      "and to Us",
-      "(is) the final return"
+      "Only your God (is) Allah",
+      "the One (there is) no god",
+      "but He He has encompassed",
+      "all things (in) knowledge"
     ],
-    "hint": "Allah declares that He alone gives life and causes death, and that the final return of all people is to Him.",
-    "arabic": "إِنَّا نَحْنُ نُحْىِۦ وَنُمِيتُ وَإِلَيْنَا ٱلْمَصِيرُ",
+    "hint": "This verse declares that Allah alone is your god, there is no god except He, and He encompasses everything in knowledge.",
+    "arabic": "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًۭا",
     "words": [
-      "إِنَّا نَحْنُ",
-      "نُحْىِۦ وَنُمِيتُ",
-      "وَإِلَيْنَا",
-      "ٱلْمَصِيرُ"
+      "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ",
+      "ٱلَّذِى لَآ إِلَـٰهَ",
+      "إِلَّا هُوَ ۚ وَسِعَ",
+      "كُلَّ شَىْءٍ عِلْمًۭا"
     ],
-    "verseEn": "Indeed, it is We who give life and cause death, and to Us is the destination"
+    "verseEn": "Your god is only Allāh, except for whom there is no deity. He has encompassed all things in knowledge.\""
   },
   "generated": true,
   "model": "auto (chain)"

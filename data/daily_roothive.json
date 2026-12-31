@@ -1,547 +1,555 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "puzzle": {
-    "center": "ع",
+    "center": "ن",
     "outer": [
-      "م",
-      "ج",
-      "ز",
+      "ب",
+      "و",
       "ا",
       "ي",
-      "و"
+      "ت",
+      "ج"
     ],
     "root": {
-      "letters": "عجز",
-      "display": "ع ج ز",
-      "translit": "ʿ-j-z",
-      "meaning": "This root centers on weakness and inability, being unable to act or keep up. From that sense come words for frustrating or escaping pursuers, failing, an aged woman weakened by years, and the lower trunks left behind.",
-      "occurrences": 26,
-      "lemmaCount": 6
+      "letters": "جنب",
+      "display": "ج ن ب",
+      "translit": "j-n-b",
+      "meaning": "This root centers on being to one side or turning aside from something. Its words therefore speak of sides and of moving away to avoid contact or impurity.",
+      "occurrences": 33,
+      "lemmaCount": 7
     },
     "words": [
       {
-        "w": "اعز",
+        "w": "ابن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "أَعَزّ",
-            "gloss": "mightier",
+            "lemma": "ابْن",
+            "gloss": "son",
             "type": "noun",
-            "root": "عزز",
-            "count": 3,
-            "ref": "11:92",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "جمع",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "جَمَعَ",
-            "gloss": "assemble",
-            "type": "verb",
-            "root": "جمع",
-            "count": 22,
-            "ref": "5:109",
-            "pos": 2,
-            "alt": [
-              "gathered",
-              "gather"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "جَمْع",
-            "gloss": "all together",
-            "type": "noun",
-            "root": "جمع",
-            "count": 13,
-            "ref": "18:99",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
             "pos": 11,
             "alt": [
-              "accumulation",
-              "collectively"
+              "sons",
+              "children"
             ]
           }
         ]
       },
       {
-        "w": "جوع",
+        "w": "بنت",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "جُوع",
-            "gloss": "hunger",
+            "lemma": "بِنْت",
+            "gloss": "daughters",
             "type": "noun",
-            "root": "جوع",
-            "count": 4,
-            "ref": "88:7",
-            "pos": 6
+            "root": "بني",
+            "count": 17,
+            "ref": "43:16",
+            "pos": 5
           }
         ]
       },
       {
-        "w": "زعم",
+        "w": "بني",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "زَعَمَ",
-            "gloss": "claim",
-            "type": "verb",
-            "root": "زعم",
-            "count": 13,
-            "ref": "64:7",
-            "pos": 1,
-            "form": 1
+            "lemma": "بُنَىّ",
+            "gloss": "children",
+            "type": "noun",
+            "root": "بني",
+            "count": 80,
+            "ref": "2:83",
+            "pos": 4,
+            "alt": [
+              "children of israel",
+              "sons"
+            ]
           },
           {
-            "lemma": "زَعْم",
-            "gloss": "claim",
-            "type": "noun",
-            "root": "زعم",
-            "count": 2,
-            "ref": "6:136",
-            "pos": 12
+            "lemma": "بَنَى",
+            "gloss": "construct",
+            "type": "verb",
+            "root": "بني",
+            "count": 11,
+            "ref": "40:36",
+            "pos": 4,
+            "alt": [
+              "build"
+            ],
+            "form": 1
           }
         ]
       },
       {
-        "w": "عام",
+        "w": "بين",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "عام",
-            "gloss": "year",
+            "lemma": "بَيْن",
+            "gloss": "between",
             "type": "noun",
-            "root": "عوم",
-            "count": 9,
-            "ref": "2:259",
-            "pos": 20,
+            "root": "بين",
+            "count": 266,
+            "ref": "2:66",
+            "pos": 4,
             "alt": [
-              "one year",
-              "two years"
+              "before",
+              "among"
+            ]
+          },
+          {
+            "lemma": "بَيَّنُ",
+            "gloss": "makes clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 35,
+            "ref": "2:68",
+            "pos": 5,
+            "alt": [
+              "to make clear",
+              "allah makes clear"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "جان",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "جانّ",
+            "gloss": "any jinn",
+            "type": "active participle",
+            "root": "جنن",
+            "count": 7,
+            "ref": "27:10",
+            "pos": 7,
+            "alt": [
+              "snake"
             ]
           }
         ]
       },
       {
-        "w": "عجز",
+        "w": "جنب",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "عَجَزْ",
-            "gloss": "am i unable",
-            "type": "verb",
-            "root": "عجز",
-            "count": 1,
-            "ref": "5:31",
-            "pos": 14,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "عزم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَزْم",
-            "gloss": "matters",
+            "lemma": "جَنب",
+            "gloss": "regard",
             "type": "noun",
-            "root": "عزم",
-            "count": 5,
-            "ref": "3:186",
-            "pos": 23,
-            "alt": [
-              "determination",
-              "matters requiring determination"
-            ]
+            "root": "جنب",
+            "count": 8,
+            "ref": "39:56",
+            "pos": 9
           },
           {
-            "lemma": "عَزَمَ",
-            "gloss": "determined",
-            "type": "verb",
-            "root": "عزم",
-            "count": 4,
-            "ref": "47:21",
-            "pos": 5,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "عمي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَمِيَ",
-            "gloss": "blinded",
-            "type": "verb",
-            "root": "عمي",
-            "count": 7,
-            "ref": "6:104",
-            "pos": 10,
-            "alt": [
-              "blind"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "عَمي",
-            "gloss": "blind",
+            "lemma": "جُنُب",
+            "gloss": "impure",
             "type": "adjective",
-            "root": "عمي",
-            "count": 2,
-            "ref": "7:64",
-            "pos": 14
-          },
-          {
-            "lemma": "عَمًى",
-            "gloss": "blindness",
-            "type": "noun",
-            "root": "عمي",
-            "count": 2,
-            "ref": "41:44",
-            "pos": 25
-          }
-        ]
-      },
-      {
-        "w": "عوج",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عِوَج",
-            "gloss": "crookedness",
-            "type": "noun",
-            "root": "عوج",
-            "count": 9,
-            "ref": "3:99",
-            "pos": 12,
-            "alt": [
-              "crooked",
-              "any crookedness"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عيي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَيِي",
-            "gloss": "tired",
-            "type": "verb",
-            "root": "عيي",
-            "count": 2,
-            "ref": "46:33",
-            "pos": 10,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "اجمع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَجْمَع",
-            "gloss": "all",
-            "type": "noun",
-            "root": "جمع",
-            "count": 26,
-            "ref": "2:161",
-            "pos": 13,
-            "alt": [
-              "all together",
-              "together"
-            ]
-          },
-          {
-            "lemma": "أَجْمَعُ",
-            "gloss": "put together",
-            "type": "verb",
-            "root": "جمع",
+            "root": "جنب",
             "count": 4,
-            "ref": "10:71",
-            "pos": 20,
+            "ref": "4:43",
+            "pos": 14,
             "alt": [
-              "all resolve",
-              "agreed"
-            ],
-            "form": 4
+              "state of ceremonial impurity",
+              "distance"
+            ]
           }
         ]
       },
       {
-        "w": "اعمي",
+        "w": "نبا",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "أَعْمَى",
-            "gloss": "blind",
+            "lemma": "نَبَأ",
+            "gloss": "news",
             "type": "noun",
-            "root": "عمي",
-            "count": 21,
-            "ref": "2:18",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "اوزع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَوْزِعْ",
-            "gloss": "grant me power",
-            "type": "verb",
-            "root": "وزع",
-            "count": 2,
-            "ref": "27:19",
-            "pos": 7,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اوعي",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَوْعَى",
-            "gloss": "hoarded",
-            "type": "verb",
-            "root": "وعي",
-            "count": 2,
-            "ref": "70:18",
-            "pos": 2,
-            "alt": [
-              "keep within themselves"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "جامع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "جامِع",
-            "gloss": "collective action",
-            "type": "active participle",
-            "root": "جمع",
-            "count": 3,
-            "ref": "3:9",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
             "pos": 3,
             "alt": [
-              "gather"
+              "story"
             ]
           }
         ]
       },
       {
-        "w": "جميع",
+        "w": "نبي",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "جَمِيع",
-            "gloss": "together",
+            "lemma": "نَبِيّ",
+            "gloss": "prophet",
             "type": "noun",
-            "root": "جمع",
-            "count": 53,
-            "ref": "2:29",
-            "pos": 8,
+            "root": "نبأ",
+            "count": 75,
+            "ref": "2:91",
+            "pos": 24,
             "alt": [
-              "all",
-              "all together"
+              "prophets",
+              "any prophet"
             ]
           }
         ]
       },
       {
-        "w": "زعيم",
+        "w": "نجي",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "زَعِيم",
-            "gloss": "responsible",
+            "lemma": "نَجِيّ",
+            "gloss": "private consultation",
             "type": "noun",
-            "root": "زعم",
+            "root": "نجو",
             "count": 2,
-            "ref": "12:72",
-            "pos": 12
+            "ref": "12:80",
+            "pos": 5,
+            "alt": [
+              "conversation"
+            ]
           }
         ]
       },
       {
-        "w": "عجوز",
+        "w": "ابنت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ابْنَت",
+            "gloss": "daughter",
+            "type": "noun",
+            "root": "بني",
+            "count": 2,
+            "ref": "66:12",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اجنب",
         "family": true,
         "points": 4,
         "senses": [
           {
-            "lemma": "عَجُوز",
-            "gloss": "old woman",
-            "type": "noun",
-            "root": "عجز",
-            "count": 4,
-            "ref": "11:72",
-            "pos": 5
+            "lemma": "اجْنُبْ",
+            "gloss": "keep me away",
+            "type": "verb",
+            "root": "جنب",
+            "count": 1,
+            "ref": "14:35",
+            "pos": 9,
+            "form": 1
           }
         ]
       },
       {
-        "w": "عزيز",
+        "w": "اناب",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "عَزِيز",
-            "gloss": "mighty",
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَتَ",
+            "gloss": "grows",
+            "type": "verb",
+            "root": "نبت",
+            "count": 16,
+            "ref": "2:61",
+            "pos": 15,
+            "alt": [
+              "causes to grow"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انجي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنجَى",
+            "gloss": "save",
+            "type": "verb",
+            "root": "نجو",
+            "count": 23,
+            "ref": "10:103",
+            "pos": 9,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
             "type": "noun",
-            "root": "عزز",
-            "count": 101,
-            "ref": "2:209",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "بيان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَيان",
+            "gloss": "declaration",
+            "type": "noun",
+            "root": "بين",
+            "count": 3,
+            "ref": "3:138",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "تبين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَبَيَّنَ",
+            "gloss": "became clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 18,
+            "ref": "2:109",
+            "pos": 19,
+            "alt": [
+              "become clear",
+              "becomes distinct"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "جانب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "جانِب",
+            "gloss": "direction",
+            "type": "active participle",
+            "root": "جنب",
+            "count": 9,
+            "ref": "17:68",
+            "pos": 5,
+            "alt": [
+              "side",
+              "on side"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَبات",
+            "gloss": "vegetation",
+            "type": "noun",
+            "root": "نبت",
+            "count": 9,
+            "ref": "3:37",
+            "pos": 6,
+            "alt": [
+              "plants",
+              "rearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نجوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَجْوَى",
+            "gloss": "private conversation",
+            "type": "noun",
+            "root": "نجو",
+            "count": 11,
+            "ref": "17:47",
             "pos": 11,
             "alt": [
-              "all-mighty",
-              "stern"
+              "secret counsel"
             ]
           }
         ]
       },
       {
-        "w": "مجمع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَجْمَع",
-            "gloss": "junction",
-            "type": "noun",
-            "root": "جمع",
-            "count": 2,
-            "ref": "18:60",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "معجز",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "مُعْجِز",
-            "gloss": "escape",
-            "type": "active participle",
-            "root": "عجز",
-            "count": 12,
-            "ref": "9:2",
-            "pos": 9
-          }
-        ]
-      },
-      {
-        "w": "اعجاز",
-        "family": true,
-        "points": 5,
-        "senses": [
-          {
-            "lemma": "أَعْجاز",
-            "gloss": "trunks",
-            "type": "noun",
-            "root": "عجز",
-            "count": 2,
-            "ref": "54:20",
-            "pos": 4
-          }
-        ]
-      },
-      {
-        "w": "اعجمي",
+        "w": "ابوان",
         "family": false,
         "points": 3,
         "senses": [
           {
-            "lemma": "أَعْجَمِيّ",
-            "gloss": "foreign",
+            "lemma": "أَبَوان",
+            "gloss": "parents",
             "type": "noun",
-            "root": "عجم",
-            "count": 3,
-            "ref": "16:103",
-            "pos": 12
+            "root": "أبو",
+            "count": 7,
+            "ref": "4:11",
+            "pos": 23,
+            "alt": [
+              "two forefathers",
+              "parents were"
+            ]
           }
         ]
       },
       {
-        "w": "مجموع",
-        "family": false,
-        "points": 3,
-        "senses": [
-          {
-            "lemma": "مَجْمُوع",
-            "gloss": "be gathered",
-            "type": "passive participle",
-            "root": "جمع",
-            "count": 2,
-            "ref": "11:103",
-            "pos": 11
-          }
-        ]
-      },
-      {
-        "w": "معاجز",
+        "w": "اجتنب",
         "family": true,
         "points": 5,
         "senses": [
           {
-            "lemma": "مُعاجِز",
-            "gloss": "cause failure",
-            "type": "active participle",
-            "root": "عجز",
-            "count": 3,
-            "ref": "22:51",
-            "pos": 5
+            "lemma": "اجْتَنَبُ",
+            "gloss": "avoid",
+            "type": "verb",
+            "root": "جنب",
+            "count": 9,
+            "ref": "4:31",
+            "pos": 2,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "بنيان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بُنْيان",
+            "gloss": "structure",
+            "type": "noun",
+            "root": "بني",
+            "count": 7,
+            "ref": "18:21",
+            "pos": 21
+          }
+        ]
+      },
+      {
+        "w": "تناجي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "تَناجَيْ",
+            "gloss": "hold secret counsel",
+            "type": "verb",
+            "root": "نجو",
+            "count": 4,
+            "ref": "58:8",
+            "pos": 13,
+            "alt": [
+              "hold secret counsels"
+            ],
+            "form": 6
           }
         ]
       }
     ],
     "otherFamily": [
       {
-        "lemma": "يُعْجِزَ",
-        "gloss": "cause failure",
+        "lemma": "يَتَجَنَّبُ",
+        "gloss": "avoid",
         "type": "verb",
-        "root": "عجز",
-        "count": 4,
-        "ref": "72:12",
-        "pos": 5,
-        "form": 4
+        "root": "جنب",
+        "count": 1,
+        "ref": "87:11",
+        "pos": 1,
+        "form": 5
+      },
+      {
+        "lemma": "يُجَنَّبُ",
+        "gloss": "be removed from",
+        "type": "verb",
+        "root": "جنب",
+        "count": 1,
+        "ref": "92:17",
+        "pos": 1,
+        "form": 2
       }
     ],
-    "maxScore": 54,
-    "featuredRoot": "عجز"
+    "maxScore": 53,
+    "featuredRoot": "جنب"
   },
   "generated": true,
   "model": "auto (chain)"

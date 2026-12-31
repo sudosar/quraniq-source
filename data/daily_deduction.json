@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "puzzle": {
-    "title": "The Vow Spoken before Birth",
-    "intro": "Before a birth arrives, a solemn promise is made in hope of devoted service. A prayer for protection is offered, a name is chosen, and trust is placed in Allah for what follows. Trace the unfolding signs from vow to entrustment and uncover the identity behind this account.",
+    "title": "The Host Undone from the Sky",
+    "intro": "You are tracing a Quranic account of a powerful host that marched with elephants and faced a sudden reversal from above. Confidence in strength gave way to a striking lesson, and the outcome became a sign for reflection. Can you uncover who this group was?",
     "clues": [
-      "I made a vow to Allah concerning what was in my womb, consecrated for devoted service.",
-      "I delivered a female, and Allah knew best what I delivered.",
-      "I named the newborn Maryam.",
-      "I sought refuge in Allah for the newborn and for descendants from Satan the outcast.",
-      "Allah accepted the newborn with goodly acceptance and caused growth in a good manner.",
-      "Allah entrusted the newborn to Zakariya, who found provision with the newborn in the sacred chamber."
+      "We set out as a mighty company accompanied by elephants.",
+      "We devised a plot, and Allah made our plot go astray.",
+      "Flocks of birds were sent against us from above.",
+      "We were struck by stones of baked clay thrown by those birds.",
+      "After the assault, we were left like eaten straw.",
+      "Birds in flocks pelted us with stones of sijjil until our great host was utterly undone."
     ],
     "categories": {
       "identity": {
         "label": "Who Am I?",
         "options": [
-          "Maryam, the mother of Isa",
-          "The Wife of Prophet Lut",
-          "The Mother of Musa",
-          "The Wife of Imran",
-          "The Wife of Pharaoh"
+          "The Companions of the Trench",
+          "The People of Thamud",
+          "The People of 'Ad",
+          "The Companions of the Elephant",
+          "The People of Tubba"
         ],
-        "answer": "The Wife of Imran"
+        "answer": "The Companions of the Elephant"
       },
       "trial": {
         "label": "Trial/Event",
         "options": [
-          "Being cast into a fire that became cool and peaceful",
-          "Vowing the unborn child to devoted service",
-          "Crossing a divided sea to safety",
-          "Raising a staff that became a serpent",
-          "Being swallowed by a great fish"
+          "Fire kindled in a trench for believers",
+          "A flood destroying two gardens",
+          "A violent wind lasting seven nights",
+          "A mighty shout destroying a city",
+          "An army marching with elephants toward the sanctuary"
         ],
-        "answer": "Vowing the unborn child to devoted service"
+        "answer": "An army marching with elephants toward the sanctuary"
       },
       "location": {
         "label": "Key Element",
         "options": [
-          "A staff turned into a serpent",
-          "A she-camel sent as a sign",
-          "A basket cast into the river",
-          "The child in the womb",
-          "An ark built upon dry land"
+          "A loud blast from the sky",
+          "The earth swallowing a dwelling",
+          "Birds in flocks throwing stones of baked clay",
+          "A flood released upon a valley",
+          "A violent wind sent against a people"
         ],
-        "answer": "The child in the womb"
+        "answer": "Birds in flocks throwing stones of baked clay"
       },
       "outcome": {
         "label": "Outcome",
         "options": [
-          "Drowned with a tyrant and an army",
-          "Accepted by Allah with goodly acceptance",
-          "Led across the sea to safety",
-          "Destroyed by a mighty blast",
-          "Swallowed by a fish and then cast ashore"
+          "Drowned beneath flood waters",
+          "Swallowed by the earth with a treasure",
+          "Destroyed by a single mighty shout",
+          "Turned to stone pillars by a gaze",
+          "Left like eaten straw"
         ],
-        "answer": "Accepted by Allah with goodly acceptance"
+        "answer": "Left like eaten straw"
       }
     },
-    "verseRef": "3:35",
-    "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
-    "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+    "verseRef": "105:4",
+    "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+    "verse": "Striking them with stones of hard clay, (105:4)"
   },
   "generated": true,
   "model": "auto (chain)"

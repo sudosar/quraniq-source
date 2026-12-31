@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "puzzle": {
     "categories": [
       {
-        "name": "مَعَالِمُ الطَّبِيعَةِ",
-        "nameEn": "Natural places: sea, mountains, earth and sky",
+        "name": "أَعْضَاءُ جِسْمِ الْإِنْسَانِ فِي الْقُرْآنِ",
+        "nameEn": "Human body parts mentioned in the Qur'an",
         "color": "yellow",
         "items": [
           {
-            "ar": "الْبَحْرِ",
-            "en": "the sea",
-            "ref": "17:67",
-            "verse": "وَإِذَا مَسَّكُمُ ٱلضُّرُّ فِى ٱلْبَحْرِ ضَلَّ مَن تَدْعُونَ إِلَّآ إِيَّاهُ ۖ فَلَمَّا نَجَّىٰكُمْ إِلَى ٱلْبَرِّ أَعْرَضْتُمْ ۚ وَكَانَ ٱلْإِنسَـٰنُ كَفُورًا",
-            "verseEn": "And when adversity touches you at sea, lost are [all] those you invoke except for Him. But when He delivers you to the land, you turn away [from Him]. And ever is man ungrateful."
+            "ar": "يَدَكَ",
+            "en": "your hand",
+            "ref": "27:12",
+            "verse": "وَأَدْخِلْ يَدَكَ فِى جَيْبِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍۢ ۖ فِى تِسْعِ ءَايَـٰتٍ إِلَىٰ فِرْعَوْنَ وَقَوْمِهِۦٓ ۚ إِنَّهُمْ كَانُوا۟ قَوْمًۭا فَـٰسِقِينَ",
+            "verseEn": "And put your hand into the opening of your garment [at the breast]; it will come out white without disease. [These are] among the nine signs [you will take] to Pharaoh and his people. Indeed, they have been a people defiantly disobedient.\""
           },
           {
-            "ar": "الْجِبَالُ",
-            "en": "the mountains",
-            "ref": "15:82",
-            "verse": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا ءَامِنِينَ",
-            "verseEn": "And they used to carve from the mountains, houses, feeling secure."
+            "ar": "وَأَرْجُلَكُم",
+            "en": "and your feet",
+            "ref": "7:124",
+            "verse": "لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ ثُمَّ لَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
+            "verseEn": "I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all.\""
           },
           {
-            "ar": "الْأَرْضُ",
-            "en": "the earth",
-            "ref": "4:126",
-            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍۢ مُّحِيطًۭا",
-            "verseEn": "And to Allāh belongs whatever is in the heavens and whatever is on the earth. And ever is Allāh, of all things, encompassing."
+            "ar": "بُطُونِهَا",
+            "en": "their bellies",
+            "ref": "23:21",
+            "verse": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهَا وَلَكُمْ فِيهَا مَنَـٰفِعُ كَثِيرَةٌۭ وَمِنْهَا تَأْكُلُونَ",
+            "verseEn": "And indeed, for you in livestock is a lesson. We give you drink from that which is in their bellies, and for you in them are numerous benefits, and from them you eat."
           },
           {
-            "ar": "السَّمَاوَاتِ",
-            "en": "(of) the heavens",
-            "ref": "3:180",
-            "verse": "وَلَا يَحْسَبَنَّ ٱلَّذِينَ يَبْخَلُونَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ هُوَ خَيْرًۭا لَّهُم ۖ بَلْ هُوَ شَرٌّۭ لَّهُمْ ۖ سَيُطَوَّقُونَ مَا بَخِلُوا۟ بِهِۦ يَوْمَ ٱلْقِيَـٰمَةِ ۗ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
-            "verseEn": "And let not those who [greedily] withhold what Allāh has given them of His bounty ever think that it is better for them. Rather, it is worse for them. Their necks will be encircled by what they withheld on the Day of Resurrection. And to Allāh belongs the heritage of the heavens and the earth. And Allāh, of what you do, is [fully] Aware."
+            "ar": "وُجُوهِهِمْ",
+            "en": "their faces",
+            "ref": "25:34",
+            "verse": "ٱلَّذِينَ يُحْشَرُونَ عَلَىٰ وُجُوهِهِمْ إِلَىٰ جَهَنَّمَ أُو۟لَـٰٓئِكَ شَرٌّۭ مَّكَانًۭا وَأَضَلُّ سَبِيلًۭا",
+            "verseEn": "The ones who are gathered on their faces to Hell - those are the worst in position and farthest astray in [their] way."
           }
         ]
       },
       {
-        "name": "أَفْعَالُ الْعِبَادَةِ فِي الصَّلَاةِ",
-        "nameEn": "Acts of worship performed in prayer",
+        "name": "كَلِمَاتُ الوَعْدِ وَالعَهْدِ وَالقَسَمِ",
+        "nameEn": "Words meaning a promise, covenant, or oath",
         "color": "green",
         "items": [
           {
-            "ar": "سُجَّدًا",
-            "en": "prostrating",
-            "ref": "25:64",
-            "verse": "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًۭا وَقِيَـٰمًۭا",
-            "verseEn": "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]"
+            "ar": "مِيثَاقَ",
+            "en": "a Covenant",
+            "ref": "3:187",
+            "verse": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَـٰقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ فَنَبَذُوهُ وَرَآءَ ظُهُورِهِمْ وَٱشْتَرَوْا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَبِئْسَ مَا يَشْتَرُونَ",
+            "verseEn": "And [mention, O Muḥammad], when Allāh took a covenant from those who were given the Scripture, [saying], \"You must make it clear [i.e., explain it] to the people and not conceal it.\" But they threw it away behind their backs and exchanged it for a small price. And wretched is that which they purchased."
           },
           {
-            "ar": "تَقُومُ",
-            "en": "you stand up",
-            "ref": "26:218",
-            "verse": "ٱلَّذِى يَرَىٰكَ حِينَ تَقُومُ",
-            "verseEn": "Who sees you when you arise"
+            "ar": "وَعْدِهِ",
+            "en": "(to) keep His Promise",
+            "ref": "14:47",
+            "verse": "فَلَا تَحْسَبَنَّ ٱللَّهَ مُخْلِفَ وَعْدِهِۦ رُسُلَهُۥٓ ۗ إِنَّ ٱللَّهَ عَزِيزٌۭ ذُو ٱنتِقَامٍۢ",
+            "verseEn": "So never think that Allāh will fail in His promise to His messengers. Indeed, Allāh is Exalted in Might and Owner of Retribution."
           },
           {
-            "ar": "الرُّكَّعِ",
-            "en": "and those who bow down",
-            "ref": "2:125",
-            "verse": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَـٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
-            "verseEn": "And [mention] when We made the House [i.e., the Kaʿbah] a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform ṭawāf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\""
+            "ar": "عَهِدْنَا",
+            "en": "We made a covenant",
+            "ref": "20:115",
+            "verse": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًۭا",
+            "verseEn": "And We had already taken a promise from Adam before, but he forgot; and We found not in him determination."
           },
           {
-            "ar": "فَسَبِّحْ",
-            "en": "So glorify",
-            "ref": "56:96",
-            "verse": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
-            "verseEn": "So exalt the name of your Lord, the Most Great."
+            "ar": "أُقْسِمُ",
+            "en": "I swear",
+            "ref": "69:38",
+            "verse": "فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ",
+            "verseEn": "So I swear by what you see"
           }
         ]
       },
       {
-        "name": "مَبَانٍ وَمَنشَآت مَذكُورَة",
-        "nameEn": "Buildings and constructed structures mentioned in the Qur'an",
+        "name": "الْمُحْتَاجُونَ الْمُسْتَحِقُّونَ لِلْمُسَاعَدَةِ",
+        "nameEn": "Needy people entitled to help and charity",
         "color": "blue",
         "items": [
           {
-            "ar": "الْبَيْتِ",
-            "en": "By the House",
-            "ref": "52:4",
-            "verse": "وَٱلْبَيْتِ ٱلْمَعْمُورِ",
-            "verseEn": "And [by] the frequented House"
+            "ar": "الْفُقَرَاءِ",
+            "en": "poor",
+            "ref": "24:32",
+            "verse": "وَأَنكِحُوا۟ ٱلْأَيَـٰمَىٰ مِنكُمْ وَٱلصَّـٰلِحِينَ مِنْ عِبَادِكُمْ وَإِمَآئِكُمْ ۚ إِن يَكُونُوا۟ فُقَرَآءَ يُغْنِهِمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
+            "verseEn": "And marry the unmarried among you and the righteous among your male slaves and female slaves. If they should be poor, Allāh will enrich them from His bounty, and Allāh is all-Encompassing and Knowing."
           },
           {
-            "ar": "بِعَرْشِهَا",
-            "en": "her throne",
-            "ref": "27:38",
-            "verse": "قَالَ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟ أَيُّكُمْ يَأْتِينِى بِعَرْشِهَا قَبْلَ أَن يَأْتُونِى مُسْلِمِينَ",
-            "verseEn": "[Solomon] said, \"O assembly [of jinn], which of you will bring me her throne before they come to me in submission?\""
+            "ar": "وَالْمَسَاكِينَ",
+            "en": "and the needy",
+            "ref": "2:177",
+            "verse": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَـٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱلْمَلَـٰٓئِكَةِ وَٱلْكِتَـٰبِ وَٱلنَّبِيِّـۧنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَـٰهَدُوا۟ ۖ وَٱلصَّـٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَـٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+            "verseEn": "Righteousness is not that you turn your faces toward the east or the west, but [true] righteousness is [in] one who believes in Allāh, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakāh; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous."
           },
           {
-            "ar": "بُنْيَانَهُم",
-            "en": "(at) their building",
-            "ref": "16:26",
-            "verse": "قَدْ مَكَرَ ٱلَّذِينَ مِن قَبْلِهِمْ فَأَتَى ٱللَّهُ بُنْيَـٰنَهُم مِّنَ ٱلْقَوَاعِدِ فَخَرَّ عَلَيْهِمُ ٱلسَّقْفُ مِن فَوْقِهِمْ وَأَتَىٰهُمُ ٱلْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ",
-            "verseEn": "Those before them had already plotted, but Allāh came at [i.e., uprooted] their building from the foundations, so the roof fell upon them from above them, and the punishment came to them from where they did not perceive."
+            "ar": "الْيَتَامَىٰ",
+            "en": "the orphans",
+            "ref": "2:220",
+            "verse": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَـٰمَىٰ ۖ قُلْ إِصْلَاحٌۭ لَّهُمْ خَيْرٌۭ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+            "verseEn": "To this world and the Hereafter. And they ask you about orphans. Say, \"Improvement for them is best. And if you mix your affairs with theirs - they are your brothers. And Allāh knows the corrupter from the amender. And if Allāh had willed, He could have put you in difficulty. Indeed, Allāh is Exalted in Might and Wise.\""
           },
           {
-            "ar": "الْكَعْبَةَ",
-            "en": "the Kabah",
-            "ref": "5:95",
-            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْتُلُوا۟ ٱلصَّيْدَ وَأَنتُمْ حُرُمٌۭ ۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدًۭا فَجَزَآءٌۭ مِّثْلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحْكُمُ بِهِۦ ذَوَا عَدْلٍۢ مِّنكُمْ هَدْيًۢا بَـٰلِغَ ٱلْكَعْبَةِ أَوْ كَفَّـٰرَةٌۭ طَعَامُ مَسَـٰكِينَ أَوْ عَدْلُ ذَٰلِكَ صِيَامًۭا لِّيَذُوقَ وَبَالَ أَمْرِهِۦ ۗ عَفَا ٱللَّهُ عَمَّا سَلَفَ ۚ وَمَنْ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنْهُ ۗ وَٱللَّهُ عَزِيزٌۭ ذُو ٱنتِقَامٍ",
-            "verseEn": "O you who have believed, do not kill game while you are in the state of iḥrām. And whoever of you kills it intentionally - the penalty is an equivalent from sacrificial animals to what he killed, as judged by two just men among you as an offering [to Allāh] delivered to the Kaʿbah, or an expiation: the feeding of needy people or the equivalent of that in fasting, that he may taste the consequence of his matter [i.e., deed]. Allāh has pardoned what is past; but whoever returns [to violation], then Allāh will take retribution from him. And Allāh is Exalted in Might and Owner of Retribution."
+            "ar": "لِّلسَّائِلِ",
+            "en": "(of) those who asked",
+            "ref": "51:19",
+            "verse": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+            "verseEn": "And from their properties was [given] the right of the [needy] petitioner and the deprived."
           }
         ]
       },
       {
-        "name": "كَلِمَاتٌ تَعْنِي الْبَاطِلَ وَالْكَذِبَ وَالضَّلَالَ",
-        "nameEn": "Words meaning falsehood, lying, or straying from truth",
+        "name": "نَعِيمُ الْجَنَّةِ",
+        "nameEn": "Delights found in Paradise",
         "color": "purple",
         "items": [
           {
-            "ar": "الْبَاطِلَ",
-            "en": "(is) [the] falsehood",
-            "ref": "31:30",
-            "verse": "ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلْحَقُّ وَأَنَّ مَا يَدْعُونَ مِن دُونِهِ ٱلْبَـٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
-            "verseEn": "That is because Allāh is the True Reality, and that what they call upon other than Him is falsehood, and because Allāh is the Most High, the Grand."
+            "ar": "كَأْسٍ",
+            "en": "a cup",
+            "ref": "37:45",
+            "verse": "يُطَافُ عَلَيْهِم بِكَأْسٍۢ مِّن مَّعِينٍۭ",
+            "verseEn": "There will be circulated among them a cup [of wine] from a flowing spring,"
           },
           {
-            "ar": "الزُّورَ",
-            "en": "(to) the falsehood",
-            "ref": "25:72",
-            "verse": "وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا",
-            "verseEn": "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity."
+            "ar": "عُيُونٍ",
+            "en": "and springs",
+            "ref": "44:52",
+            "verse": "فِى جَنَّـٰتٍۢ وَعُيُونٍۢ",
+            "verseEn": "Within gardens and springs,"
           },
           {
-            "ar": "الْكَاذِبِينَ",
-            "en": "liars",
-            "ref": "12:74",
-            "verse": "قَالُوا۟ فَمَا جَزَٰٓؤُهُۥٓ إِن كُنتُمْ كَـٰذِبِينَ",
-            "verseEn": "They [the accusers] said, \"Then what would be its recompense if you should be liars?\""
+            "ar": "فَاكِهَةٍ",
+            "en": "(of) fruit",
+            "ref": "44:55",
+            "verse": "يَدْعُونَ فِيهَا بِكُلِّ فَـٰكِهَةٍ ءَامِنِينَ",
+            "verseEn": "They will call therein for every [kind of] fruit - safe and secure."
           },
           {
-            "ar": "ضَلَّ",
-            "en": "strayed, went astray",
-            "ref": "4:116",
-            "verse": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدْ ضَلَّ ضَلَـٰلًۢا بَعِيدًا",
-            "verseEn": "Indeed, Allāh does not forgive association with Him, but He forgives what is less than that for whom He wills. And he who associates others with Allāh has certainly gone far astray."
+            "ar": "سُرُرٍ",
+            "en": "thrones",
+            "ref": "56:15",
+            "verse": "عَلَىٰ سُرُرٍۢ مَّوْضُونَةٍۢ",
+            "verseEn": "On thrones woven [with ornament],"
           }
         ]
       }
