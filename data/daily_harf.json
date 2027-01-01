@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "puzzle": {
-    "word": "برهان",
-    "display": "بُرْهَانٌ",
-    "hint": "A clear evidence from your Lord that removes doubt",
-    "verseRef": "4:174",
-    "arabicVerse": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُم بُرْهَـٰنٌۭ مِّن رَّبِّكُمْ وَأَنزَلْنَآ إِلَيْكُمْ نُورًۭا مُّبِينًۭا",
-    "verse": "4:174 - O mankind, there has come to you a conclusive proof from your Lord, and We have sent down to you a clear light.",
-    "translit": "burhānun",
-    "meaning": "clear proof",
-    "root": "برهن",
-    "wordPosition": 5
+    "word": "دار",
+    "display": "دَارِ",
+    "hint": "The eternal home to which God calls, described as peace itself",
+    "verseRef": "14:28",
+    "arabicVerse": "۞ أَلَمْ تَرَ إِلَى ٱلَّذِينَ بَدَّلُوا۟ نِعْمَتَ ٱللَّهِ كُفْرًۭا وَأَحَلُّوا۟ قَوْمَهُمْ دَارَ ٱلْبَوَارِ",
+    "verse": "14:28 - Have you not considered those who exchanged the favor of Allāh for disbelief and settled their people [in] the home of ruin?",
+    "translit": "dāri",
+    "meaning": "abode, home",
+    "root": "دور",
+    "wordPosition": 11
   },
   "generated": true,
   "model": "auto (chain)"

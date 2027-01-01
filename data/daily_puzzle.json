@@ -1,144 +1,144 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "puzzle": {
     "categories": [
       {
-        "name": "أَعْضَاءُ جِسْمِ الْإِنْسَانِ فِي الْقُرْآنِ",
-        "nameEn": "Human body parts mentioned in the Qur'an",
+        "name": "أَسْمَاءُ اللَّهِ الدَّالَّةُ عَلَى الْقُدْرَةِ وَالْعِلْمِ",
+        "nameEn": "Allah's names denoting power and knowledge",
         "color": "yellow",
         "items": [
           {
-            "ar": "يَدَكَ",
-            "en": "your hand",
-            "ref": "27:12",
-            "verse": "وَأَدْخِلْ يَدَكَ فِى جَيْبِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍۢ ۖ فِى تِسْعِ ءَايَـٰتٍ إِلَىٰ فِرْعَوْنَ وَقَوْمِهِۦٓ ۚ إِنَّهُمْ كَانُوا۟ قَوْمًۭا فَـٰسِقِينَ",
-            "verseEn": "And put your hand into the opening of your garment [at the breast]; it will come out white without disease. [These are] among the nine signs [you will take] to Pharaoh and his people. Indeed, they have been a people defiantly disobedient.\""
+            "ar": "الْعَزِيزُ",
+            "en": "(are) the All-Mighty",
+            "ref": "5:118",
+            "verse": "إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ ۖ وَإِن تَغْفِرْ لَهُمْ فَإِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+            "verseEn": "If You should punish them - indeed they are Your servants; but if You forgive them - indeed it is You who is the Exalted in Might, the Wise.\""
           },
           {
-            "ar": "وَأَرْجُلَكُم",
-            "en": "and your feet",
-            "ref": "7:124",
-            "verse": "لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ ثُمَّ لَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
-            "verseEn": "I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all.\""
+            "ar": "قَدِيرٌ",
+            "en": "All-Powerful",
+            "ref": "6:17",
+            "verse": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّۢ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يَمْسَسْكَ بِخَيْرٍۢ فَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+            "verseEn": "And if Allāh should touch you with adversity, there is no remover of it except Him. And if He touches you with good - then He is over all things competent."
           },
           {
-            "ar": "بُطُونِهَا",
-            "en": "their bellies",
-            "ref": "23:21",
-            "verse": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهَا وَلَكُمْ فِيهَا مَنَـٰفِعُ كَثِيرَةٌۭ وَمِنْهَا تَأْكُلُونَ",
-            "verseEn": "And indeed, for you in livestock is a lesson. We give you drink from that which is in their bellies, and for you in them are numerous benefits, and from them you eat."
+            "ar": "بَصِيرًا",
+            "en": "All-Seer",
+            "ref": "17:96",
+            "verse": "قُلْ كَفَىٰ بِٱللَّهِ شَهِيدًۢا بَيْنِى وَبَيْنَكُمْ ۚ إِنَّهُۥ كَانَ بِعِبَادِهِۦ خَبِيرًۢا بَصِيرًۭا",
+            "verseEn": "Say, \"Sufficient is Allāh as Witness between me and you. Indeed He is ever, concerning His servants, Aware and Seeing.\""
           },
           {
-            "ar": "وُجُوهِهِمْ",
-            "en": "their faces",
-            "ref": "25:34",
-            "verse": "ٱلَّذِينَ يُحْشَرُونَ عَلَىٰ وُجُوهِهِمْ إِلَىٰ جَهَنَّمَ أُو۟لَـٰٓئِكَ شَرٌّۭ مَّكَانًۭا وَأَضَلُّ سَبِيلًۭا",
-            "verseEn": "The ones who are gathered on their faces to Hell - those are the worst in position and farthest astray in [their] way."
+            "ar": "عَالِمُ",
+            "en": "(is the) Knower",
+            "ref": "32:6",
+            "verse": "ذَٰلِكَ عَـٰلِمُ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+            "verseEn": "That is the Knower of the unseen and the witnessed, the Exalted in Might, the Merciful,"
           }
         ]
       },
       {
-        "name": "كَلِمَاتُ الوَعْدِ وَالعَهْدِ وَالقَسَمِ",
-        "nameEn": "Words meaning a promise, covenant, or oath",
+        "name": "أَلْفَاظُ الْمَالِ وَالرِّزْقِ وَالْكَنْزِ",
+        "nameEn": "Words for wealth, treasure and provision",
         "color": "green",
         "items": [
           {
-            "ar": "مِيثَاقَ",
-            "en": "a Covenant",
-            "ref": "3:187",
-            "verse": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَـٰقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ فَنَبَذُوهُ وَرَآءَ ظُهُورِهِمْ وَٱشْتَرَوْا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَبِئْسَ مَا يَشْتَرُونَ",
-            "verseEn": "And [mention, O Muḥammad], when Allāh took a covenant from those who were given the Scripture, [saying], \"You must make it clear [i.e., explain it] to the people and not conceal it.\" But they threw it away behind their backs and exchanged it for a small price. And wretched is that which they purchased."
+            "ar": "أَمْوَالُهُمْ",
+            "en": "their wealth",
+            "ref": "9:55",
+            "verse": "فَلَا تُعْجِبْكَ أَمْوَٰلُهُمْ وَلَآ أَوْلَـٰدُهُمْ ۚ إِنَّمَا يُرِيدُ ٱللَّهُ لِيُعَذِّبَهُم بِهَا فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَتَزْهَقَ أَنفُسُهُمْ وَهُمْ كَـٰفِرُونَ",
+            "verseEn": "So let not their wealth or their children impress you. Allāh only intends to punish them through them in worldly life and that their souls should depart [at death] while they are disbelievers."
           },
           {
-            "ar": "وَعْدِهِ",
-            "en": "(to) keep His Promise",
-            "ref": "14:47",
-            "verse": "فَلَا تَحْسَبَنَّ ٱللَّهَ مُخْلِفَ وَعْدِهِۦ رُسُلَهُۥٓ ۗ إِنَّ ٱللَّهَ عَزِيزٌۭ ذُو ٱنتِقَامٍۢ",
-            "verseEn": "So never think that Allāh will fail in His promise to His messengers. Indeed, Allāh is Exalted in Might and Owner of Retribution."
+            "ar": "كَنزٌ",
+            "en": "a treasure",
+            "ref": "18:82",
+            "verse": "وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَـٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ وَكَانَ تَحْتَهُۥ كَنزٌۭ لَّهُمَا وَكَانَ أَبُوهُمَا صَـٰلِحًۭا فَأَرَادَ رَبُّكَ أَن يَبْلُغَآ أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَةًۭ مِّن رَّبِّكَ ۚ وَمَا فَعَلْتُهُۥ عَنْ أَمْرِى ۚ ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًۭا",
+            "verseEn": "And as for the wall, it belonged to two orphan boys in the city, and there was beneath it a treasure for them, and their father had been righteous. So your Lord intended that they reach maturity and extract their treasure, as a mercy from your Lord. And I did it not of my own accord. That is the interpretation of that about which you could not have patience.\""
           },
           {
-            "ar": "عَهِدْنَا",
-            "en": "We made a covenant",
-            "ref": "20:115",
-            "verse": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًۭا",
-            "verseEn": "And We had already taken a promise from Adam before, but he forgot; and We found not in him determination."
+            "ar": "رِزْقَكُمْ",
+            "en": "your provision",
+            "ref": "56:82",
+            "verse": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ",
+            "verseEn": "And make [the thanks for] your provision that you deny [the Provider]?"
           },
           {
-            "ar": "أُقْسِمُ",
-            "en": "I swear",
-            "ref": "69:38",
-            "verse": "فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ",
-            "verseEn": "So I swear by what you see"
+            "ar": "أَغْنَىٰ",
+            "en": "enriches",
+            "ref": "53:48",
+            "verse": "وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ",
+            "verseEn": "And that it is He who enriches and suffices"
           }
         ]
       },
       {
-        "name": "الْمُحْتَاجُونَ الْمُسْتَحِقُّونَ لِلْمُسَاعَدَةِ",
-        "nameEn": "Needy people entitled to help and charity",
+        "name": "أَلْفَاظُ الوَحْيِ وَالتَّبْلِيغِ",
+        "nameEn": "Words for revealed scripture and its message",
         "color": "blue",
         "items": [
           {
-            "ar": "الْفُقَرَاءِ",
-            "en": "poor",
-            "ref": "24:32",
-            "verse": "وَأَنكِحُوا۟ ٱلْأَيَـٰمَىٰ مِنكُمْ وَٱلصَّـٰلِحِينَ مِنْ عِبَادِكُمْ وَإِمَآئِكُمْ ۚ إِن يَكُونُوا۟ فُقَرَآءَ يُغْنِهِمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
-            "verseEn": "And marry the unmarried among you and the righteous among your male slaves and female slaves. If they should be poor, Allāh will enrich them from His bounty, and Allāh is all-Encompassing and Knowing."
+            "ar": "صُحُفٍ",
+            "en": "sheets",
+            "ref": "80:13",
+            "verse": "فِى صُحُفٍۢ مُّكَرَّمَةٍۢ",
+            "verseEn": "[It is recorded] in honored sheets,"
           },
           {
-            "ar": "وَالْمَسَاكِينَ",
-            "en": "and the needy",
-            "ref": "2:177",
-            "verse": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَـٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱلْمَلَـٰٓئِكَةِ وَٱلْكِتَـٰبِ وَٱلنَّبِيِّـۧنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَـٰهَدُوا۟ ۖ وَٱلصَّـٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَـٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
-            "verseEn": "Righteousness is not that you turn your faces toward the east or the west, but [true] righteousness is [in] one who believes in Allāh, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakāh; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous."
+            "ar": "كِتَابٍ",
+            "en": "a Book",
+            "ref": "56:78",
+            "verse": "فِى كِتَـٰبٍۢ مَّكْنُونٍۢ",
+            "verseEn": "In a Register well-protected;."
           },
           {
-            "ar": "الْيَتَامَىٰ",
-            "en": "the orphans",
-            "ref": "2:220",
-            "verse": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَـٰمَىٰ ۖ قُلْ إِصْلَاحٌۭ لَّهُمْ خَيْرٌۭ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
-            "verseEn": "To this world and the Hereafter. And they ask you about orphans. Say, \"Improvement for them is best. And if you mix your affairs with theirs - they are your brothers. And Allāh knows the corrupter from the amender. And if Allāh had willed, He could have put you in difficulty. Indeed, Allāh is Exalted in Might and Wise.\""
+            "ar": "آيَاتٍ",
+            "en": "Verses",
+            "ref": "2:99",
+            "verse": "وَلَقَدْ أَنزَلْنَآ إِلَيْكَ ءَايَـٰتٍۭ بَيِّنَـٰتٍۢ ۖ وَمَا يَكْفُرُ بِهَآ إِلَّا ٱلْفَـٰسِقُونَ",
+            "verseEn": "And We have certainly revealed to you verses [which are] clear proofs, and no one would deny them except the defiantly disobedient."
           },
           {
-            "ar": "لِّلسَّائِلِ",
-            "en": "(of) those who asked",
-            "ref": "51:19",
-            "verse": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
-            "verseEn": "And from their properties was [given] the right of the [needy] petitioner and the deprived."
+            "ar": "الْبَلَاغُ",
+            "en": "(is) the conveyance",
+            "ref": "16:82",
+            "verse": "فَإِن تَوَلَّوْا۟ فَإِنَّمَا عَلَيْكَ ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+            "verseEn": "But if they turn away, [O Muḥammad] - then only upon you is [responsibility for] clear notification."
           }
         ]
       },
       {
-        "name": "نَعِيمُ الْجَنَّةِ",
-        "nameEn": "Delights found in Paradise",
+        "name": "أَزْوَاجٌ مُتَقَابِلَةٌ فِي الْخَلْقِ",
+        "nameEn": "Opposite pairs in creation: night/day and male/female",
         "color": "purple",
         "items": [
           {
-            "ar": "كَأْسٍ",
-            "en": "a cup",
-            "ref": "37:45",
-            "verse": "يُطَافُ عَلَيْهِم بِكَأْسٍۢ مِّن مَّعِينٍۭ",
-            "verseEn": "There will be circulated among them a cup [of wine] from a flowing spring,"
+            "ar": "اللَّيْلِ",
+            "en": "of the night",
+            "ref": "2:164",
+            "verse": "إِنَّ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَٱلْفُلْكِ ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٍۢ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍۢ وَتَصْرِيفِ ٱلرِّيَـٰحِ وَٱلسَّحَابِ ٱلْمُسَخَّرِ بَيْنَ ٱلسَّمَآءِ وَٱلْأَرْضِ لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَعْقِلُونَ",
+            "verseEn": "Indeed, in the creation of the heavens and the earth, and the alternation of the night and the day, and the [great] ships which sail through the sea with that which benefits people, and what Allāh has sent down from the heavens of rain, giving life thereby to the earth after its lifelessness and dispersing therein every [kind of] moving creature, and [His] directing of the winds and the clouds controlled between the heaven and earth are signs for a people who use reason."
           },
           {
-            "ar": "عُيُونٍ",
-            "en": "and springs",
-            "ref": "44:52",
-            "verse": "فِى جَنَّـٰتٍۢ وَعُيُونٍۢ",
-            "verseEn": "Within gardens and springs,"
+            "ar": "النَّهَارِ",
+            "en": "(of) the day",
+            "ref": "20:130",
+            "verse": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+            "verseEn": "So be patient over what they say and exalt [Allāh] with praise of your Lord before the rising of the sun and before its setting; and during periods of the night [exalt Him] and at the ends of the day, that you may be satisfied."
           },
           {
-            "ar": "فَاكِهَةٍ",
-            "en": "(of) fruit",
-            "ref": "44:55",
-            "verse": "يَدْعُونَ فِيهَا بِكُلِّ فَـٰكِهَةٍ ءَامِنِينَ",
-            "verseEn": "They will call therein for every [kind of] fruit - safe and secure."
+            "ar": "الذَّكَرَ",
+            "en": "the male",
+            "ref": "53:45",
+            "verse": "وَأَنَّهُۥ خَلَقَ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰ",
+            "verseEn": "And that He creates the two mates - the male and female -"
           },
           {
-            "ar": "سُرُرٍ",
-            "en": "thrones",
-            "ref": "56:15",
-            "verse": "عَلَىٰ سُرُرٍۢ مَّوْضُونَةٍۢ",
-            "verseEn": "On thrones woven [with ornament],"
+            "ar": "الْأُنثَىٰ",
+            "en": "the female",
+            "ref": "53:21",
+            "verse": "أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلْأُنثَىٰ",
+            "verseEn": "Is the male for you and for Him the female?"
           }
         ]
       }
