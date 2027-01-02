@@ -1,560 +1,461 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "puzzle": {
-    "center": "ع",
+    "center": "ب",
     "outer": [
-      "ب",
-      "ي",
       "ا",
-      "م",
-      "ت",
-      "ن"
+      "ط",
+      "ه",
+      "ن",
+      "س",
+      "ص"
     ],
     "root": {
-      "letters": "تبع",
-      "display": "ت ب ع",
-      "translit": "t-b-ʿ",
-      "meaning": "This root centers on going behind or after something in sequence. Its forms build out actions of following and people or things that come one after another.",
-      "occurrences": 172,
-      "lemmaCount": 9
+      "letters": "بسط",
+      "display": "ب س ط",
+      "translit": "b-s-ṭ",
+      "meaning": "The core idea is spreading or stretching something out wide. From this grow words for extending a hand, abundant provision, a wide expanse, and reaching out.",
+      "occurrences": 25,
+      "lemmaCount": 6
     },
     "words": [
       {
-        "w": "بيع",
+        "w": "ابن",
         "family": false,
         "points": 1,
         "senses": [
           {
-            "lemma": "بَيْع",
-            "gloss": "bargaining",
+            "lemma": "ابْن",
+            "gloss": "son",
             "type": "noun",
-            "root": "بيع",
-            "count": 7,
-            "ref": "2:254",
-            "pos": 13,
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
             "alt": [
-              "any trade",
-              "sale"
+              "sons",
+              "children"
             ]
           }
         ]
       },
       {
-        "w": "تبع",
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَأْس",
+            "gloss": "might",
+            "type": "noun",
+            "root": "بأس",
+            "count": 25,
+            "ref": "4:84",
+            "pos": 15,
+            "alt": [
+              "punishment",
+              "violence"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بسط",
         "family": true,
         "points": 3,
         "senses": [
           {
-            "lemma": "تَبَع",
-            "gloss": "followers",
-            "type": "noun",
-            "root": "تبع",
-            "count": 2,
-            "ref": "14:21",
-            "pos": 11
-          }
-        ]
-      },
-      {
-        "w": "عام",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عام",
-            "gloss": "year",
-            "type": "noun",
-            "root": "عوم",
-            "count": 9,
-            "ref": "2:259",
-            "pos": 20,
-            "alt": [
-              "one year",
-              "two years"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عتي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عِتِيّ",
-            "gloss": "extreme",
-            "type": "noun",
-            "root": "عتو",
-            "count": 2,
-            "ref": "19:8",
-            "pos": 14,
-            "alt": [
-              "rebellion"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عمي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَمِيَ",
-            "gloss": "blinded",
+            "lemma": "بَسَطَ",
+            "gloss": "extends",
             "type": "verb",
-            "root": "عمي",
-            "count": 7,
-            "ref": "6:104",
-            "pos": 10,
-            "alt": [
-              "blind"
-            ],
-            "form": 1
-          },
-          {
-            "lemma": "عَمي",
-            "gloss": "blind",
-            "type": "adjective",
-            "root": "عمي",
-            "count": 2,
-            "ref": "7:64",
-            "pos": 14
-          },
-          {
-            "lemma": "عَمًى",
-            "gloss": "blindness",
-            "type": "noun",
-            "root": "عمي",
-            "count": 2,
-            "ref": "41:44",
-            "pos": 25
-          }
-        ]
-      },
-      {
-        "w": "عنب",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عِنَب",
-            "gloss": "grapes",
-            "type": "noun",
-            "root": "عنب",
-            "count": 11,
-            "ref": "6:99",
-            "pos": 27,
-            "alt": [
-              "grapevines"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عين",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَيْن",
-            "gloss": "eyes",
-            "type": "noun",
-            "root": "عين",
-            "count": 57,
-            "ref": "2:60",
-            "pos": 13,
-            "alt": [
-              "spring",
-              "springs"
-            ]
-          },
-          {
-            "lemma": "عِين",
-            "gloss": "large eyes",
-            "type": "noun",
-            "root": "عين",
-            "count": 4,
-            "ref": "37:48",
-            "pos": 4,
-            "alt": [
-              "beautiful eyes",
-              "companions with beautiful eyes"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "عيي",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "عَيِي",
-            "gloss": "tired",
-            "type": "verb",
-            "root": "عيي",
-            "count": 2,
-            "ref": "46:33",
-            "pos": 10,
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "متع",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَتَّعْ",
-            "gloss": "provide for",
-            "type": "verb",
-            "root": "متع",
-            "count": 18,
-            "ref": "2:126",
-            "pos": 22,
-            "alt": [
-              "grant him enjoyment",
-              "make provision for"
-            ],
-            "form": 2
-          }
-        ]
-      },
-      {
-        "w": "منع",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "مَنَعَ",
-            "gloss": "prevents",
-            "type": "verb",
-            "root": "منع",
-            "count": 12,
-            "ref": "2:114",
-            "pos": 4,
-            "alt": [
-              "has been denied",
-              "prevented"
-            ],
-            "form": 1
-          }
-        ]
-      },
-      {
-        "w": "نعم",
-        "family": false,
-        "points": 1,
-        "senses": [
-          {
-            "lemma": "نَعَم",
-            "gloss": "cattle",
-            "type": "noun",
-            "root": "نعم",
-            "count": 33,
-            "ref": "6:138",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "اتبع",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "اتَّبَعَ",
-            "gloss": "pursues",
-            "type": "verb",
-            "root": "تبع",
-            "count": 136,
-            "ref": "2:120",
-            "pos": 8,
-            "alt": [
-              "follow",
-              "follows"
-            ],
-            "form": 8
-          },
-          {
-            "lemma": "أَتْبَعَ",
-            "gloss": "followed",
-            "type": "verb",
-            "root": "تبع",
-            "count": 15,
-            "ref": "18:89",
+            "root": "بسط",
+            "count": 16,
+            "ref": "13:26",
             "pos": 2,
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اعان",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَعانَ",
-            "gloss": "assist",
-            "type": "verb",
-            "root": "عون",
-            "count": 2,
-            "ref": "18:95",
-            "pos": 7,
             "alt": [
-              "helped"
+              "allah extends"
             ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "اعمي",
-        "family": false,
-        "points": 2,
-        "senses": [
+            "form": 1
+          },
           {
-            "lemma": "أَعْمَى",
-            "gloss": "blind",
-            "type": "noun",
-            "root": "عمي",
-            "count": 21,
-            "ref": "2:18",
-            "pos": 3
-          }
-        ]
-      },
-      {
-        "w": "انعم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "أَنْعَمَ",
-            "gloss": "favored",
-            "type": "verb",
-            "root": "نعم",
-            "count": 17,
-            "ref": "4:69",
-            "pos": 8,
-            "alt": [
-              "allah bestowed favor",
-              "has bestowed favor"
-            ],
-            "form": 4
-          }
-        ]
-      },
-      {
-        "w": "بايع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "بايَعْ",
-            "gloss": "have contracted",
-            "type": "verb",
-            "root": "بيع",
-            "count": 6,
-            "ref": "9:111",
-            "pos": 32,
-            "alt": [
-              "pledge allegiance to",
-              "pledge allegiance"
-            ],
-            "form": 3
-          }
-        ]
-      },
-      {
-        "w": "تابع",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تابِع",
-            "gloss": "attendants",
-            "type": "active participle",
-            "root": "تبع",
-            "count": 3,
-            "ref": "2:145",
-            "pos": 13,
-            "alt": [
-              "follower",
-              "followers"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "تبيع",
-        "family": true,
-        "points": 4,
-        "senses": [
-          {
-            "lemma": "تَبِيع",
-            "gloss": "avenger",
-            "type": "noun",
-            "root": "تبع",
+            "lemma": "بَسْط",
+            "gloss": "reach",
+            "type": "verbal noun",
+            "root": "بسط",
             "count": 1,
-            "ref": "17:69",
-            "pos": 22
+            "ref": "17:29",
+            "pos": 10
           }
         ]
       },
       {
-        "w": "تمتع",
+        "w": "بطن",
         "family": false,
-        "points": 2,
+        "points": 1,
         "senses": [
           {
-            "lemma": "تَمَتَّعَ",
-            "gloss": "took advantage",
-            "type": "verb",
-            "root": "متع",
-            "count": 11,
-            "ref": "2:196",
-            "pos": 37,
-            "alt": [
-              "enjoy"
-            ],
-            "form": 5
-          }
-        ]
-      },
-      {
-        "w": "متاع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَتاع",
-            "gloss": "enjoyment",
+            "lemma": "بَطْن",
+            "gloss": "wombs",
             "type": "noun",
-            "root": "متع",
-            "count": 35,
-            "ref": "2:236",
-            "pos": 21,
+            "root": "بطن",
+            "count": 17,
+            "ref": "6:139",
+            "pos": 4
+          },
+          {
+            "lemma": "بَطَنَ",
+            "gloss": "concealed",
+            "type": "verb",
+            "root": "بطن",
+            "count": 2,
+            "ref": "6:151",
+            "pos": 29,
             "alt": [
-              "provision",
-              "enjoy"
+              "is concealed"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَإ",
+            "gloss": "saba",
+            "type": "proper noun",
+            "root": "سبأ",
+            "count": 2,
+            "ref": "27:22",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "سبب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَب",
+            "gloss": "course",
+            "type": "noun",
+            "root": "سبب",
+            "count": 9,
+            "ref": "18:84",
+            "pos": 10,
+            "alt": [
+              "means",
+              "ways"
             ]
           }
         ]
       },
       {
-        "w": "متبع",
-        "family": true,
-        "points": 4,
+        "w": "طاب",
+        "family": false,
+        "points": 1,
         "senses": [
           {
-            "lemma": "مُتَّبَع",
-            "gloss": "followed",
-            "type": "passive participle",
-            "root": "تبع",
-            "count": 2,
-            "ref": "26:52",
+            "lemma": "طابَ",
+            "gloss": "seems suitable",
+            "type": "verb",
+            "root": "طيب",
+            "count": 3,
+            "ref": "4:3",
+            "pos": 9,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نسب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَسَب",
+            "gloss": "be relationship",
+            "type": "noun",
+            "root": "نسب",
+            "count": 3,
+            "ref": "23:101",
+            "pos": 6,
+            "alt": [
+              "blood relationship",
+              "relationship"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَصَب",
+            "gloss": "fatigue",
+            "type": "noun",
+            "root": "نصب",
+            "count": 4,
+            "ref": "9:120",
+            "pos": 25,
+            "alt": [
+              "any fatigue"
+            ]
+          },
+          {
+            "lemma": "نُصُب",
+            "gloss": "goal",
+            "type": "noun",
+            "root": "نصب",
+            "count": 3,
+            "ref": "70:43",
             "pos": 8
           }
         ]
       },
       {
-        "w": "معين",
+        "w": "اصاب",
         "family": false,
         "points": 2,
         "senses": [
           {
-            "lemma": "مَعِين",
-            "gloss": "flowing spring",
-            "type": "noun",
-            "root": "عين",
+            "lemma": "أَصابَ",
+            "gloss": "strikes",
+            "type": "verb",
+            "root": "صوب",
+            "count": 64,
+            "ref": "3:117",
+            "pos": 12,
+            "alt": [
+              "struck",
+              "afflict"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
             "count": 4,
-            "ref": "37:45",
-            "pos": 5,
+            "ref": "2:31",
+            "pos": 10,
             "alt": [
-              "flowing stream",
-              "flowing"
-            ]
+              "had informed",
+              "informed"
+            ],
+            "form": 4
           }
         ]
       },
       {
-        "w": "مناع",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "مَنّاع",
-            "gloss": "forbidder",
-            "type": "adjective",
-            "root": "منع",
-            "count": 2,
-            "ref": "50:25",
-            "pos": 1,
-            "alt": [
-              "preventer"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "نعيم",
-        "family": false,
-        "points": 2,
-        "senses": [
-          {
-            "lemma": "نَعِيم",
-            "gloss": "bliss",
-            "type": "noun",
-            "root": "نعم",
-            "count": 17,
-            "ref": "9:21",
-            "pos": 9,
-            "alt": [
-              "pleasure",
-              "delight"
-            ]
-          }
-        ]
-      },
-      {
-        "w": "اتباع",
+        "w": "باسط",
         "family": true,
-        "points": 5,
+        "points": 4,
         "senses": [
           {
-            "lemma": "اتِّباع",
-            "gloss": "following",
-            "type": "verbal noun",
-            "root": "تبع",
-            "count": 2,
-            "ref": "4:157",
-            "pos": 30
-          }
-        ]
-      },
-      {
-        "w": "متتابعين",
-        "family": true,
-        "points": 8,
-        "senses": [
-          {
-            "lemma": "مُتَتابِعَيْن",
-            "gloss": "consecutively",
+            "lemma": "باسِط",
+            "gloss": "stretching out",
             "type": "active participle",
-            "root": "تبع",
+            "root": "بسط",
+            "count": 4,
+            "ref": "6:93",
+            "pos": 31,
+            "alt": [
+              "stretched"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باطن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "باطِن",
+            "gloss": "secret",
+            "type": "active participle",
+            "root": "بطن",
+            "count": 3,
+            "ref": "6:120",
+            "pos": 4,
+            "alt": [
+              "unapparent",
+              "interior"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بساط",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بِساط",
+            "gloss": "expanse",
+            "type": "noun",
+            "root": "بسط",
+            "count": 1,
+            "ref": "71:19",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "بصطه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بَصطَة",
+            "gloss": "abundantly",
+            "type": "noun",
+            "root": "بسط",
             "count": 2,
-            "ref": "4:92",
-            "pos": 53
+            "ref": "2:247",
+            "pos": 32,
+            "alt": [
+              "extensively"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "اسباط",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَسْباط",
+            "gloss": "tribes",
+            "type": "noun",
+            "root": "سبط",
+            "count": 5,
+            "ref": "7:160",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "بطانه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بِطانَة",
+            "gloss": "intimates",
+            "type": "noun",
+            "root": "بطن",
+            "count": 2,
+            "ref": "3:118",
+            "pos": 6
           }
         ]
       }
     ],
-    "otherFamily": [],
-    "maxScore": 60,
-    "featuredRoot": "تبع"
+    "otherFamily": [
+      {
+        "lemma": "مَبْسُوطَتان",
+        "gloss": "stretched out",
+        "type": "passive participle",
+        "root": "بسط",
+        "count": 1,
+        "ref": "5:64",
+        "pos": 13
+      }
+    ],
+    "maxScore": 41,
+    "featuredRoot": "بسط"
   },
   "generated": true,
   "model": "auto (chain)"

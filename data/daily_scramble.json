@@ -1,32 +1,29 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "puzzle": {
-    "verseRef": "35:38",
-    "reference": "Surah Fatir (35:38)",
+    "verseRef": "15:56",
+    "reference": "Surah Al-Hijr (15:56)",
     "segments": [
       "words 1-2",
       "words 3-4",
       "words 5-6",
-      "words 7-8",
-      "words 9-10"
+      "words 7-8"
     ],
     "translations": [
-      "Indeed Allah",
-      "(is the) Knower (of the) unseen",
-      "(of) the heavens and the earth",
-      "Indeed, He (is the) All-Knower",
-      "of what (is) in the breasts of what (is) in the breasts"
+      "He said And who",
+      "despairs of",
+      "(the) Mercy (of) his Lord",
+      "except those who are astray"
     ],
-    "hint": "This verse affirms that Allah knows the unseen of the heavens and the earth and is fully aware of what lies within people's chests.",
-    "arabic": "إِنَّ ٱللَّهَ عَـٰلِمُ غَيْبِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+    "hint": "Ibrahim says that no one despairs of his Lord's mercy except those who have gone astray.",
+    "arabic": "قَالَ وَمَن يَقْنَطُ مِن رَّحْمَةِ رَبِّهِۦٓ إِلَّا ٱلضَّآلُّونَ",
     "words": [
-      "إِنَّ ٱللَّهَ",
-      "عَـٰلِمُ غَيْبِ",
-      "ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ",
-      "إِنَّهُۥ عَلِيمٌۢ",
-      "بِذَاتِ ٱلصُّدُورِ"
+      "قَالَ وَمَن",
+      "يَقْنَطُ مِن",
+      "رَّحْمَةِ رَبِّهِۦٓ",
+      "إِلَّا ٱلضَّآلُّونَ"
     ],
-    "verseEn": "Indeed, Allāh is Knower of the unseen [aspects] of the heavens and earth. Indeed, He is Knowing of that within the breasts."
+    "verseEn": "He said, \"And who despairs of the mercy of his Lord except for those astray?\""
   },
   "generated": true,
   "model": "auto (chain)"

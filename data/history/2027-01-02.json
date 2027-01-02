@@ -1,0 +1,700 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "النَّبَاتَاتُ وَالزُّرُوعُ وَالْجَنَّاتُ",
+        "nameEn": "Vegetation, crops and gardens",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "حَرْثِكُمْ",
+            "en": "your crop",
+            "ref": "68:22",
+            "verse": "أَنِ ٱغْدُوا۟ عَلَىٰ حَرْثِكُمْ إِن كُنتُمْ صَـٰرِمِينَ",
+            "verseEn": "[Saying], \"Go early to your crop if you would cut the fruit.\""
+          },
+          {
+            "ar": "زُرُوعٍ",
+            "en": "And cornfields",
+            "ref": "44:26",
+            "verse": "وَزُرُوعٍۢ وَمَقَامٍۢ كَرِيمٍۢ",
+            "verseEn": "And crops and noble sites"
+          },
+          {
+            "ar": "جَنَّتَانِ",
+            "en": "Two gardens",
+            "ref": "34:15",
+            "verse": "لَقَدْ كَانَ لِسَبَإٍۢ فِى مَسْكَنِهِمْ ءَايَةٌۭ ۖ جَنَّتَانِ عَن يَمِينٍۢ وَشِمَالٍۢ ۖ كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ وَٱشْكُرُوا۟ لَهُۥ ۚ بَلْدَةٌۭ طَيِّبَةٌۭ وَرَبٌّ غَفُورٌۭ",
+            "verseEn": "There was for [the tribe of] Saba’ in their dwelling place a sign: two [fields of] gardens on the right and on the left. [They were told], \"Eat from the provisions of your Lord and be grateful to Him. A good land [have you], and a forgiving Lord.\""
+          },
+          {
+            "ar": "مَرْعَاهَا",
+            "en": "and its pasture",
+            "ref": "79:31",
+            "verse": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+            "verseEn": "He extracted from it its water and its pasture,"
+          }
+        ]
+      },
+      {
+        "name": "عُقُوبَاتٌ إِلَهِيَّةٌ لِلْعُصَاةِ",
+        "nameEn": "Divine punishments for disobedient peoples",
+        "color": "green",
+        "items": [
+          {
+            "ar": "صَاعِقَةً",
+            "en": "(of) a thunderbolt",
+            "ref": "41:13",
+            "verse": "فَإِنْ أَعْرَضُوا۟ فَقُلْ أَنذَرْتُكُمْ صَـٰعِقَةًۭ مِّثْلَ صَـٰعِقَةِ عَادٍۢ وَثَمُودَ",
+            "verseEn": "But if they turn away, then say, \"I have warned you of a thunderbolt like the thunderbolt [that struck] ʿAad and Thamūd."
+          },
+          {
+            "ar": "صَيْحَةً",
+            "en": "thunderous blast",
+            "ref": "54:31",
+            "verse": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ صَيْحَةًۭ وَٰحِدَةًۭ فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
+            "verseEn": "Indeed, We sent upon them one shriek [i.e., blast from the sky], and they became like the dry twig fragments of an [animal] pen."
+          },
+          {
+            "ar": "أُغْرِقُوا",
+            "en": "they were drowned",
+            "ref": "71:25",
+            "verse": "مِّمَّا خَطِيٓـَٔـٰتِهِمْ أُغْرِقُوا۟ فَأُدْخِلُوا۟ نَارًۭا فَلَمْ يَجِدُوا۟ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارًۭا",
+            "verseEn": "Because of their sins they were drowned and put into the Fire, and they found not for themselves besides Allāh [any] helpers."
+          },
+          {
+            "ar": "نَارًا",
+            "en": "(of) a Fire",
+            "ref": "92:14",
+            "verse": "فَأَنذَرْتُكُمْ نَارًۭا تَلَظَّىٰ",
+            "verseEn": "So I have warned you of a Fire which is blazing."
+          }
+        ]
+      },
+      {
+        "name": "النَّسْلُ وَالصِّغَارُ",
+        "nameEn": "Words for children, youths and offspring",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "لِفَتَاهُ",
+            "en": "to his boy",
+            "ref": "18:60",
+            "verse": "وَإِذْ قَالَ مُوسَىٰ لِفَتَىٰهُ لَآ أَبْرَحُ حَتَّىٰٓ أَبْلُغَ مَجْمَعَ ٱلْبَحْرَيْنِ أَوْ أَمْضِىَ حُقُبًۭا",
+            "verseEn": "And [mention] when Moses said to his boy [i.e., servant], \"I will not cease [traveling] until I reach the junction of the two seas or continue for a long period.\""
+          },
+          {
+            "ar": "ذُرِّيَّتِي",
+            "en": "my offspring",
+            "ref": "2:124",
+            "verse": "۞ وَإِذِ ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَـٰتٍۢ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّى جَاعِلُكَ لِلنَّاسِ إِمَامًۭا ۖ قَالَ وَمِن ذُرِّيَّتِى ۖ قَالَ لَا يَنَالُ عَهْدِى ٱلظَّـٰلِمِينَ",
+            "verseEn": "And [mention, O Muḥammad], when Abraham was tried by his Lord with words [i.e., commands] and he fulfilled them. [Allāh] said, \"Indeed, I will make you a leader for the people.\" [Abraham] said, \"And of my descendants?\" [Allāh] said, \"My covenant does not include the wrongdoers.\""
+          },
+          {
+            "ar": "أَبْنَاءَنَا",
+            "en": "our sons",
+            "ref": "3:61",
+            "verse": "فَمَنْ حَآجَّكَ فِيهِ مِنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ فَقُلْ تَعَالَوْا۟ نَدْعُ أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَتَ ٱللَّهِ عَلَى ٱلْكَـٰذِبِينَ",
+            "verseEn": "Then whoever argues with you about it after [this] knowledge has come to you - say, \"Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allāh upon the liars [among us].\""
+          },
+          {
+            "ar": "بِغُلَامٍ",
+            "en": "of a boy",
+            "ref": "37:101",
+            "verse": "فَبَشَّرْنَـٰهُ بِغُلَـٰمٍ حَلِيمٍۢ",
+            "verseEn": "So We gave him good tidings of a forbearing boy."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ بِمَعْنَى الْخَوْفِ",
+        "nameEn": "Words meaning to fear or be afraid",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "يَخَافُونَ",
+            "en": "fear",
+            "ref": "6:51",
+            "verse": "وَأَنذِرْ بِهِ ٱلَّذِينَ يَخَافُونَ أَن يُحْشَرُوٓا۟ إِلَىٰ رَبِّهِمْ ۙ لَيْسَ لَهُم مِّن دُونِهِۦ وَلِىٌّۭ وَلَا شَفِيعٌۭ لَّعَلَّهُمْ يَتَّقُونَ",
+            "verseEn": "And warn by it [i.e., the Qur’ān] those who fear that they will be gathered before their Lord - for them besides Him will be no protector and no intercessor - that they might become righteous."
+          },
+          {
+            "ar": "فَخَشِينَا",
+            "en": "and we feared",
+            "ref": "18:80",
+            "verse": "وَأَمَّا ٱلْغُلَـٰمُ فَكَانَ أَبَوَاهُ مُؤْمِنَيْنِ فَخَشِينَآ أَن يُرْهِقَهُمَا طُغْيَـٰنًۭا وَكُفْرًۭا",
+            "verseEn": "And as for the boy, his parents were believers, and we feared that he would overburden them by transgression and disbelief."
+          },
+          {
+            "ar": "وَجِلُونَ",
+            "en": "afraid",
+            "ref": "15:52",
+            "verse": "إِذْ دَخَلُوا۟ عَلَيْهِ فَقَالُوا۟ سَلَـٰمًۭا قَالَ إِنَّا مِنكُمْ وَجِلُونَ",
+            "verseEn": "When they entered upon him and said, \"Peace.\" [Abraham] said, \"Indeed, we are fearful [i.e., apprehensive] of you.\""
+          },
+          {
+            "ar": "مُشْفِقِينَ",
+            "en": "fearful",
+            "ref": "42:22",
+            "verse": "تَرَى ٱلظَّـٰلِمِينَ مُشْفِقِينَ مِمَّا كَسَبُوا۟ وَهُوَ وَاقِعٌۢ بِهِمْ ۗ وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فِى رَوْضَاتِ ٱلْجَنَّاتِ ۖ لَهُم مَّا يَشَآءُونَ عِندَ رَبِّهِمْ ۚ ذَٰلِكَ هُوَ ٱلْفَضْلُ ٱلْكَبِيرُ",
+            "verseEn": "You will see the wrongdoers fearful of what they have earned, and it will [certainly] befall them. And those who have believed and done righteous deeds will be in lush regions of the gardens [in Paradise] having whatever they will in the presence of their Lord. That is what is the great bounty."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "جنات",
+    "display": "جَنَّاتُ",
+    "hint": "Lush paradisiacal abodes promised to the righteous, with rivers flowing beneath",
+    "verseRef": "22:56",
+    "arabicVerse": "ٱلْمُلْكُ يَوْمَئِذٍۢ لِّلَّهِ يَحْكُمُ بَيْنَهُمْ ۚ فَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فِى جَنَّـٰتِ ٱلنَّعِيمِ",
+    "verse": "22:56 - [All] sovereignty that Day is for Allāh; He will judge between them. So they who believed and did righteous deeds will be in the Gardens of Pleasure.",
+    "translit": "jannātu",
+    "meaning": "gardens of paradise",
+    "wordPosition": 11
+  },
+  "deduction": {
+    "title": "The Long Sleep beyond the Mountains",
+    "intro": "Imagine a small group who chose exile over compromise, leaving behind homes and safety for shelter among the rocks. For a span far beyond ordinary slumber, time itself seemed to pause, while the outside world moved on without them. When awareness returned, questions awaited: how much time had passed, and what kind of reception would await in the town below?",
+    "clues": [
+      "We were young believers who withdrew from a people given to false worship.",
+      "We sought refuge in a cave and asked Allah for guidance and mercy.",
+      "Allah cast deep sleep upon us for many years while we remained there.",
+      "Our dog remained at the entrance with forelegs stretched out beside us.",
+      "When we awoke, we sent one of us with silver money into the city, fearing discovery and being stoned or forced back to their religion.",
+      "The sun inclined to the right as it rose and passed to the left as it set while we slept, and we were turned to the right and to the left in our resting place."
+    ],
+    "categories": {
+      "identity": {
+        "label": "Who Am I?",
+        "options": [
+          "The Companions of the Elephant",
+          "The People of the Cave",
+          "The Companions of the Trench",
+          "The People of Thamud",
+          "The People of 'Ad"
+        ],
+        "answer": "The People of the Cave"
+      },
+      "trial": {
+        "label": "Trial/Event",
+        "options": [
+          "Being cast into a blazing trench of fire",
+          "Being swallowed by the earth with treasures",
+          "Crossing a divided sea to escape a tyrant",
+          "Fleeing persecution and sleeping for many years in refuge",
+          "Being destroyed by a violent wind"
+        ],
+        "answer": "Fleeing persecution and sleeping for many years in refuge"
+      },
+      "location": {
+        "label": "Key Element",
+        "options": [
+          "An ark upon the waves",
+          "A city turned upside down",
+          "A trench filled with fire",
+          "A cave in the mountain",
+          "A garden with two springs"
+        ],
+        "answer": "A cave in the mountain"
+      },
+      "outcome": {
+        "label": "Outcome",
+        "options": [
+          "Drowning while pursuing a fleeing messenger",
+          "Being transformed into apes as a punishment",
+          "Waking after many years and being made known to the townspeople",
+          "Being destroyed by stones sent from the sky",
+          "Being swallowed by the earth because of arrogance"
+        ],
+        "answer": "Waking after many years and being made known to the townspeople"
+      }
+    },
+    "verseRef": "18:17",
+    "arabic": "۞ وَتَرَى ٱلشَّمْسَ إِذَا طَلَعَت تَّزَٰوَرُ عَن كَهْفِهِمْ ذَاتَ ٱلْيَمِينِ وَإِذَا غَرَبَت تَّقْرِضُهُمْ ذَاتَ ٱلشِّمَالِ وَهُمْ فِى فَجْوَةٍۢ مِّنْهُ ۚ ذَٰلِكَ مِنْ ءَايَـٰتِ ٱللَّهِ ۗ مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِ ۖ وَمَن يُضْلِلْ فَلَن تَجِدَ لَهُۥ وَلِيًّۭا مُّرْشِدًۭا",
+    "verse": "And [had you been present], you would see the sun when it rose, inclining away from their cave on the right, and when it set, passing away from them on the left, while they were [lying] within an open space thereof. That was from the signs of Allāh. He whom Allāh guides is the [rightly] guided, but he whom He sends astray - never will you find for him a protecting guide. (18:17)"
+  },
+  "scramble": {
+    "verseRef": "15:56",
+    "reference": "Surah Al-Hijr (15:56)",
+    "segments": [
+      "words 1-2",
+      "words 3-4",
+      "words 5-6",
+      "words 7-8"
+    ],
+    "translations": [
+      "He said And who",
+      "despairs of",
+      "(the) Mercy (of) his Lord",
+      "except those who are astray"
+    ],
+    "hint": "Ibrahim says that no one despairs of his Lord's mercy except those who have gone astray.",
+    "arabic": "قَالَ وَمَن يَقْنَطُ مِن رَّحْمَةِ رَبِّهِۦٓ إِلَّا ٱلضَّآلُّونَ",
+    "words": [
+      "قَالَ وَمَن",
+      "يَقْنَطُ مِن",
+      "رَّحْمَةِ رَبِّهِۦٓ",
+      "إِلَّا ٱلضَّآلُّونَ"
+    ],
+    "verseEn": "He said, \"And who despairs of the mercy of his Lord except for those astray?\""
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ا",
+      "ط",
+      "ه",
+      "ن",
+      "س",
+      "ص"
+    ],
+    "root": {
+      "letters": "بسط",
+      "display": "ب س ط",
+      "translit": "b-s-ṭ",
+      "meaning": "The core idea is spreading or stretching something out wide. From this grow words for extending a hand, abundant provision, a wide expanse, and reaching out.",
+      "occurrences": 25,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "ابن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
+            "alt": [
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَأْس",
+            "gloss": "might",
+            "type": "noun",
+            "root": "بأس",
+            "count": 25,
+            "ref": "4:84",
+            "pos": 15,
+            "alt": [
+              "punishment",
+              "violence"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بسط",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بَسَطَ",
+            "gloss": "extends",
+            "type": "verb",
+            "root": "بسط",
+            "count": 16,
+            "ref": "13:26",
+            "pos": 2,
+            "alt": [
+              "allah extends"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "بَسْط",
+            "gloss": "reach",
+            "type": "verbal noun",
+            "root": "بسط",
+            "count": 1,
+            "ref": "17:29",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "بطن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَطْن",
+            "gloss": "wombs",
+            "type": "noun",
+            "root": "بطن",
+            "count": 17,
+            "ref": "6:139",
+            "pos": 4
+          },
+          {
+            "lemma": "بَطَنَ",
+            "gloss": "concealed",
+            "type": "verb",
+            "root": "بطن",
+            "count": 2,
+            "ref": "6:151",
+            "pos": 29,
+            "alt": [
+              "is concealed"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَإ",
+            "gloss": "saba",
+            "type": "proper noun",
+            "root": "سبأ",
+            "count": 2,
+            "ref": "27:22",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "سبب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَب",
+            "gloss": "course",
+            "type": "noun",
+            "root": "سبب",
+            "count": 9,
+            "ref": "18:84",
+            "pos": 10,
+            "alt": [
+              "means",
+              "ways"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طاب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "طابَ",
+            "gloss": "seems suitable",
+            "type": "verb",
+            "root": "طيب",
+            "count": 3,
+            "ref": "4:3",
+            "pos": 9,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نسب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَسَب",
+            "gloss": "be relationship",
+            "type": "noun",
+            "root": "نسب",
+            "count": 3,
+            "ref": "23:101",
+            "pos": 6,
+            "alt": [
+              "blood relationship",
+              "relationship"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَصَب",
+            "gloss": "fatigue",
+            "type": "noun",
+            "root": "نصب",
+            "count": 4,
+            "ref": "9:120",
+            "pos": 25,
+            "alt": [
+              "any fatigue"
+            ]
+          },
+          {
+            "lemma": "نُصُب",
+            "gloss": "goal",
+            "type": "noun",
+            "root": "نصب",
+            "count": 3,
+            "ref": "70:43",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "اصاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَصابَ",
+            "gloss": "strikes",
+            "type": "verb",
+            "root": "صوب",
+            "count": 64,
+            "ref": "3:117",
+            "pos": 12,
+            "alt": [
+              "struck",
+              "afflict"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "باسط",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "باسِط",
+            "gloss": "stretching out",
+            "type": "active participle",
+            "root": "بسط",
+            "count": 4,
+            "ref": "6:93",
+            "pos": 31,
+            "alt": [
+              "stretched"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باطن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "باطِن",
+            "gloss": "secret",
+            "type": "active participle",
+            "root": "بطن",
+            "count": 3,
+            "ref": "6:120",
+            "pos": 4,
+            "alt": [
+              "unapparent",
+              "interior"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بساط",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بِساط",
+            "gloss": "expanse",
+            "type": "noun",
+            "root": "بسط",
+            "count": 1,
+            "ref": "71:19",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "بصطه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بَصطَة",
+            "gloss": "abundantly",
+            "type": "noun",
+            "root": "بسط",
+            "count": 2,
+            "ref": "2:247",
+            "pos": 32,
+            "alt": [
+              "extensively"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "اسباط",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَسْباط",
+            "gloss": "tribes",
+            "type": "noun",
+            "root": "سبط",
+            "count": 5,
+            "ref": "7:160",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "بطانه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بِطانَة",
+            "gloss": "intimates",
+            "type": "noun",
+            "root": "بطن",
+            "count": 2,
+            "ref": "3:118",
+            "pos": 6
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "مَبْسُوطَتان",
+        "gloss": "stretched out",
+        "type": "passive participle",
+        "root": "بسط",
+        "count": 1,
+        "ref": "5:64",
+        "pos": 13
+      }
+    ],
+    "maxScore": 41,
+    "featuredRoot": "بسط"
+  }
+}
